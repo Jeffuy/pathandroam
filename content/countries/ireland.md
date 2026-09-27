@@ -27,8 +27,8 @@ sources: []
 
 ## Ireland travel guides
 
-Start with the [Limerick Travel Guide](/ireland/limerick/) for practical city planning, transport information and links to published Limerick articles.
+Start with the [Limerick Travel Guide](/ireland/limerick) for practical city planning, transport information and links to published Limerick articles.
 
 ## Travel without a car
 
-Read [Limerick Without a Car: Complete Visitor Guide](/ireland/limerick/limerick-without-a-car/) for walking, bus and airport planning.
+Read [Limerick Without a Car: Complete Visitor Guide](/ireland/limerick/limerick-without-a-car) for walking, bus and airport planning.

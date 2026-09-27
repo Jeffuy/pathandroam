@@ -1,8 +1,8 @@
 import { siteConfig } from "../lib/site-config.js";
 
 export const primaryNavigation = [
-  { label: "Ireland", href: "/ireland/" },
-  { label: "Limerick", href: "/ireland/limerick/" },
+  { label: "Ireland", href: "/ireland" },
+  { label: "Limerick", href: "/ireland/limerick" },
   { label: "Plan & book", href: "/#bookable-guides", emphasis: true },
   { label: "About", href: "/about" },
 ];

@@ -10,7 +10,7 @@ The root layout's `beforeInteractive` bootstrap queues Consent Mode v2 defaults 
 
 Accept Analytics updates analytics storage to `granted`; all advertising consent remains denied. Reject/withdraw updates all four fields to `denied`, disables custom events immediately and clears accessible Analytics cookies. Analytics-only changes need no reload; withdrawing booking widgets reloads to unload their code. Expiry and cross-tab changes also apply denial and cleanup. The tag stays installed under denied consent: **advanced Consent Mode may send cookieless consent/measurement pings to Google before consent or after rejection**. It must not create Analytics identifier cookies while analytics storage is denied. Custom Path & Roam events only run after analytics consent.
 
-`NEXT_PUBLIC_SITE_URL` is still required for correct SEO/canonical URLs. Set the Vercel **Production** variable to `https://pathandroam.vercel.app` now, then update it when migrating domains. Missing/mismatched site URL does not suppress the Google tag; deployment environment and the browser's current HTTPS URL determine eligibility. The localhost value in `.env.example` is for local development.
+`NEXT_PUBLIC_SITE_URL` is required for correct SEO/canonical URLs. Set the Vercel **Production** variable to `https://www.pathandroam.com` and keep `NEXT_PUBLIC_INDEXING_ENABLED=true` there. Preview and Development must remain non-indexable. Missing/mismatched site URL does not suppress the Google tag; deployment environment and the browser's current HTTPS URL determine eligibility. The localhost value in `.env.example` is for local development.
 
 No repository CSP is configured or changed. A hosting-level CSP, if added, must permit the Google tag and Analytics collection endpoints; verify response headers after deployment. Travelpayouts Drive is unchanged.
 
@@ -68,7 +68,7 @@ Register these **event-scoped** parameters: `affiliate_network`, `affiliate_type
 9. **Realtime:** confirm acquisition, page views and custom events after acceptance. Automated local tests intentionally never contact the real property; they cannot prove ingestion or stream settings.
 10. **Reports/funnels:** explore landing page → content selection/view → affiliate impression → affiliate_click, segmented by destination/provider/placement. Pair GA landing-page reports with Search Console for impressions, queries and ranking; GA alone does not supply SEO rankings. Advertising blockers and consent make counts incomplete.
 11. **BigQuery:** optionally link later for raw-event/funnel analysis and latest-per-ID Web Vitals calculations. It is not required here.
-12. **Domain migration:** update NEXT_PUBLIC_SITE_URL and redeploy, update the GA stream URL, internal traffic/unwanted referrals as applicable, and Search Console. Reuse this measurement ID. Do not enable cross-domain measurement between Vercel and a future custom domain unless both intentionally participate in a journey.
+12. **Production domain:** keep NEXT_PUBLIC_SITE_URL on the indexed `https://www.pathandroam.com` origin. Confirm the GA stream URL and Search Console use the same host. Reuse this measurement ID; do not add cross-domain measurement unless separate domains intentionally participate in a journey.
 
 ## Validation
 

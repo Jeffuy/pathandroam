@@ -1,8 +1,10 @@
 ---
 title: "Limerick to Adare Without a Car: Bus, Things to Do and Half-Day Trip Guide"
+seoTitle: "Limerick to Adare by Bus"
 breadcrumbLabel: Limerick to Adare
 slug: limerick-to-adare-without-a-car
 description: Visit Adare from Limerick without a car, with current bus options, a realistic half-day itinerary, thatched cottages, historic sites, food, traffic tips and return planning.
+seoDescription: Plan a car-free trip from Limerick to Adare by bus, with village sights, a half-day itinerary and practical advice for the return journey.
 country: Ireland
 city: Limerick
 region: County Limerick
@@ -109,7 +111,7 @@ Adare works best as a short, easy escape from Limerick rather than a full-day ex
 
 The practical advantage is simple: you can leave Limerick in the morning, spend three to four hours walking through Adare, have lunch or coffee, and still be back in the city with much of the day left. The village is genuinely photogenic, but it is smaller and busier with road traffic than many postcard images suggest.
 
-For broader transport planning around the city, see our [Limerick Without a Car guide](/ireland/limerick/limerick-without-a-car/).
+For broader transport planning around the city, see our [Limerick Without a Car guide](/ireland/limerick/limerick-without-a-car).
 
 ## Limerick to Adare at a glance
 
@@ -320,7 +322,7 @@ Adare and Bunratty sit in different directions from Limerick. Combining them nor
 
 Both are easy individually, but trying to force them into the same public-transport day removes much of that convenience.
 
-If you are deciding between the two, our [Limerick to Bunratty Castle guide](/ireland/limerick/limerick-to-bunratty-castle-without-a-car/) covers the other option.
+If you are deciding between the two, our [Limerick to Bunratty Castle guide](/ireland/limerick/limerick-to-bunratty-castle-without-a-car) covers the other option.
 
 Bunratty offers a larger paid attraction and can occupy most of a day. Adare is better when you want a shorter, cheaper, walkable outing.
 
@@ -328,11 +330,11 @@ Bunratty offers a larger paid attraction and can occupy most of a day. Adare is 
 
 If three or four hours in a village sounds too light, choose a genuinely larger day rather than stretching Adare artificially.
 
-A [Ring of Kerry excursion from Limerick](/ireland/limerick/ring-of-kerry-tour-from-limerick/) is a completely different commitment, but it makes more sense for someone who wants a long organised sightseeing day.
+A [Ring of Kerry excursion from Limerick](/ireland/limerick/ring-of-kerry-tour-from-limerick) is a completely different commitment, but it makes more sense for someone who wants a long organised sightseeing day.
 
 {{affiliate-link:ring-of-kerry-from-limerick-klook}}
 
-For the west coast in the opposite direction, compare our [Limerick to the Cliffs of Moher bus guide](/ireland/limerick/limerick-to-cliffs-of-moher-without-a-car/) and [Cliffs of Moher tour comparison](/ireland/limerick/cliffs-of-moher-tours-from-limerick/).
+For the west coast in the opposite direction, compare our [Limerick to the Cliffs of Moher bus guide](/ireland/limerick/limerick-to-cliffs-of-moher-without-a-car) and [Cliffs of Moher tour comparison](/ireland/limerick/cliffs-of-moher-tours-from-limerick).
 
 ## Staying overnight in Adare?
 

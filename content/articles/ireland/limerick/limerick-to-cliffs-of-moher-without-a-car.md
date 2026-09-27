@@ -1,8 +1,10 @@
 ---
 title: "Limerick to the Cliffs of Moher Without a Car: Bus Guide"
+seoTitle: "Limerick to Cliffs of Moher by Bus"
 breadcrumbLabel: Limerick to the Cliffs of Moher
 slug: limerick-to-cliffs-of-moher-without-a-car
 description: Travel from Limerick to the Cliffs of Moher by public bus, with the Ennis connection, sample timings, approximate costs and return advice.
+seoDescription: Travel from Limerick to the Cliffs of Moher by bus via Ennis. Compare connections, approximate costs and return planning for a car-free day trip.
 country: Ireland
 city: Limerick
 region: County Limerick
@@ -63,7 +65,7 @@ Yes, you can travel from Limerick to the Cliffs of Moher without a car. The usef
 
 It is a long day, with roughly 2 hours 15 minutes to 2 hours 30 minutes of travel each way, but the journey is straightforward when the connection works. The bus is particularly attractive for travellers who care more about cost than flexibility.
 
-For wider transport planning in the city, start with our [Limerick Without a Car guide](/ireland/limerick/limerick-without-a-car/).
+For wider transport planning in the city, start with our [Limerick Without a Car guide](/ireland/limerick/limerick-without-a-car).
 
 ## Limerick to the Cliffs of Moher at a glance
 
@@ -195,7 +197,7 @@ Mobile data is useful for checking live departures, following the connection in 
 
 Choose the public bus if you are staying in Limerick, want to keep costs down and are comfortable managing one connection in each direction.
 
-An organised tour may suit travellers with very limited time, families with small children, older travellers, or anyone who wants a simpler all-in-one day. Our [Cliffs of Moher tour comparison](/ireland/limerick/cliffs-of-moher-tours-from-limerick/) explains the trade-offs between the current join-in tour and booking private transport.
+An organised tour may suit travellers with very limited time, families with small children, older travellers, or anyone who wants a simpler all-in-one day. Our [Cliffs of Moher tour comparison](/ireland/limerick/cliffs-of-moher-tours-from-limerick) explains the trade-offs between the current join-in tour and booking private transport.
 
 The bus gives you control while you are onsite, but only within the limits of the return timetable. A tour gives up some independence in exchange for simpler transport.
 
@@ -207,7 +209,7 @@ The route is easier than it looks on a map. Route 51 takes you from Limerick to 
 
 The two rules that matter are simple: go directly to the Route 350 queue when you reach Ennis, and arrive at the return stop at the Cliffs 10 to 15 minutes early.
 
-Before or after the day trip, our [One Day in Limerick itinerary](/ireland/limerick/one-day-itinerary/) covers the city on foot. If your trip begins at the airport, use the [Shannon Airport to Limerick guide](/ireland/limerick/shannon-airport-to-limerick/) for the first leg into town.
+Before or after the day trip, our [One Day in Limerick itinerary](/ireland/limerick/one-day-itinerary) covers the city on foot. If your trip begins at the airport, use the [Shannon Airport to Limerick guide](/ireland/limerick/shannon-airport-to-limerick) for the first leg into town.
 
 ## Frequently asked questions
 

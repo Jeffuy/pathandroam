@@ -1,8 +1,10 @@
 ---
 title: "Shannon Airport to Limerick: Bus, Taxi and Transfer Options"
+seoTitle: "Shannon Airport to Limerick: Bus & Taxi"
 breadcrumbLabel: Shannon Airport to Limerick
 slug: shannon-airport-to-limerick
 description: Compare the 343 bus, taxi and private transfer options from Shannon Airport to Limerick, including tickets, luggage, nighttime arrivals and where to get off.
+seoDescription: Compare the Route 343 bus, taxi and private transfer from Shannon Airport to Limerick, with ticket, luggage and late-arrival tips.
 country: Ireland
 city: Limerick
 region: County Limerick
@@ -63,7 +65,7 @@ Taxi and private transfer are still useful alternatives, especially when time or
 
 This guide combines firsthand local input with current information from Bus Éireann and Transport for Ireland.
 
-If the rest of your trip will also be car-free, see our [Limerick Without a Car guide](/ireland/limerick/limerick-without-a-car/).
+If the rest of your trip will also be car-free, see our [Limerick Without a Car guide](/ireland/limerick/limerick-without-a-car).
 
 ## Shannon Airport to Limerick at a glance
 
@@ -255,13 +257,13 @@ The fact that it operates through the night makes that recommendation stronger.
 
 If you get off in central Limerick and your accommodation is nearby, walking may be the easiest next step.
 
-For visitors planning to explore the city without renting a vehicle, our [Limerick Without a Car guide](/ireland/limerick/limerick-without-a-car/) covers walking, local buses and the main areas visitors are likely to use.
+For visitors planning to explore the city without renting a vehicle, our [Limerick Without a Car guide](/ireland/limerick/limerick-without-a-car) covers walking, local buses and the main areas visitors are likely to use.
 
-If you only have a short stay, our [One Day in Limerick itinerary](/ireland/limerick/one-day-itinerary/) gives you a chronological walking route through the city.
+If you only have a short stay, our [One Day in Limerick itinerary](/ireland/limerick/one-day-itinerary) gives you a chronological walking route through the city.
 
-Route 343 also serves Bunratty. If you are planning a separate day out from the city, see our [Limerick to Bunratty Castle bus and ticket guide](/ireland/limerick/limerick-to-bunratty-castle-without-a-car/).
+Route 343 also serves Bunratty. If you are planning a separate day out from the city, see our [Limerick to Bunratty Castle bus and ticket guide](/ireland/limerick/limerick-to-bunratty-castle-without-a-car).
 
-You can also return to the [Limerick Travel Guide](/ireland/limerick/) for the wider destination overview.
+You can also return to the [Limerick Travel Guide](/ireland/limerick) for the wider destination overview.
 
 ## Frequently asked questions
 

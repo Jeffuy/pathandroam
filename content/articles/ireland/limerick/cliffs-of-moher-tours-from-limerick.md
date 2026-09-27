@@ -1,8 +1,10 @@
 ---
 title: Best Cliffs of Moher Tours from Limerick
+seoTitle: "Cliffs of Moher Tours from Limerick"
 breadcrumbLabel: Cliffs of Moher Tours from Limerick
 slug: cliffs-of-moher-tours-from-limerick
 description: Compare the best ways to book a Cliffs of Moher tour from Limerick, including an organised coach tour and private transfer, with honest trade-offs on time, flexibility and value.
+seoDescription: Compare a Cliffs of Moher coach tour from Limerick with private transport and the public bus, including trade-offs in time, flexibility and cost.
 country: Ireland
 city: Limerick
 region: County Limerick
@@ -63,7 +65,7 @@ sources:
 
 Booking a tour from Limerick removes the transport planning, but not every itinerary gives you enough time at the Cliffs. The most important number to check is not how many stops are advertised. It is how long you actually get at the Cliffs of Moher.
 
-For most travellers, the practical choice is between a join-in group tour, private transport with terms agreed in advance, or the much cheaper public bus. This comparison focuses on the current organised option sold through Klook and private rides quoted through GetTransfer. If you are still planning your base, start with the [Limerick travel guide](/ireland/limerick/).
+For most travellers, the practical choice is between a join-in group tour, private transport with terms agreed in advance, or the much cheaper public bus. This comparison focuses on the current organised option sold through Klook and private rides quoted through GetTransfer. If you are still planning your base, start with the [Limerick travel guide](/ireland/limerick).
 
 ## Cliffs of Moher tour options from Limerick at a glance
 
@@ -220,11 +222,11 @@ Useful reviews also describe pickup delays, driving style, the quality of driver
 
 ## Tour or public bus from Limerick?
 
-The [public bus route from Limerick to the Cliffs of Moher](/ireland/limerick/limerick-to-cliffs-of-moher-without-a-car/) is much cheaper and involves one change in Ennis. It can give more control between the available Route 350 departures, but it still requires careful timetable planning and close attention to the return bus.
+The [public bus route from Limerick to the Cliffs of Moher](/ireland/limerick/limerick-to-cliffs-of-moher-without-a-car) is much cheaper and involves one change in Ennis. It can give more control between the available Route 350 departures, but it still requires careful timetable planning and close attention to the return bus.
 
 An organised tour removes the connection, handles the route and may add the Burren, Doolin and Bunratty. The trade-off is a fixed group schedule and, on the current Klook itinerary, only about 1.5 hours at the Cliffs.
 
-If you are planning the rest of the stay without driving, the [complete Limerick Without a Car guide](/ireland/limerick/limerick-without-a-car/) covers local walking and transport.
+If you are planning the rest of the stay without driving, the [complete Limerick Without a Car guide](/ireland/limerick/limerick-without-a-car) covers local walking and transport.
 
 ## Which option is best for you?
 
@@ -252,7 +254,7 @@ Choose GetTransfer if you want a private vehicle, several people can share the c
 
 Choose the public bus if budget matters most, the Cliffs themselves matter more than extra stops and you are comfortable managing the Ennis connection.
 
-For another day in the city, follow the [one-day Limerick walking itinerary](/ireland/limerick/one-day-itinerary/). If you are arriving by air, the [Shannon Airport to Limerick guide](/ireland/limerick/shannon-airport-to-limerick/) compares the bus, taxi and private transfer options.
+For another day in the city, follow the [one-day Limerick walking itinerary](/ireland/limerick/one-day-itinerary). If you are arriving by air, the [Shannon Airport to Limerick guide](/ireland/limerick/shannon-airport-to-limerick) compares the bus, taxi and private transfer options.
 
 ## Frequently asked questions
 
@@ -278,7 +280,7 @@ The current Klook tour departs from Arthur's Quay in central Limerick. Confirm t
 
 ### Is a tour better than the public bus from Limerick?
 
-A tour is simpler because there is no Ennis connection to manage. The [public bus option](/ireland/limerick/limerick-to-cliffs-of-moher-without-a-car/) is much cheaper and can provide more time choices within the available timetable.
+A tour is simpler because there is no Ennis connection to manage. The [public bus option](/ireland/limerick/limerick-to-cliffs-of-moher-without-a-car) is much cheaper and can provide more time choices within the available timetable.
 
 ### Is GetTransfer a guided Cliffs of Moher tour?
 

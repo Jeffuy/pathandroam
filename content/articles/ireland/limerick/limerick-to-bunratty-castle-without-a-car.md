@@ -1,8 +1,10 @@
 ---
 title: "Limerick to Bunratty Castle Without a Car: Bus, Tickets and Day Trip Guide"
+seoTitle: "Limerick to Bunratty Castle by Bus"
 breadcrumbLabel: Limerick to Bunratty Castle
 slug: limerick-to-bunratty-castle-without-a-car
 description: Travel from Limerick to Bunratty Castle without a car using Bus Éireann Route 343, with ticket advice, visit times, accessibility, practical tips and what to see in the Folk Park.
+seoDescription: Plan a bus trip from Limerick to Bunratty Castle on Route 343, including tickets, visit timing, Folk Park highlights and return travel.
 country: Ireland
 city: Limerick
 region: County Limerick
@@ -68,7 +70,7 @@ Bunratty Castle is one of the simplest day trips from Limerick without a car. Bu
 
 The transport is easy, but the visit deserves more time than the castle alone might suggest. The ticket also covers a 26-acre Folk Park with a recreated village, farmhouses, animals and family attractions. This guide explains the bus, fares, tickets, realistic visit times, accessibility, food and return planning.
 
-For broader city transport advice, see our [Limerick Without a Car guide](/ireland/limerick/limerick-without-a-car/).
+For broader city transport advice, see our [Limerick Without a Car guide](/ireland/limerick/limerick-without-a-car).
 
 ## Limerick to Bunratty Castle at a glance
 
@@ -95,7 +97,7 @@ Allow roughly 25 to 30 minutes from Colbert Station on many services. A journey 
 
 Start at Limerick Colbert Station. Check the departure board and confirm the bay when you arrive, since station arrangements can change. A departure around 09:00 to 09:30 is a sensible target for most visitors, but first check both the Route 343 timetable and Bunratty's opening time for your date.
 
-TFI Live is useful for checking current departures before leaving your accommodation and again at the station. If you are new to the city, the [Limerick city guide](/ireland/limerick/) explains how Colbert Station fits into the central area.
+TFI Live is useful for checking current departures before leaving your accommodation and again at the station. If you are new to the city, the [Limerick city guide](/ireland/limerick) explains how Colbert Station fits into the central area.
 
 ### Where the bus drops you in Bunratty
 
@@ -205,7 +207,7 @@ Use this as a structure rather than a fixed timetable:
 | Early or mid-afternoon | Continue through the Folk Park or visit Durty Nelly's |
 | Return | Take a pre-checked Route 343 service back to Limerick |
 
-Always verify the current outbound and return departures before starting the day. If you have only one day for the city itself, keep Bunratty separate and use our [One Day in Limerick walking itinerary](/ireland/limerick/one-day-itinerary/) for another day.
+Always verify the current outbound and return departures before starting the day. If you have only one day for the city itself, keep Bunratty separate and use our [One Day in Limerick walking itinerary](/ireland/limerick/one-day-itinerary) for another day.
 
 ## Bus versus an organised tour from Limerick
 
@@ -213,7 +215,7 @@ For Bunratty alone, the public bus is generally the logical choice. Route 343 is
 
 An organised tour can make sense when Bunratty is one stop in a wider itinerary, perhaps alongside the Cliffs of Moher or the Burren, or when a traveller strongly prefers having all transport managed. It is unnecessary for most independent Bunratty-only visits from Limerick.
 
-The contrast is useful if you are considering other County Clare trips. Reaching the Cliffs independently requires a change in Ennis, as explained in our [Limerick to the Cliffs of Moher bus guide](/ireland/limerick/limerick-to-cliffs-of-moher-without-a-car/). Our [Cliffs of Moher tour comparison](/ireland/limerick/cliffs-of-moher-tours-from-limerick/) covers the organised alternative for that longer day.
+The contrast is useful if you are considering other County Clare trips. Reaching the Cliffs independently requires a change in Ennis, as explained in our [Limerick to the Cliffs of Moher bus guide](/ireland/limerick/limerick-to-cliffs-of-moher-without-a-car). Our [Cliffs of Moher tour comparison](/ireland/limerick/cliffs-of-moher-tours-from-limerick) covers the organised alternative for that longer day.
 
 ## Is Bunratty worth visiting from Limerick?
 
@@ -241,7 +243,7 @@ Allow around four hours for the castle and Folk Park, check both directions of t
 
 {{affiliate-link:bunratty-castle-folk-park-ticket-klook}}
 
-Route 343 also serves the Shannon corridor. If Bunratty is part of a wider arrival plan, our [Shannon Airport to Limerick guide](/ireland/limerick/shannon-airport-to-limerick/) explains the same route between the airport and the city.
+Route 343 also serves the Shannon corridor. If Bunratty is part of a wider arrival plan, our [Shannon Airport to Limerick guide](/ireland/limerick/shannon-airport-to-limerick) explains the same route between the airport and the city.
 
 ## Frequently asked questions
 

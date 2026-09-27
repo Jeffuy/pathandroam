@@ -5,7 +5,7 @@ import { siteConfig } from "../lib/site-config.js";
 import fs from "node:fs";
 import vm from "node:vm";
 
-const production = { deployment: "production", siteUrl: "https://pathandroam.vercel.app", href: "https://pathandroam.vercel.app/ireland/limerick" };
+const production = { deployment: "production", siteUrl: "https://www.pathandroam.com", href: "https://www.pathandroam.com/ireland/limerick" };
 
 test("production tag allows diagnostics, every route and query without site URL configuration", () => {
   for (const change of [{}, { automated: true }, { siteUrl: undefined }, { siteUrl: "http://localhost:3000" }, { href: "https://future.example/unknown?email=person%40example.com" }]) assert.equal(productionAnalyticsAllowed({ ...production, ...change }), true);

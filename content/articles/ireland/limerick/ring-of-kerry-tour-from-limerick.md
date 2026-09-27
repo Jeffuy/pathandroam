@@ -1,8 +1,10 @@
 ---
 title: "Ring of Kerry Tour from Limerick: Stops, Itinerary, Price and Is It Worth It?"
+seoTitle: "Ring of Kerry Tour from Limerick"
 breadcrumbLabel: Ring of Kerry Tour from Limerick
 slug: ring-of-kerry-tour-from-limerick
 description: A practical review of the Ring of Kerry tour from Limerick, including current departure details, stops, prices, time on the bus, recent reviews and whether the full-day coach trip is worth it.
+seoDescription: Review the Ring of Kerry tour from Limerick, including the coach itinerary, stops, price, time on the bus and recent traveler feedback.
 country: Ireland
 city: Limerick
 region: County Limerick
@@ -416,13 +418,13 @@ Before booking through Klook, compare the live price and cancellation terms show
 
 These are very different days.
 
-The [Cliffs of Moher from Limerick](/ireland/limerick/limerick-to-cliffs-of-moher-without-a-car/) can be done independently by public bus with a connection in Ennis. The Ring of Kerry is much harder to reproduce as a simple public-transport sightseeing circuit.
+The [Cliffs of Moher from Limerick](/ireland/limerick/limerick-to-cliffs-of-moher-without-a-car) can be done independently by public bus with a connection in Ennis. The Ring of Kerry is much harder to reproduce as a simple public-transport sightseeing circuit.
 
 That makes an organised tour more persuasive for the Ring of Kerry.
 
-If you are choosing only one organised trip, our [Cliffs of Moher tour comparison](/ireland/limerick/cliffs-of-moher-tours-from-limerick/) explains the trade-offs for that route.
+If you are choosing only one organised trip, our [Cliffs of Moher tour comparison](/ireland/limerick/cliffs-of-moher-tours-from-limerick) explains the trade-offs for that route.
 
-For a shorter independent outing, [Bunratty Castle](/ireland/limerick/limerick-to-bunratty-castle-without-a-car/) and [Adare](/ireland/limerick/limerick-to-adare-without-a-car/) are much easier days from Limerick.
+For a shorter independent outing, [Bunratty Castle](/ireland/limerick/limerick-to-bunratty-castle-without-a-car) and [Adare](/ireland/limerick/limerick-to-adare-without-a-car) are much easier days from Limerick.
 
 ## Final verdict
 

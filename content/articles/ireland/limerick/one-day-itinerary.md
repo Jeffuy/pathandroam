@@ -1,8 +1,10 @@
 ---
 title: "One Day in Limerick: The Perfect Walking Itinerary"
+seoTitle: "One Day in Limerick: Walking Itinerary"
 breadcrumbLabel: One Day in Limerick
 slug: one-day-itinerary
 description: Spend one day in Limerick with this practical walking itinerary covering the Milk Market, St Mary's Cathedral, King John's Castle, the Medieval Quarter, the River Shannon and an evening pub.
+seoDescription: Follow a one-day Limerick walking itinerary through the Milk Market, Medieval Quarter, King John's Castle and the River Shannon.
 country: Ireland
 city: Limerick
 region: County Limerick
@@ -73,7 +75,7 @@ For a first visit, a good day is simple: start slowly, see one or two of the cit
 
 This itinerary combines firsthand local input with current information from official attraction, tourism and venue sources.
 
-If you are travelling without a car, you may also want to read our [Limerick Without a Car guide](/ireland/limerick/limerick-without-a-car/).
+If you are travelling without a car, you may also want to read our [Limerick Without a Car guide](/ireland/limerick/limerick-without-a-car).
 
 ## One day in Limerick at a glance
 
@@ -325,7 +327,7 @@ Start with the local rhythm of the Milk Market if it is Saturday, or the Shannon
 
 That gives you a much better introduction to Limerick than trying to fit ten unrelated attractions into a single day.
 
-For more practical planning, see the [Limerick travel guide](/ireland/limerick/) and our [Limerick Without a Car guide](/ireland/limerick/limerick-without-a-car/).
+For more practical planning, see the [Limerick travel guide](/ireland/limerick) and our [Limerick Without a Car guide](/ireland/limerick/limerick-without-a-car).
 
 ## Frequently asked questions
 

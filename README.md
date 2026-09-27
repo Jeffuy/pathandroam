@@ -1,6 +1,6 @@
 # Path & Roam
 
-Independent travel guides at https://pathandroam.vercel.app, built with Next.js App Router and local Markdown.
+Independent travel guides at https://www.pathandroam.com, built with Next.js App Router and local Markdown.
 
 Copy `.env.example` to `.env.local` for local configuration.
 
