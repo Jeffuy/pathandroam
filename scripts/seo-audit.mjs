@@ -2,9 +2,6 @@ import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import matter from "gray-matter";
 
-process.env.NEXT_PUBLIC_INDEXING_ENABLED = "true";
-process.env.NEXT_PUBLIC_SITE_URL ||= "https://seo-audit.invalid";
-
 const [
   { affiliateRegistry, isValidAffiliateUrl },
   { getAllContent, getContentMetadata, getContentRoute },
@@ -140,6 +137,9 @@ async function readStaticPages() {
 const entries = await readEntries();
 const staticPages = await readStaticPages();
 const configuredOrigin = new URL(siteConfig.siteUrl).origin;
+if (configuredOrigin !== "https://www.pathandroam.com") {
+  addError("seo", "canonical origin must be the official production domain");
+}
 const slugSources = new Map();
 const routeSources = new Map();
 
@@ -159,7 +159,7 @@ for (const entry of entries) {
     typeof entry.description === "string" ? entry.description.trim() : "";
   const slug = typeof entry.slug === "string" ? entry.slug.trim() : "";
   const draft = entry.draft !== false;
-  const noindex = entry.noindex !== false;
+  const noindex = entry.noindex === true;
 
   if (!title) addError(source, "missing title");
   if (!description) addError(source, "missing description");
@@ -189,7 +189,6 @@ for (const entry of entries) {
   if (publishedAt && updatedAt && updatedAt < publishedAt) {
     addError(source, "updatedAt is earlier than publishedAt");
   }
-  if (draft && !noindex) addError(source, "draft content is indexable");
   if (entry.commercialPriority !== undefined && !Number.isInteger(entry.commercialPriority)) {
     addError(source, "commercialPriority must be an integer");
   }
@@ -217,7 +216,19 @@ for (const entry of entries) {
   }
 }
 
+const publishedRoutes = new Set([
+  ...staticPages.map((page) => page.route),
+  ...entries.filter((entry) => entry.draft === false).map((entry) => entry.auditRoute),
+]);
+const entriesBySlug = new Map(entries.map((entry) => [entry.slug, entry]));
+
 for (const entry of entries) {
+  if (entry.draft === false) {
+    for (const match of entry.body.matchAll(/(?<!!)\[[^\]]*\]\((\/[^)\s]+)\)/g)) {
+      const route = normalizeRoute(new URL(match[1], siteConfig.siteUrl).pathname);
+      if (!publishedRoutes.has(route)) addError(entry.sourcePath, `broken or unpublished internal link "${match[1]}"`);
+    }
+  }
   for (const match of String(entry.body || "").matchAll(/\]\((\/[^)\s?#]*\/)(?:[?#][^)]*)?\)/g)) {
     if (match[1] !== "/" && !/\.[a-z0-9]+\/$/i.test(match[1])) {
       addError(entry.sourcePath, `internal link has a trailing slash "${match[1]}"`);
@@ -226,6 +237,8 @@ for (const entry of entries) {
   for (const relatedSlug of toArray(entry.relatedSlugs).map(String)) {
     if (!slugSources.has(relatedSlug)) {
       addError(entry.sourcePath, `broken relatedSlug "${relatedSlug}"`);
+    } else if (entry.draft === false && entriesBySlug.get(relatedSlug).draft !== false) {
+      addError(entry.sourcePath, `relatedSlug links to a draft "${relatedSlug}"`);
     }
   }
   for (const affiliateKey of toArray(entry.affiliateKeys).map(String)) {
@@ -379,7 +392,7 @@ try {
 
   for (const entry of entries) {
     const draft = entry.draft !== false;
-    const noindex = entry.noindex !== false;
+    const noindex = entry.noindex === true;
     if ((draft || noindex) && sitemapRoutes.has(entry.auditRoute)) {
       addError(entry.sourcePath, "draft/noindex route is included in sitemap");
     } else if (!draft && !noindex && !sitemapRoutes.has(entry.auditRoute)) {

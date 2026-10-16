@@ -9,7 +9,7 @@ export default function CompactArticleCard({ article, number }) {
       <div>
         <p className="story-label">{article.label}</p>
         <h3>
-          {article.href ? <Link href={article.href}>{article.title}</Link> : article.title}
+          {article.href ? <Link href={article.href} prefetch={false}>{article.title}</Link> : article.title}
         </h3>
         <p>{article.description}</p>
       </div>

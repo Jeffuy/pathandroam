@@ -47,8 +47,10 @@ export default async function RootLayout({ children }) {
         <Script id="google-consent-defaults" strategy="beforeInteractive">
           {googleConsentBootstrap}
         </Script>
-        <script
+        <Script
           id="travelpayouts-drive"
+          src="https://emrld.ltd/NTU5ODY5.js?t=559869"
+          strategy="beforeInteractive"
           nowprocket=""
           data-noptimize="1"
           data-cfasync="false"
@@ -56,15 +58,6 @@ export default async function RootLayout({ children }) {
           seraph-accel-crit="1"
           data-no-defer="1"
           data-cmp-ab="2"
-          dangerouslySetInnerHTML={{ __html: `
-            (function () {
-                var script = document.createElement("script");
-                script.async = 1;
-                script.setAttribute("data-cmp-ab","2");
-                script.src = 'https://emrld.ltd/NTU5ODY5.js?t=559869';
-                document.head.appendChild(script);
-            })();
-          ` }}
         />
       </head>
       <body>

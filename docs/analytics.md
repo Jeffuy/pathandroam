@@ -2,15 +2,15 @@
 
 ## Installation and deployment
 
-Next.js 16.3 App Router uses `@next/third-parties/google` 16.3.0. The root layout mounts one consent-aware Google Analytics integration. The measurement ID defaults to **G-1R8H9BMBVT**; `NEXT_PUBLIC_GA_ID`, if set, must match it. The old raw GA scripts are removed. Travelpayouts Drive remains independent and unchanged.
+Next.js 16.3 App Router uses `@next/third-parties/google` 16.3.0. The root layout mounts one consent-aware Google Analytics integration. The measurement ID defaults to **G-1R8H9BMBVT**; `NEXT_PUBLIC_GA_ID`, if set, must match it. The old raw GA scripts are removed. Travelpayouts Drive remains independent, with one root-layout `beforeInteractive` loader and its original account URL.
 
-The single Google tag loads on every HTTPS Vercel **production** page (`VERCEL_ENV=production`), even before a consent decision. Localhost, development, preview deployments and unknown deployment environments do not load GA. Tag installation does not depend on `navigator.webdriver`, route/catalog membership, query parameters or `NEXT_PUBLIC_SITE_URL`. Do not set VERCEL_ENV manually in previews.
+The single Google tag loads on every HTTPS Vercel **production** page (`VERCEL_ENV=production`), even before a consent decision. Localhost, development, preview deployments and unknown deployment environments do not load GA. Tag installation does not depend on `navigator.webdriver`, route/catalog membership, query parameters. Do not set VERCEL_ENV manually in previews.
 
 The root layout's `beforeInteractive` bootstrap queues Consent Mode v2 defaults before Google's initialization: `analytics_storage`, `ad_storage`, `ad_user_data` and `ad_personalization` are all `denied`. It restores an unexpired saved analytics approval before configuration. Google Signals and ad personalization signals remain disabled. The single `@next/third-parties/google` component owns initialization; consent changes do not remount it.
 
 Accept Analytics updates analytics storage to `granted`; all advertising consent remains denied. Reject/withdraw updates all four fields to `denied`, disables custom events immediately and clears accessible Analytics cookies. Analytics-only changes need no reload; withdrawing booking widgets reloads to unload their code. Expiry and cross-tab changes also apply denial and cleanup. The tag stays installed under denied consent: **advanced Consent Mode may send cookieless consent/measurement pings to Google before consent or after rejection**. It must not create Analytics identifier cookies while analytics storage is denied. Custom Path & Roam events only run after analytics consent.
 
-`NEXT_PUBLIC_SITE_URL` is required for correct SEO/canonical URLs. Set the Vercel **Production** variable to `https://www.pathandroam.com` and keep `NEXT_PUBLIC_INDEXING_ENABLED=true` there. Preview and Development must remain non-indexable. Missing/mismatched site URL does not suppress the Google tag; deployment environment and the browser's current HTTPS URL determine eligibility. The localhost value in `.env.example` is for local development.
+Canonical URLs use the fixed production origin in `lib/site-config.js`; no indexing or site-URL environment configuration is required. Keep Vercel Deployment Protection set to All Deployments except Custom Domains to protect previews. Analytics eligibility still uses the deployment environment and current HTTPS URL.
 
 No repository CSP is configured or changed. A hosting-level CSP, if added, must permit the Google tag and Analytics collection endpoints; verify response headers after deployment. Travelpayouts Drive is unchanged.
 
@@ -57,7 +57,7 @@ Register these **event-scoped** parameters: `affiliate_network`, `affiliate_type
 
 ## Owner dashboard checklist
 
-1. **Stream:** confirm web measurement ID G-1R8H9BMBVT, current stream URL and Vercel production `NEXT_PUBLIC_SITE_URL`. Leave `NEXT_PUBLIC_GA_ID` unset to use the default, or set it to that exact ID.
+1. **Stream:** confirm web measurement ID G-1R8H9BMBVT, current stream URL and the fixed production origin in `lib/site-config.js`. Leave `NEXT_PUBLIC_GA_ID` unset to use the default, or set it to that exact ID.
 2. **Enhanced Measurement:** enable Page views and its Advanced browser-history option, Scrolls, Outbound clicks and File downloads. Site search/form/video measurement is unnecessary while these features do not exist. Do not add a second Google tag/GTM container or GA “create event” rule that duplicates our events.
 3. **Privacy:** enable email/query data redaction as above; keep user-provided data collection/Google Signals off unless separately reviewed and authorized.
 4. **Retention:** standard GA4 properties offer up to 14 months of event/user data retention. Choose 14 months only if appropriate to the site's privacy/retention policy; check the reset-on-new-activity setting too.
@@ -68,7 +68,7 @@ Register these **event-scoped** parameters: `affiliate_network`, `affiliate_type
 9. **Realtime:** confirm acquisition, page views and custom events after acceptance. Automated local tests intentionally never contact the real property; they cannot prove ingestion or stream settings.
 10. **Reports/funnels:** explore landing page → content selection/view → affiliate impression → affiliate_click, segmented by destination/provider/placement. Pair GA landing-page reports with Search Console for impressions, queries and ranking; GA alone does not supply SEO rankings. Advertising blockers and consent make counts incomplete.
 11. **BigQuery:** optionally link later for raw-event/funnel analysis and latest-per-ID Web Vitals calculations. It is not required here.
-12. **Production domain:** keep NEXT_PUBLIC_SITE_URL on the indexed `https://www.pathandroam.com` origin. Confirm the GA stream URL and Search Console use the same host. Reuse this measurement ID; do not add cross-domain measurement unless separate domains intentionally participate in a journey.
+12. **Production domain:** keep the site configuration on the indexed `https://www.pathandroam.com` origin. Confirm the GA stream URL and Search Console use the same host. Reuse this measurement ID; do not add cross-domain measurement unless separate domains intentionally participate in a journey.
 
 ## Validation
 
@@ -78,4 +78,4 @@ References: [Next.js Google Analytics](https://nextjs.org/docs/app/guides/third-
 
 Consent ordering/restoration, production eligibility, consent updates and cookie cleanup are covered by mocked tests. Browser/Tag Assistant verification of live requests, cookies and exact automatic page-view counts must be completed against the deployed revision; local tests cannot prove GA dashboard configuration.
 
-Local browser acceptance/rejection/withdrawal verified: zero Google loader scripts on localhost, one unchanged Drive bootstrap, no hydration errors. Drive reports its existing localhost vendor configuration error. Production Tag Assistant, identifier-cookie behavior and received page-view counts remain deployment checks.
+Local browser acceptance/rejection/withdrawal verified: zero Google loader scripts on localhost, one Drive loader, no hydration errors. Drive reports its existing localhost vendor configuration error. Production Tag Assistant, identifier-cookie behavior and received page-view counts remain deployment checks.

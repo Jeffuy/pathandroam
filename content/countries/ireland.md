@@ -32,3 +32,9 @@ Start with the [Limerick Travel Guide](/ireland/limerick) for practical city pla
 ## Travel without a car
 
 Read [Limerick Without a Car: Complete Visitor Guide](/ireland/limerick/limerick-without-a-car) for walking, bus and airport planning.
+
+Arriving through Shannon? Compare the [bus, taxi and transfer options to Limerick](/ireland/limerick/shannon-airport-to-limerick) before choosing your onward journey.
+
+## Day trips from Limerick
+
+For a trip to the Atlantic coast, compare [Cliffs of Moher tours from Limerick](/ireland/limerick/cliffs-of-moher-tours-from-limerick) with the [independent public-bus route](/ireland/limerick/limerick-to-cliffs-of-moher-without-a-car).

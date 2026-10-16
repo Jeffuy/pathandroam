@@ -18,6 +18,8 @@ import {
   breadcrumbStructuredData,
 } from "../../../../lib/structured-data.js";
 
+export const dynamicParams = false;
+
 export async function generateStaticParams() {
   return getArticleParams();
 }

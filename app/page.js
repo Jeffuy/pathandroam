@@ -5,21 +5,16 @@ import CompactArticleCard from "../components/CompactArticleCard";
 import DestinationCard from "../components/DestinationCard";
 import FeaturedArticleCard from "../components/FeaturedArticleCard";
 import Hero from "../components/Hero";
-import { absoluteUrl, createPageMetadata } from "../lib/seo.js";
+import { createPageMetadata } from "../lib/seo.js";
 import { getAllContent, getContentRoute, isPublishedMonetizedContent, sortCommercialContent } from "../lib/content.js";
 
-const homeMetadata = createPageMetadata({
+export const metadata = createPageMetadata({
   title: "Independent Travel Guides & Trip Planning",
   description: "Independent destination guides, itineraries and transport advice for planning trips with or without a car.",
   pathname: "/",
   image: "/images/destinations/ireland-coast-placeholder.webp",
   imageAlt: "Illustrative green coastal landscape with a winding road",
 });
-export const metadata = {
-  ...homeMetadata,
-  alternates: undefined,
-  openGraph: { ...homeMetadata.openGraph, url: undefined },
-};
 
 const destinations = [{ name: "Ireland", image: "/images/destinations/ireland-coast-placeholder.webp", active: true, href: "/ireland" }];
 
@@ -46,8 +41,6 @@ export default async function Home() {
 
   return (
     <>
-    <link rel="canonical" href={absoluteUrl("/")} />
-    <meta property="og:url" content={absoluteUrl("/")} />
     <main id="main-content" tabIndex={-1}>
       <Hero />
       <div className="section page-width home-bookable-guides">

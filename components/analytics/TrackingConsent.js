@@ -45,7 +45,7 @@ export default function TrackingConsent({ deployment, catalog }) {
       {(!consent || editing) && (
         <section className="consent-panel page-width" id="tracking-preferences" aria-labelledby="consent-title">
           <h2 id="consent-title">Your privacy choices</h2>
-          <p>Google&apos;s tag loads with analytics storage denied until you accept Analytics; cookieless measurement pings may still reach Google. These choices control Analytics cookies, detailed engagement measurement and embedded affiliate booking widgets. Travelpayouts Drive loads on every page independently of these choices. Guides and ordinary booking links work without optional analytics or widgets. <Link href="/cookies">Cookie policy</Link> · <Link href="/privacy">Privacy policy</Link></p>
+          <p>Google&apos;s tag loads with analytics storage denied until you accept Analytics; cookieless measurement pings may still reach Google. These choices control Analytics cookies, detailed engagement measurement and embedded affiliate booking widgets. Travelpayouts Drive loads on every page independently of these choices. Guides and ordinary booking links work without optional analytics or widgets. <Link href="/cookies" prefetch={false}>Cookie policy</Link> · <Link href="/privacy" prefetch={false}>Privacy policy</Link></p>
           <form onSubmit={(event) => {
             event.preventDefault();
             const values = new FormData(event.currentTarget);

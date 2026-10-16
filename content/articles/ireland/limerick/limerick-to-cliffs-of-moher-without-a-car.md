@@ -111,7 +111,7 @@ The connection in Ennis took around 15 to 20 minutes on that trip. It felt well 
 
 Once you get off Route 51, go directly to the Route 350 bay. Several passengers made the same connection that morning, and joining the queue quickly was more useful than trying to fit in a coffee.
 
-![Illustrated traveller waiting beside a coach at a bus station](/images/articles/limerick-to-cliffs-of-moher-without-a-car/public-bus-connection-illustration.png)
+![Illustrated traveller waiting beside a coach at a bus station](/images/articles/limerick-to-cliffs-of-moher-without-a-car/public-bus-connection-illustration.webp)
 
 ### Ennis to the Cliffs on Route 350
 
@@ -167,7 +167,7 @@ The weather changed quickly between cloud, drizzle and brief breaks of sun, with
 
 ## Important 2026 coastal walk restrictions
 
-![Illustrated traveller walking on a clifftop path above the Atlantic](/images/articles/limerick-to-cliffs-of-moher-without-a-car/coastal-cliff-path-illustration.png)
+![Illustrated traveller walking on a clifftop path above the Atlantic](/images/articles/limerick-to-cliffs-of-moher-without-a-car/coastal-cliff-path-illustration.webp)
 
 Do not plan this day trip around completing the full coastal walk to Doolin or Hags Head.
 

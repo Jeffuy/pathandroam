@@ -100,12 +100,12 @@ const editorialImages = {
       modification: "Resized and converted to WebP",
     },
   },
-  "/images/articles/limerick-to-cliffs-of-moher-without-a-car/public-bus-connection-illustration.png": {
+  "/images/articles/limerick-to-cliffs-of-moher-without-a-car/public-bus-connection-illustration.webp": {
     alt: "Illustrated traveller waiting beside a coach at a bus station",
     illustrative: true,
     label: "Illustrative public bus connection",
   },
-  "/images/articles/limerick-to-cliffs-of-moher-without-a-car/coastal-cliff-path-illustration.png": {
+  "/images/articles/limerick-to-cliffs-of-moher-without-a-car/coastal-cliff-path-illustration.webp": {
     alt: "Illustrated traveller walking on a clifftop path above the Atlantic",
     illustrative: true,
     label: "Illustrative clifftop walk",

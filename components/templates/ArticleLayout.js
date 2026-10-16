@@ -45,6 +45,8 @@ export default function ArticleLayout({ article, children }) {
             src={article.heroImage}
             alt={article.heroAlt}
             fill
+            loading="eager"
+            fetchPriority="high"
             sizes="(min-width: 1320px) 1280px, (min-width: 640px) calc(100vw - 4rem), calc(100vw - 2rem)"
           />
           <ImageCaption details={heroDetails} illustrative={article.heroIllustrative} />

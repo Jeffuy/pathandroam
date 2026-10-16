@@ -12,7 +12,7 @@ export default function Footer() {
         </div>
         <nav aria-label="Footer navigation">
           {footerNavigation.map((item) => (
-            <Link href={item.href} key={item.label}>{item.label}</Link>
+            <Link href={item.href} prefetch={false} key={item.label}>{item.label}</Link>
           ))}
         </nav>
       </div>
