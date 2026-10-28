@@ -5,7 +5,7 @@ import { siteConfig } from "../lib/site-config";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 import StructuredData from "../components/StructuredData";
-import TrackingConsent from "../components/analytics/TrackingConsent";
+import GoogleAnalytics from "../components/analytics/GoogleAnalytics";
 import { createPageMetadata } from "../lib/seo.js";
 import { getAllContent, getContentRoute } from "../lib/content.js";
 import {
@@ -68,7 +68,7 @@ export default async function RootLayout({ children }) {
         <Header />
         {children}
         <Footer />
-        <TrackingConsent
+        <GoogleAnalytics
           catalog={catalog}
           deployment={process.env.NODE_ENV === "production" ? process.env.VERCEL_ENV || "unknown" : "development"}
         />

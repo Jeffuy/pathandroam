@@ -1,7 +1,10 @@
 import { siteConfig } from "../lib/site-config.js";
-import { absoluteUrl } from "../lib/seo.js";
+import { absoluteUrl, isSiteIndexable } from "../lib/seo.js";
 
 export default function robots() {
+  if (!isSiteIndexable()) {
+    return { rules: [{ userAgent: "*", disallow: "/" }] };
+  }
   return {
     rules: [
       { userAgent: "*", allow: "/" },

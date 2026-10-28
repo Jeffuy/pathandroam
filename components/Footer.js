@@ -17,7 +17,7 @@ export default function Footer() {
         </nav>
       </div>
       <div className="site-footer__base page-width">
-        <p>Destination guides, itineraries and transport advice.</p>
+        <p>Limerick walks, transport and day trips, written under the pen name Mara Vale.</p>
         <p>© {new Date().getFullYear()} Path &amp; Roam</p>
       </div>
     </footer>

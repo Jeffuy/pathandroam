@@ -1,0 +1,30 @@
+# Writing for Path & Roam
+
+Write in English as one person helping a reader make a practical travel decision. Mara Vale is the site's editorial pen name. It supplies a consistent byline, not an invented biography, professional qualification or history of trips.
+
+## A personal voice with evidence
+
+- Use first-person singular for a reasoned preference or planning choice: explain what you would compare and why. Do not force “I” into every paragraph or repeat the same hypothetical opening across articles.
+- Keep confirmed owner-supplied firsthand observations in the first person, within their original scope. A remembered bus, queue or weather condition describes that journey; it does not guarantee the next one. Never add dates or details that were not supplied.
+- Identify researched booking comparisons honestly. Avoid “review”, “tested”, “stayed” or “visited” when the evidence is a listing or another person's review. Attribute provider claims and recorded customer ratings.
+- Prefer simple words and varied sentence lengths. Remove institutional “we”, generic destination praise, dramatic superlatives, formulaic transitions and repetitive verdicts. A direct question can have a short answer.
+
+## Useful before commercial
+
+Answer the main question at the start, then show the practical choices and limitations. Keep useful tables, timetable examples, walking instructions, accessibility notes and weather alternatives. Explain why the cheaper, independent or unbooked option may suit the reader. Never pressure someone to reserve.
+
+During an editorial or SEO change, preserve the raw `affiliateLinks` and `affiliateWidgets` blocks, inline affiliate directives, keys, complete URLs and parameters. Preserve commercial components, tracking attributes, rel values and the exact root Travelpayouts Drive loader, including its position and strategy. Compare a recorded before/after snapshot. A working link is not proof of a commission or sale.
+
+## Sources, dates and images
+
+Use official operators and venues for changing facts. A meaningful rewrite can update `updatedAt`, but that does not make every fare, timetable, review count or listing newly verified. Keep the source-check date separate and tell readers what still needs checking for their travel date. Do not update a fact or imply availability without evidence.
+
+Credit real photographs appropriately. Label illustrative and AI-generated images; never use them as documentary evidence. Do not invent a personal story to explain an image.
+
+## Search intent and links
+
+Give each page a distinct job: the country page introduces the covered routes; the city hub helps choose sights and guides; the car-free guide explains transport; the itinerary sequences a day; individual routes explain journeys; tour comparisons weigh booking choices. Link between these jobs where it helps a reader. Do not merge or redirect pages based only on overlapping vocabulary.
+
+Keep route slugs stable, write clear titles and descriptions, use one H1, and keep H2/H3 headings descriptive. Length warnings are prompts for review, not targets for stuffing or cutting away meaning. All important content and navigation must remain crawlable HTML. Do not add unverified review, rating or experience schema.
+
+Review every page for a quick answer, factual scope, natural voice, useful alternatives and intact monetization. No automated “human content” score substitutes for reading it. Do not create thin pages, new articles or bulk content to fill a calendar.

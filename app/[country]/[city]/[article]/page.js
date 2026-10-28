@@ -111,7 +111,7 @@ export default async function ArticlePage({ params }) {
             { name: "Home", pathname: "/" },
             { name: entry.country, pathname: `/${country}` },
             { name: entry.city, pathname: `/${country}/${city}` },
-            { name: entry.title, pathname },
+            { name: entry.breadcrumbLabel || entry.title, pathname },
           ]),
         ]}
       />

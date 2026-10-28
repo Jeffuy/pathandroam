@@ -91,7 +91,7 @@ export default function ArticleLayout({ article, children }) {
             <div className="mobile-affiliate-end-sentinel" aria-hidden="true" />
             <CommercialGuideLinks
               articles={article.commercialRelatedArticles}
-              title={`More trips you can book from ${article.destination}`}
+              title={`More trip ideas from ${article.destination}`}
               id="bookable-next-steps"
               placement="article_commercial_related"
             />

@@ -2,12 +2,10 @@
 
 import { useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
-import { useTrackingConsent } from "../../lib/tracking-consent.js";
 import { affiliateNetwork, affiliateType, trackAffiliateClick, trackEvent } from "../../lib/analytics.js";
 
 export default function AffiliateClickTracker({ catalog }) {
   const pathname = usePathname();
-  const widgetsAllowed = useTrackingConsent()?.affiliates === true;
   const visit = useRef(null);
 
   useEffect(() => {
@@ -98,9 +96,9 @@ export default function AffiliateClickTracker({ catalog }) {
         window.cancelAnimationFrame(frame);
       };
     }
-    // Runs after consent/enabled effects and lets the single Google tag initialize.
+    // Runs after the enabled effect and lets the single Google tag initialize.
     timer = window.setTimeout(start, 0);
     return () => { window.clearTimeout(timer); cleanup(); };
-  }, [pathname, catalog, widgetsAllowed]);
+  }, [pathname, catalog]);
   return null;
 }

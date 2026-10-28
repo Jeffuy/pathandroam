@@ -28,23 +28,22 @@ export default function PrivacyPage() {
         <h2>Technical information</h2>
         <p>
           Hosting processes technical information needed to deliver and protect this
-          website. Google&apos;s tag loads with analytics storage denied before consent and
-          may send cookieless measurement pings. Advertising consent remains denied.
-          With your consent, Google Analytics (when configured) measures visits
+          website. Google Analytics is enabled by default on the production site
+          and may set Analytics cookies. Google&apos;s advertising consent remains denied.
+          Google Analytics measures visits
           and booking-link interactions, content engagement and page performance.
-          Affiliate booking widgets load when you
-          accept that category. Travelpayouts Drive loads on every page independently
-          of these choices for the site&apos;s affiliate integration. These providers
+          Configured affiliate booking widgets load automatically. Travelpayouts
+          Drive loads on every page for the site&apos;s affiliate integration. These providers
           may process device, browser, referral and interaction information.
         </p>
       </section>
       <section>
         <h2>Your choices</h2>
         <p>
-          Use Cookie settings at the bottom of any page to reject optional tracking
-          or revise your choices. See the <Link href="/cookies">cookie policy</Link> for
-          storage duration, provider policies and withdrawal details. Ordinary
-          outbound booking links remain available without optional tracking consent.
+          This site currently has no cookie banner or preference panel. You can
+          block or remove cookies and other site storage through your browser settings.
+          See the <Link href="/cookies">cookie policy</Link> for details and provider
+          policies. Ordinary outbound booking links work independently of Analytics.
         </p>
       </section>
     </EditorialPage>

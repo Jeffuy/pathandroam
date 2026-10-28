@@ -12,7 +12,7 @@ test("production tag allows diagnostics, every route and query without site URL 
   for (const change of [{ deployment: "preview" }, { deployment: "development" }, { deployment: "unknown" }, { href: "http://localhost:3000" }, { href: "https://127.0.0.1" }, { href: "https://localhost" }, { href: "https://[::1]" }]) assert.equal(productionAnalyticsAllowed({ ...production, ...change }), false);
 });
 
-test("route visits, consent rerenders, scroll thresholds and delegated handlers deduplicate", () => {
+test("route visits, rerenders, scroll thresholds and delegated handlers deduplicate", () => {
   const source = fs.readFileSync(new URL("../components/analytics/AffiliateClickTracker.js", import.meta.url), "utf8")
     .replace(/^import .*;\r?\n/gm, "").replace("export default function", "function");
   const calls = [], listeners = new Map(), jobs = new Map();
@@ -23,7 +23,7 @@ test("route visits, consent rerenders, scroll thresholds and delegated handlers 
   const remove = (name, fn) => listeners.get(name)?.delete(fn);
   const schedule = fn => { jobs.set(++timerId, fn); return timerId; };
   const context = vm.createContext({
-    useEffect: fn => { cleanup = fn(); }, useRef: () => ref, usePathname: () => path, useTrackingConsent: () => ({ affiliates: false }),
+    useEffect: fn => { cleanup = fn(); }, useRef: () => ref, usePathname: () => path,
     affiliateNetwork, affiliateType, trackAffiliateClick: () => calls.push(["affiliate_click"]),
     trackEvent: (name, payload) => { calls.push([name, payload]); return true; }, URL,
     window: { gtag() {}, location: { origin: production.siteUrl }, innerHeight: 800, setTimeout: schedule, clearTimeout: id => jobs.delete(id), requestAnimationFrame: schedule, cancelAnimationFrame: id => jobs.delete(id), addEventListener: add, removeEventListener: remove },
@@ -35,9 +35,13 @@ test("route visits, consent rerenders, scroll thresholds and delegated handlers 
   assert.equal(calls.filter(([n]) => n === "content_view").length, 1);
   assert.equal(calls.filter(([n]) => n === "scroll_depth").length, 3);
   assert.equal(listeners.get("click").size, 1);
-  const affiliate = { href: "https://klook.tpx.lv/example", dataset: { affiliateKey: "tour" } };
-  for (const listener of listeners.get("click")) listener({ type: "click", target: { closest: () => affiliate } });
+  const affiliate = Object.freeze({ href: "https://klook.tpx.lv/example?marker=559869", dataset: Object.freeze({ affiliateKey: "tour" }) });
+  let prevented = 0;
+  const affiliateClick = { type: "click", target: { closest: () => affiliate }, preventDefault: () => prevented++ };
+  for (const listener of listeners.get("click")) listener(affiliateClick);
   assert.equal(calls.filter(([n]) => n === "affiliate_click").length, 1);
+  assert.equal(prevented, 0);
+  assert.equal(affiliate.href, "https://klook.tpx.lv/example?marker=559869");
   const dispatch = link => { for (const listener of listeners.get("click")) listener({ type: "click", target: { closest: () => link } }); };
   dispatch({ href: production.siteUrl + "/destination", dataset: {}, closest: () => null });
   assert.equal(calls.filter(([n]) => n === "affiliate_click").length, 1);
@@ -91,7 +95,7 @@ test("one affiliate interaction sends one sanitized custom event; ordinary links
     assert.equal(payload.link_url, "https://klook.tpx.lv/abc");
     assert.equal(payload.page_location, production.href);
     assert.equal(payload.email, undefined);
-    assert.equal(payload.send_to, "G-1R8H9BMBVT");
+    assert.equal(payload.send_to, siteConfig.gaId);
     assert.equal(trackAffiliateClick({ href: production.href, dataset: {} }, {}), false);
     assert.equal(trackEvent("page_view", {}), false); // Page views belong exclusively to GA.
     setAnalyticsEnabled(false);
@@ -100,80 +104,53 @@ test("one affiliate interaction sends one sanitized custom event; ordinary links
     window[`ga-disable-${siteConfig.gaId}`] = true;
     assert.equal(trackAffiliateClick(link, {}), false);
     assert.equal(calls.length, 1);
+    assert.equal(link.href, "https://klook.tpx.lv/abc?email=secret");
   } finally { setAnalyticsEnabled(false); delete globalThis.window; delete globalThis.document; }
 });
 
 
-test("Consent Mode defaults precede initialization and restore only valid saved approval", async () => {
+test("Analytics defaults precede the tag, deny advertising and never read old preferences", async () => {
   const { googleConsentBootstrap } = await import("../lib/google-consent.js");
-  for (const [saved, expected] of [[null, "denied"], ["bad json", "denied"], [JSON.stringify({ analytics: true, expires: 1 }), "denied"], [JSON.stringify({ analytics: false, expires: Date.now() + 10000 }), "denied"], [JSON.stringify({ analytics: true, expires: Date.now() + 10000 }), "granted"]]) {
+  for (const referrer of ["https://example.com/private?email=test", "", "invalid URL"]) {
     const window = {};
-    const context = vm.createContext({ window, localStorage: { getItem: () => saved }, document: { referrer: "https://example.com/private?email=test" }, URL });
+    const unavailableStorage = () => { throw new Error("Analytics bootstrap must not access preference storage"); };
+    Object.defineProperty(window, "localStorage", { get: unavailableStorage });
+    const context = vm.createContext({ window, document: { referrer }, URL });
+    Object.defineProperty(context, "localStorage", { get: unavailableStorage });
     vm.runInContext(googleConsentBootstrap, context);
+    const bootstrapCommands = window.dataLayer.map(args => Array.from(args));
+    assert.equal(bootstrapCommands.some(args => args[0] === "config" || args[1] === "page_view"), false);
     window.gtag("js", new Date());
     window.gtag("config", siteConfig.gaId);
     const commands = window.dataLayer.map(args => Array.from(args));
     assert.equal(commands[0][0], "consent");
     assert.equal(commands[0][1], "default");
-    assert.deepEqual(Object.values(commands[0][2]), ["denied", "denied", "denied", "denied"]);
     const consent = commands.filter(args => args[0] === "consent").at(-1)[2];
-    assert.equal(consent.analytics_storage, expected);
+    assert.equal(consent.analytics_storage, "granted");
     assert.equal(consent.ad_storage, "denied");
     assert.equal(consent.ad_user_data, "denied");
     assert.equal(consent.ad_personalization, "denied");
     assert.equal(commands.find(args => args[0] === "set")[1].allow_google_signals, false);
     assert.equal(commands.find(args => args[0] === "set")[1].allow_ad_personalization_signals, false);
+    assert.equal(commands.find(args => args[0] === "set")[1].page_referrer, referrer.startsWith("https:") ? "https://example.com" : "");
+    assert.equal(commands.filter(args => args[0] === "consent").length, 1);
     assert.equal(commands.filter(args => args[0] === "config").length, 1);
     assert.equal(commands.some(args => args[1] === "page_view"), false);
   }
 });
 
-test("accept, reject and withdrawal update Google, retain its queue and clean identifier cookies", async () => {
-  const { googleConsentState, updateGoogleConsent, clearAnalyticsCookies } = await import("../lib/google-consent.js");
-  const calls = [], deleted = [];
-  global.window = { gtag: (...args) => calls.push(args), location: { hostname: "www.example.com" } };
-  global.document = { get cookie() { return "_ga=one; _ga_ID=two; _gid=three; preference=keep"; }, set cookie(value) { deleted.push(value); } };
-  try {
-    updateGoogleConsent(true);
-    assert.deepEqual(calls[0], ["consent", "update", googleConsentState(true)]);
-    updateGoogleConsent(false);
-    clearAnalyticsCookies();
-    assert.deepEqual(calls[1], ["consent", "update", googleConsentState(false)]);
-    assert.equal(typeof window.gtag, "function");
-    assert.equal(deleted.length, 9);
-    assert.ok(deleted.every(value => value.includes("Max-Age=0") && !value.startsWith("preference")));
-  } finally { delete global.window; delete global.document; }
-});
-
-
-test("consent UI persistence withdraws analytics without removing the tag or reloading", async () => {
-  const { consentStorageKey } = await import("../lib/google-consent.js");
-  const source = fs.readFileSync(new URL("../lib/tracking-consent.js", import.meta.url), "utf8")
-    .replace(/^import .*;\r?\n/gm, "").replaceAll("export function", "function");
-  let stored = null, reloads = 0, cleanups = 0;
-  const states = [], enabled = [], listeners = new Map();
-  const context = vm.createContext({
-    consentStorageKey, Event,
-    updateGoogleConsent: state => states.push(state), clearAnalyticsCookies: () => cleanups++, setAnalyticsEnabled: state => enabled.push(state),
-    window: {
-      localStorage: { getItem: () => stored, setItem: (key, value) => { stored = value; } },
-      location: { reload: () => reloads++ },
-      addEventListener: (name, fn) => listeners.set(name, fn), removeEventListener: name => listeners.delete(name),
-      dispatchEvent: event => listeners.get(event.type)?.(event),
-    },
-  });
-  vm.runInContext(source, context);
-  context.subscribe(() => {});
-  context.saveTrackingConsent({ analytics: true, affiliates: false });
-  assert.equal(states.at(-1), true);
-  assert.equal(JSON.parse(stored).analytics, true);
-  context.saveTrackingConsent({ analytics: false, affiliates: false });
-  assert.equal(states.at(-1), false);
-  assert.equal(enabled.at(-1), false);
-  assert.ok(cleanups > 0);
-  assert.equal(reloads, 0);
-  context.saveTrackingConsent({ analytics: true, affiliates: true });
-  context.saveTrackingConsent({ analytics: false, affiliates: false });
-  assert.equal(states.at(-1), false);
-  assert.equal(reloads, 1); // Only widget withdrawal requires unloading third-party code.
+test("bootstrap preserves the shared queue for future CMP consent updates", async () => {
+  const { googleConsentBootstrap } = await import("../lib/google-consent.js");
+  const queue = [{ event: "existing_integration" }];
+  const window = { dataLayer: queue };
+  vm.runInContext(googleConsentBootstrap, vm.createContext({ window, document: { referrer: "" }, URL }));
+  window.gtag("config", siteConfig.gaId);
+  window.gtag("consent", "update", { analytics_storage: "denied" });
+  window.gtag("event", "content_view", { content_id: "guide" });
+  assert.equal(window.dataLayer, queue);
+  assert.equal(queue[0].event, "existing_integration");
+  const commands = queue.slice(1).map(args => Array.from(args));
+  assert.equal(commands.filter(args => args[0] === "config").length, 1);
+  assert.deepEqual(commands.at(-2), ["consent", "update", { analytics_storage: "denied" }]);
+  assert.deepEqual(commands.at(-1), ["event", "content_view", { content_id: "guide" }]);
 });

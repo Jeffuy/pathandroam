@@ -7,7 +7,7 @@ export default function AuthorBox({ author }) {
         {author.initials}
       </span>
       <div>
-        <p className="story-label">About the editor</p>
+        <p className="story-label">About the writer</p>
         <h2 id="author-box-title">{author.name}</h2>
         <p>{author.bio}</p>
         <Link className="text-link" href={author.href}>Author profile <span aria-hidden="true">→</span></Link>

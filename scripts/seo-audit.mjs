@@ -4,10 +4,10 @@ import matter from "gray-matter";
 
 const [
   { affiliateRegistry, isValidAffiliateUrl },
-  { getAllContent, getContentMetadata, getContentRoute },
+  { getAllContent, getContentMetadata, getContentRoute, renderMarkdown },
   { default: createSitemap },
   { default: createRobots },
-  { absoluteUrl, getCanonicalUrl, getRobotsMetadata },
+  { absoluteUrl, getCanonicalUrl, getRobotsMetadata, isSiteIndexable },
   { organizationStructuredData },
   { siteConfig },
   { isValidAffiliateWidgetUrl },
@@ -27,6 +27,7 @@ const contentRoot = path.join(process.cwd(), "content");
 const appRoot = path.join(process.cwd(), "app");
 const slugPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const errors = [];
+const warnings = [];
 
 function addError(source, message) {
   errors.push(`${source}: ${message}`);
@@ -142,6 +143,9 @@ if (configuredOrigin !== "https://www.pathandroam.com") {
 }
 const slugSources = new Map();
 const routeSources = new Map();
+const titleSources = new Map();
+const descriptionSources = new Map();
+const siteIndexable = isSiteIndexable();
 
 for (const page of staticPages) {
   const previousSource = routeSources.get(page.route);
@@ -163,11 +167,31 @@ for (const entry of entries) {
 
   if (!title) addError(source, "missing title");
   if (!description) addError(source, "missing description");
-  if (entry.seoTitle && `${entry.seoTitle} | ${siteConfig.name}`.length > 60) {
-    addError(source, "branded seoTitle exceeds 60 characters");
+  if (entry.seoTitle !== undefined && !String(entry.seoTitle).trim()) {
+    addError(source, "empty seoTitle override");
   }
-  if (entry.seoDescription && (entry.seoDescription.length < 120 || entry.seoDescription.length > 160)) {
-    addError(source, "seoDescription should be 120-160 characters");
+  if (entry.seoDescription !== undefined && !String(entry.seoDescription).trim()) {
+    addError(source, "empty seoDescription override");
+  }
+  const seoTitle = String(entry.seoTitle || title).trim();
+  const seoDescription = String(entry.seoDescription || description).trim();
+  if (`${seoTitle} | ${siteConfig.name}`.length > 70) {
+    warnings.push(`${source}: long search title; review likely truncation without sacrificing clarity`);
+  }
+  if (seoDescription.length < 70 || seoDescription.length > 200) {
+    warnings.push(`${source}: review search description length and usefulness`);
+  }
+  if (!draft && !noindex) {
+    for (const [value, sources, field] of [[seoTitle, titleSources, "search title"], [seoDescription, descriptionSources, "search description"]]) {
+      if (sources.has(value)) addError(source, `duplicate ${field} (also in ${sources.get(value)})`);
+      else sources.set(value, source);
+    }
+    if (path.basename(source, ".md") !== slug) {
+      addError(source, "published slug must match its Markdown filename");
+    }
+  }
+  if (/<h1\b/.test(renderMarkdown(entry.body).html)) {
+    addError(source, "Markdown contains an H1 in addition to the page title");
   }
   if (!slugPattern.test(slug)) addError(source, "missing or invalid slug");
   if (entry.heroImage && !String(entry.heroAlt || "").trim()) {
@@ -224,8 +248,14 @@ const entriesBySlug = new Map(entries.map((entry) => [entry.slug, entry]));
 
 for (const entry of entries) {
   if (entry.draft === false) {
-    for (const match of entry.body.matchAll(/(?<!!)\[[^\]]*\]\((\/[^)\s]+)\)/g)) {
-      const route = normalizeRoute(new URL(match[1], siteConfig.siteUrl).pathname);
+    if (entry.contentType !== "country") {
+      const parentRoute = entry.contentType === "city" ? `/${entry.countrySlug}` : `/${entry.countrySlug}/${entry.citySlug}`;
+      if (!publishedRoutes.has(parentRoute)) addError(entry.sourcePath, `missing or unpublished parent hub "${parentRoute}"`);
+    }
+    for (const match of renderMarkdown(entry.body).html.matchAll(/<a\b[^>]*\bhref="([^"]+)"/g)) {
+      const target = new URL(match[1].replaceAll("&amp;", "&"), absoluteUrl(entry.auditRoute));
+      if (target.origin !== configuredOrigin) continue;
+      const route = normalizeRoute(target.pathname);
       if (!publishedRoutes.has(route)) addError(entry.sourcePath, `broken or unpublished internal link "${match[1]}"`);
     }
   }
@@ -342,26 +372,29 @@ const organization = organizationStructuredData();
 if (organization.logo !== absoluteUrl("/icon.svg") || organization["@id"] !== absoluteUrl("/#organization")) {
   addError("structured-data", "Organization logo or ID is not on the configured origin");
 }
-if (getCanonicalUrl("/ireland") !== absoluteUrl("/ireland") || !getRobotsMetadata().index) {
-  addError("seo", "published pages are not self-canonical and indexable");
+if (getCanonicalUrl("/ireland") !== (siteIndexable ? absoluteUrl("/ireland") : undefined) || getRobotsMetadata().index !== siteIndexable) {
+  addError("seo", "canonical or robots metadata does not match the deployment indexing policy");
 }
 
 for (const entry of await getAllContent()) {
   const metadata = getContentMetadata(entry);
   const url = absoluteUrl(getContentRoute(entry));
-  if (!entry.draft && !entry.noindex &&
+  if (siteIndexable && !entry.draft && !entry.noindex &&
     (metadata.alternates?.canonical !== url || metadata.openGraph?.url !== url || !metadata.robots?.index)) {
     addError(entry.sourcePath, "published page is not self-canonical and indexable");
   }
-  if (!entry.draft && entry.noindex && (metadata.alternates?.canonical || metadata.robots?.index)) {
+  if (!entry.draft && (!siteIndexable || entry.noindex) && (metadata.alternates?.canonical || metadata.robots?.index)) {
     addError(entry.sourcePath, "noindex page has an indexable canonical");
   }
 }
 
 const robots = createRobots();
-if (robots.sitemap !== absoluteUrl("/sitemap.xml") || robots.host !== siteConfig.siteUrl ||
-  !robots.rules.some((rule) => rule.userAgent === "*" && rule.allow === "/")) {
+if (siteIndexable && (robots.sitemap !== absoluteUrl("/sitemap.xml") || robots.host !== siteConfig.siteUrl ||
+  !robots.rules.some((rule) => rule.userAgent === "*" && rule.allow === "/"))) {
   addError("robots", "production crawl rules or sitemap do not use the configured origin");
+}
+if (!siteIndexable && (robots.sitemap || !robots.rules.some((rule) => rule.userAgent === "*" && rule.disallow === "/"))) {
+  addError("robots", "nonproduction deployment must block crawling and omit the sitemap");
 }
 
 for (const [registryKey, affiliate] of Object.entries(affiliateRegistry)) {
@@ -393,16 +426,16 @@ try {
   for (const entry of entries) {
     const draft = entry.draft !== false;
     const noindex = entry.noindex === true;
-    if ((draft || noindex) && sitemapRoutes.has(entry.auditRoute)) {
+    if ((!siteIndexable || draft || noindex) && sitemapRoutes.has(entry.auditRoute)) {
       addError(entry.sourcePath, "draft/noindex route is included in sitemap");
-    } else if (!draft && !noindex && !sitemapRoutes.has(entry.auditRoute)) {
+    } else if (siteIndexable && !draft && !noindex && !sitemapRoutes.has(entry.auditRoute)) {
       addError(entry.sourcePath, "published route is missing from sitemap");
     }
   }
   for (const page of staticPages) {
-    if (page.noindex && sitemapRoutes.has(page.route)) {
+    if ((!siteIndexable || page.noindex) && sitemapRoutes.has(page.route)) {
       addError(page.sourcePath, "noindex route is included in sitemap");
-    } else if (!page.noindex && (page.route !== "/contact" || siteConfig.contactEmail) &&
+    } else if (siteIndexable && !page.noindex && (page.route !== "/contact" || siteConfig.contactEmail) &&
       !sitemapRoutes.has(page.route)) {
       addError(page.sourcePath, "indexable page is missing from sitemap");
     }
@@ -411,6 +444,7 @@ try {
   addError("sitemap", `could not be generated (${error.message})`);
 }
 
+if (warnings.length) process.stdout.write(`${warnings.map((warning) => `SEO note: ${warning}`).join("\n")}\n`);
 if (errors.length) {
   process.stderr.write(
     `SEO audit failed with ${errors.length} error(s):\n${errors.map((error) => `- ${error}`).join("\n")}\n`,

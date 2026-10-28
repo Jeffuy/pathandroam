@@ -1,8 +1,9 @@
 import { getAllContent, getContentRoute } from "../lib/content.js";
 import { siteConfig } from "../lib/site-config.js";
-import { absoluteUrl } from "../lib/seo.js";
+import { absoluteUrl, isSiteIndexable } from "../lib/seo.js";
 
 export default async function sitemap() {
+  if (!isSiteIndexable()) return [];
   const content = await getAllContent();
   const contentEntries = content
     .filter((entry) => !entry.draft && !entry.noindex)

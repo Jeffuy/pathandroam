@@ -1,5 +1,7 @@
 # Optimization verification — 2026-10-16
 
+Historical verification: the cookie controls described below were removed on 2026-10-28. See [current Analytics behavior](analytics.md) and the [removal report](cookie-removal-report.md).
+
 - Public published pages default to index/follow. The production origin is fixed
   in `lib/site-config.js`; indexing and canonical URLs need no environment setup.
   Explicit noindex pages remain excluded from the sitemap. Publishing still

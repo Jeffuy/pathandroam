@@ -5,7 +5,7 @@ import { tmpdir } from "node:os";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
 import { siteConfig } from "../lib/site-config.js";
-import { createPageMetadata, getRobotsMetadata } from "../lib/seo.js";
+import { createPageMetadata, getRobotsMetadata, isSiteIndexable } from "../lib/seo.js";
 import { getAllContent, getContentMetadata, getContentRoute } from "../lib/content.js";
 import sitemap from "../app/sitemap.js";
 import robots from "../app/robots.js";
@@ -20,6 +20,10 @@ test("published metadata, robots and sitemap use the production origin by defaul
   assert.equal(getRobotsMetadata({ noindex: true }).follow, true);
   assert.equal(getRobotsMetadata({ draft: true }).follow, false);
   assert.equal(createPageMetadata({ title: "Private", pathname: "/private", noindex: true }).alternates, undefined);
+  const homepage = createPageMetadata({ title: "Limerick & Ireland Travel Planning", pathname: "/" });
+  assert.deepEqual(homepage.title, { absolute: homepage.openGraph.title });
+  assert.equal(homepage.twitter.title, homepage.title.absolute);
+  assert.equal(createPageMetadata({ title: "Limerick", pathname: "/ireland/limerick" }).title, "Limerick");
   const entries = await getAllContent();
   const urls = (await sitemap()).map(entry => entry.url);
   assert.equal(new Set(urls).size, urls.length);
@@ -36,6 +40,44 @@ test("published metadata, robots and sitemap use the production origin by defaul
   }
   assert.ok(robots().rules.some(rule => rule.userAgent === "*" && rule.allow === "/"));
   assert.equal(robots().sitemap, `${siteConfig.siteUrl}/sitemap.xml`);
+});
+
+test("preview, development and explicitly disabled staging never become indexable", () => {
+  assert.equal(isSiteIndexable({}), true);
+  assert.equal(isSiteIndexable({ NODE_ENV: "production", VERCEL_ENV: "production" }), true);
+  assert.equal(isSiteIndexable({ NODE_ENV: "development" }), false);
+  assert.equal(isSiteIndexable({ VERCEL_ENV: "preview" }), false);
+  assert.equal(isSiteIndexable({ VERCEL_ENV: "development" }), false);
+  assert.equal(isSiteIndexable({ VERCEL_ENV: "production", SITE_NOINDEX: "true" }), false);
+
+  const script = `
+    const assert = (await import('node:assert/strict')).default;
+    const seo = await import(${JSON.stringify(new URL("../lib/seo.js", import.meta.url).href)});
+    const {default: robots} = await import(${JSON.stringify(new URL("../app/robots.js", import.meta.url).href)});
+    const {default: sitemap} = await import(${JSON.stringify(new URL("../app/sitemap.js", import.meta.url).href)});
+    const {default: config} = await import(${JSON.stringify(new URL("../next.config.mjs", import.meta.url).href)});
+    for (const environment of [{NODE_ENV:'production', VERCEL_ENV:'preview'}, {NODE_ENV:'development'}, {NODE_ENV:'production', SITE_NOINDEX:'true'}]) {
+      for (const key of ['NODE_ENV','VERCEL_ENV','SITE_NOINDEX']) delete process.env[key];
+      Object.assign(process.env, environment);
+      const metadata = seo.createPageMetadata({title:'Preview',description:'Private preview',pathname:'/ireland'});
+      assert.equal(metadata.robots.index, false);
+      assert.equal(metadata.robots.googleBot.index, false);
+      assert.equal(metadata.alternates, undefined);
+      assert.equal(metadata.openGraph.url, 'https://www.pathandroam.com/ireland');
+      assert.deepEqual(await sitemap(), []);
+      assert.equal(robots().sitemap, undefined);
+      assert.ok(robots().rules.some(rule=>rule.userAgent==='*' && rule.disallow==='/'));
+      assert.ok((await config.headers()).some(rule=>rule.source==='/:path*' && rule.headers.some(header=>header.key==='X-Robots-Tag' && header.value.includes('noindex'))));
+    }
+    for (const key of ['NODE_ENV','VERCEL_ENV','SITE_NOINDEX']) delete process.env[key];
+    process.env.NODE_ENV='production';
+    process.env.VERCEL_ENV='production';
+    assert.equal(seo.getRobotsMetadata().index, true);
+    assert.ok((await sitemap()).length > 0);
+    assert.ok(!(await config.headers()).some(rule=>rule.headers.some(header=>header.key==='X-Robots-Tag')));
+  `;
+  const result = spawnSync(process.execPath, ["--input-type=module", "-e", script], { encoding: "utf8" });
+  assert.equal(result.status, 0, result.stderr);
 });
 
 test("drafts are excluded from static params; published noindex stays accessible and out of sitemap", async () => {

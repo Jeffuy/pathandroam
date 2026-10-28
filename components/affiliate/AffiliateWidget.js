@@ -2,16 +2,14 @@
 
 import { useEffect, useRef } from "react";
 import { isValidAffiliateWidgetUrl } from "../../lib/affiliate-widget.js";
-import { useTrackingConsent } from "../../lib/tracking-consent.js";
 
 export default function AffiliateWidget({ affiliateKey, context, scriptSrc, label, placement, position, provider }) {
   const containerRef = useRef(null);
   const isValid = isValidAffiliateWidgetUrl(scriptSrc);
-  const allowed = useTrackingConsent()?.affiliates === true;
 
   useEffect(() => {
     const container = containerRef.current;
-    if (!container || !isValid || !allowed) return undefined;
+    if (!container || !isValid) return undefined;
 
     const script = document.createElement("script");
     script.async = true;
@@ -19,9 +17,9 @@ export default function AffiliateWidget({ affiliateKey, context, scriptSrc, labe
     container.replaceChildren(script);
 
     return () => container.replaceChildren();
-  }, [isValid, scriptSrc, allowed]);
+  }, [isValid, scriptSrc]);
 
-  if (!isValid || !allowed) return null;
+  if (!isValid) return null;
 
   return (
     <section

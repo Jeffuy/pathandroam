@@ -1,10 +1,10 @@
 const authors = {
   "mara-vale": {
     name: "Mara Vale",
-    role: "Travel Editor",
+    role: "Travel writer",
     initials: "MV",
     href: "/authors/mara-vale",
-    bio: "Mara Vale is the editorial pen name used by Path & Roam for destination guides, itineraries and travel research.",
+    bio: "I write Path & Roam under the pen name Mara Vale, bringing together route research, practical comparisons and clearly identified firsthand notes.",
   },
 };
 

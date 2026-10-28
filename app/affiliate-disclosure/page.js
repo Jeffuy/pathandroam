@@ -26,7 +26,7 @@ export default function AffiliateDisclosurePage() {
       <section>
         <h2>Editorial independence</h2>
         <p>
-          Affiliate relationships do not determine our editorial conclusions. We do not
+          Affiliate relationships do not determine my editorial conclusions. I do not
           use fake prices, artificial scarcity or disguised links.
         </p>
       </section>

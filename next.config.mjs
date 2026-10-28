@@ -1,4 +1,5 @@
 import { siteConfig } from "./lib/site-config.js";
+import { isSiteIndexable } from "./lib/seo.js";
 
 const nextConfig = {
   trailingSlash: false,
@@ -25,10 +26,16 @@ const nextConfig = {
     ];
   },
   async headers() {
-    return [{
-      source: "/images/:path*",
-      headers: [{ key: "Cache-Control", value: "public, max-age=86400, s-maxage=86400" }],
-    }];
+    return [
+      ...(!isSiteIndexable() ? [{
+        source: "/:path*",
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
+      }] : []),
+      {
+        source: "/images/:path*",
+        headers: [{ key: "Cache-Control", value: "public, max-age=86400, s-maxage=86400" }],
+      },
+    ];
   },
 };
 

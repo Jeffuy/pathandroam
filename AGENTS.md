@@ -27,6 +27,17 @@
 24. Planned domain is pathandroam.com but never hardcode it where site configuration should be used.
 25. Do not mass-generate content.
 
+## Writing and SEO
+
+1. Follow `docs/editorial-style.md` when writing or revising public content.
+2. Write in natural English with one recognisable voice. Use first-person singular for grounded opinions, planning choices and confirmed firsthand observations; avoid an institutional "we".
+3. Do not turn research into personal experience. Preserve owner-confirmed accounts and their original limits, and date time-sensitive observations.
+4. Answer the reader's main question early. Keep useful tables, routes, caveats and practical alternatives; avoid clichés, repeated formulas and sales pressure.
+5. Separate a researched comparison from a firsthand review. Do not invent facts, credentials, visits, prices or availability, or imply a new fact check through an editorial update date.
+6. Keep existing routes and search intent, use descriptive internal links to published pages, and preserve accessible server-rendered HTML and accurate metadata.
+7. Preserve all affiliate URLs, raw affiliate configuration blocks, identifiers, tracking attributes, widgets and the Travelpayouts Drive script exactly during editorial or SEO work.
+8. Publish only useful, individually reviewed content. Do not mass-generate articles or add sections just for keywords or word counts.
+
 ## Token Efficiency Rules
 
 1. Read AGENTS.md once at task start.

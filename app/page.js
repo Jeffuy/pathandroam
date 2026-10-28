@@ -9,8 +9,8 @@ import { createPageMetadata } from "../lib/seo.js";
 import { getAllContent, getContentRoute, isPublishedMonetizedContent, sortCommercialContent } from "../lib/content.js";
 
 export const metadata = createPageMetadata({
-  title: "Independent Travel Guides & Trip Planning",
-  description: "Independent destination guides, itineraries and transport advice for planning trips with or without a car.",
+  title: "Limerick & Ireland Travel Planning",
+  description: "I bring together Limerick walking routes, Shannon Airport transport and day-trip comparisons to help you plan Ireland without a car.",
   pathname: "/",
   image: "/images/destinations/ireland-coast-placeholder.webp",
   imageAlt: "Illustrative green coastal landscape with a winding road",
@@ -29,6 +29,7 @@ function opportunityLabel(entry) {
 
 export default async function Home() {
   const allContent = await getAllContent();
+  const featured = allContent.find((entry) => entry.slug === "limerick-without-a-car" && !entry.draft && !entry.noindex);
   const monetizedGuides = sortCommercialContent(allContent
     .filter((entry) => entry.contentType === "article" && entry.citySlug === "limerick" && isPublishedMonetizedContent(entry)))
     .slice(0, 4)
@@ -47,15 +48,15 @@ export default async function Home() {
         <CommercialGuideLinks articles={monetizedGuides} eyebrow="Plan & book" title="Trips you can plan from Limerick" id="bookable-guides" placement="home_bookable_guides" />
       </div>
       <section className="section page-width" id="destinations" aria-labelledby="destinations-title">
-        <div className="section-heading"><div><p className="eyebrow">Where to go</p><h2 id="destinations-title">Featured destinations</h2></div><p>Start with a place, then use practical guidance to shape the trip.</p></div>
+        <div className="section-heading"><div><p className="eyebrow">Start here</p><h2 id="destinations-title">Ireland, starting with Limerick</h2></div><p>My Ireland guides focus on Limerick and the trips you can plan from there.</p></div>
         <div className="destination-grid">{destinations.map((destination) => <DestinationCard destination={destination} key={destination.name} />)}</div>
       </section>
-      <section className="section page-width" id="guides" aria-labelledby="guides-title">
-        <div className="section-heading section-heading--single"><div><p className="eyebrow">Read with purpose</p><h2 id="guides-title">Featured guide</h2></div></div>
-        <FeaturedArticleCard article={{ label: "Limerick", title: "Limerick Without a Car: Complete Visitor Guide", description: "Plan a car-free visit with practical guidance for walking, local buses and Shannon Airport connections.", image: "/images/limerick/river-shannon.webp", imageAlt: "The River Shannon and Thomond Bridge in Limerick", href: "/ireland/limerick/limerick-without-a-car" }} />
-      </section>
+      {featured && <section className="section page-width" id="guides" aria-labelledby="guides-title">
+        <div className="section-heading section-heading--single"><div><p className="eyebrow">Getting around</p><h2 id="guides-title">Start with the car-free guide</h2></div></div>
+        <FeaturedArticleCard article={{ label: "Limerick", title: featured.title, description: featured.description, image: featured.heroImage, imageAlt: featured.heroAlt, href: getContentRoute(featured) }} />
+      </section>}
       <section className="planning-section" id="planning" aria-labelledby="planning-title">
-        <div className="page-width planning-section__layout"><div className="planning-section__intro"><p className="eyebrow eyebrow--light">Plan your trip</p><h2 id="planning-title">Plan the route before you go.</h2></div><ol className="planning-list"><li><span>01</span><div><h3>Choose a place</h3><p>Start with the guides that match your destination.</p></div></li><li><span>02</span><div><h3>Compare the route</h3><p>Check transport, timings and practical trade-offs.</p></div></li><li><span>03</span><div><h3>Book what fits</h3><p>Use contextual options only when they suit your plans.</p></div></li></ol></div>
+        <div className="page-width planning-section__layout"><div className="planning-section__intro"><p className="eyebrow eyebrow--light">How I plan</p><h2 id="planning-title">Work out the route first.</h2></div><ol className="planning-list"><li><span>01</span><div><h3>Start with arrival</h3><p>Check how to get from Shannon Airport to your base in Limerick.</p></div></li><li><span>02</span><div><h3>Check the way back</h3><p>I would check the return connection before committing to a day trip.</p></div></li><li><span>03</span><div><h3>Compare the options</h3><p>Weigh the bus against a tour or transfer, including time and flexibility.</p></div></li></ol></div>
       </section>
       <section className="section page-width" aria-labelledby="latest-title">
         <div className="section-heading section-heading--single"><div><p className="eyebrow">Recently published</p><h2 id="latest-title">Latest guides</h2></div></div>
@@ -63,9 +64,9 @@ export default async function Home() {
       </section>
       <section className="car-free page-width" aria-labelledby="car-free-title">
         <div className="car-free__image"><Image src="/images/articles/rail-journey-placeholder.webp" alt="Illustrative train journey with a map and cup beside the window" fill sizes="(min-width: 768px) 55vw, 100vw" /><span className="image-note">Illustrative image</span></div>
-        <div className="car-free__body"><p className="eyebrow">Travel without a car</p><h2 id="car-free-title">Plan the journey without a car.</h2><p>Use buses, trains, ferries and walking routes to connect the places on your trip.</p><Link className="text-link" href="/ireland/limerick/limerick-without-a-car" data-analytics-cta="read_guide" data-analytics-location="car_free">Read the Limerick guide <span aria-hidden="true">→</span></Link></div>
+        <div className="car-free__body"><p className="eyebrow">Travel without a car</p><h2 id="car-free-title">Walk the city. Plan the longer trips.</h2><p>The centre and a day trip need different plans. I separate the walks you can fit around your day from journeys where a bus connection decides the schedule.</p><Link className="text-link" href="/ireland/limerick/limerick-without-a-car" data-analytics-cta="read_guide" data-analytics-location="car_free">Read the Limerick guide <span aria-hidden="true">→</span></Link></div>
       </section>
-      <section className="about-section page-width" id="about" aria-labelledby="about-title"><p className="about-section__mark" aria-hidden="true">P&amp;R</p><div><p className="eyebrow">About Path &amp; Roam</p><h2 id="about-title">Travel guides built around the details.</h2><p>Independent destination guides, walking itineraries and transport advice focused on the decisions that matter before you go.</p></div></section>
+      <section className="about-section page-width" id="about" aria-labelledby="about-title"><p className="about-section__mark" aria-hidden="true">P&amp;R</p><div><p className="eyebrow">About Path &amp; Roam</p><h2 id="about-title">The details I would want before leaving.</h2><p>I write under the pen name Mara Vale. Here I bring together route research, practical comparisons and clearly identified firsthand notes. <Link href="/about">Read how I put these guides together</Link>.</p></div></section>
     </main>
     </>
   );
