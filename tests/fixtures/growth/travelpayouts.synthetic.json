@@ -1,0 +1,48 @@
+{
+  "synthetic": true,
+  "site": "https://www.pathandroam.com",
+  "scope": "mapped-only",
+  "campaignId": "999991",
+  "currency": "EUR",
+  "sourceTimeZone": "UTC",
+  "verifiedMappings": [
+    {
+      "subId": "fixture-route",
+      "url": "/ireland/fixture-city/one-day-itinerary",
+      "affiliateKey": "fixture-transfer",
+      "evidence": "Synthetic mapping for regression tests"
+    }
+  ],
+  "pages": [
+    {
+      "offset": 0,
+      "limit": 10,
+      "total_rows": 1,
+      "filters": [
+        {
+          "field": "campaign_id",
+          "op": "eq",
+          "value": "999991"
+        },
+        {
+          "field": "date",
+          "op": "ge",
+          "value": "2026-12-10"
+        }
+      ],
+      "results": [
+        {
+          "action_id": "fixture-action",
+          "action_type": "booking",
+          "sub_id": "fixture-route",
+          "date": "2026-12-10",
+          "created_at": "2026-12-10 10:00:00",
+          "updated_at": "2026-12-10 13:15:00",
+          "state": "paid",
+          "price_eur": "45.00",
+          "paid_profit_eur": "2.15"
+        }
+      ]
+    }
+  ]
+}

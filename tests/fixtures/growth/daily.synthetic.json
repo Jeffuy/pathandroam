@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "site": "https://www.pathandroam.com",
+  "synthetic": true,
+  "snapshots": [
+    {
+      "dataset": "publications",
+      "date": "2026-12-10",
+      "timeZone": "UTC",
+      "status": "final",
+      "observedAt": "2026-12-10T15:00:00Z",
+      "rows": [
+        {
+          "url": "/ireland/fixture-city/one-day-itinerary",
+          "title": "Fixture A · Itinerary",
+          "publishedAt": "2026-12-10",
+          "country": "Ireland",
+          "city": "Fixture City",
+          "contentType": "article",
+          "clusters": [
+            "ireland/fixture-city",
+            "travel-without-a-car"
+          ],
+          "providers": [
+            "fixture-provider"
+          ],
+          "indexable": true
+        },
+        {
+          "url": "/italy/fixture-city/one-day-itinerary",
+          "title": "Fixture B · Itinerary",
+          "publishedAt": "2026-12-10",
+          "country": "Italy",
+          "city": "Fixture City",
+          "contentType": "article",
+          "clusters": [
+            "italy/fixture-city"
+          ],
+          "indexable": true
+        }
+      ]
+    },
+    {
+      "dataset": "gsc-page",
+      "date": "2026-12-10",
+      "timeZone": "America/Los_Angeles",
+      "status": "final",
+      "observedAt": "2026-12-10T15:00:00Z",
+      "rows": [
+        {
+          "url": "/ireland/fixture-city/one-day-itinerary",
+          "clicks": 2,
+          "impressions": 25,
+          "position": 9
+        },
+        {
+          "url": "/italy/fixture-city/one-day-itinerary",
+          "clicks": 0,
+          "impressions": 0,
+          "position": null
+        }
+      ]
+    },
+    {
+      "dataset": "gsc-site",
+      "date": "2026-12-10",
+      "timeZone": "America/Los_Angeles",
+      "status": "final",
+      "observedAt": "2026-12-10T15:00:00Z",
+      "rows": [
+        {
+          "clicks": 2,
+          "impressions": 25,
+          "position": 9
+        }
+      ]
+    },
+    {
+      "dataset": "ga-site",
+      "date": "2026-12-10",
+      "timeZone": "UTC",
+      "status": "final",
+      "observedAt": "2026-12-10T15:00:00Z",
+      "rows": [
+        {
+          "sessions": 8,
+          "users": 7,
+          "pageviews": 10,
+          "engagedSessions": 5
+        }
+      ]
+    },
+    {
+      "dataset": "ga-page",
+      "date": "2026-12-10",
+      "timeZone": "UTC",
+      "status": "final",
+      "observedAt": "2026-12-10T15:00:00Z",
+      "rows": [
+        {
+          "url": "/ireland/fixture-city/one-day-itinerary",
+          "pageviews": 10
+        }
+      ]
+    },
+    {
+      "dataset": "ga-landing",
+      "date": "2026-12-10",
+      "timeZone": "UTC",
+      "status": "final",
+      "observedAt": "2026-12-10T15:00:00Z",
+      "rows": [
+        {
+          "url": "/ireland/fixture-city/one-day-itinerary",
+          "sessions": 8,
+          "users": 7,
+          "engagementRate": 0.625
+        }
+      ]
+    },
+    {
+      "dataset": "ga-affiliate",
+      "date": "2026-12-10",
+      "timeZone": "UTC",
+      "status": "final",
+      "observedAt": "2026-12-10T15:00:00Z",
+      "rows": [
+        {
+          "url": "/ireland/fixture-city/one-day-itinerary",
+          "provider": "fixture-provider",
+          "productKey": "fixture-transfer",
+          "service": "transfer",
+          "placement": "article_top",
+          "position": "1",
+          "device": "mobile",
+          "channel": "Organic Search",
+          "affiliateClicks": 1,
+          "ctaImpressions": 6,
+          "widgetImpressions": 0
+        }
+      ]
+    }
+  ]
+}
