@@ -22,7 +22,7 @@ export default function FeaturedArticleCard({ article }) {
         <h3>{article.title}</h3>
         <p>{article.description}</p>
         {article.href && (
-          <Link className="text-link" href={article.href}>
+          <Link className="text-link" href={article.href} aria-label={`Read guide: ${article.title}`}>
             Read guide <span aria-hidden="true">&rarr;</span>
           </Link>
         )}

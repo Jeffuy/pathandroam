@@ -10,6 +10,7 @@ Read this file once, run `git status --short --branch`, and consult the relevant
 | --- | --- |
 | Routes, content model, public architecture and release checks | [PROJECT](docs/codex/PROJECT.md) |
 | Writing, factual review, images and accessibility | [CONTENT](docs/codex/CONTENT.md) |
+| Visual identity, editorial layouts and responsive patterns | [DESIGN](docs/codex/DESIGN.md) |
 | Search intent, internal links, metadata and indexability | [SEO](docs/codex/SEO.md) |
 | Booking guides, affiliates, disclosures and mobile CTAs | [COMMERCIAL-GUIDES](docs/codex/COMMERCIAL-GUIDES.md) |
 | Active editorial priorities, baseline and roadmap | [CURRENT](docs/codex/CURRENT.md) |

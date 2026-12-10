@@ -42,6 +42,12 @@ affiliateLinks:
 topics: [day-trips]
 commercialIntent: mixed
 bookingIntro: Take Route 51 to Ennis and change to Route 350 for the Cliffs. The coach tour is an alternative if the return bus connection leaves too little time there.
+routeStops: [Limerick Colbert, Ennis, Cliffs of Moher]
+planningFacts:
+  - label: Bus routes
+    value: Route 51 to Ennis, then Route 350
+  - label: Return
+    value: Choose the last useful Route 350 departure before you leave Limerick.
 relatedRoutes:
   - /ireland/limerick
   - /ireland/limerick/limerick-without-a-car

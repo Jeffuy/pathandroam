@@ -36,6 +36,12 @@ affiliateWidgets:
 topics: [airport-transfers]
 commercialIntent: commercial
 commercialCtaException: The approved Kiwitaxi integration is widget-only. Route 343 leads the guide and the private transfer section follows the opening answer.
+routeStops: [Shannon Airport, Limerick]
+planningFacts:
+  - label: Public transport
+    value: Bus Éireann Route 343, direct
+  - label: Allow
+    value: Roughly one hour. Check departures for your arrival time.
 relatedRoutes:
   - /ireland/limerick
   - /ireland/limerick/limerick-without-a-car

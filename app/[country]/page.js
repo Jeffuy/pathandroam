@@ -48,7 +48,9 @@ export default async function CountryPage({ params }) {
     heroAlt: entry.heroAlt,
     heroIllustrative: entry.heroIllustrative,
     breadcrumbs: [{ label: "Home", href: "/" }, { label: entry.country }],
-    relatedArticles: guides.map((item) => ({
+    destinations: cityGuides,
+    sections: entry.tableOfContents.filter((item) => item.depth === 2),
+    relatedArticles: guides.filter((item) => !cityGuides.includes(item) && !commercialEntries.includes(item)).map((item) => ({
       label: item.contentType === "city" ? "City guide" : "Article",
       title: item.title,
       href: getContentRoute(item),

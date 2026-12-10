@@ -34,6 +34,8 @@ export default function ArticleLayout({ article, children }) {
           <AuthorInline author={article.author} publishedAt={article.publishedAt} updatedAt={article.updatedAt} />
         </header>
 
+        {article.lead && <div className="page-width article-lead">{article.lead}</div>}
+
         {selectedAffiliates.length > 0 && (
           <div className="page-width article-booking-summary-wrap">
             <ArticleBookingSummary
@@ -44,17 +46,30 @@ export default function ArticleLayout({ article, children }) {
           </div>
         )}
 
-        <div className="article-hero page-width">
-          <Image
-            src={article.heroImage}
-            alt={article.heroAlt}
-            fill
-            loading="eager"
-            fetchPriority="high"
-            sizes="(min-width: 1320px) 1280px, (min-width: 640px) calc(100vw - 4rem), calc(100vw - 2rem)"
-          />
-          <ImageCaption details={heroDetails} illustrative={article.heroIllustrative} />
-        </div>
+        {(article.routeStops?.length > 1 || article.practicalSummary?.length > 0) && (
+          <div className="page-width article-planning">
+            <PracticalInfoBlock
+              title={article.routeStops?.length > 1 ? "Route at a glance" : "Planning snapshot"}
+              titleId="quick-planning-summary-title"
+              items={article.practicalSummary}
+              stops={article.routeStops}
+            />
+          </div>
+        )}
+
+        <figure className="article-hero page-width">
+          <div className="article-hero__media">
+            <Image
+              src={article.heroImage}
+              alt={article.heroAlt}
+              fill
+              loading={selectedAffiliates.length ? "lazy" : "eager"}
+              fetchPriority={selectedAffiliates.length ? undefined : "high"}
+              sizes="(min-width: 1240px) 1120px, calc(100vw - 2rem)"
+            />
+          </div>
+          <ImageCaption as="figcaption" details={heroDetails} illustrative={article.heroIllustrative} />
+        </figure>
 
         <div className="article-shell page-width">
           <aside className="article-rail">
@@ -72,13 +87,6 @@ export default function ArticleLayout({ article, children }) {
             )}
           </aside>
           <div className="article-main">
-            {article.practicalSummary && (
-              <PracticalInfoBlock
-                title="Quick planning summary"
-                titleId="quick-planning-summary-title"
-                items={article.practicalSummary}
-              />
-            )}
             <div className="article-body">{article.html || children}</div>
             {article.monetizationSlots?.map((slot) => (
               <aside className="monetization-slot" key={slot.title}>

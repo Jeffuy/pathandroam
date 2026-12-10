@@ -4,21 +4,17 @@ import { getEditorialImage } from "../data/editorial-images";
 import { getContentRoute } from "../lib/content";
 import ImageCaption from "./ImageCaption";
 
-export default function DestinationCard({ country }) {
+export default function DestinationCard({ destination }) {
   return (
     <article className="destination-card">
-      <div className="destination-card__image">
-        <Image
-          src={country.heroImage}
-          alt={country.heroAlt}
-          fill
-          sizes="(min-width: 1024px) 16vw, (min-width: 640px) 33vw, 75vw"
-        />
-        <ImageCaption details={getEditorialImage(country.heroImage)} illustrative={country.heroIllustrative} />
-      </div>
+      <figure className="destination-card__figure">
+        <div className="destination-card__image">
+          <Image src={destination.heroImage} alt={destination.heroAlt} fill sizes="(min-width: 760px) 35vw, 100vw" />
+        </div>
+        <ImageCaption as="figcaption" details={getEditorialImage(destination.heroImage)} illustrative={destination.heroIllustrative} />
+      </figure>
       <div className="destination-card__meta">
-        <h3><Link href={getContentRoute(country)} prefetch={false}>{country.country}</Link></h3>
-        <span aria-hidden="true">↗</span>
+        <h3><Link href={getContentRoute(destination)} prefetch={false}>{destination.city || destination.country} <span aria-hidden="true">→</span></Link></h3>
       </div>
     </article>
   );

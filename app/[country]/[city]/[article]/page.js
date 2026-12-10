@@ -12,6 +12,7 @@ import {
   getRelatedContent,
   isPublishedMonetizedContent,
   sortCommercialContent,
+  splitArticleOpening,
 } from "../../../../lib/content";
 import {
   articleStructuredData,
@@ -52,6 +53,7 @@ export default async function ArticlePage({ params }) {
   if (!author) notFound();
   const related = await getRelatedContent(entry);
   const commercialRelated = sortCommercialContent(related.filter(isPublishedMonetizedContent)).slice(0, 3);
+  const { lead, body } = splitArticleOpening(entry.html);
   const articleContent = {
     category: entry.contentType === "article" ? "Travel guide" : entry.contentType,
     destination: entry.city,
@@ -77,7 +79,8 @@ export default async function ArticlePage({ params }) {
     stickyAffiliate: entry.stickyAffiliate,
     affiliateLinks: entry.affiliateLinks,
     affiliateWidgets: entry.affiliateWidgets,
-    practicalSummary: null,
+    practicalSummary: entry.planningFacts,
+    routeStops: entry.routeStops,
     tableOfContents: entry.tableOfContents,
     monetizationSlots: [],
     practicalInfo: [],
@@ -93,11 +96,12 @@ export default async function ArticlePage({ params }) {
       title: item.title,
       href: getContentRoute(item),
     })),
+    lead: lead && <MarkdownContent html={lead} />,
     html: (
       <MarkdownContent
         affiliateLinks={entry.affiliateLinks}
         affiliateWidgets={entry.affiliateWidgets}
-        html={entry.html}
+        html={body}
         showAffiliateDisclosure={entry.affiliateDisclosure && !entry.primaryAffiliateKeys.length}
       />
     ),

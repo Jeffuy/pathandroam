@@ -50,13 +50,14 @@ export default async function CityPage({ params }) {
       { label: entry.city },
     ],
     practicalInfo: [],
+    sections: entry.tableOfContents.filter((item) => item.depth === 2),
     commercialArticles: commercialEntries.map((item) => ({
       label: commercialGuideLabel(item),
       title: item.title,
       description: item.description,
       href: getContentRoute(item),
     })),
-    relatedArticles: guides.map((item) => ({
+    relatedArticles: guides.filter((item) => !commercialEntries.includes(item)).map((item) => ({
       label: item.contentType === "article" ? item.city : item.contentType === "country" ? "Country guide" : "City guide",
       title: item.title,
       href: getContentRoute(item),

@@ -46,6 +46,13 @@ bookingOptions:
   bunratty-castle-folk-park-ticket-klook:
     title: Bunratty Castle & Folk Park general admission
     description: The August 2026 listing covered both the castle and Folk Park on the selected date. Check opening hours and cancellation terms before booking.
+planningFacts:
+  - label: Transport
+    value: Route 343 from Limerick Colbert
+  - label: Time at the site
+    value: Three to four hours for the castle and Folk Park
+  - label: Access
+    value: Steep stairs in the castle and uneven paths in parts of the park
 relatedRoutes:
   - /ireland/limerick
   - /ireland/limerick/limerick-without-a-car

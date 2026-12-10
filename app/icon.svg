@@ -6,4 +6,7 @@
     fill-rule="evenodd"
     d="M15 10h19c11 0 16 6.5 16 17.5S45 45 34 45h-9v9H15V10Zm10 10v15h9c5 0 6-2.5 6-7.5S39 20 34 20h-9Z"
   />
+  <path d="M34 53h15l5-8" fill="none" stroke="#e9baa6" stroke-width="2.5" />
+  <circle cx="34" cy="53" r="2.2" fill="#22372d" stroke="#e9baa6" stroke-width="2" />
+  <circle cx="54" cy="45" r="2.5" fill="#e9baa6" />
 </svg>

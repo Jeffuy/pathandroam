@@ -6,7 +6,7 @@ import path from "node:path";
 import { spawnSync } from "node:child_process";
 import { siteConfig } from "../lib/site-config.js";
 import { createPageMetadata, getRobotsMetadata, isSiteIndexable } from "../lib/seo.js";
-import { getAllContent, getContentMetadata, getContentRoute, resolveContentReference } from "../lib/content.js";
+import { getAllContent, getContentMetadata, getContentRoute, renderMarkdown, resolveContentReference, splitArticleOpening } from "../lib/content.js";
 import sitemap from "../app/sitemap.js";
 import robots from "../app/robots.js";
 import { articleStructuredData } from "../lib/structured-data.js";
@@ -116,6 +116,21 @@ test("drafts are excluded from routes and destinations need indexable articles",
   } finally {
     assert.ok(path.resolve(directory).startsWith(`${path.resolve(tmpdir())}${path.sep}pathandroam-seo-`));
     await rm(directory, { recursive: true, force: true });
+  }
+});
+
+test("the article opening moves intact and keeps media, shortcodes and anchors in the body", () => {
+  const markdown = "Take the **bus** to [Limerick](/ireland/limerick).\n\n## Return journey\n\n{{affiliate-link:transfer}}";
+  const rendered = renderMarkdown(markdown).html;
+  const { lead, body } = splitArticleOpening(rendered);
+  assert.match(lead, /<strong>bus<\/strong>/);
+  assert.match(body, /id="return-journey"/);
+  assert.match(body, /\{\{affiliate-link:transfer\}\}/);
+  assert.equal(lead + body, rendered);
+
+  for (const opening of ["{{affiliate-widget:transfer}}", "![Station](/images/station.webp)", "## Instructions"]) {
+    const original = renderMarkdown(opening + "\n\nContinue by bus.").html;
+    assert.deepEqual(splitArticleOpening(original), { lead: null, body: original });
   }
 });
 

@@ -41,7 +41,7 @@ affiliateWidgets:
     context: airport-transfer
     label: Private transfer options from Shannon Airport to Limerick
     scriptSrc: "https://tpemd.com/content?currency=EUR&trs=559869&shmarker=761778.limerick_without_car_kiwitaxi&language=en&from=Shannon%20Airport&to=Limerick&theme=1&powered_by=true&campaign_id=1&promo_id=1486"
-topics: [travel-without-a-car]
+topics: [travel-without-a-car, where-to-stay]
 commercialIntent: informational
 relatedRoutes:
   - /ireland

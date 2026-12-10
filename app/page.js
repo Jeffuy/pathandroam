@@ -54,35 +54,25 @@ export default async function Home() {
     articles.find((entry) => entry.topics.includes("travel-without-a-car"));
 
   return (
-    <main id="main-content" tabIndex={-1}>
-      <Hero exploreHref={monetizedGuides.length ? "#bookable-guides" : undefined} />
-      {monetizedGuides.length > 0 && (
-        <div className="section page-width home-bookable-guides">
-          <CommercialGuideLinks articles={monetizedGuides} eyebrow="Plan & book" title="Trips and transfers" id="bookable-guides" placement="home_bookable_guides" />
+    <main id="main-content" className="home-page" tabIndex={-1}>
+      <Hero hasDestinations={countries.length > 0} exploreHref={monetizedGuides.length ? "#bookable-guides" : undefined} />
+      {(countries.length > 0 || monetizedGuides.length > 0) && (
+        <div className="section page-width home-directory">
+          {countries.length > 0 && (
+            <section id="destinations" aria-labelledby="destinations-title">
+              <div className="section-heading section-heading--single">
+                <h2 id="destinations-title">Destinations</h2>
+              </div>
+              <div className="destination-grid">
+                {[...countries].sort((a, b) => a.country.localeCompare(b.country)).map((country) => (
+                  <DestinationCard key={country.slug} destination={country} />
+                ))}
+              </div>
+            </section>
+          )}
+          <CommercialGuideLinks articles={monetizedGuides} eyebrow="Plan & book" title="Trips and transfers"
+            id="bookable-guides" placement="home_bookable_guides" />
         </div>
-      )}
-      {countries.length > 0 && (
-        <section className="section page-width" id="destinations" aria-labelledby="destinations-title">
-          <div className="section-heading section-heading--single">
-            <h2 id="destinations-title">Destinations</h2>
-          </div>
-          <div className="destination-grid">
-            {[...countries].sort((a, b) => a.country.localeCompare(b.country)).map((country) => (
-              <DestinationCard key={country.slug} country={country} />
-            ))}
-          </div>
-        </section>
-      )}
-      {featured && (
-        <section className="section page-width" id="guides" aria-labelledby="guides-title">
-          <div className="section-heading section-heading--single">
-            <h2 id="guides-title">Featured guide</h2>
-          </div>
-          <FeaturedArticleCard article={{
-            ...guideCard(featured), image: featured.heroImage, imageAlt: featured.heroAlt,
-            imageIllustrative: featured.heroIllustrative,
-          }} />
-        </section>
       )}
       {topics.length > 0 && (
         <section className="planning-section" id="planning" aria-labelledby="planning-title">
@@ -95,7 +85,7 @@ export default async function Home() {
                     <h3>{topic.title}</h3>
                     {topic.articles.map((entry) => (
                       <p key={getContentRoute(entry)}>
-                        <Link className="text-link text-link--light" href={getContentRoute(entry)} prefetch={false}>{entry.title}</Link>
+                        <Link className="topic-link" href={getContentRoute(entry)} prefetch={false}>{entry.title}</Link>
                       </p>
                     ))}
                   </div>
@@ -115,6 +105,17 @@ export default async function Home() {
           </div>
         </section>
       )}
+      {featured && (
+        <section className="section page-width" id="guides" aria-labelledby="guides-title">
+          <div className="section-heading section-heading--single">
+            <h2 id="guides-title">Featured guide</h2>
+          </div>
+          <FeaturedArticleCard article={{
+            ...guideCard(featured), image: featured.heroImage, imageAlt: featured.heroAlt,
+            imageIllustrative: featured.heroIllustrative,
+          }} />
+        </section>
+      )}
       {carFree && (
         <section className="car-free page-width" aria-labelledby="car-free-title">
           <div className="car-free__image">
@@ -131,7 +132,6 @@ export default async function Home() {
         </section>
       )}
       <section className="about-section page-width" id="about" aria-labelledby="about-title">
-        <p className="about-section__mark" aria-hidden="true">P&amp;R</p>
         <div>
           <h2 id="about-title">About Path &amp; Roam</h2>
           <p>I write under the pen name Mara Vale. Here I bring together route research, practical comparisons and clearly identified firsthand notes. <Link href="/about">Read how I put these guides together</Link>.</p>
