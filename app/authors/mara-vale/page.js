@@ -22,10 +22,10 @@ export default async function MaraValePage() {
     ],
     about: [
       author.bio,
-      "My current guides focus on Limerick: walking around the city, arriving from Shannon Airport and working out which day trips make sense without a car. I explain what comes from research and what comes from confirmed firsthand observations, without turning the pen name into an invented travel biography.",
+      "I write about getting from the airport to your base, walking through a city and finding day trips that work without a car. I distinguish research from confirmed firsthand observations.",
     ],
     focus: [
-      "Walking routes and itineraries in Limerick",
+      "Walking routes and car-free itineraries",
       "Buses, airport connections and return journeys",
       "Day-trip and tour comparisons",
       "Clear sources and useful booking trade-offs",

@@ -38,10 +38,11 @@ affiliateLinks:
     url: https://klook.tpx.lv/OWdF6pUT
     label: Check availability at Limerick Strand Hotel
     context: accommodation
-relatedSlugs:
-  - ireland
-  - limerick
-  - limerick-without-a-car
+commercialIntent: informational
+relatedRoutes:
+  - /ireland
+  - /ireland/limerick
+  - /ireland/limerick/limerick-without-a-car
 sources:
   - label: Limerick Milk Market official information
     url: https://www.milkmarketlimerick.ie/
@@ -73,7 +74,7 @@ I'd give the castle the largest part of the afternoon and leave the river walks 
 
 This is a suggested route, using confirmed local observations alongside official attraction and venue information. The opening hours below were carried in the August 2026 guide; check the linked official pages for your date, especially for winter visits and music sessions.
 
-If you're working out buses, arrival points or a base for a longer stay, use [Limerick without a car](/ireland/limerick/limerick-without-a-car). This page puts those central sights into a single day's route.
+For buses, arrival points and where to base a longer stay, see [Limerick without a car](/ireland/limerick/limerick-without-a-car). This page puts those central sights into a single day's route.
 
 ## One day in Limerick at a glance
 

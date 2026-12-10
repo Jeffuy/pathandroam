@@ -36,7 +36,11 @@ export default function ArticleLayout({ article, children }) {
 
         {selectedAffiliates.length > 0 && (
           <div className="page-width article-booking-summary-wrap">
-            <ArticleBookingSummary affiliates={selectedAffiliates} />
+            <ArticleBookingSummary
+              affiliates={selectedAffiliates}
+              intro={article.bookingIntro}
+              options={article.bookingOptions}
+            />
           </div>
         )}
 
@@ -88,10 +92,12 @@ export default function ArticleLayout({ article, children }) {
                 titleId="practical-information-title"
               />
             )}
-            <div className="mobile-affiliate-end-sentinel" aria-hidden="true" />
+            {article.stickyAffiliate && primaryAffiliate && (
+              <div className="mobile-affiliate-end-sentinel" aria-hidden="true" />
+            )}
             <CommercialGuideLinks
               articles={article.commercialRelatedArticles}
-              title={`More trip ideas from ${article.destination}`}
+              title="Related trips and booking guides"
               id="bookable-next-steps"
               placement="article_commercial_related"
             />
@@ -103,7 +109,7 @@ export default function ArticleLayout({ article, children }) {
           <AuthorBox author={article.author} />
         </div>
       </article>
-      <MobileAffiliateBar affiliate={primaryAffiliate} />
+      {article.stickyAffiliate && primaryAffiliate && <MobileAffiliateBar affiliate={primaryAffiliate} />}
     </main>
   );
 }

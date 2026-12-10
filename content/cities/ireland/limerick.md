@@ -24,16 +24,16 @@ draft: false
 noindex: false
 affiliateDisclosure: false
 affiliateKeys: []
-relatedSlugs:
-  - ireland
-  - limerick-without-a-car
-  - one-day-itinerary
-  - shannon-airport-to-limerick
-  - limerick-to-cliffs-of-moher-without-a-car
-  - cliffs-of-moher-tours-from-limerick
-  - limerick-to-bunratty-castle-without-a-car
-  - limerick-to-adare-without-a-car
-  - ring-of-kerry-tour-from-limerick
+relatedRoutes:
+  - /ireland
+  - /ireland/limerick/limerick-without-a-car
+  - /ireland/limerick/one-day-itinerary
+  - /ireland/limerick/shannon-airport-to-limerick
+  - /ireland/limerick/limerick-to-cliffs-of-moher-without-a-car
+  - /ireland/limerick/cliffs-of-moher-tours-from-limerick
+  - /ireland/limerick/limerick-to-bunratty-castle-without-a-car
+  - /ireland/limerick/limerick-to-adare-without-a-car
+  - /ireland/limerick/ring-of-kerry-tour-from-limerick
 sources:
   - label: Limerick.ie official walking and tourism information
     url: https://www.limerick.ie/discover/eat-see-do/sports-recreation/activities/walking

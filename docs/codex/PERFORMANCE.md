@@ -1,0 +1,7 @@
+# Performance and cost
+
+- Keep published routes static at build time. Share Markdown reads and keep prose on the server. Keep client boundaries to browser behavior such as analytics, widgets and the mobile booking bar. The analytics route catalog contains only approved attribution fields and no body, images, SEO records, affiliate URLs or source notes. Reassess transmission cost as destinations grow before expanding those fields.
+- Keep repeatable navigation crawlable and disable speculative prefetch on dense destination directories, topic lists, related links, recent guides and footer links. Preserve purposeful primary navigation and conversion paths. Check the browser network for new requests when changing these surfaces.
+- Serve optimized local responsive sources using `next/image`. The current deployment avoids on-demand transformations and uses a one-day, non-immutable image cache. Preserve sizing, eager loading for appropriate hero images and lazy loading for lower images. Measure and verify changes to image or cache policy.
+- Keep one root Travelpayouts Drive loader and mount only relevant configured widgets. Avoid duplicate scripts, widgets, requests and animation. Preserve function, editorial evidence, crawlability, accessible navigation and meaningful commercial options when reducing work.
+- Use one final build at a meaningful checkpoint. The local browser and production HTTP audits verify rendering and headers. Differences in infrastructure or billing require separate measurements.

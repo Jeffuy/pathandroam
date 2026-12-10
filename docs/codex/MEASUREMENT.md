@@ -1,0 +1,16 @@
+# Editorial and commercial measurement
+
+[Analytics implementation and payload schema](../analytics.md) describes the production gate, existing event names and GA setup. Keep one Google configuration. Preserve `content_view`, `scroll_depth`, `select_content`, `cta_click`, `web_vitals`, `affiliate_click`, `affiliate_impression` and `affiliate_widget_impression`. Keep deduplication scoped to a route visit, observed element or scroll threshold as appropriate. Instrumentation must never modify the approved navigation URL.
+
+## Reporting contract
+
+- Join Search Console impressions, organic clicks and position to canonical landing paths. Match the date range and page filters when comparing to GA sessions. Use native device categories and distinguish the visitor's location from the guide's country and city.
+- Compare `affiliate_click` with `affiliate_impression` for the same date range, article, placement, position, provider and product key. Treat `affiliate_type` as a service classification and use the exact key plus route to join to approved products. Keep the legacy slug `content_id`; use page path as the unique identifier when different cities share a slug. Clicks per impression describe tracked interaction and can be affected by blockers and exposures missed before analytics initializes. Widget impressions are a separate denominator and measure visible placements, not clicks inside an iframe.
+- Reconcile provider bookings and commissions from verified provider reporting. Track pending, confirmed, cancelled and paid states separately. Keep acquisition and reservation denominators separate. A click, script load or iframe exposure is not a reservation. Provider redirects or cross-origin frames may prevent a full attribution join.
+- Preserve the existing dimensions and original data attributes. `position` comes from the positive ordinal on a link or widget when the markup has one. Preserve event sanitization. Never include personal data, raw URLs with sensitive parameters or campaign values carrying identifiers. Changes to live properties, external sheets or provider settings need owner authorization.
+
+## Privacy review
+
+On eligible HTTPS Vercel production pages the current GA4 integration defaults to Analytics storage granted. Advertising consent defaults to denied, with no in-page preference flow. Travelpayouts Drive loads independently on all pages; configured external widgets can load and make their own requests on relevant articles. Default settings and local tests do not establish consent or live behavior.
+
+Risks to review with the owner include Analytics storage before a visitor choice, external vendor requests or storage without a local preference, and native GA collection or referrers that may include more than sanitized custom events. Inspect real requests and storage in an authorized deployment audit. Determine with appropriate advice whether to adopt a regional consent manager with prior blocking, preference and withdrawal controls. Map Drive and widgets to verified vendor categories and review Google redaction, data retention and notices. This phase preserves the current consent policy, integration settings and external accounts. The local audit does not certify legal compliance or GA ingestion.

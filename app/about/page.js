@@ -13,15 +13,15 @@ export default function AboutPage() {
     <EditorialPage
       eyebrow="About Path & Roam"
       title="Why I put these guides together"
-      intro="I write Path & Roam under the pen name Mara Vale, with a focus on Limerick, getting around without a car and choosing day trips that fit."
+      intro="I write Path & Roam under the pen name Mara Vale. My guides help independent travellers work out how to get there, where to stay and what they can see without a car."
     >
       <section>
         <h2>The questions I start with</h2>
         <p>
           How do I get there? What happens if I miss the connection? Is a tour worth
           the loss of flexibility? Those are the questions I try to answer before
-          adding a booking option. Start with the <Link href="/ireland/limerick">Limerick guide</Link> or
-          the <Link href="/ireland">Ireland planning overview</Link> to find a route that suits your trip.
+          adding a booking option. Browse the <Link href="/#destinations">destination guides</Link> to
+          find a route that suits your trip.
         </p>
       </section>
       <section>

@@ -9,10 +9,12 @@ import createSitemap from "../app/sitemap.js";
 const base = process.argv[2] || "http://localhost:3100";
 const entries = (await getAllContent()).filter(entry => !entry.draft);
 const sitemap = await createSitemap();
-const noindexRoutes = new Set(["/cookies", "/privacy", "/terms"]);
+const noindexRoutes = new Set(["/cookies", "/privacy", "/terms", ...entries.filter(entry => entry.noindex).map(getContentRoute)]);
 const indexableDeployment = isSiteIndexable();
 const staticRoutes = ["/", "/about", "/authors/mara-vale", "/editorial-policy", "/affiliate-disclosure", ...(siteConfig.contactEmail ? ["/contact"] : [])];
 const routes = [...new Set([...staticRoutes, ...noindexRoutes, ...sitemap.map(entry => new URL(entry.url).pathname), ...entries.map(getContentRoute)])];
+const routeSet = new Set(routes);
+const entriesByRoute = new Map(entries.map(entry => [getContentRoute(entry), entry]));
 const decode = value => value.replaceAll("&amp;", "&").replaceAll("&quot;", '"').replaceAll("&#x27;", "'").replaceAll("&#39;", "'");
 const attributes = tag => Object.fromEntries([...tag.matchAll(/([\w:-]+)="([^"]*)"/g)].map(match => [match[1], decode(match[2])]));
 const drive = "https://emrld.ltd/NTU5ODY5.js?t=559869";
@@ -21,6 +23,7 @@ const titles = new Map();
 const descriptions = new Map();
 const fragments = [];
 const renderedIds = new Map();
+const outgoing = new Map();
 
 for (const route of routes) {
   const response = await fetch(new URL(route, base));
@@ -28,7 +31,7 @@ for (const route of routes) {
   const html = await response.text();
   const links = [...html.matchAll(/<link\b[^>]*>/g)].map(match => attributes(match[0]));
   const meta = [...html.matchAll(/<meta\b[^>]*>/g)].map(match => attributes(match[0]));
-  const entry = entries.find(entry => getContentRoute(entry) === route);
+  const entry = entriesByRoute.get(route);
   const noindex = !indexableDeployment || entry?.noindex || noindexRoutes.has(route);
   if (!indexableDeployment) assert.match(response.headers.get("x-robots-tag") || "", /noindex/, `${route}: nonproduction indexing header`);
   const canonical = links.filter(link => link.rel === "canonical");
@@ -96,13 +99,19 @@ for (const route of routes) {
   assert.equal(schemaTypes.get("Article") || 0, entry?.contentType === "article" ? 1 : 0, `${route}: Article schema count`);
   if (entry) assert.equal(schemaTypes.get("BreadcrumbList"), 1, `${route}: one breadcrumb list`);
   const anchors = [...html.matchAll(/<a\b[^>]*>/g)].map(match => attributes(match[0]));
+  const internalLinks = new Set();
+  outgoing.set(route, internalLinks);
   renderedIds.set(route, new Set([...html.matchAll(/<[a-z][^>]*\bid="([^"]+)"[^>]*>/gi)].map(match => decode(match[1]))));
   for (const anchor of anchors) {
     if (!anchor.href) continue;
     const target = new URL(anchor.href, `${siteConfig.siteUrl}${route}`);
     if (target.origin !== siteConfig.siteUrl || /\.[a-z0-9]+$/i.test(target.pathname)) continue;
+    internalLinks.add(target.pathname);
     assert.ok(target.pathname === "/" || !target.pathname.endsWith("/"), `${route}: internal link redirects unnecessarily`);
-    if (!routes.includes(target.pathname)) routes.push(target.pathname);
+    if (!routeSet.has(target.pathname)) {
+      routes.push(target.pathname);
+      routeSet.add(target.pathname);
+    }
     if (target.hash) fragments.push({ source: route, route: target.pathname, id: decodeURIComponent(target.hash.slice(1)) });
   }
   for (const affiliate of entry?.affiliateLinks || []) {
@@ -111,9 +120,36 @@ for (const route of routes) {
     for (const button of buttons) {
       assert.equal(button.href, affiliate.url, `${route}: affiliate URL changed`);
       assert.equal(button.rel, "sponsored nofollow noopener", route);
+      assert.equal(button.target, "_blank", route);
+      assert.equal(button["data-affiliate-provider"], affiliate.provider, `${route}: provider attribution`);
+      assert.equal(button["data-affiliate-context"], affiliate.context, `${route}: service attribution`);
       assert.ok(button["data-affiliate-placement"], `${route}: placement attribution`);
+      assert.match(button["data-affiliate-position"], /^[1-9]\d*$/, `${route}: position attribution`);
     }
   }
+  const mainHtml = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1] || "";
+  const firstAffiliate = mainHtml.search(/<(?:a|section)\b[^>]*\bdata-affiliate-(?:key|widget-key)=/);
+  if (entry?.affiliateDisclosure && firstAffiliate >= 0) {
+    assert.match(mainHtml.slice(0, firstAffiliate), /class="affiliate-disclosure\b/, `${route}: disclosure precedes affiliate placement`);
+  }
+  const widgets = [...mainHtml.matchAll(/<section\b[^>]*\bdata-affiliate-widget-key=[^>]+>/g)]
+    .map(match => attributes(match[0]));
+  const flight = widgets.length ? [...html.matchAll(/<script[^>]*>self\.__next_f\.push\((\[[^\r\n]*?\])\)<\/script>/g)]
+    .map(([, payload]) => JSON.parse(payload)[1]).join("") : "";
+  for (const widget of entry?.affiliateWidgets || []) {
+    const instances = widgets.filter(item => item["data-affiliate-widget-key"] === widget.key);
+    assert.equal(instances.length, 1, `${route}: one widget for ${widget.key}`);
+    const [instance] = instances;
+    assert.equal(instance["data-affiliate-widget"], "true", route);
+    assert.equal(instance["data-affiliate-provider"], widget.provider, route);
+    assert.equal(instance["data-affiliate-context"], widget.context, route);
+    assert.equal(instance["data-affiliate-placement"], "article_inline", route);
+    assert.match(instance["data-affiliate-position"], /^[1-9]\d*$/, route);
+    assert.ok(flight.includes(JSON.stringify(widget.scriptSrc)), `${route}: exact widget script configuration`);
+  }
+  const sticky = anchors.filter(anchor => anchor["data-affiliate-placement"] === "article_mobile_sticky");
+  assert.equal(sticky.length, entry?.stickyAffiliate ? 1 : 0, `${route}: explicitly enabled sticky placement`);
+  if (sticky.length) assert.equal(sticky[0]["data-affiliate-key"], entry.primaryAffiliateKeys[0], route);
   for (const match of html.matchAll(/<img\b[^>]*>/g)) {
     const image = attributes(match[0]);
     assert.ok(image.alt, `${route}: image alt`);
@@ -121,6 +157,19 @@ for (const route of routes) {
   }
 }
 for (const fragment of fragments) assert.ok(renderedIds.get(fragment.route)?.has(fragment.id), `${fragment.source}: missing target ${fragment.route}#${fragment.id}`);
+
+const reachable = new Set(["/"]);
+for (const route of reachable) {
+  for (const target of outgoing.get(route) || []) {
+    if (!noindexRoutes.has(target)) reachable.add(target);
+  }
+}
+for (const entry of entries.filter(entry => !entry.noindex)) {
+  const route = getContentRoute(entry);
+  assert.ok(reachable.has(route), `${route}: reachable from the homepage via crawlable links`);
+  const parent = route.slice(0, route.lastIndexOf("/")) || "/";
+  assert.ok(outgoing.get(parent)?.has(route), `${route}: linked from its parent destination`);
+}
 
 for (const route of ["/missing-country", "/ireland/missing-city", "/ireland/limerick/missing-article", ...(!siteConfig.contactEmail ? ["/contact"] : [])]) {
   const response = await fetch(new URL(route, base));

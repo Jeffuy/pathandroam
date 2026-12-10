@@ -10,12 +10,10 @@ export default function RelatedArticles({ articles, title = "Related articles" }
         <h2 id="related-title">{title}</h2>
       </div>
       <div className="related-articles__grid">
-        {articles.map((article, index) => (
-          <article key={article.title}>
-            <span>{String(index + 1).padStart(2, "0")}</span>
+        {articles.map((article) => (
+          <article key={article.href}>
             <p>{article.label}</p>
-            <h3>{article.title}</h3>
-            {article.href && <Link href={article.href} prefetch={false}>Read guide <span aria-hidden="true">→</span></Link>}
+            <h3><Link href={article.href} prefetch={false}>{article.title} <span aria-hidden="true">→</span></Link></h3>
           </article>
         ))}
       </div>

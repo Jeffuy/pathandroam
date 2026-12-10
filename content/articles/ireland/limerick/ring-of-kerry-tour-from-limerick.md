@@ -39,14 +39,22 @@ affiliateLinks:
     url: https://klook.tpx.lv/6Dn9B7yO
     label: Check Ring of Kerry tour prices and availability on Klook
     context: day-tour
-relatedSlugs:
-  - limerick
-  - limerick-without-a-car
-  - one-day-itinerary
-  - limerick-to-bunratty-castle-without-a-car
-  - limerick-to-adare-without-a-car
-  - limerick-to-cliffs-of-moher-without-a-car
-  - cliffs-of-moher-tours-from-limerick
+topics: [day-trips, tours-and-tickets]
+commercialIntent: commercial
+stickyAffiliate: true
+bookingOptions:
+  ring-of-kerry-from-limerick-klook:
+    title: Ring of Kerry coach tour from Limerick
+    description: The recorded itinerary takes about 11 hours, with long stretches on the coach and short stops at several viewpoints.
+    details: The August 2026 listing gave Arthur's Quay as the departure point. Check pickup, duration and cancellation terms for your date.
+relatedRoutes:
+  - /ireland/limerick
+  - /ireland/limerick/limerick-without-a-car
+  - /ireland/limerick/one-day-itinerary
+  - /ireland/limerick/limerick-to-bunratty-castle-without-a-car
+  - /ireland/limerick/limerick-to-adare-without-a-car
+  - /ireland/limerick/limerick-to-cliffs-of-moher-without-a-car
+  - /ireland/limerick/cliffs-of-moher-tours-from-limerick
 sources:
   - label: Klook Ring of Kerry tour from Limerick
     url: https://www.klook.com/en-GB/activity/149006-ring-of-kerry-tour-from-limerick/

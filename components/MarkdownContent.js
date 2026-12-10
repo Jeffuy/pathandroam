@@ -144,7 +144,7 @@ export default function MarkdownContent({
         if (!content) return null;
 
         return (
-          <Fragment key={`${block.type}-${block.affiliateKey || index}`}>
+          <Fragment key={`${block.type}-${index}`}>
             {index === firstAffiliateIndex && <AffiliateDisclosure compact />}
             {content}
           </Fragment>

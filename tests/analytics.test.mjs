@@ -86,12 +86,13 @@ test("one affiliate interaction sends one sanitized custom event; ordinary links
     assert.equal(trackEvent("content_view", { content_id: "guide" }), false);
     assert.equal(calls.length, 0);
     setAnalyticsEnabled(true);
-    const link = { href: "https://klook.tpx.lv/abc?email=secret", dataset: { affiliateKey: "tour", affiliateProvider: "klook", affiliateContext: "tour", affiliatePlacement: "article_inline" } };
+    const link = { href: "https://klook.tpx.lv/abc?email=secret", dataset: { affiliateKey: "tour", affiliateProvider: "klook", affiliateContext: "tour", affiliatePlacement: "article_inline", affiliatePosition: "2" } };
     assert.equal(trackAffiliateClick(link, { content_id: "guide", content_type: "article", email: "private@example.com" }), true);
     assert.equal(calls.length, 1);
     const [command, event, payload] = calls[0];
     assert.equal(command, "event"); assert.equal(event, "affiliate_click");
     assert.equal(payload.affiliate_network, "travelpayouts");
+    assert.equal(payload.position, 2);
     assert.equal(payload.link_url, "https://klook.tpx.lv/abc");
     assert.equal(payload.page_location, production.href);
     assert.equal(payload.email, undefined);

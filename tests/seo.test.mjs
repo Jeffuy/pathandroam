@@ -6,7 +6,7 @@ import path from "node:path";
 import { spawnSync } from "node:child_process";
 import { siteConfig } from "../lib/site-config.js";
 import { createPageMetadata, getRobotsMetadata, isSiteIndexable } from "../lib/seo.js";
-import { getAllContent, getContentMetadata, getContentRoute } from "../lib/content.js";
+import { getAllContent, getContentMetadata, getContentRoute, resolveContentReference } from "../lib/content.js";
 import sitemap from "../app/sitemap.js";
 import robots from "../app/robots.js";
 import { articleStructuredData } from "../lib/structured-data.js";
@@ -80,12 +80,19 @@ test("preview, development and explicitly disabled staging never become indexabl
   assert.equal(result.status, 0, result.stderr);
 });
 
-test("drafts are excluded from static params; published noindex stays accessible and out of sitemap", async () => {
+test("drafts are excluded from routes and destinations need indexable articles", async () => {
   const directory = await mkdtemp(path.join(tmpdir(), "pathandroam-seo-"));
   try {
     await mkdir(path.join(directory, "content/countries"), { recursive: true });
     for (const [slug, flags] of [["published", "draft: false"], ["private", "draft: false\nnoindex: true"], ["draft", "draft: true"], ["unfinished", ""]]) {
       await writeFile(path.join(directory, `content/countries/${slug}.md`), `---\ntitle: ${slug}\nslug: ${slug}\ncontentType: country\n${flags}\n---\n## Guide\nText`);
+    }
+    await mkdir(path.join(directory, "content/cities/published"), { recursive: true });
+    for (const [city, status] of [["visible", "draft: false"], ["empty", "draft: true"], ["hidden", "draft: false\nnoindex: true"]]) {
+      await writeFile(path.join(directory, `content/cities/published/${city}.md`), `---\ntitle: ${city}\nslug: ${city}\ncity: ${city}\ncontentType: city\ndraft: false\n---\nCity guide`);
+      const articles = path.join(directory, "content/articles/published", city);
+      await mkdir(articles, { recursive: true });
+      await writeFile(path.join(articles, "day.md"), `---\ntitle: A day in ${city}\nslug: day\ncontentType: article\n${status}\n---\nArticle`);
     }
     const script = `
       const assert = (await import('node:assert/strict')).default;
@@ -96,6 +103,10 @@ test("drafts are excluded from static params; published noindex stays accessible
       assert.equal(content.getContentMetadata(await content.getCountry('draft')).alternates, undefined);
       assert.equal(await content.getCountry('missing'), null);
       assert.equal(await content.getCountry('../private'), null);
+      const destinations = await content.getPublicDestinations();
+      assert.deepEqual(destinations.countries.map(entry => entry.slug), ['published']);
+      assert.deepEqual(destinations.cities.map(entry => entry.slug), ['visible']);
+      assert.deepEqual((await content.getArticleParams()).map(entry => entry.city).sort(), ['hidden', 'visible']);
       const urls = (await sitemap()).map(e=>new URL(e.url).pathname);
       assert.ok(urls.includes('/published'));
       for (const slug of ['draft','unfinished','private']) assert.ok(!urls.includes('/'+slug));
@@ -106,6 +117,22 @@ test("drafts are excluded from static params; published noindex stays accessible
     assert.ok(path.resolve(directory).startsWith(`${path.resolve(tmpdir())}${path.sep}pathandroam-seo-`));
     await rm(directory, { recursive: true, force: true });
   }
+});
+
+test("full article paths and legacy references resolve with repeated slugs across destinations", () => {
+  const articles = [
+    { countrySlug: "italy", citySlug: "rome" },
+    { countrySlug: "ireland", citySlug: "galway" },
+    { countrySlug: "ireland", citySlug: "limerick" },
+  ].map(location => ({ ...location, contentType: "article", slug: "one-day-itinerary" }));
+  const [rome, galway, limerick] = articles;
+  const byRoute = new Map(articles.map(entry => [getContentRoute(entry), entry]));
+  assert.equal(byRoute.size, articles.length);
+  assert.equal(resolveContentReference(byRoute, galway, "one-day-itinerary"), galway);
+  assert.equal(resolveContentReference(byRoute, limerick, "one-day-itinerary"), limerick);
+  assert.equal(resolveContentReference(byRoute, galway, "/italy/rome/one-day-itinerary"), rome);
+  assert.equal(resolveContentReference(byRoute, rome, "/ireland/limerick/one-day-itinerary"), limerick);
+  assert.equal(resolveContentReference(byRoute, { countrySlug: "ireland", citySlug: "dublin" }, "one-day-itinerary"), undefined);
 });
 
 test("homepage metadata and the root Drive loader have a single owner", async () => {

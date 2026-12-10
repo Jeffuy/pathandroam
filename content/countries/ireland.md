@@ -19,9 +19,10 @@ draft: false
 noindex: false
 affiliateDisclosure: false
 affiliateKeys: []
-relatedSlugs:
-  - limerick
-  - limerick-without-a-car
+heroIllustrative: true
+relatedRoutes:
+  - /ireland/limerick
+  - /ireland/limerick/limerick-without-a-car
 sources: []
 ---
 

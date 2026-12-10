@@ -26,9 +26,9 @@ also receive noindex metadata, an empty sitemap, disallowing robots and an
 `X-Robots-Tag` header. For staging outside those environments, set
 `SITE_NOINDEX=true` **at build time**. Leave it unset in production.
 
-Use `docs/editorial-style.md` for the site's personal writing voice, source dates
-and safeguards for confirmed firsthand notes. The SEO review and verification
-results are recorded in `docs/seo-review-2026-10-28.md`.
+Start with [AGENTS.md](AGENTS.md) for the editorial, commercial and SEO rules.
+The [project contract](docs/codex/PROJECT.md) describes the route model and release
+checks. The [current roadmap](docs/codex/CURRENT.md) records publication priorities.
 
 Travelpayouts Drive loads once from the root layout with `next/script`
 `beforeInteractive`, after Google's consent defaults. Its account URL and
@@ -39,9 +39,8 @@ load without the removed preference controls. See `docs/analytics.md` for detail
 The analytics catalog contains only six attribution fields per published route;
 article bodies, SEO metadata and affiliate URLs stay on the server.
 
-Footer, recent-guide and related-guide links skip speculative prefetching; primary
-navigation, featured and booking-guide links retain it. Image optimization stays
-disabled. Source images use a one-day cache without immutable caching.
+See the [performance contract](docs/codex/PERFORMANCE.md) for prefetch, rendering
+and image caching policies.
 
 After `npm run check` and `npm run build`, run the production HTTP regression
 checks against `npm start` with `node scripts/production-audit.mjs`.

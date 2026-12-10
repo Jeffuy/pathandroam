@@ -1,5 +1,7 @@
 import Image from "next/image";
+import { getEditorialImage } from "../../data/editorial-images";
 import Breadcrumbs from "../Breadcrumbs";
+import ImageCaption from "../ImageCaption";
 import RelatedArticles from "../RelatedArticles";
 import CommercialGuideLinks from "../CommercialGuideLinks";
 
@@ -22,7 +24,7 @@ export default function CountryHubLayout({ country, children }) {
             loading="eager"
             fetchPriority="high"
           />
-          <span className="image-note">Illustrative image</span>
+          <ImageCaption details={getEditorialImage(country.heroImage)} illustrative={country.heroIllustrative} />
         </div>
       </header>
       <div className="page-width hub-commercial-guides">

@@ -43,13 +43,25 @@ affiliateLinks:
     url: https://gettransfer.tpx.lv/2QYj4Lv8
     label: Check private transfer options from Limerick
     context: private-transfer
-relatedSlugs:
-  - limerick
-  - limerick-without-a-car
-  - limerick-to-cliffs-of-moher-without-a-car
-  - one-day-itinerary
-  - shannon-airport-to-limerick
-  - ring-of-kerry-tour-from-limerick
+topics: [day-trips, tours-and-tickets]
+commercialIntent: commercial
+stickyAffiliate: true
+bookingOptions:
+  cliffs-of-moher-tour-from-limerick-klook:
+    title: Cliffs of Moher coach tour from Limerick
+    description: The August 2026 listing included Cliffs admission and about 90 minutes at the site.
+    details: The recorded route also allowed for a lunch stop in Doolin and a brief stop at Bunratty. Check the departure time and inclusions for your date.
+  limerick-cliffs-private-transfer-gettransfer:
+    title: Private transport from Limerick to the Cliffs
+    description: Compare quotes that cover the wait at the Cliffs and the ride back to Limerick.
+    details: Check admission, guiding and cancellation terms separately. A one-way quote may leave you arranging your own return.
+relatedRoutes:
+  - /ireland/limerick
+  - /ireland/limerick/limerick-without-a-car
+  - /ireland/limerick/limerick-to-cliffs-of-moher-without-a-car
+  - /ireland/limerick/one-day-itinerary
+  - /ireland/limerick/shannon-airport-to-limerick
+  - /ireland/limerick/ring-of-kerry-tour-from-limerick
 sources:
   - label: Klook Cliffs of Moher tour from Limerick
     url: https://www.klook.com/en-GB/activity/123191-cliffs-of-moher-tour-from-limerick/

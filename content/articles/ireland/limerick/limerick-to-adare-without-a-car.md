@@ -72,14 +72,20 @@ affiliateLinks:
     url: https://klook.tpx.lv/dngb77lW
     label: Check Fitzgerald's Woodlands House Hotel
     context: accommodation
-relatedSlugs:
-  - limerick
-  - limerick-without-a-car
-  - one-day-itinerary
-  - limerick-to-bunratty-castle-without-a-car
-  - limerick-to-cliffs-of-moher-without-a-car
-  - cliffs-of-moher-tours-from-limerick
-  - ring-of-kerry-tour-from-limerick
+topics: [day-trips]
+commercialIntent: mixed
+bookingIntro: Take the direct bus for a half-day in Adare. Consider a private transfer if you need door-to-door pickup.
+bookingOptions:
+  adare-kkday-private-day-trip:
+    title: Custom private day trip through KKday
+    description: Confirm that the provider can include Adare in your route before booking.
+relatedRoutes:
+  - /ireland/limerick
+  - /ireland/limerick/limerick-without-a-car
+  - /ireland/limerick/one-day-itinerary
+  - /ireland/limerick/limerick-to-bunratty-castle-without-a-car
+  - /ireland/limerick/limerick-to-cliffs-of-moher-without-a-car
+  - /ireland/limerick/cliffs-of-moher-tours-from-limerick
 sources:
   - label: Bus Éireann Route 13
     url: https://www.buseireann.ie/routes-and-timetables/13
@@ -330,9 +336,9 @@ Bunratty offers a larger paid attraction and can occupy most of a day. Adare is 
 
 ## Want a bigger full-day trip instead?
 
-If three or four hours in a village sounds too light, choose a genuinely larger day rather than stretching Adare artificially.
+Adare fits a half-day. For a separate day with more time on the road and several stops, consider Kerry or the Cliffs of Moher.
 
-A [Ring of Kerry excursion from Limerick](/ireland/limerick/ring-of-kerry-tour-from-limerick) is a completely different commitment, but it makes more sense for someone who wants a long organised sightseeing day.
+The [Ring of Kerry coach trip from Limerick](/ireland/limerick/ring-of-kerry-tour-from-limerick) takes about 11 hours in the itinerary covered by that guide.
 
 {{affiliate-link:ring-of-kerry-from-limerick-klook}}
 

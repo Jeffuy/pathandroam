@@ -4,32 +4,36 @@ import { useEffect, useState } from "react";
 import AffiliateLink from "./AffiliateLink";
 
 export default function MobileAffiliateBar({ affiliate }) {
-  const [hasPassedSummary, setHasPassedSummary] = useState(false);
-  const [atArticleEnd, setAtArticleEnd] = useState(false);
+  const [isVisible, setIsVisible] = useState(false);
 
   useEffect(() => {
-    const summary = document.querySelector(".article-booking-summary-wrap");
+    const primaryCta = document.querySelector('[data-affiliate-placement="article_top"][data-affiliate-position="1"]');
     const endSentinel = document.querySelector(".mobile-affiliate-end-sentinel");
-    if (!summary || !endSentinel || !("IntersectionObserver" in window)) return undefined;
+    if (!primaryCta || !endSentinel) return undefined;
 
-    const summaryObserver = new IntersectionObserver(([entry]) => {
-      if (entry.isIntersecting) setHasPassedSummary(false);
-      else if (entry.boundingClientRect.bottom < 0) setHasPassedSummary(true);
-    });
-    const endObserver = new IntersectionObserver(([entry]) => {
-      setAtArticleEnd(entry.isIntersecting || entry.boundingClientRect.top < 0);
-    }, { rootMargin: "0px 0px 20%" });
+    const mobile = window.matchMedia("(width < 64rem)");
+    let frame = 0;
+    function scheduleVisibility() {
+      if (frame) return;
+      frame = window.requestAnimationFrame(() => {
+        frame = 0;
+        setIsVisible(
+          mobile.matches &&
+          primaryCta.getBoundingClientRect().bottom <= 0 &&
+          endSentinel.getBoundingClientRect().top > window.innerHeight * 1.2,
+        );
+      });
+    }
 
-    summaryObserver.observe(summary);
-    endObserver.observe(endSentinel);
+    scheduleVisibility();
+    window.addEventListener("scroll", scheduleVisibility, { passive: true });
+    window.addEventListener("resize", scheduleVisibility);
     return () => {
-      summaryObserver.disconnect();
-      endObserver.disconnect();
+      window.removeEventListener("scroll", scheduleVisibility);
+      window.removeEventListener("resize", scheduleVisibility);
+      window.cancelAnimationFrame(frame);
     };
-  }, []);
-
-  if (!affiliate) return null;
-  const isVisible = hasPassedSummary && !atArticleEnd;
+  }, [affiliate.key]);
 
   return (
     <aside

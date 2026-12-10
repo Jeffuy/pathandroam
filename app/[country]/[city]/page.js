@@ -4,8 +4,8 @@ import SourcesList from "../../../components/SourcesList";
 import CityHubLayout from "../../../components/templates/CityHubLayout";
 import StructuredData from "../../../components/StructuredData";
 import { breadcrumbStructuredData } from "../../../lib/structured-data.js";
-import { affiliateContextLabel } from "../../../data/affiliates.js";
 import {
+  commercialGuideLabel,
   getCity,
   getAllContent,
   getCityParams,
@@ -14,6 +14,7 @@ import {
   getRelatedContent,
   isPublishedMonetizedContent,
   sortCommercialContent,
+  sortNewestContent,
 } from "../../../lib/content";
 
 export const dynamicParams = false;
@@ -32,10 +33,11 @@ export default async function CityPage({ params }) {
   const entry = await getCity(country, city);
   if (!entry || entry.draft) notFound();
 
-  const related = await getRelatedContent(entry.relatedSlugs);
-  const commercialEntries = sortCommercialContent((await getAllContent())
-    .filter((item) => item.contentType === "article" && item.countrySlug === country && item.citySlug === city && isPublishedMonetizedContent(item)))
-    .slice(0, 4);
+  const [related, entries] = await Promise.all([getRelatedContent(entry), getAllContent()]);
+  const articles = entries.filter((item) => item.contentType === "article" &&
+    item.countrySlug === country && item.citySlug === city && !item.draft && !item.noindex);
+  const guides = [...new Set([...related, ...sortNewestContent(articles)])];
+  const commercialEntries = sortCommercialContent(articles.filter(isPublishedMonetizedContent)).slice(0, 4);
   const cityContent = {
     name: entry.city,
     introduction: entry.description,
@@ -49,13 +51,13 @@ export default async function CityPage({ params }) {
     ],
     practicalInfo: [],
     commercialArticles: commercialEntries.map((item) => ({
-      label: affiliateContextLabel(item.affiliateLinks?.[0]?.context || item.affiliateWidgets?.[0]?.context),
+      label: commercialGuideLabel(item),
       title: item.title,
       description: item.description,
       href: getContentRoute(item),
     })),
-    relatedArticles: related.map((item) => ({
-      label: item.contentType === "country" ? "Country guide" : "Article",
+    relatedArticles: guides.map((item) => ({
+      label: item.contentType === "article" ? item.city : item.contentType === "country" ? "Country guide" : "City guide",
       title: item.title,
       href: getContentRoute(item),
     })),

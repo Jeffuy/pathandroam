@@ -40,13 +40,19 @@ affiliateLinks:
     url: https://klook.tpx.lv/YitoINcR
     label: Check Bunratty Castle & Folk Park tickets on Klook
     context: attraction-ticket
-relatedSlugs:
-  - limerick
-  - limerick-without-a-car
-  - one-day-itinerary
-  - shannon-airport-to-limerick
-  - limerick-to-cliffs-of-moher-without-a-car
-  - cliffs-of-moher-tours-from-limerick
+topics: [day-trips, tours-and-tickets]
+commercialIntent: mixed
+bookingOptions:
+  bunratty-castle-folk-park-ticket-klook:
+    title: Bunratty Castle & Folk Park general admission
+    description: The August 2026 listing covered both the castle and Folk Park on the selected date. Check opening hours and cancellation terms before booking.
+relatedRoutes:
+  - /ireland/limerick
+  - /ireland/limerick/limerick-without-a-car
+  - /ireland/limerick/one-day-itinerary
+  - /ireland/limerick/shannon-airport-to-limerick
+  - /ireland/limerick/limerick-to-cliffs-of-moher-without-a-car
+  - /ireland/limerick/cliffs-of-moher-tours-from-limerick
 sources:
   - label: Bus Éireann Route 343 current route page
     url: https://www.buseireann.ie/routes-and-timetables/343

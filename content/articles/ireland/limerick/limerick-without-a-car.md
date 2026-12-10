@@ -41,15 +41,17 @@ affiliateWidgets:
     context: airport-transfer
     label: Private transfer options from Shannon Airport to Limerick
     scriptSrc: "https://tpemd.com/content?currency=EUR&trs=559869&shmarker=761778.limerick_without_car_kiwitaxi&language=en&from=Shannon%20Airport&to=Limerick&theme=1&powered_by=true&campaign_id=1&promo_id=1486"
-relatedSlugs:
-  - ireland
-  - limerick
-  - one-day-itinerary
-  - shannon-airport-to-limerick
-  - limerick-to-cliffs-of-moher-without-a-car
-  - limerick-to-bunratty-castle-without-a-car
-  - limerick-to-adare-without-a-car
-  - ring-of-kerry-tour-from-limerick
+topics: [travel-without-a-car]
+commercialIntent: informational
+relatedRoutes:
+  - /ireland
+  - /ireland/limerick
+  - /ireland/limerick/one-day-itinerary
+  - /ireland/limerick/shannon-airport-to-limerick
+  - /ireland/limerick/limerick-to-cliffs-of-moher-without-a-car
+  - /ireland/limerick/limerick-to-bunratty-castle-without-a-car
+  - /ireland/limerick/limerick-to-adare-without-a-car
+  - /ireland/limerick/ring-of-kerry-tour-from-limerick
 sources:
   - label: "King John's Castle official visitor information"
     url: https://kingjohnscastle.ie/visitor-information/
@@ -249,7 +251,7 @@ If the weather is poor, skip the trip toward UL and concentrate on the compact c
 
 ## When I would reconsider hiring a car
 
-I'd reconsider for a trip built around smaller villages and rural attractions, particularly if several stops have to fit into one day. A direct bus to Adare is a different proposition from joining up scattered places on a map.
+I'd reconsider for a trip built around smaller villages and rural attractions, particularly if several stops have to fit into one day. The [direct bus to Adare](/ireland/limerick/limerick-to-adare-without-a-car) is a different proposition from joining up scattered places on a map.
 
 For the city alone, walking, occasional local buses and a taxi after a late night cover the main needs. The decision should come from the places you want to reach outside Limerick, rather than an assumption that every Irish trip needs a car.
 

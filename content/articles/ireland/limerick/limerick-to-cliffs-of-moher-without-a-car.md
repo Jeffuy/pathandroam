@@ -39,13 +39,16 @@ affiliateLinks:
     url: https://airalo.tpx.lv/d9NfE5dA
     label: Check Ireland eSIM options
     context: connectivity
-relatedSlugs:
-  - limerick
-  - limerick-without-a-car
-  - one-day-itinerary
-  - shannon-airport-to-limerick
-  - cliffs-of-moher-tours-from-limerick
-  - ring-of-kerry-tour-from-limerick
+topics: [day-trips]
+commercialIntent: mixed
+bookingIntro: Take Route 51 to Ennis and change to Route 350 for the Cliffs. The coach tour is an alternative if the return bus connection leaves too little time there.
+relatedRoutes:
+  - /ireland/limerick
+  - /ireland/limerick/limerick-without-a-car
+  - /ireland/limerick/one-day-itinerary
+  - /ireland/limerick/shannon-airport-to-limerick
+  - /ireland/limerick/cliffs-of-moher-tours-from-limerick
+  - /ireland/limerick/ring-of-kerry-tour-from-limerick
 sources:
   - label: Bus Éireann Route 51 current route page
     url: https://www.buseireann.ie/routes-and-timetables/51
@@ -93,7 +96,7 @@ I'd choose the return Route 350 before deciding when to leave Limerick. Missing 
 
 ## If you'd rather skip the Ennis connection
 
-An organised tour handles the transport for you, though you still follow its fixed schedule. I've compared the coach's short Cliffs stop and private transport options in the [Cliffs of Moher tour guide](/ireland/limerick/cliffs-of-moher-tours-from-limerick). The rest of this page stays with the independent bus journey.
+An organised tour handles the transport for you, though you still follow its fixed schedule. The [Cliffs of Moher coach and private transfer comparison](/ireland/limerick/cliffs-of-moher-tours-from-limerick) explains how much time you get at the Cliffs and what to check in a private quote.
 
 {{affiliate-link:cliffs-of-moher-tour-from-limerick-klook}}
 

@@ -3,16 +3,18 @@ import MarkdownContent from "../../components/MarkdownContent";
 import CountryHubLayout from "../../components/templates/CountryHubLayout";
 import StructuredData from "../../components/StructuredData";
 import { breadcrumbStructuredData } from "../../lib/structured-data.js";
-import { affiliateContextLabel } from "../../data/affiliates.js";
 import {
+  commercialGuideLabel,
   getContentMetadata,
   getAllContent,
   getContentRoute,
   getCountry,
   getCountryParams,
+  getPublicDestinations,
   getRelatedContent,
   isPublishedMonetizedContent,
   sortCommercialContent,
+  sortNewestContent,
 } from "../../lib/content";
 
 export const dynamicParams = false;
@@ -31,8 +33,12 @@ export default async function CountryPage({ params }) {
   const entry = await getCountry(countrySlug);
   if (!entry || entry.draft) notFound();
 
-  const related = await getRelatedContent(entry.relatedSlugs);
-  const commercialEntries = sortCommercialContent((await getAllContent())
+  const [{ cities }, related, entries] = await Promise.all([
+    getPublicDestinations(), getRelatedContent(entry), getAllContent(),
+  ]);
+  const cityGuides = cities.filter((city) => city.countrySlug === countrySlug);
+  const guides = [...new Set([...sortNewestContent(cityGuides), ...related])];
+  const commercialEntries = sortCommercialContent(entries
     .filter((item) => item.contentType === "article" && item.countrySlug === countrySlug && isPublishedMonetizedContent(item)))
     .slice(0, 4);
   const country = {
@@ -40,14 +46,15 @@ export default async function CountryPage({ params }) {
     introduction: entry.description,
     heroImage: entry.heroImage,
     heroAlt: entry.heroAlt,
+    heroIllustrative: entry.heroIllustrative,
     breadcrumbs: [{ label: "Home", href: "/" }, { label: entry.country }],
-    relatedArticles: related.map((item) => ({
+    relatedArticles: guides.map((item) => ({
       label: item.contentType === "city" ? "City guide" : "Article",
       title: item.title,
       href: getContentRoute(item),
     })),
     commercialArticles: commercialEntries.map((item) => ({
-      label: affiliateContextLabel(item.affiliateLinks?.[0]?.context || item.affiliateWidgets?.[0]?.context),
+      label: commercialGuideLabel(item),
       title: item.title,
       description: item.description,
       href: getContentRoute(item),

@@ -1,87 +1,35 @@
-# Path & Roam Project Rules
+# Path & Roam
 
-1. JavaScript only. Never TypeScript.
-2. App Router.
-3. Server Components unless interactivity requires client code.
-4. Public editorial content must render as HTML without depending on client-side fetching.
-5. No database at launch.
-6. No CMS at launch.
-7. No authentication at launch.
-8. Keep dependencies minimal.
-9. Reuse existing components/helpers before creating new ones.
-10. No unnecessary abstractions.
-11. No unnecessary animations.
-12. No heavy component/icon libraries.
-13. Use `next/image` for editorial images.
-14. Mobile-first and accessible.
-15. All important navigation must use crawlable links.
-16. Never fabricate personal travel experience.
-17. Mara Vale is an editorial pen name, not a real traveler persona.
-18. Never claim Mara visited, stayed, tested or personally experienced something unless explicitly supplied as factual.
-    Existing firsthand observations in published content are confirmed owner-supplied factual experiences. Preserve them under Mara Vale's editorial pen name; do not neutralize them because it is a pen name. Never invent new experiences or expand existing ones beyond the original account. Where relevant, distinguish time-sensitive observations from guaranteed current conditions.
-19. AI-generated imagery is illustrative and must not be presented as documentary evidence.
-20. Affiliate links must be centralized, never hardcoded in article content.
-21. Affiliate links use `rel="sponsored nofollow noopener"`.
-22. Draft content must never be indexable.
-23. Staging must remain noindex until explicitly enabled.
-24. Planned domain is pathandroam.com but never hardcode it where site configuration should be used.
-25. Do not mass-generate content.
+Path & Roam helps independent travellers plan routes and make informed decisions, with a special focus on travel without a car. Write public content in natural English under the editorial pen name Mara Vale. Preserve confirmed owner-supplied experiences within their original scope.
 
-## Writing and SEO
+## Start here
 
-1. Follow `docs/editorial-style.md` when writing or revising public content.
-2. Write in natural English with one recognisable voice. Use first-person singular for grounded opinions, planning choices and confirmed firsthand observations; avoid an institutional "we".
-3. Do not turn research into personal experience. Preserve owner-confirmed accounts and their original limits, and date time-sensitive observations.
-4. Answer the reader's main question early. Keep useful tables, routes, caveats and practical alternatives; avoid clichés, repeated formulas and sales pressure.
-5. Separate a researched comparison from a firsthand review. Do not invent facts, credentials, visits, prices or availability, or imply a new fact check through an editorial update date.
-6. Keep existing routes and search intent, use descriptive internal links to published pages, and preserve accessible server-rendered HTML and accurate metadata.
-7. Preserve all affiliate URLs, raw affiliate configuration blocks, identifiers, tracking attributes, widgets and the Travelpayouts Drive script exactly during editorial or SEO work.
-8. Publish only useful, individually reviewed content. Do not mass-generate articles or add sections just for keywords or word counts.
+Read this file once, run `git status --short --branch`, and consult the relevant contracts before editing.
 
-## Token Efficiency Rules
+| Task | Required reference |
+| --- | --- |
+| Routes, content model, public architecture and release checks | [PROJECT](docs/codex/PROJECT.md) |
+| Writing, factual review, images and accessibility | [CONTENT](docs/codex/CONTENT.md) |
+| Search intent, internal links, metadata and indexability | [SEO](docs/codex/SEO.md) |
+| Booking guides, affiliates, disclosures and mobile CTAs | [COMMERCIAL-GUIDES](docs/codex/COMMERCIAL-GUIDES.md) |
+| Active editorial priorities, baseline and roadmap | [CURRENT](docs/codex/CURRENT.md) |
+| Rendering, caching, network and payload costs | [PERFORMANCE](docs/codex/PERFORMANCE.md) |
+| Events, commercial reporting and privacy | [MEASUREMENT](docs/codex/MEASUREMENT.md) |
 
-1. Read AGENTS.md once at task start.
-2. Do not summarize AGENTS.md.
-3. Do not restate the request.
-4. Do not explain the plan unless blocked.
-5. Do not explain routine code.
-6. Do not show code unless requested.
-7. Do not print full files.
-8. Do not print diffs unless requested.
-9. Do not list unchanged files.
-10. Inspect only files relevant to the task.
-11. Never inspect node_modules, .next, generated build output or binary assets.
-12. Prefer targeted searches and targeted reads.
-13. Read only necessary sections of large files.
-14. Modify existing implementations instead of creating duplicates.
-15. Batch related edits.
-16. Avoid repeated lint/build runs while editing.
-17. Run only the minimum relevant validation after each task.
-18. Full production build only at major checkpoints or when requested.
-19. If one validation includes another, do not run both redundantly.
-20. Fix straightforward errors directly.
-21. Do not ask for placeholder values.
-22. Do not browse/search externally unless current information is required.
-23. Do not generate alternative implementations unless requested.
-24. Prefer the simplest correct production implementation.
-25. Keep responses extremely short.
+Use CONTENT and SEO for every publication. Use COMMERCIAL-GUIDES and MEASUREMENT whenever it contains an affiliate link, widget or booking recommendation. Verify the current workspace and protect owner edits.
 
-## Response Format
+## Required outcomes
 
-Success:
+- Use JavaScript, the Next.js App Router, local Markdown and Server Components by default. Keep the primary content and links crawlable HTML. Reuse shared components, use `next/image` for editorial imagery, and keep dependencies minimal. Avoid unnecessary animation, client hydration and heavy UI libraries. The launch architecture excludes a database, CMS and authentication.
+- Keep the configured canonical origin and published paths. Require explicit publication, exclude drafts from public routes, and keep staging and previews noindex. Publish destination hubs with useful, indexable guides.
+- Give each publication a distinct reader question and a place in a geographic or thematic cluster. Write and review each page individually. Never treat research as firsthand experience or invent experiences, people, rates, availability, ratings or evidence.
+- Preserve exact approved affiliate URLs, raw configuration, identifiers, shortcode tracking and the Travelpayouts Drive loader. Never open, resolve, follow or request affiliate destinations during research or verification. Use local checks and block third-party browser requests.
+- Read the complete rendered publication, including closed disclosures after expanding them. Check the real mobile and desktop layout, links, images, attribution and disclosures. For commercial pages measure the first relevant CTA from the top of the mobile document and test sticky behavior. Report any pending check with its cause.
+- Run the applicable release checks in PROJECT. Automated results supplement the editorial and visual pass. Report the scope, material decisions, results, CTA positions and unresolved issues concisely. Use DONE/BLOCKED when useful and include enough detail for a release decision.
 
-DONE
-changed: <max 5 short items>
-checks: <one short line>
+## Efficient workflow
 
-Failure:
-
-BLOCKED
-reason: <one line>
-need: <one line>
-
-No additional explanation.
-
+Use targeted `rg` searches and read relevant sections, not whole catalogs or generated output. The bundled Next.js guide required below is the exception to skipping dependency directories. Batch related edits, reuse implementations, fix straightforward failures and run focused checks while editing. Run one final production build for a publication, shared route/SEO/layout change or an explicitly requested checkpoint. Avoid redundant commands, unrequested diffs, full-file dumps and repeated summaries. Browse only when current facts or the task require it.
 <!-- BEGIN:nextjs-agent-rules -->
 
 # This is NOT the Next.js you know

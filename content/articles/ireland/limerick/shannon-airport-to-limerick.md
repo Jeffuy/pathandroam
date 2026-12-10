@@ -33,11 +33,14 @@ affiliateWidgets:
     context: airport-transfer
     label: Private transfer options from Shannon Airport to Limerick
     scriptSrc: "https://tpemd.com/content?currency=EUR&trs=559869&shmarker=761778.shannon_airport_to_limerick_kiwitaxi&language=en&from=Shannon%20Airport&to=Limerick&theme=1&powered_by=true&campaign_id=1&promo_id=1486"
-relatedSlugs:
-  - limerick
-  - limerick-without-a-car
-  - one-day-itinerary
-  - limerick-to-bunratty-castle-without-a-car
+topics: [airport-transfers]
+commercialIntent: commercial
+commercialCtaException: The approved Kiwitaxi integration is widget-only. Route 343 leads the guide and the private transfer section follows the opening answer.
+relatedRoutes:
+  - /ireland/limerick
+  - /ireland/limerick/limerick-without-a-car
+  - /ireland/limerick/one-day-itinerary
+  - /ireland/limerick/limerick-to-bunratty-castle-without-a-car
 sources:
   - label: Bus Éireann Route 343 current route page
     url: https://www.buseireann.ie/routes-and-timetables/343
@@ -67,6 +70,12 @@ The service and payment information quoted here comes from the August 2026 guide
 
 For the rest of the stay, [Limerick without a car](/ireland/limerick/limerick-without-a-car) covers walking, local buses and where a central location helps.
 
+## Want a door-to-door option instead?
+
+If you are carrying a lot of luggage or need to reach your accommodation quickly, compare private transfer availability below.
+
+{{affiliate-widget:shannon-airport-to-limerick-kiwitaxi}}
+
 ## Shannon Airport to Limerick at a glance
 
 I'd compare the options by the last part of the journey: how easily can you reach the accommodation from a city bus stop?
@@ -94,12 +103,6 @@ Do not plan around those frequency figures alone. Timetables can change, individ
 Check the current Route 343 timetable and TFI Live after landing.
 
 For the journey into central Limerick, it is sensible to allow roughly an hour rather than building a tight onward connection around a perfect timetable.
-
-## Want a door-to-door option instead?
-
-If you are carrying a lot of luggage or need to reach your accommodation quickly, compare private transfer availability below.
-
-{{affiliate-widget:shannon-airport-to-limerick-kiwitaxi}}
 
 ## Where do you catch the 343 at Shannon Airport?
 

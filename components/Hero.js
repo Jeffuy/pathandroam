@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-export default function Hero() {
+export default function Hero({ exploreHref }) {
   return (
     <section className="hero" aria-labelledby="hero-title">
       <div className="hero__image">
@@ -16,14 +16,14 @@ export default function Hero() {
       </div>
       <div className="hero__content page-width">
         <p className="eyebrow eyebrow--light">See more. Plan smarter.</p>
-        <h1 id="hero-title">Plan Limerick<br />without a car.</h1>
+        <h1 id="hero-title">Explore more.<br />Travel independently.</h1>
         <p className="hero__intro">
-          I put the bus connections, walking routes and day-trip choices in one
-          place, so you can work out what fits before you book.
+          Find your way from the airport, compare day trips and plan what you
+          can see without a car.
         </p>
-        <a className="text-link text-link--light" href="#bookable-guides" data-analytics-cta="explore_bookable_trips" data-analytics-location="hero">
+        {exploreHref && <a className="text-link text-link--light" href={exploreHref} data-analytics-cta="explore_bookable_trips" data-analytics-location="hero">
           Explore bookable trips <span aria-hidden="true">→</span>
-        </a>
+        </a>}
       </div>
     </section>
   );

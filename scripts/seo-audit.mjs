@@ -1,16 +1,20 @@
-import { readdir, readFile } from "node:fs/promises";
+import { access, readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import matter from "gray-matter";
 
 const [
   { affiliateRegistry, isValidAffiliateUrl },
-  { getAllContent, getContentMetadata, getContentRoute, renderMarkdown },
+  { getAllContent, getContentMetadata, getContentRoute, getPublicDestinations, renderMarkdown, resolveContentReference },
   { default: createSitemap },
   { default: createRobots },
   { absoluteUrl, getCanonicalUrl, getRobotsMetadata, isSiteIndexable },
   { organizationStructuredData },
   { siteConfig },
   { isValidAffiliateWidgetUrl },
+  { getEditorialImage },
+  { guideTopics },
+  { getAuthor },
+  { affiliateNetwork },
 ] =
   await Promise.all([
     import("../data/affiliates.js"),
@@ -21,6 +25,10 @@ const [
     import("../lib/structured-data.js"),
     import("../lib/site-config.js"),
     import("../lib/affiliate-widget.js"),
+    import("../data/editorial-images.js"),
+    import("../data/navigation.js"),
+    import("../data/authors.js"),
+    import("../lib/analytics.js"),
   ]);
 
 const contentRoot = path.join(process.cwd(), "content");
@@ -28,6 +36,7 @@ const appRoot = path.join(process.cwd(), "app");
 const slugPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const errors = [];
 const warnings = [];
+const typeDirectory = { country: ["countries", 2], city: ["cities", 3], article: ["articles", 4] };
 
 function addError(source, message) {
   errors.push(`${source}: ${message}`);
@@ -141,7 +150,6 @@ const configuredOrigin = new URL(siteConfig.siteUrl).origin;
 if (configuredOrigin !== "https://www.pathandroam.com") {
   addError("seo", "canonical origin must be the official production domain");
 }
-const slugSources = new Map();
 const routeSources = new Map();
 const titleSources = new Map();
 const descriptionSources = new Map();
@@ -186,16 +194,52 @@ for (const entry of entries) {
       if (sources.has(value)) addError(source, `duplicate ${field} (also in ${sources.get(value)})`);
       else sources.set(value, source);
     }
-    if (path.basename(source, ".md") !== slug) {
-      addError(source, "published slug must match its Markdown filename");
-    }
   }
-  if (/<h1\b/.test(renderMarkdown(entry.body).html)) {
+  const [directory, ...segments] = source.slice("content/".length, -".md".length).split("/");
+  const [expectedDirectory, expectedDepth] = typeDirectory[entry.contentType] || [];
+  if (directory !== expectedDirectory || segments.length !== expectedDepth - 1 ||
+    segments.at(-1) !== slug || !segments.every((segment) => slugPattern.test(segment))) {
+    addError(source, "content type, slugs and directory must match the public route");
+  }
+  const { html } = renderMarkdown(entry.body);
+  entry.auditHtml = html;
+  if (/<h1\b/.test(html)) {
     addError(source, "Markdown contains an H1 in addition to the page title");
   }
   if (!slugPattern.test(slug)) addError(source, "missing or invalid slug");
   if (entry.heroImage && !String(entry.heroAlt || "").trim()) {
     addError(source, "missing heroAlt for heroImage");
+  }
+  if (!draft && !entry.heroImage) addError(source, "published content requires a hero image");
+  if (!draft && !getAuthor(entry.author)) addError(source, "published content requires a known author");
+  if (!String(entry.country || "").trim() ||
+    (entry.contentType !== "country" && !String(entry.city || "").trim())) {
+    addError(source, "missing country or city name");
+  }
+
+  for (const [image, illustrative, registryRequired] of [
+    ...(entry.heroImage ? [[entry.heroImage, entry.heroIllustrative === true, false]] : []),
+    ...[...html.matchAll(/<img\b[^>]*\bsrc="([^"]*)"[^>]*\balt="([^"]*)"/g)].map(([, image, alt]) => {
+      if (!alt.trim()) addError(source, `missing alt text for "${image}"`);
+      return [image, false, true];
+    }),
+    ...Object.values(entry.bookingOptions || {}).filter((option) => option?.image)
+      .map((option) => [option.image, false, true]),
+  ]) {
+    if (!/^\/images\/(?:[a-z0-9_-]+\/)*[a-z0-9_.-]+\.(?:webp|avif|png|jpe?g)$/i.test(image)) {
+      addError(source, `invalid local editorial image path "${image}"`);
+      continue;
+    }
+    try {
+      await access(path.join(process.cwd(), "public", image));
+    } catch {
+      addError(source, `missing editorial image "${image}"`);
+    }
+    const record = getEditorialImage(image);
+    if (!record?.illustrative && (registryRequired || !illustrative) &&
+      !["author", "sourceUrl", "license", "licenseUrl"].every((key) => record?.credit?.[key])) {
+      addError(source, `editorial image "${image}" needs a credit or illustrative label`);
+    }
   }
 
   const publishedAt = entry.rawPublishedAt
@@ -209,21 +253,13 @@ for (const entry of entries) {
       ? validDate(entry.updatedAt)
       : null;
   if (entry.rawPublishedAt && !publishedAt) addError(source, "invalid publishedAt date");
+  if (!draft && !publishedAt) addError(source, "published content requires a publication date");
   if (entry.rawUpdatedAt && !updatedAt) addError(source, "invalid updatedAt date");
   if (publishedAt && updatedAt && updatedAt < publishedAt) {
     addError(source, "updatedAt is earlier than publishedAt");
   }
   if (entry.commercialPriority !== undefined && !Number.isInteger(entry.commercialPriority)) {
     addError(source, "commercialPriority must be an integer");
-  }
-
-  if (slug) {
-    const previousSource = slugSources.get(slug);
-    if (previousSource) {
-      addError(source, `duplicate slug "${slug}" (also in ${previousSource})`);
-    } else {
-      slugSources.set(slug, source);
-    }
   }
 
   try {
@@ -244,17 +280,30 @@ const publishedRoutes = new Set([
   ...staticPages.map((page) => page.route),
   ...entries.filter((entry) => entry.draft === false).map((entry) => entry.auditRoute),
 ]);
-const entriesBySlug = new Map(entries.map((entry) => [entry.slug, entry]));
+const entriesByRoute = new Map(entries.map((entry) => [entry.auditRoute, entry]));
+const { countries, cities } = await getPublicDestinations();
+const destinationRoutes = new Set([...countries, ...cities].map(getContentRoute));
 
 for (const entry of entries) {
   if (entry.draft === false) {
     if (entry.contentType !== "country") {
       const parentRoute = entry.contentType === "city" ? `/${entry.countrySlug}` : `/${entry.countrySlug}/${entry.citySlug}`;
-      if (!publishedRoutes.has(parentRoute)) addError(entry.sourcePath, `missing or unpublished parent hub "${parentRoute}"`);
+      const parent = entriesByRoute.get(parentRoute);
+      if (!parent || parent.draft !== false || (entry.noindex !== true && parent.noindex === true)) {
+        addError(entry.sourcePath, `missing or unpublished parent hub "${parentRoute}"`);
+      } else if (parent.country !== entry.country || (entry.contentType === "article" && parent.city !== entry.city)) {
+        addError(entry.sourcePath, `country or city name differs from parent hub "${parentRoute}"`);
+      }
     }
-    for (const match of renderMarkdown(entry.body).html.matchAll(/<a\b[^>]*\bhref="([^"]+)"/g)) {
+    if (entry.contentType !== "article" && entry.noindex !== true && !destinationRoutes.has(entry.auditRoute)) {
+      addError(entry.sourcePath, "indexable destination hub has no indexable city articles");
+    }
+    for (const match of entry.auditHtml.matchAll(/<a\b[^>]*\bhref="([^"]+)"/g)) {
       const target = new URL(match[1].replaceAll("&amp;", "&"), absoluteUrl(entry.auditRoute));
-      if (target.origin !== configuredOrigin) continue;
+      if (target.origin !== configuredOrigin) {
+        if (affiliateNetwork(target.href)) addError(entry.sourcePath, "sponsored URL in prose must use an affiliate shortcode");
+        continue;
+      }
       const route = normalizeRoute(target.pathname);
       if (!publishedRoutes.has(route)) addError(entry.sourcePath, `broken or unpublished internal link "${match[1]}"`);
     }
@@ -264,12 +313,26 @@ for (const entry of entries) {
       addError(entry.sourcePath, `internal link has a trailing slash "${match[1]}"`);
     }
   }
-  for (const relatedSlug of toArray(entry.relatedSlugs).map(String)) {
-    if (!slugSources.has(relatedSlug)) {
-      addError(entry.sourcePath, `broken relatedSlug "${relatedSlug}"`);
-    } else if (entry.draft === false && entriesBySlug.get(relatedSlug).draft !== false) {
-      addError(entry.sourcePath, `relatedSlug links to a draft "${relatedSlug}"`);
+  const relatedRoutes = toArray(entry.relatedRoutes).map(String);
+  for (const route of relatedRoutes) {
+    if (!/^\/[a-z0-9-]+(?:\/[a-z0-9-]+){0,2}$/.test(route)) {
+      addError(entry.sourcePath, `relatedRoutes requires a full public path, got "${route}"`);
     }
+  }
+  const resolvedRoutes = new Set();
+  for (const reference of [...relatedRoutes, ...toArray(entry.relatedSlugs).map(String)]) {
+    const related = resolveContentReference(entriesByRoute, entry, reference);
+    if (!related || entry.auditRoute === related.auditRoute || resolvedRoutes.has(related.auditRoute)) {
+      addError(entry.sourcePath, `broken, duplicate or self-referencing related guide "${reference}"`);
+    } else if (entry.draft === false && (related.draft !== false || related.noindex === true)) {
+      addError(entry.sourcePath, `related reference points to unpublished or noindex content "${reference}"`);
+    } else {
+      resolvedRoutes.add(related.auditRoute);
+    }
+  }
+  const topics = toArray(entry.topics).map(String);
+  if (new Set(topics).size !== topics.length || topics.some((topic) => !Object.hasOwn(guideTopics, topic))) {
+    addError(entry.sourcePath, "topics must be distinct registered guide topics");
   }
   for (const affiliateKey of toArray(entry.affiliateKeys).map(String)) {
     if (!affiliateRegistry[affiliateKey]) {
@@ -301,6 +364,7 @@ for (const entry of entries) {
     if (!String(link?.label || "").trim()) {
       addError(entry.sourcePath, `article affiliate "${key}" is missing a label`);
     }
+    if (!String(link?.context || "").trim()) addError(entry.sourcePath, `affiliate "${key}" needs a service context`);
   }
 
   for (const widget of affiliateWidgets) {
@@ -321,6 +385,7 @@ for (const entry of entries) {
     if (!String(widget?.label || "").trim()) {
       addError(entry.sourcePath, `affiliate widget "${key}" is missing a label`);
     }
+    if (!String(widget?.context || "").trim()) addError(entry.sourcePath, `widget "${key}" needs a service context`);
   }
 
   const primaryAffiliateKeySet = new Set();
@@ -339,20 +404,57 @@ for (const entry of entries) {
       addError(entry.sourcePath, `primary affiliate key "${primaryKey}" is not defined in affiliateLinks`);
     }
   }
+  if (primaryAffiliateKeySet.size > 2) addError(entry.sourcePath, "only two primary affiliate CTAs can be rendered");
+  if (entry.contentType === "article" && entry.draft === false &&
+    !["commercial", "mixed", "informational"].includes(entry.commercialIntent)) {
+    addError(entry.sourcePath, "published articles require a commercialIntent");
+  }
+  if (entry.stickyAffiliate === true && (entry.commercialIntent !== "commercial" || !primaryAffiliateKeySet.size)) {
+    addError(entry.sourcePath, "stickyAffiliate requires commercial intent and a primary affiliate link");
+  }
+  if (entry.commercialIntent === "commercial" && !affiliateLinks.length) {
+    if (!affiliateWidgets.length || !String(entry.commercialCtaException || "").trim()) {
+      addError(entry.sourcePath, "commercial article requires a direct affiliate or a documented widget-only exception");
+    } else {
+      warnings.push(`${entry.sourcePath}: widget-only commercial placement; review the direct-CTA exception`);
+    }
+  }
+  if (entry.bookingOptions && (Array.isArray(entry.bookingOptions) || typeof entry.bookingOptions !== "object")) {
+    addError(entry.sourcePath, "bookingOptions must be keyed by primary affiliate key");
+  }
+  for (const [key, option] of Object.entries(entry.bookingOptions || {})) {
+    if (!primaryAffiliateKeySet.has(key) || !option?.title?.trim?.() || !option?.description?.trim?.() ||
+      (option.details !== undefined && !option.details?.trim?.())) {
+      addError(entry.sourcePath, `booking option "${key}" requires a primary affiliate, title and description`);
+    }
+  }
 
   if ((affiliateLinks.length || affiliateWidgets.length) && entry.affiliateDisclosure !== true) {
     addError(entry.sourcePath, "article affiliate configuration requires disclosure");
   }
 
-  const placeholderPattern = /\{\{affiliate-(link|widget):([a-z0-9]+(?:-[a-z0-9]+)*)\}\}/g;
-  for (const match of String(entry.body || "").matchAll(placeholderPattern)) {
-    const [, type, key] = match;
+  const markdown = String(entry.body || "");
+  const rendered = entry.auditHtml;
+  const placedKeys = new Set(primaryAffiliateKeySet);
+  for (const match of markdown.matchAll(/\{\{\s*affiliate[^\n]*/gi)) {
+    const parsed = match[0].trim().match(/^\{\{affiliate-(link|widget):([a-z0-9]+(?:-[a-z0-9]+)*)\}\}$/);
+    if (!parsed || !rendered.includes(`<p>${parsed[0]}</p>`)) {
+      addError(entry.sourcePath, "affiliate shortcode must be valid and on its own paragraph");
+      continue;
+    }
+    const [, type, key] = parsed;
     if (type === "link" && articleWidgetKeys.has(key)) {
       addError(entry.sourcePath, `link placeholder "${key}" references a widget definition`);
     } else if (type === "widget" && articleLinkKeys.has(key)) {
       addError(entry.sourcePath, `widget placeholder "${key}" references a link definition`);
     } else if (!articleAffiliateKeys.has(key)) {
       addError(entry.sourcePath, `${type} placeholder references undefined affiliate key "${key}"`);
+    }
+    placedKeys.add(key);
+  }
+  if (entry.draft === false) {
+    for (const key of articleAffiliateKeys) {
+      if (!placedKeys.has(key)) addError(entry.sourcePath, `configured affiliate "${key}" has no rendered placement`);
     }
   }
 }

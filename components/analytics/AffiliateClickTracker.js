@@ -62,6 +62,7 @@ export default function AffiliateClickTracker({ catalog }) {
             affiliate_network: widget ? "travelpayouts" : affiliateNetwork(entry.target.href),
             affiliate_type: affiliateType(d.affiliateContext),
             placement: d.affiliatePlacement,
+            position: Number(d.affiliatePosition) || undefined,
           })) {
             state.impressions.add(entry.target);
             observer.unobserve(entry.target);
