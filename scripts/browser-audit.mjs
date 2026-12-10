@@ -60,13 +60,18 @@ try {
     const message = JSON.parse(data);
     if (message.method === "Fetch.requestPaused") {
       const { requestId, request } = message.params;
-      if (new URL(request.url).origin === origin.origin) {
-        void send("Fetch.continueRequest", { requestId });
-      } else {
+      const local = new URL(request.url).origin === origin.origin;
+      if (!local) {
         externalBlocked++;
         intercepted.add(request.url);
-        void send("Fetch.failRequest", { requestId, errorReason: "BlockedByClient" });
       }
+      const interception = local
+        ? send("Fetch.continueRequest", { requestId })
+        : send("Fetch.failRequest", { requestId, errorReason: "BlockedByClient" });
+      void interception.catch((error) => {
+        // Navigation can cancel the request before Chromium receives our reply.
+        if (!/^Invalid InterceptionId\.?$/.test(error.message)) launchError ??= error;
+      });
     }
     const job = pending.get(message.id);
     if (!job) return;
@@ -255,6 +260,7 @@ try {
       console.log(`${name}: CTA ${metrics.cta ?? "none"}, widget ${metrics.widget ?? "none"}, ${metrics.images} images, ${metrics.tables} tables`);
     }
   }
+  if (launchError) throw launchError;
   await writeFile(path.join(output, "results.json"), JSON.stringify({ externalBlocked, results }, null, 2));
   console.log(`Browser audit passed (${results.length} views, ${externalBlocked} third-party requests intercepted).`);
 } finally {
