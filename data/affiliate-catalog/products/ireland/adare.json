@@ -1,0 +1,134 @@
+[
+  {
+    "affiliateKey": "adare-abbeyvilla",
+    "productId": null,
+    "provider": "Klook",
+    "productName": "Abbeyvilla Guesthouse Room Only",
+    "country": "Ireland",
+    "city": "Adare",
+    "origin": null,
+    "destination": "Adare",
+    "originalUrl": null,
+    "subId": null,
+    "category": "guesthouse",
+    "productType": "product",
+    "affiliateUrl": "https://klook.tpx.lv/z1SFczh5",
+    "status": "EXISTING",
+    "generatedAt": null,
+    "source": "content/articles/ireland/limerick/limerick-to-adare-without-a-car.md",
+    "researchedAt": null,
+    "relevantPublications": [],
+    "priority": "future",
+    "notes": null,
+    "placements": [
+      {
+        "route": "/ireland/limerick/limerick-to-adare-without-a-car",
+        "path": "content/articles/ireland/limerick/limerick-to-adare-without-a-car.md",
+        "key": "adare-abbeyvilla",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/z1SFczh5",
+        "label": "Check Abbeyvilla Guesthouse Room Only",
+        "context": "accommodation"
+      }
+    ]
+  },
+  {
+    "affiliateKey": "adare-country-house",
+    "productId": null,
+    "provider": "Klook",
+    "productName": "Adare Country House",
+    "country": "Ireland",
+    "city": "Adare",
+    "origin": null,
+    "destination": "Adare",
+    "originalUrl": null,
+    "subId": null,
+    "category": "guesthouse",
+    "productType": "product",
+    "affiliateUrl": "https://klook.tpx.lv/RC1IBAng",
+    "status": "EXISTING",
+    "generatedAt": null,
+    "source": "content/articles/ireland/limerick/limerick-to-adare-without-a-car.md",
+    "researchedAt": null,
+    "relevantPublications": [],
+    "priority": "future",
+    "notes": null,
+    "placements": [
+      {
+        "route": "/ireland/limerick/limerick-to-adare-without-a-car",
+        "path": "content/articles/ireland/limerick/limerick-to-adare-without-a-car.md",
+        "key": "adare-country-house",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/RC1IBAng",
+        "label": "Check Adare Country House",
+        "context": "accommodation"
+      }
+    ]
+  },
+  {
+    "affiliateKey": "adare-dunraven-arms",
+    "productId": null,
+    "provider": "Klook",
+    "productName": "Dunraven Arms Hotel",
+    "country": "Ireland",
+    "city": "Adare",
+    "origin": null,
+    "destination": "Adare",
+    "originalUrl": null,
+    "subId": null,
+    "category": "hotel",
+    "productType": "product",
+    "affiliateUrl": "https://klook.tpx.lv/DBBpgnRP",
+    "status": "EXISTING",
+    "generatedAt": null,
+    "source": "content/articles/ireland/limerick/limerick-to-adare-without-a-car.md",
+    "researchedAt": null,
+    "relevantPublications": [],
+    "priority": "future",
+    "notes": null,
+    "placements": [
+      {
+        "route": "/ireland/limerick/limerick-to-adare-without-a-car",
+        "path": "content/articles/ireland/limerick/limerick-to-adare-without-a-car.md",
+        "key": "adare-dunraven-arms",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/DBBpgnRP",
+        "label": "Check Dunraven Arms Hotel",
+        "context": "accommodation"
+      }
+    ]
+  },
+  {
+    "affiliateKey": "adare-fitzgeralds-woodlands",
+    "productId": null,
+    "provider": "Klook",
+    "productName": "Fitzgerald's Woodlands House Hotel",
+    "country": "Ireland",
+    "city": "Adare",
+    "origin": null,
+    "destination": "Adare",
+    "originalUrl": null,
+    "subId": null,
+    "category": "hotel",
+    "productType": "product",
+    "affiliateUrl": "https://klook.tpx.lv/dngb77lW",
+    "status": "EXISTING",
+    "generatedAt": null,
+    "source": "content/articles/ireland/limerick/limerick-to-adare-without-a-car.md",
+    "researchedAt": null,
+    "relevantPublications": [],
+    "priority": "future",
+    "notes": null,
+    "placements": [
+      {
+        "route": "/ireland/limerick/limerick-to-adare-without-a-car",
+        "path": "content/articles/ireland/limerick/limerick-to-adare-without-a-car.md",
+        "key": "adare-fitzgeralds-woodlands",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/dngb77lW",
+        "label": "Check Fitzgerald's Woodlands House Hotel",
+        "context": "accommodation"
+      }
+    ]
+  }
+]

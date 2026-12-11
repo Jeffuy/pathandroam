@@ -1,0 +1,553 @@
+{
+  "Klook": {
+    "domains": [
+      "klook.com"
+    ],
+    "platform": "documented",
+    "api": "check",
+    "account": "api-confirmed-available",
+    "subIdReporting": "unverified",
+    "source": "https://www.travelpayouts.com/en/offers/klook-affiliate-program/",
+    "checkedAt": "2026-12-11",
+    "apiEvidence": {
+      "generatedProducts": 30,
+      "rejectedProductsTested": 0
+    }
+  },
+  "GetYourGuide": {
+    "domains": [
+      "getyourguide.com"
+    ],
+    "platform": "documented",
+    "api": "check",
+    "account": "api-project-not-subscribed",
+    "subIdReporting": "unverified",
+    "checkedAt": "2026-12-11",
+    "apiEvidence": {
+      "generatedProducts": 0,
+      "rejectedProductsTested": 20
+    }
+  },
+  "Viator": {
+    "domains": [
+      "viator.com"
+    ],
+    "platform": "documented",
+    "api": "check",
+    "account": "api-project-not-subscribed",
+    "subIdReporting": "unverified",
+    "checkedAt": "2026-12-11",
+    "apiEvidence": {
+      "generatedProducts": 0,
+      "rejectedProductsTested": 20
+    }
+  },
+  "Tiqets": {
+    "domains": [
+      "tiqets.com"
+    ],
+    "platform": "documented",
+    "api": "check",
+    "account": "api-confirmed-available",
+    "subIdReporting": "unverified",
+    "checkedAt": "2026-12-11",
+    "apiEvidence": {
+      "generatedProducts": 395,
+      "rejectedProductsTested": 0
+    }
+  },
+  "KKday": {
+    "domains": [
+      "kkday.com"
+    ],
+    "platform": "legacy",
+    "api": "check",
+    "account": "api-confirmed-available",
+    "subIdReporting": "unverified",
+    "checkedAt": "2026-12-11",
+    "apiEvidence": {
+      "generatedProducts": 4,
+      "rejectedProductsTested": 0
+    }
+  },
+  "GetTransfer": {
+    "domains": [
+      "gettransfer.com"
+    ],
+    "platform": "legacy",
+    "api": "check",
+    "account": "api-confirmed-available",
+    "subIdReporting": "unverified",
+    "checkedAt": "2026-12-11",
+    "apiEvidence": {
+      "generatedProducts": 1,
+      "rejectedProductsTested": 0
+    }
+  },
+  "Kiwitaxi": {
+    "domains": [
+      "kiwitaxi.com"
+    ],
+    "platform": "legacy",
+    "api": "check",
+    "account": "api-confirmed-available",
+    "subIdReporting": "unverified",
+    "checkedAt": "2026-12-11",
+    "apiEvidence": {
+      "generatedProducts": 10,
+      "rejectedProductsTested": 0
+    }
+  },
+  "Welcome Pickups": {
+    "domains": [
+      "welcomepickups.com"
+    ],
+    "platform": "documented",
+    "api": "check",
+    "account": "api-confirmed-available",
+    "subIdReporting": "unverified",
+    "source": "https://www.travelpayouts.com/en/offers/welcome-pickups-partner-program/",
+    "checkedAt": "2026-12-11",
+    "apiEvidence": {
+      "generatedProducts": 1,
+      "rejectedProductsTested": 0
+    }
+  },
+  "Booking.com": {
+    "domains": [
+      "booking.com"
+    ],
+    "platform": "documented",
+    "api": "check",
+    "account": "api-project-not-subscribed",
+    "subIdReporting": "unverified",
+    "checkedAt": "2026-12-11",
+    "apiEvidence": {
+      "generatedProducts": 0,
+      "rejectedProductsTested": 22
+    }
+  },
+  "Agoda": {
+    "domains": [
+      "agoda.com"
+    ],
+    "platform": "documented",
+    "api": "check",
+    "account": "unverified",
+    "subIdReporting": "unverified",
+    "source": "https://support.travelpayouts.com/hc/en-us/articles/26221139025938-Reward-rates-in-Drive-Targeted-offers"
+  },
+  "Trip.com": {
+    "domains": [
+      "trip.com"
+    ],
+    "platform": "documented",
+    "api": "check",
+    "account": "unverified",
+    "subIdReporting": "unverified"
+  },
+  "Expedia": {
+    "domains": [
+      "expedia.com"
+    ],
+    "platform": "documented",
+    "api": "check",
+    "account": "api-project-not-subscribed",
+    "subIdReporting": "unverified",
+    "source": "https://www.travelpayouts.com/en/offers/expedia-us-affiliate-program/",
+    "checkedAt": "2026-12-11",
+    "apiEvidence": {
+      "generatedProducts": 0,
+      "rejectedProductsTested": 1
+    }
+  },
+  "Hotels.com": {
+    "domains": [
+      "hotels.com"
+    ],
+    "platform": "unverified",
+    "api": "check",
+    "account": "unverified",
+    "subIdReporting": "unverified"
+  },
+  "Hostelworld": {
+    "domains": [
+      "hostelworld.com"
+    ],
+    "platform": "documented",
+    "api": "check",
+    "account": "api-project-not-subscribed",
+    "subIdReporting": "unverified",
+    "source": "https://www.travelpayouts.com/en/offers/hostelworld-affiliate-program/",
+    "checkedAt": "2026-12-11",
+    "apiEvidence": {
+      "generatedProducts": 0,
+      "rejectedProductsTested": 4
+    }
+  },
+  "Airalo": {
+    "domains": [
+      "airalo.com"
+    ],
+    "platform": "legacy",
+    "api": "check",
+    "account": "api-confirmed-available",
+    "subIdReporting": "unverified",
+    "checkedAt": "2026-12-11",
+    "apiEvidence": {
+      "generatedProducts": 1,
+      "rejectedProductsTested": 0
+    }
+  },
+  "Yesim": {
+    "domains": [
+      "yesim.app"
+    ],
+    "platform": "documented",
+    "api": "check",
+    "account": "api-confirmed-available",
+    "subIdReporting": "unverified",
+    "checkedAt": "2026-12-11",
+    "apiEvidence": {
+      "generatedProducts": 1,
+      "rejectedProductsTested": 0
+    }
+  },
+  "Radical Storage": {
+    "domains": [
+      "radicalstorage.com"
+    ],
+    "platform": "documented",
+    "api": "check",
+    "account": "api-confirmed-available",
+    "subIdReporting": "unverified",
+    "source": "https://www.travelpayouts.com/en/offers/radical-storage-affiliate-program/",
+    "checkedAt": "2026-12-11",
+    "apiEvidence": {
+      "generatedProducts": 3,
+      "rejectedProductsTested": 0
+    }
+  },
+  "Bounce": {
+    "domains": [
+      "bounce.com"
+    ],
+    "platform": "unverified",
+    "api": "check",
+    "account": "unverified",
+    "subIdReporting": "unverified"
+  },
+  "Omio": {
+    "domains": [
+      "omio.com"
+    ],
+    "platform": "documented",
+    "api": "check",
+    "account": "api-project-not-subscribed",
+    "subIdReporting": "unverified",
+    "checkedAt": "2026-12-11",
+    "apiEvidence": {
+      "generatedProducts": 0,
+      "rejectedProductsTested": 4
+    }
+  },
+  "Trainline": {
+    "domains": [
+      "thetrainline.com"
+    ],
+    "platform": "unverified",
+    "api": "check",
+    "account": "unverified",
+    "subIdReporting": "unverified"
+  },
+  "Busbud": {
+    "domains": [
+      "busbud.com"
+    ],
+    "platform": "documented",
+    "api": "check",
+    "account": "api-project-not-subscribed",
+    "subIdReporting": "unverified",
+    "source": "https://www.travelpayouts.com/en/offers/busbud-affiliate-program/",
+    "checkedAt": "2026-12-11",
+    "apiEvidence": {
+      "generatedProducts": 0,
+      "rejectedProductsTested": 4
+    }
+  },
+  "12Go": {
+    "domains": [
+      "12go.asia",
+      "12go.com"
+    ],
+    "platform": "documented",
+    "api": "check",
+    "account": "unverified",
+    "subIdReporting": "unverified",
+    "source": "https://support.travelpayouts.com/hc/en-us/articles/26221139025938-Reward-rates-in-Drive-Targeted-offers"
+  },
+  "Discover Cars": {
+    "domains": [
+      "discovercars.com"
+    ],
+    "platform": "documented",
+    "api": "check",
+    "account": "api-project-not-subscribed",
+    "subIdReporting": "unverified",
+    "checkedAt": "2026-12-11",
+    "apiEvidence": {
+      "generatedProducts": 0,
+      "rejectedProductsTested": 1
+    }
+  },
+  "Rentalcars": {
+    "domains": [
+      "rentalcars.com"
+    ],
+    "platform": "documented",
+    "api": "check",
+    "account": "unverified",
+    "subIdReporting": "unverified"
+  },
+  "EconomyBookings": {
+    "domains": [
+      "economybookings.com"
+    ],
+    "platform": "documented",
+    "api": "check",
+    "account": "api-confirmed-available",
+    "subIdReporting": "unverified",
+    "source": "https://www.travelpayouts.com/en/offers/economybookings-affiliate-program/",
+    "checkedAt": "2026-12-11",
+    "apiEvidence": {
+      "generatedProducts": 4,
+      "rejectedProductsTested": 0
+    }
+  },
+  "AirHelp": {
+    "domains": [
+      "airhelp.com"
+    ],
+    "platform": "documented",
+    "api": "check",
+    "account": "unverified",
+    "subIdReporting": "unverified",
+    "source": "https://www.travelpayouts.com/en/offers/airhelp-affiliate-program/"
+  },
+  "Compensair": {
+    "domains": [
+      "compensair.com"
+    ],
+    "platform": "unverified",
+    "api": "check",
+    "account": "unverified",
+    "subIdReporting": "unverified"
+  },
+  "Saily": {
+    "domains": [
+      "saily.com"
+    ],
+    "platform": "unverified",
+    "api": "check",
+    "account": "unverified",
+    "subIdReporting": "unverified"
+  },
+  "Go City": {
+    "domains": [
+      "gocity.com"
+    ],
+    "platform": "documented",
+    "api": "check",
+    "account": "unverified",
+    "subIdReporting": "unverified"
+  },
+  "Auto Europe": {
+    "domains": [
+      "autoeurope.com"
+    ],
+    "platform": "unverified",
+    "api": "check",
+    "account": "unverified",
+    "subIdReporting": "unverified"
+  },
+  "SafetyWing": {
+    "domains": [
+      "safetywing.com"
+    ],
+    "platform": "unverified",
+    "api": "check",
+    "account": "unverified",
+    "subIdReporting": "unverified"
+  },
+  "Travelpayouts": {
+    "domains": [
+      "travelpayouts.com"
+    ],
+    "platform": "unverified",
+    "api": "check",
+    "account": "unverified",
+    "subIdReporting": "unverified"
+  },
+  "Priority Pass": {
+    "domains": [
+      "prioritypass.com"
+    ],
+    "platform": "documented",
+    "api": "unsupported",
+    "account": "unverified",
+    "subIdReporting": "unverified"
+  },
+  "Kiwi.com": {
+    "domains": [
+      "kiwi.com"
+    ],
+    "platform": "documented",
+    "api": "unsupported",
+    "account": "unverified",
+    "subIdReporting": "unverified"
+  },
+  "Ticketmaster": {
+    "domains": [
+      "ticketmaster.com"
+    ],
+    "platform": "documented",
+    "api": "unsupported",
+    "account": "unverified",
+    "subIdReporting": "unverified"
+  },
+  "inDrive": {
+    "domains": [
+      "indrive.com"
+    ],
+    "platform": "documented",
+    "api": "unsupported",
+    "account": "unverified",
+    "subIdReporting": "unverified"
+  },
+  "Irish Rail": {
+    "domains": [
+      "irishrail.ie"
+    ],
+    "platform": "unverified",
+    "api": "operator",
+    "account": "direct-operator",
+    "subIdReporting": "unverified"
+  },
+  "Bus Éireann": {
+    "domains": [
+      "buseireann.ie"
+    ],
+    "platform": "unverified",
+    "api": "operator",
+    "account": "direct-operator",
+    "subIdReporting": "unverified"
+  },
+  "Citylink": {
+    "domains": [
+      "citylink.ie"
+    ],
+    "platform": "unverified",
+    "api": "operator",
+    "account": "direct-operator",
+    "subIdReporting": "unverified"
+  },
+  "Dublin Coach": {
+    "domains": [
+      "dublincoach.ie"
+    ],
+    "platform": "unverified",
+    "api": "operator",
+    "account": "direct-operator",
+    "subIdReporting": "unverified"
+  },
+  "Aran Island Ferries": {
+    "domains": [
+      "aranislandferries.com"
+    ],
+    "platform": "unverified",
+    "api": "operator",
+    "account": "direct-operator",
+    "subIdReporting": "unverified"
+  },
+  "Galway Tour Company": {
+    "domains": [
+      "galwaytourcompany.com"
+    ],
+    "platform": "unverified",
+    "api": "operator",
+    "account": "direct-operator",
+    "subIdReporting": "unverified"
+  },
+  "Kylemore Abbey": {
+    "domains": [
+      "kylemoreabbey.com"
+    ],
+    "platform": "unverified",
+    "api": "operator",
+    "account": "direct-operator",
+    "subIdReporting": "unverified"
+  },
+  "Villae": {
+    "domains": [
+      "villae.cultura.gov.it"
+    ],
+    "platform": "unverified",
+    "api": "operator",
+    "account": "direct-operator",
+    "subIdReporting": "unverified"
+  },
+  "Parco Archeologico di Ostia Antica": {
+    "domains": [
+      "ostiaantica.cultura.gov.it"
+    ],
+    "platform": "unverified",
+    "api": "operator",
+    "account": "direct-operator",
+    "subIdReporting": "unverified"
+  },
+  "Terravision": {
+    "domains": [
+      "terravision.eu"
+    ],
+    "platform": "unverified",
+    "api": "operator",
+    "account": "direct-operator",
+    "subIdReporting": "unverified"
+  },
+  "Trenitalia": {
+    "domains": [
+      "trenitalia.com"
+    ],
+    "platform": "unverified",
+    "api": "operator",
+    "account": "direct-operator",
+    "subIdReporting": "unverified"
+  },
+  "Irish Transfer": {
+    "domains": [
+      "irishtransfer.com"
+    ],
+    "platform": "unverified",
+    "api": "operator",
+    "account": "direct-operator",
+    "subIdReporting": "unverified"
+  },
+  "Rome Cruise Shuttle": {
+    "domains": [
+      "romecruiseshuttle.com"
+    ],
+    "platform": "unverified",
+    "api": "operator",
+    "account": "direct-operator",
+    "subIdReporting": "unverified"
+  },
+  "Civitavecchia Port of Rome": {
+    "domains": [
+      "civitavecchiaport.org"
+    ],
+    "platform": "unverified",
+    "api": "operator",
+    "account": "direct-operator",
+    "subIdReporting": "unverified"
+  }
+}

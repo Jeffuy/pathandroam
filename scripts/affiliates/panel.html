@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Affiliate catalog | Path &amp; Roam</title>
+  <style>
+    :root{font:16px/1.5 system-ui,sans-serif;color:#142c28;background:#f5f4ed;color-scheme:light}
+    *{box-sizing:border-box}
+    body{margin:0}
+    header{background:#173830;color:#fff;padding:1.75rem max(1.25rem,calc((100vw - 1300px)/2))}
+    header p{margin:0;color:#d4ebe3;letter-spacing:.03em}
+    h1{font-size:clamp(1.65rem,5vw,2.4rem);line-height:1.15;margin:.3rem 0 0}
+    main{max-width:1340px;margin:auto;padding:1.25rem}
+    input,select,button{font:inherit}
+    input,select{width:100%;min-width:0;padding:.48rem;border:1px solid #79908a;background:#fff;color:inherit;border-radius:.35rem}
+    a{color:#165548}
+    button{cursor:pointer;background:#e4ece7;color:#12382d;border:1px solid #859c90;border-radius:.35rem;padding:.38rem .65rem}
+    button:hover{background:#cce2d7}
+    :focus-visible{outline:3px solid #925420;outline-offset:3px}
+    .filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,165px),1fr));gap:.75rem}
+    .search{grid-column:1/-1}
+    label{display:block;font-weight:600;margin-bottom:.2rem}
+    .toolbar{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;margin:1.25rem 0 .7rem}
+    #result-count{font-weight:650;margin-inline-end:auto}
+    .table{overflow:auto;background:white;border:1px solid #c1ccc4;border-radius:.4rem}
+    table{width:100%;min-width:900px;border-collapse:collapse;line-height:1.35}
+    th,td{text-align:left;padding:.7rem;vertical-align:top}
+    th{background:#e2eee8;font-size:.86rem}
+    td{border-top:1px solid #dee5df}
+    td:first-child{min-width:210px}
+    td small{display:block;margin-top:.25rem;color:#39544d}
+    td button,td a{display:block;margin:0 0 .35rem;white-space:nowrap;max-width:max-content}
+    .tag{font-size:.77rem;font-weight:650;letter-spacing:.02em;display:inline-block;background:#e5eee9;padding:.2rem .35rem;border-radius:.2rem}
+    .tag.usable{background:#dbeddb;color:#174e2a}
+    #manual-copy{margin:.65rem 0}
+    [hidden]{display:none!important}
+  </style>
+</head>
+<body>
+  <header><p>Path &amp; Roam</p><h1>Affiliate catalog</h1></header>
+  <main>
+    <div class="filters" id="filters">
+      <div class="search"><label for="query">Search products</label><input id="query" type="search" placeholder="Product, route, key or SubID"></div>
+    </div>
+    <div class="toolbar">
+      <span id="result-count" role="status"></span>
+      <button type="button" data-export="csv">Export CSV</button>
+      <button type="button" data-export="json">Export JSON</button>
+      <button type="button" data-export="txt">Export text</button>
+    </div>
+    <p id="feedback" aria-live="polite"></p>
+    <input id="manual-copy" aria-label="Affiliate URL to copy" readonly hidden>
+    <div class="table" tabindex="0" role="region" aria-label="Product results">
+      <table>
+        <thead><tr><th>Product</th><th>Location and category</th><th>Status and priority</th><th>SubID and generation date</th><th>Relevant guides</th><th>Actions</th></tr></thead>
+        <tbody id="results"></tbody>
+      </table>
+    </div>
+  </main>
+  <script type="application/json" id="catalog"><!-- CATALOG_DATA --></script>
+  <script>/* PANEL_SCRIPT */</script>
+</body>
+</html>

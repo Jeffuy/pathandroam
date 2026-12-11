@@ -1,0 +1,26 @@
+[
+  {
+    "affiliateKey": "tiqets-edinburgh-68b1c1cc7de4e45771e7",
+    "productId": "1013854",
+    "provider": "Tiqets",
+    "productName": "Edinburgh Pass",
+    "country": "United Kingdom",
+    "city": "Edinburgh",
+    "origin": null,
+    "destination": "Edinburgh",
+    "category": "city-pass",
+    "productType": "product",
+    "originalUrl": "https://www.tiqets.com/en/edinburgh-attractions-c21/edinburgh-pass-p1013854/",
+    "affiliateUrl": "https://tiqets.tpx.lv/pdeOG8P9",
+    "subId": "pnr-tiqets-edinburgh-68b1c1cc7de4e45771e7",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-11T23:37:16.690Z",
+    "source": "https://www.tiqets.com/en/edinburgh-attractions-c21/",
+    "researchedAt": "2026-12-11",
+    "relevantPublications": [],
+    "priority": "future",
+    "notes": null,
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-11T23:37:16.690Z"
+  }
+]

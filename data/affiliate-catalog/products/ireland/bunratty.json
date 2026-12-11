@@ -1,0 +1,37 @@
+[
+  {
+    "affiliateKey": "bunratty-castle-folk-park-ticket-klook",
+    "productId": "141209",
+    "provider": "Klook",
+    "productName": "Bunratty Castle & Folk Park general admission",
+    "country": "Ireland",
+    "city": "Bunratty",
+    "origin": null,
+    "destination": "Bunratty Castle & Folk Park",
+    "originalUrl": "https://www.klook.com/activity/141209-bunratty-castle-and-folk-park-ticket/",
+    "subId": null,
+    "category": "attraction-ticket",
+    "productType": "product",
+    "affiliateUrl": "https://klook.tpx.lv/YitoINcR",
+    "status": "EXISTING",
+    "generatedAt": null,
+    "source": "content/articles/ireland/limerick/limerick-to-bunratty-castle-without-a-car.md",
+    "researchedAt": null,
+    "relevantPublications": [
+      "limerick-day-trips"
+    ],
+    "priority": "primary",
+    "notes": null,
+    "placements": [
+      {
+        "route": "/ireland/limerick/limerick-to-bunratty-castle-without-a-car",
+        "path": "content/articles/ireland/limerick/limerick-to-bunratty-castle-without-a-car.md",
+        "key": "bunratty-castle-folk-park-ticket-klook",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/YitoINcR",
+        "label": "Check Bunratty Castle & Folk Park tickets on Klook",
+        "context": "attraction-ticket"
+      }
+    ]
+  }
+]

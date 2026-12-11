@@ -1,0 +1,29 @@
+[
+  {
+    "affiliateKey": "getyourguide-liscannor-8b9a0129da58f02db6b1",
+    "productId": null,
+    "provider": "GetYourGuide",
+    "productName": "Cliffs of Moher Visitor Centre",
+    "country": "Ireland",
+    "city": "Liscannor",
+    "origin": "Liscannor",
+    "destination": "Cliffs of Moher",
+    "category": "attraction-ticket",
+    "productType": "destination",
+    "originalUrl": "https://www.getyourguide.com/en-gb/cliffs-of-moher-visitor-centre-liscannor-l145683/",
+    "affiliateUrl": null,
+    "subId": "pnr-getyourguide-liscannor-8b9a0129da58f02db6b1",
+    "status": "PENDING_APPROVAL",
+    "generatedAt": null,
+    "source": "https://www.getyourguide.com/en-gb/cliffs-of-moher-visitor-centre-liscannor-l145683/",
+    "researchedAt": "2026-12-11",
+    "relevantPublications": [
+      "galway-cliffs-tours",
+      "limerick-day-trips"
+    ],
+    "priority": "secondary",
+    "notes": "Attraction collection with multiple departure cities.",
+    "generationResult": "project-not-subscribed",
+    "attemptedAt": "2026-12-11T23:34:40.268Z"
+  }
+]

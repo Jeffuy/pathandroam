@@ -1,0 +1,51 @@
+[
+  {
+    "affiliateKey": "getyourguide-dingle-08c1211ab5f98eb5798d",
+    "productId": "1073870",
+    "provider": "GetYourGuide",
+    "productName": "Dingle: Guided Mini Eco Boat Tour (2 Hours)",
+    "country": "Ireland",
+    "city": "Dingle",
+    "origin": "Dingle",
+    "destination": "Dingle",
+    "category": "boat-trip",
+    "productType": "product",
+    "originalUrl": "https://www.getyourguide.com/en-gb/dingle-l32451/dingle-guided-mini-eco-boat-tour-2-hours-t1073870/",
+    "affiliateUrl": null,
+    "subId": "pnr-getyourguide-dingle-08c1211ab5f98eb5798d",
+    "status": "PENDING_APPROVAL",
+    "generatedAt": null,
+    "source": "https://www.getyourguide.com/en-gb/dingle-l32451/dingle-guided-mini-eco-boat-tour-2-hours-t1073870/",
+    "researchedAt": "2026-12-11",
+    "relevantPublications": [],
+    "priority": "future",
+    "notes": null,
+    "generationResult": "project-not-subscribed",
+    "attemptedAt": "2026-12-11T23:34:40.268Z"
+  },
+  {
+    "affiliateKey": "viator-dingle-2f2a4a0cd21677f20796",
+    "productId": "126858P5",
+    "provider": "Viator",
+    "productName": "Dingle Peninsula and Slea Head Drive Group Tour",
+    "country": "Ireland",
+    "city": "Dingle",
+    "origin": "Dingle",
+    "destination": "Dingle Peninsula and Slea Head",
+    "category": "day-trip",
+    "productType": "product",
+    "originalUrl": "https://www.viator.com/en-IE/tours/Dingle/Dingle-Peninsula-and-Slea-Head-3-Hour-Group-Tour/d25813-126858P5",
+    "affiliateUrl": null,
+    "subId": "pnr-viator-dingle-2f2a4a0cd21677f20796",
+    "status": "PENDING_APPROVAL",
+    "generatedAt": null,
+    "source": "https://www.viator.com/en-IE/tours/Dingle/Dingle-Peninsula-and-Slea-Head-3-Hour-Group-Tour/d25813-126858P5",
+    "researchedAt": "2026-12-11",
+    "relevantPublications": [
+      "killarney-dingle"
+    ],
+    "priority": "secondary",
+    "notes": "Local departure requires separate transport from Killarney.",
+    "generationResult": "brand-probe-not-subscribed"
+  }
+]

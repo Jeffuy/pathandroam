@@ -13,6 +13,7 @@ Read this file once, run `git status --short --branch`, and consult the relevant
 | Visual identity, editorial layouts and responsive patterns | [DESIGN](docs/codex/DESIGN.md) |
 | Search intent, internal links, metadata and indexability | [SEO](docs/codex/SEO.md) |
 | Booking guides, affiliates, disclosures and mobile CTAs | [COMMERCIAL-GUIDES](docs/codex/COMMERCIAL-GUIDES.md) |
+| Affiliate research, existing links and catalog tools | [AFFILIATE-CATALOG](docs/codex/AFFILIATE-CATALOG.md) |
 | Active editorial priorities, baseline and roadmap | [CURRENT](docs/codex/CURRENT.md) |
 | Rendering, caching, network and payload costs | [PERFORMANCE](docs/codex/PERFORMANCE.md) |
 | Events, commercial reporting and privacy | [MEASUREMENT](docs/codex/MEASUREMENT.md) |
@@ -25,6 +26,7 @@ Use CONTENT and SEO for every publication. Use COMMERCIAL-GUIDES and MEASUREMENT
 - Keep the configured canonical origin and published paths. Require explicit publication, exclude drafts from public routes, and keep staging and previews noindex. Publish destination hubs with useful, indexable guides.
 - Give each publication a distinct reader question and a place in a geographic or thematic cluster. Write and review each page individually. Never treat research as firsthand experience or invent experiences, people, rates, availability, ratings or evidence.
 - Preserve exact approved affiliate URLs, raw configuration, identifiers, shortcode tracking and the Travelpayouts Drive loader. Never open, resolve, follow or request affiliate destinations during research or verification. Use local checks and block third-party browser requests.
+- Before drafting an article, query the affiliate catalog for the working guide, destination and relevant service. Reuse an existing exact product and route when suitable. Request or generate links for genuine gaps, add them to the catalog, and preserve previous links and placements. Use the catalog index or targeted CLI queries instead of reading all records.
 - Read the complete rendered publication, including closed disclosures after expanding them. Check the real mobile and desktop layout, links, images, attribution and disclosures. For commercial pages measure the first relevant CTA from the top of the mobile document and test sticky behavior. Report any pending check with its cause.
 - Run the applicable release checks in PROJECT. Automated results supplement the editorial and visual pass. Report the scope, material decisions, results, CTA positions and unresolved issues concisely. Use DONE/BLOCKED when useful and include enough detail for a release decision.
 

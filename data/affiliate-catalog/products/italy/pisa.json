@@ -1,0 +1,26 @@
+[
+  {
+    "affiliateKey": "tiqets-pisa-335ac17b1f7750cc0258",
+    "productId": "974499",
+    "provider": "Tiqets",
+    "productName": "Pisa Cathedral & Monumental Cemetery: Reserved Entrance",
+    "country": "Italy",
+    "city": "Pisa",
+    "origin": null,
+    "destination": "Pisa",
+    "category": "attraction-ticket",
+    "productType": "product",
+    "originalUrl": "https://www.tiqets.com/en/pisa-attractions-c260935/tickets-for-pisa-cathedral-monumental-cemetery-reserved-entrance-p974499/",
+    "affiliateUrl": "https://tiqets.tpx.lv/RtPpwAGP",
+    "subId": "pnr-tiqets-pisa-335ac17b1f7750cc0258",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-11T23:35:14.775Z",
+    "source": "https://www.tiqets.com/en/florence-attractions-c71854/",
+    "researchedAt": "2026-12-11",
+    "relevantPublications": [],
+    "priority": "future",
+    "notes": null,
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-11T23:35:14.775Z"
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "viator-doolin-822d3ccd0a1e58fc6eb5",
+    "productId": "24984P2",
+    "provider": "Viator",
+    "productName": "Cliffs of Moher Cruise",
+    "country": "Ireland",
+    "city": "Doolin",
+    "origin": "Doolin",
+    "destination": "Cliffs of Moher",
+    "category": "boat-trip",
+    "productType": "product",
+    "originalUrl": "https://www.viator.com/tours/Galway/Cliffs-of-Moher-Cruise-with-THE-Doolin-Ferry-Co/d5156-24984P2",
+    "affiliateUrl": null,
+    "subId": "pnr-viator-doolin-822d3ccd0a1e58fc6eb5",
+    "status": "PENDING_APPROVAL",
+    "generatedAt": null,
+    "source": "https://www.viator.com/tours/Galway/Cliffs-of-Moher-Cruise-with-THE-Doolin-Ferry-Co/d5156-24984P2",
+    "researchedAt": "2026-12-11",
+    "relevantPublications": [
+      "galway-cliffs-tours",
+      "galway-aran-islands"
+    ],
+    "priority": "secondary",
+    "notes": "Requires separate travel to Doolin.",
+    "generationResult": "brand-probe-not-subscribed"
+  }
+]

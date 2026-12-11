@@ -1,0 +1,26 @@
+[
+  {
+    "affiliateKey": "tiqets-san-ildefonso-e7a059a602df757caa4f",
+    "productId": "1000414",
+    "provider": "Tiqets",
+    "productName": "Royal Palace of La Granja de San Ildefonso: Entry Ticket + Digital Royal Guide",
+    "country": "Spain",
+    "city": "San Ildefonso",
+    "origin": null,
+    "destination": "San Ildefonso",
+    "category": "attraction-ticket",
+    "productType": "product",
+    "originalUrl": "https://www.tiqets.com/en/san-ildefonso-attractions-c94941/tickets-for-royal-palace-of-la-granja-de-san-ildefonso-royal-guide-p1000414/",
+    "affiliateUrl": "https://tiqets.tpx.lv/lruZHcjT",
+    "subId": "pnr-tiqets-san-ildefonso-e7a059a602df757caa4f",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-11T23:37:16.690Z",
+    "source": "https://www.tiqets.com/en/madrid-attractions-c66254/",
+    "researchedAt": "2026-12-11",
+    "relevantPublications": [],
+    "priority": "future",
+    "notes": null,
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-11T23:37:16.690Z"
+  }
+]

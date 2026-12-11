@@ -1,0 +1,52 @@
+[
+  {
+    "affiliateKey": "klook-tivoli-06f5e988859b2de68d42",
+    "productId": "18906",
+    "provider": "Klook",
+    "productName": "Hadrian's Villa and Villa D'Este Entrance Ticket in Tivoli",
+    "country": "Italy",
+    "city": "Tivoli",
+    "origin": "Tivoli",
+    "destination": "Tivoli",
+    "category": "attraction-ticket",
+    "productType": "product",
+    "originalUrl": "https://www.klook.com/en-US/activity/18906-hadrians-villa-entrance-ticket-tivoli-rome/",
+    "affiliateUrl": "https://klook.tpx.lv/V6lCV4l5",
+    "subId": "pnr-klook-tivoli-06f5e988859b2de68d42",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-11T23:39:32.327Z",
+    "source": "https://www.klook.com/en-US/activity/18906-hadrians-villa-entrance-ticket-tivoli-rome/",
+    "researchedAt": "2026-12-11",
+    "relevantPublications": [
+      "rome-tivoli"
+    ],
+    "priority": "primary",
+    "notes": "Check ticket options for the applicable villa.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-11T23:39:32.327Z"
+  },
+  {
+    "affiliateKey": "villae-tivoli-3b230198249e69020787",
+    "productId": null,
+    "provider": "Villae",
+    "productName": "Villa Adriana e Villa d'Este Opening Time and Tickets",
+    "country": "Italy",
+    "city": "Tivoli",
+    "origin": null,
+    "destination": "Tivoli",
+    "category": "attraction-ticket",
+    "productType": "category",
+    "originalUrl": "https://villae.cultura.gov.it/en/opening-time-and-tickets/",
+    "affiliateUrl": null,
+    "subId": "pnr-villae-tivoli-3b230198249e69020787",
+    "status": "UNSUPPORTED",
+    "generatedAt": null,
+    "source": "https://villae.cultura.gov.it/en/opening-time-and-tickets/",
+    "researchedAt": "2026-12-11",
+    "relevantPublications": [
+      "rome-tivoli"
+    ],
+    "priority": "secondary",
+    "notes": "Official admissions source for the three managed sites."
+  }
+]

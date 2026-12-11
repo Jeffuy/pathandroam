@@ -1,0 +1,26 @@
+[
+  {
+    "affiliateKey": "airalo-italy-2dec91910c589dc85515",
+    "productId": null,
+    "provider": "Airalo",
+    "productName": "Airalo Italy eSIM",
+    "country": "Italy",
+    "city": null,
+    "origin": null,
+    "destination": "Italy",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://www.airalo.com/italy-esim",
+    "affiliateUrl": "https://airalo.tpx.lv/92KqyHwc",
+    "subId": "pnr-airalo-italy-2dec91910c589dc85515",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-11T23:36:42.811Z",
+    "source": "https://www.airalo.com/italy-esim",
+    "researchedAt": "2026-12-11",
+    "relevantPublications": [],
+    "priority": "future",
+    "notes": null,
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-11T23:36:42.811Z"
+  }
+]

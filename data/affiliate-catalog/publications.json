@@ -1,0 +1,127 @@
+[
+  {
+    "id": "galway-cliffs-tours",
+    "title": "Best Cliffs of Moher Tours from Galway",
+    "primary": "Tour or half-day trip departing Galway",
+    "alternative": "Coach, private tour, optional cruise"
+  },
+  {
+    "id": "shannon-airport-galway",
+    "title": "Shannon Airport to Galway",
+    "primary": "Airport-to-city private transfer",
+    "alternative": "Public bus or car hire"
+  },
+  {
+    "id": "limerick-day-trips",
+    "title": "Best Day Trips from Limerick Without a Car",
+    "primary": "Tickets and tours serving Limerick departures",
+    "alternative": "Independent bus trips and private transport"
+  },
+  {
+    "id": "limerick-stays",
+    "title": "Where to Stay in Limerick Without a Car",
+    "primary": "Central stay near Colbert or coach pickups",
+    "alternative": "Apartments, hostels and other central hotels",
+    "ready": "Limited. One central hotel link. Broader comparison needs more approved stays"
+  },
+  {
+    "id": "limerick-galway",
+    "title": "Limerick to Galway: Bus or Train?",
+    "primary": "Exact-route bus and rail",
+    "alternative": "Private transfer or car hire where evidenced",
+    "ready": "Transport guide can start. Exact-route bus and rail affiliates pending"
+  },
+  {
+    "id": "galway-aran-islands",
+    "title": "Aran Islands Day Trip from Galway",
+    "primary": "Ferry or Galway-departing island tour",
+    "alternative": "Cycle tour, cruise and port shuttle",
+    "ready": "Yes for the combined tour. Independent ferry uses operator links"
+  },
+  {
+    "id": "galway-connemara-tours",
+    "title": "Best Connemara and Kylemore Abbey Tours from Galway",
+    "primary": "Abbey and Connemara tour departing Galway",
+    "alternative": "Private departures and independent abbey entry"
+  },
+  {
+    "id": "galway-day-trips",
+    "title": "Best Day Trips from Galway Without a Car",
+    "primary": "Bookable day trips starting in Galway",
+    "alternative": "Independent ferry, Abbey and Doolin options"
+  },
+  {
+    "id": "galway-stays",
+    "title": "Where to Stay in Galway Without a Car",
+    "primary": "Eyre Square and transit-accessible stays",
+    "alternative": "Salthill, hostels and apartments",
+    "ready": "Limited. One Eyre Square link. Salthill and budget options pending"
+  },
+  {
+    "id": "killarney-ring-of-kerry",
+    "title": "Best Ring of Kerry Tours from Killarney",
+    "primary": "Ring of Kerry tour from Killarney",
+    "alternative": "Small-group and private alternatives"
+  },
+  {
+    "id": "killarney-dingle",
+    "title": "Best Dingle Peninsula Tours from Killarney",
+    "primary": "Dingle and Slea Head tours from Killarney",
+    "alternative": "Private tours or a tour starting in Dingle after separate transport"
+  },
+  {
+    "id": "limerick-killarney",
+    "title": "Limerick to Killarney Without a Car",
+    "primary": "Exact-route public transport",
+    "alternative": "Transfers, station stays and guided outings",
+    "ready": "Transport guide can start. Exact-route affiliates pending"
+  },
+  {
+    "id": "dublin-airport-galway",
+    "title": "Dublin Airport to Galway",
+    "primary": "Direct coach or exact airport transfer",
+    "alternative": "Provider and vehicle alternatives"
+  },
+  {
+    "id": "dublin-airport-limerick",
+    "title": "Dublin Airport to Limerick",
+    "primary": "Direct coach or exact airport transfer",
+    "alternative": "Route via Dublin city with a change"
+  },
+  {
+    "id": "fiumicino-rome-night",
+    "title": "Rome Fiumicino Airport to the City Centre at Night",
+    "primary": "FCO private pickup or late coach",
+    "alternative": "Train if the operating hours fit"
+  },
+  {
+    "id": "ciampino-rome",
+    "title": "Ciampino Airport to Rome",
+    "primary": "CIA private pickup or Termini coach",
+    "alternative": "Bus-to-train connection where viable"
+  },
+  {
+    "id": "rome-termini-luggage",
+    "title": "Luggage Storage Near Rome Termini",
+    "primary": "Specific storage around Termini",
+    "alternative": "Compare locations and opening windows"
+  },
+  {
+    "id": "rome-tivoli",
+    "title": "Tivoli Day Trip from Rome",
+    "primary": "Villa tickets or Rome-departing coach",
+    "alternative": "Small group, private car or independent entry"
+  },
+  {
+    "id": "rome-ostia-antica",
+    "title": "Ostia Antica Day Trip from Rome",
+    "primary": "Archaeological park admission",
+    "alternative": "On-site guide, rail tour or private trip"
+  },
+  {
+    "id": "rome-airports-civitavecchia",
+    "title": "Rome Airport to Civitavecchia Cruise Port",
+    "primary": "Airport-specific transfer to port",
+    "alternative": "Shared van, Rome pickup or station-to-port combination"
+  }
+]

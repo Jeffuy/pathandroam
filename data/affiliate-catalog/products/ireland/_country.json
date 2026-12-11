@@ -1,0 +1,53 @@
+[
+  {
+    "affiliateKey": "airalo-ireland",
+    "productId": null,
+    "provider": "Airalo",
+    "productName": "Airalo Ireland eSIM",
+    "country": "Ireland",
+    "city": null,
+    "origin": null,
+    "destination": "Ireland",
+    "originalUrl": "https://www.airalo.com/ireland-esim",
+    "subId": null,
+    "category": "esim",
+    "productType": "destination",
+    "affiliateUrl": "https://airalo.tpx.lv/d9NfE5dA",
+    "status": "EXISTING",
+    "generatedAt": null,
+    "source": "content/articles/ireland/limerick/limerick-to-cliffs-of-moher-without-a-car.md",
+    "researchedAt": null,
+    "relevantPublications": [],
+    "priority": "future",
+    "notes": null,
+    "placements": [
+      {
+        "route": "/ireland/limerick/limerick-to-cliffs-of-moher-without-a-car",
+        "path": "content/articles/ireland/limerick/limerick-to-cliffs-of-moher-without-a-car.md",
+        "key": "airalo-ireland",
+        "provider": "airalo",
+        "url": "https://airalo.tpx.lv/d9NfE5dA",
+        "label": "Check Ireland eSIM options",
+        "context": "connectivity"
+      },
+      {
+        "route": "/ireland/limerick/limerick-without-a-car",
+        "path": "content/articles/ireland/limerick/limerick-without-a-car.md",
+        "key": "airalo-ireland",
+        "provider": "airalo",
+        "url": "https://airalo.tpx.lv/d9NfE5dA",
+        "label": "Check Ireland eSIM options",
+        "context": "connectivity"
+      },
+      {
+        "route": "/ireland/limerick/one-day-itinerary",
+        "path": "content/articles/ireland/limerick/one-day-itinerary.md",
+        "key": "airalo-ireland",
+        "provider": "airalo",
+        "url": "https://airalo.tpx.lv/d9NfE5dA",
+        "label": "Check Ireland eSIM options",
+        "context": "connectivity"
+      }
+    ]
+  }
+]

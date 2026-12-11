@@ -1,0 +1,26 @@
+[
+  {
+    "affiliateKey": "tiqets-caserta-84c2a0cf4e82ef118209",
+    "productId": "1086774",
+    "provider": "Tiqets",
+    "productName": "Royal Palace of Caserta: Skip The Line Ticket + Guided Tour",
+    "country": "Italy",
+    "city": "Caserta",
+    "origin": null,
+    "destination": "Caserta",
+    "category": "guided-tour",
+    "productType": "product",
+    "originalUrl": "https://www.tiqets.com/en/caserta-attractions-c105064/tickets-for-royal-palace-of-caserta-entry-guided-tour-p1086774/",
+    "affiliateUrl": "https://tiqets.tpx.lv/cqCmqkBQ",
+    "subId": "pnr-tiqets-caserta-84c2a0cf4e82ef118209",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-11T23:35:02.226Z",
+    "source": "https://www.tiqets.com/en/naples-attractions-c71720/",
+    "researchedAt": "2026-12-11",
+    "relevantPublications": [],
+    "priority": "future",
+    "notes": null,
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-11T23:35:02.226Z"
+  }
+]

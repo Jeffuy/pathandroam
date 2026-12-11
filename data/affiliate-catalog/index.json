@@ -1,0 +1,709 @@
+{
+  "version": 1,
+  "stats": {
+    "products": 611,
+    "widgets": 2,
+    "affiliateLinks": 462,
+    "pendingLinks": 131,
+    "byStatus": {
+      "EXISTING": 12,
+      "GENERATED": 450,
+      "PENDING_APPROVAL": 127,
+      "PENDING_GENERATION": 4,
+      "UNSUPPORTED": 18
+    },
+    "byProvider": {
+      "Airalo": 2,
+      "Aran Island Ferries": 3,
+      "Booking.com": 56,
+      "Bounce": 3,
+      "Bus Éireann": 1,
+      "Busbud": 4,
+      "Citylink": 1,
+      "Civitavecchia Port of Rome": 1,
+      "Discover Cars": 1,
+      "Dublin Coach": 1,
+      "EconomyBookings": 4,
+      "Expedia": 1,
+      "Galway Tour Company": 1,
+      "GetTransfer": 3,
+      "GetYourGuide": 20,
+      "Hostelworld": 4,
+      "Irish Rail": 1,
+      "Irish Transfer": 2,
+      "Kiwitaxi": 10,
+      "KKday": 5,
+      "Klook": 38,
+      "Omio": 4,
+      "Parco Archeologico di Ostia Antica": 1,
+      "Priority Pass": 3,
+      "Radical Storage": 3,
+      "Rome Cruise Shuttle": 1,
+      "Saily": 1,
+      "Tiqets": 395,
+      "Trenitalia": 1,
+      "Viator": 37,
+      "Villae": 1,
+      "Welcome Pickups": 1,
+      "Yesim": 1
+    },
+    "byCountry": {
+      "Austria": 22,
+      "Czechia": 15,
+      "France": 35,
+      "Global": 2,
+      "Hungary": 2,
+      "Ireland": 178,
+      "Italy": 189,
+      "Netherlands": 31,
+      "Portugal": 47,
+      "Spain": 56,
+      "United Kingdom": 27,
+      "Vatican City": 7
+    },
+    "byCity": {
+      "Austria / Vienna": 22,
+      "Czechia / Prague": 15,
+      "France / Paris": 35,
+      "Global": 2,
+      "Hungary / Budapest": 2,
+      "Ireland": 1,
+      "Ireland / Adare": 4,
+      "Ireland / Bunratty": 1,
+      "Ireland / Cork": 5,
+      "Ireland / Dingle": 2,
+      "Ireland / Doolin": 1,
+      "Ireland / Dublin": 39,
+      "Ireland / Galway": 53,
+      "Ireland / Killarney": 26,
+      "Ireland / Limerick": 33,
+      "Ireland / Liscannor": 1,
+      "Ireland / Shannon": 11,
+      "Ireland / Waterford": 1,
+      "Italy": 1,
+      "Italy / Caserta": 1,
+      "Italy / Civitavecchia": 9,
+      "Italy / Ercolano": 4,
+      "Italy / Florence": 31,
+      "Italy / Milan": 20,
+      "Italy / Naples": 20,
+      "Italy / Ostia Antica": 5,
+      "Italy / Pisa": 1,
+      "Italy / Pompeii": 2,
+      "Italy / Rome": 58,
+      "Italy / Sorrento": 1,
+      "Italy / Tivoli": 2,
+      "Italy / Venice": 34,
+      "Netherlands / Amsterdam": 30,
+      "Netherlands / Volendam": 1,
+      "Portugal / Lisbon": 20,
+      "Portugal / Porto": 15,
+      "Portugal / Sintra": 8,
+      "Portugal / Vila Nova de Gaia": 4,
+      "Spain / Barcelona": 35,
+      "Spain / Madrid": 20,
+      "Spain / San Ildefonso": 1,
+      "United Kingdom / Belfast": 5,
+      "United Kingdom / Edinburgh": 1,
+      "United Kingdom / London": 20,
+      "United Kingdom / Windsor": 1,
+      "Vatican City / Vatican City": 7
+    },
+    "byCategory": {
+      "activity": 1,
+      "airport-lounge": 3,
+      "airport-transfer": 23,
+      "apartment": 4,
+      "attraction-ticket": 157,
+      "boat-trip": 34,
+      "bus": 15,
+      "car-rental": 5,
+      "city-pass": 26,
+      "cycling": 1,
+      "day-trip": 76,
+      "esim": 4,
+      "ferry": 4,
+      "food-tour": 22,
+      "guesthouse": 2,
+      "guided-tour": 39,
+      "hostel": 5,
+      "hotel": 56,
+      "luggage-storage": 8,
+      "museum-ticket": 74,
+      "outdoor-activity": 1,
+      "private-transfer": 4,
+      "show": 29,
+      "train": 3,
+      "transport": 15
+    }
+  },
+  "files": [
+    {
+      "file": "products/austria/vienna.json",
+      "country": "Austria",
+      "city": "Vienna",
+      "products": 22,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": []
+    },
+    {
+      "file": "products/czechia/prague.json",
+      "country": "Czechia",
+      "city": "Prague",
+      "products": 15,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": []
+    },
+    {
+      "file": "products/france/paris.json",
+      "country": "France",
+      "city": "Paris",
+      "products": 35,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": []
+    },
+    {
+      "file": "products/global/_country.json",
+      "country": "Global",
+      "city": null,
+      "products": 2,
+      "providers": [
+        "Saily",
+        "Yesim"
+      ],
+      "publications": []
+    },
+    {
+      "file": "products/hungary/budapest.json",
+      "country": "Hungary",
+      "city": "Budapest",
+      "products": 2,
+      "providers": [
+        "GetYourGuide",
+        "Tiqets"
+      ],
+      "publications": []
+    },
+    {
+      "file": "products/ireland/_country.json",
+      "country": "Ireland",
+      "city": null,
+      "products": 1,
+      "providers": [
+        "Airalo"
+      ],
+      "publications": []
+    },
+    {
+      "file": "products/ireland/adare.json",
+      "country": "Ireland",
+      "city": "Adare",
+      "products": 4,
+      "providers": [
+        "Klook"
+      ],
+      "publications": []
+    },
+    {
+      "file": "products/ireland/bunratty.json",
+      "country": "Ireland",
+      "city": "Bunratty",
+      "products": 1,
+      "providers": [
+        "Klook"
+      ],
+      "publications": [
+        "limerick-day-trips"
+      ]
+    },
+    {
+      "file": "products/ireland/cork.json",
+      "country": "Ireland",
+      "city": "Cork",
+      "products": 5,
+      "providers": [
+        "GetYourGuide",
+        "KKday",
+        "Klook"
+      ],
+      "publications": []
+    },
+    {
+      "file": "products/ireland/dingle.json",
+      "country": "Ireland",
+      "city": "Dingle",
+      "products": 2,
+      "providers": [
+        "GetYourGuide",
+        "Viator"
+      ],
+      "publications": [
+        "killarney-dingle"
+      ]
+    },
+    {
+      "file": "products/ireland/doolin.json",
+      "country": "Ireland",
+      "city": "Doolin",
+      "products": 1,
+      "providers": [
+        "Viator"
+      ],
+      "publications": [
+        "galway-aran-islands",
+        "galway-cliffs-tours"
+      ]
+    },
+    {
+      "file": "products/ireland/dublin.json",
+      "country": "Ireland",
+      "city": "Dublin",
+      "products": 39,
+      "providers": [
+        "Busbud",
+        "Citylink",
+        "Dublin Coach",
+        "GetYourGuide",
+        "KKday",
+        "Kiwitaxi",
+        "Klook",
+        "Priority Pass",
+        "Tiqets",
+        "Viator"
+      ],
+      "publications": [
+        "dublin-airport-galway",
+        "dublin-airport-limerick"
+      ]
+    },
+    {
+      "file": "products/ireland/galway.json",
+      "country": "Ireland",
+      "city": "Galway",
+      "products": 53,
+      "providers": [
+        "Aran Island Ferries",
+        "Booking.com",
+        "Galway Tour Company",
+        "GetYourGuide",
+        "Hostelworld",
+        "Klook",
+        "Viator"
+      ],
+      "publications": [
+        "galway-aran-islands",
+        "galway-cliffs-tours",
+        "galway-connemara-tours",
+        "galway-day-trips",
+        "galway-stays"
+      ]
+    },
+    {
+      "file": "products/ireland/killarney.json",
+      "country": "Ireland",
+      "city": "Killarney",
+      "products": 26,
+      "providers": [
+        "Booking.com",
+        "GetYourGuide",
+        "Irish Transfer",
+        "Klook",
+        "Viator"
+      ],
+      "publications": [
+        "killarney-dingle",
+        "killarney-ring-of-kerry",
+        "limerick-killarney"
+      ]
+    },
+    {
+      "file": "products/ireland/limerick.json",
+      "country": "Ireland",
+      "city": "Limerick",
+      "products": 35,
+      "providers": [
+        "Booking.com",
+        "Bus Éireann",
+        "Busbud",
+        "Expedia",
+        "GetTransfer",
+        "Hostelworld",
+        "Irish Rail",
+        "Irish Transfer",
+        "KKday",
+        "Kiwitaxi",
+        "Klook",
+        "Omio",
+        "Radical Storage",
+        "Viator"
+      ],
+      "publications": [
+        "limerick-day-trips",
+        "limerick-galway",
+        "limerick-killarney",
+        "limerick-stays",
+        "shannon-airport-galway"
+      ]
+    },
+    {
+      "file": "products/ireland/liscannor.json",
+      "country": "Ireland",
+      "city": "Liscannor",
+      "products": 1,
+      "providers": [
+        "GetYourGuide"
+      ],
+      "publications": [
+        "galway-cliffs-tours",
+        "limerick-day-trips"
+      ]
+    },
+    {
+      "file": "products/ireland/shannon.json",
+      "country": "Ireland",
+      "city": "Shannon",
+      "products": 11,
+      "providers": [
+        "Busbud",
+        "Discover Cars",
+        "EconomyBookings",
+        "GetTransfer",
+        "Kiwitaxi",
+        "Viator"
+      ],
+      "publications": [
+        "shannon-airport-galway"
+      ]
+    },
+    {
+      "file": "products/ireland/waterford.json",
+      "country": "Ireland",
+      "city": "Waterford",
+      "products": 1,
+      "providers": [
+        "GetYourGuide"
+      ],
+      "publications": []
+    },
+    {
+      "file": "products/italy/_country.json",
+      "country": "Italy",
+      "city": null,
+      "products": 1,
+      "providers": [
+        "Airalo"
+      ],
+      "publications": []
+    },
+    {
+      "file": "products/italy/caserta.json",
+      "country": "Italy",
+      "city": "Caserta",
+      "products": 1,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": []
+    },
+    {
+      "file": "products/italy/civitavecchia.json",
+      "country": "Italy",
+      "city": "Civitavecchia",
+      "products": 9,
+      "providers": [
+        "Civitavecchia Port of Rome",
+        "GetYourGuide",
+        "Kiwitaxi",
+        "Omio",
+        "Rome Cruise Shuttle",
+        "Viator"
+      ],
+      "publications": [
+        "rome-airports-civitavecchia"
+      ]
+    },
+    {
+      "file": "products/italy/ercolano.json",
+      "country": "Italy",
+      "city": "Ercolano",
+      "products": 4,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": []
+    },
+    {
+      "file": "products/italy/florence.json",
+      "country": "Italy",
+      "city": "Florence",
+      "products": 31,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": []
+    },
+    {
+      "file": "products/italy/milan.json",
+      "country": "Italy",
+      "city": "Milan",
+      "products": 20,
+      "providers": [
+        "GetYourGuide",
+        "Tiqets"
+      ],
+      "publications": []
+    },
+    {
+      "file": "products/italy/naples.json",
+      "country": "Italy",
+      "city": "Naples",
+      "products": 20,
+      "providers": [
+        "GetYourGuide",
+        "Klook",
+        "Tiqets"
+      ],
+      "publications": []
+    },
+    {
+      "file": "products/italy/ostia-antica.json",
+      "country": "Italy",
+      "city": "Ostia Antica",
+      "products": 5,
+      "providers": [
+        "Klook",
+        "Parco Archeologico di Ostia Antica",
+        "Tiqets",
+        "Viator"
+      ],
+      "publications": [
+        "rome-ostia-antica"
+      ]
+    },
+    {
+      "file": "products/italy/pisa.json",
+      "country": "Italy",
+      "city": "Pisa",
+      "products": 1,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": []
+    },
+    {
+      "file": "products/italy/pompeii.json",
+      "country": "Italy",
+      "city": "Pompeii",
+      "products": 2,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": []
+    },
+    {
+      "file": "products/italy/rome.json",
+      "country": "Italy",
+      "city": "Rome",
+      "products": 58,
+      "providers": [
+        "Bounce",
+        "Kiwitaxi",
+        "Klook",
+        "Priority Pass",
+        "Radical Storage",
+        "Tiqets",
+        "Trenitalia",
+        "Viator",
+        "Welcome Pickups"
+      ],
+      "publications": [
+        "ciampino-rome",
+        "fiumicino-rome-night",
+        "rome-ostia-antica",
+        "rome-termini-luggage",
+        "rome-tivoli"
+      ]
+    },
+    {
+      "file": "products/italy/sorrento.json",
+      "country": "Italy",
+      "city": "Sorrento",
+      "products": 1,
+      "providers": [
+        "GetYourGuide"
+      ],
+      "publications": []
+    },
+    {
+      "file": "products/italy/tivoli.json",
+      "country": "Italy",
+      "city": "Tivoli",
+      "products": 2,
+      "providers": [
+        "Klook",
+        "Villae"
+      ],
+      "publications": [
+        "rome-tivoli"
+      ]
+    },
+    {
+      "file": "products/italy/venice.json",
+      "country": "Italy",
+      "city": "Venice",
+      "products": 34,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": []
+    },
+    {
+      "file": "products/netherlands/amsterdam.json",
+      "country": "Netherlands",
+      "city": "Amsterdam",
+      "products": 30,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": []
+    },
+    {
+      "file": "products/netherlands/volendam.json",
+      "country": "Netherlands",
+      "city": "Volendam",
+      "products": 1,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": []
+    },
+    {
+      "file": "products/portugal/lisbon.json",
+      "country": "Portugal",
+      "city": "Lisbon",
+      "products": 20,
+      "providers": [
+        "GetYourGuide",
+        "Tiqets"
+      ],
+      "publications": []
+    },
+    {
+      "file": "products/portugal/porto.json",
+      "country": "Portugal",
+      "city": "Porto",
+      "products": 15,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": []
+    },
+    {
+      "file": "products/portugal/sintra.json",
+      "country": "Portugal",
+      "city": "Sintra",
+      "products": 8,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": []
+    },
+    {
+      "file": "products/portugal/vila-nova-de-gaia.json",
+      "country": "Portugal",
+      "city": "Vila Nova de Gaia",
+      "products": 4,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": []
+    },
+    {
+      "file": "products/spain/barcelona.json",
+      "country": "Spain",
+      "city": "Barcelona",
+      "products": 35,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": []
+    },
+    {
+      "file": "products/spain/madrid.json",
+      "country": "Spain",
+      "city": "Madrid",
+      "products": 20,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": []
+    },
+    {
+      "file": "products/spain/san-ildefonso.json",
+      "country": "Spain",
+      "city": "San Ildefonso",
+      "products": 1,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": []
+    },
+    {
+      "file": "products/united-kingdom/belfast.json",
+      "country": "United Kingdom",
+      "city": "Belfast",
+      "products": 5,
+      "providers": [
+        "GetYourGuide",
+        "Klook"
+      ],
+      "publications": []
+    },
+    {
+      "file": "products/united-kingdom/edinburgh.json",
+      "country": "United Kingdom",
+      "city": "Edinburgh",
+      "products": 1,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": []
+    },
+    {
+      "file": "products/united-kingdom/london.json",
+      "country": "United Kingdom",
+      "city": "London",
+      "products": 20,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": []
+    },
+    {
+      "file": "products/united-kingdom/windsor.json",
+      "country": "United Kingdom",
+      "city": "Windsor",
+      "products": 1,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": []
+    },
+    {
+      "file": "products/vatican-city/vatican-city.json",
+      "country": "Vatican City",
+      "city": "Vatican City",
+      "products": 7,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": []
+    }
+  ]
+}
