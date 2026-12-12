@@ -255,6 +255,8 @@ I'd reconsider for a trip built around smaller villages and rural attractions, p
 
 For the city alone, walking, occasional local buses and a taxi after a late night cover the main needs. The decision should come from the places you want to reach outside Limerick, rather than an assumption that every Irish trip needs a car.
 
+For outings beyond the city, start with [car-free day trips from Limerick](/ireland/limerick/best-day-trips-from-limerick-without-a-car) to compare easier half-days with longer coach journeys.
+
 ## Frequently asked questions
 
 ### Can you visit Limerick without renting a car?

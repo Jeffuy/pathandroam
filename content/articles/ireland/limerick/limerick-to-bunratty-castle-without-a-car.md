@@ -258,6 +258,8 @@ I'd settle the visit date, opening hours and bus options before paying, then rea
 
 Route 343 also serves the Shannon corridor. The [Shannon Airport to Limerick guide](/ireland/limerick/shannon-airport-to-limerick) explains that part of the route; check luggage arrangements before combining an airport arrival with a visit here.
 
+For a broader choice, [compare Bunratty with other car-free day trips from Limerick](/ireland/limerick/best-day-trips-from-limerick-without-a-car).
+
 ## Frequently asked questions
 
 ### Can you get from Limerick to Bunratty Castle by bus?

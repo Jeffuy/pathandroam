@@ -31,6 +31,15 @@
         "url": "https://klook.tpx.lv/YitoINcR",
         "label": "Check Bunratty Castle & Folk Park tickets on Klook",
         "context": "attraction-ticket"
+      },
+      {
+        "route": "/ireland/limerick/best-day-trips-from-limerick-without-a-car",
+        "path": "content/articles/ireland/limerick/best-day-trips-from-limerick-without-a-car.md",
+        "key": "bunratty-castle-folk-park-ticket-klook",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/YitoINcR",
+        "label": "View Bunratty admission options",
+        "context": "attraction-ticket"
       }
     ]
   }

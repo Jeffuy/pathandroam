@@ -218,6 +218,8 @@ The Ennis change and the return departure deserve the most attention. I'd go dir
 
 If you'd like a shorter day on either side of this trip, my [one-day Limerick walking plan](/ireland/limerick/one-day-itinerary) stays in the city. For the journey into town, see [Shannon Airport to Limerick](/ireland/limerick/shannon-airport-to-limerick).
 
+If the change at Ennis leaves too little time on the coast, [look at the other day trips from Limerick](/ireland/limerick/best-day-trips-from-limerick-without-a-car).
+
 ## Frequently asked questions
 
 ### Is there a direct bus from Limerick to the Cliffs of Moher?

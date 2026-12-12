@@ -903,7 +903,27 @@
     "priority": "primary",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:39:32.327Z"
+    "attemptedAt": "2026-12-11T23:39:32.327Z",
+    "placements": [
+      {
+        "route": "/ireland/galway/best-day-trips-from-galway-without-a-car",
+        "path": "content/articles/ireland/galway/best-day-trips-from-galway-without-a-car.md",
+        "key": "klook-galway-5899d9e374627ec57184",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/ZgLUVqRp",
+        "label": "View the organised Connemara day",
+        "context": "day-tour"
+      },
+      {
+        "route": "/ireland/galway/connemara-and-kylemore-abbey-tours-from-galway",
+        "path": "content/articles/ireland/galway/connemara-and-kylemore-abbey-tours-from-galway.md",
+        "key": "klook-galway-5899d9e374627ec57184",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/ZgLUVqRp",
+        "label": "View the Kylemore Abbey tour",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "klook-galway-5fda254cc1eef0420f79",
@@ -959,7 +979,27 @@
     "priority": "primary",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:34:42.084Z"
+    "attemptedAt": "2026-12-11T23:34:42.084Z",
+    "placements": [
+      {
+        "route": "/ireland/galway/best-day-trips-from-galway-without-a-car",
+        "path": "content/articles/ireland/galway/best-day-trips-from-galway-without-a-car.md",
+        "key": "klook-galway-73357b4c725c08cbad77",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/ik1q792A",
+        "label": "View the island and cruise trip",
+        "context": "day-tour"
+      },
+      {
+        "route": "/ireland/galway/cliffs-of-moher-tours-from-galway",
+        "path": "content/articles/ireland/galway/cliffs-of-moher-tours-from-galway.md",
+        "key": "klook-galway-73357b4c725c08cbad77",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/ik1q792A",
+        "label": "View the islands and Cliffs cruise itinerary",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "klook-galway-761f9f30c37f9e92593d",
@@ -987,7 +1027,18 @@
     "notes": "Lally Tours departure at HYDE Hotel.",
     "duration": "5 hr",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:26:05.422Z"
+    "attemptedAt": "2026-12-11T23:26:05.422Z",
+    "placements": [
+      {
+        "route": "/ireland/galway/cliffs-of-moher-tours-from-galway",
+        "path": "content/articles/ireland/galway/cliffs-of-moher-tours-from-galway.md",
+        "key": "klook-galway-761f9f30c37f9e92593d",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/HiZj6U3U",
+        "label": "View half-day tour details",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "klook-galway-955fc33b206daa467e22",
@@ -1014,7 +1065,18 @@
     "priority": "primary",
     "notes": "Small-group listing.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:39:32.327Z"
+    "attemptedAt": "2026-12-11T23:39:32.327Z",
+    "placements": [
+      {
+        "route": "/ireland/galway/connemara-and-kylemore-abbey-tours-from-galway",
+        "path": "content/articles/ireland/galway/connemara-and-kylemore-abbey-tours-from-galway.md",
+        "key": "klook-galway-955fc33b206daa467e22",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/yfJgJxmC",
+        "label": "View the abbey and sheepdog tour",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "klook-galway-ae45623866813cfd451a",
@@ -1041,7 +1103,27 @@
     "priority": "primary",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:26:05.422Z"
+    "attemptedAt": "2026-12-11T23:26:05.422Z",
+    "placements": [
+      {
+        "route": "/ireland/galway/best-day-trips-from-galway-without-a-car",
+        "path": "content/articles/ireland/galway/best-day-trips-from-galway-without-a-car.md",
+        "key": "klook-galway-ae45623866813cfd451a",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/j8hrFUct",
+        "label": "View the Cliffs and Burren itinerary",
+        "context": "day-tour"
+      },
+      {
+        "route": "/ireland/galway/cliffs-of-moher-tours-from-galway",
+        "path": "content/articles/ireland/galway/cliffs-of-moher-tours-from-galway.md",
+        "key": "klook-galway-ae45623866813cfd451a",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/j8hrFUct",
+        "label": "View Cliffs and Burren tour details",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "klook-galway-b6613a0f1f02f1d58867",
@@ -1068,7 +1150,18 @@
     "priority": "primary",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:34:42.084Z"
+    "attemptedAt": "2026-12-11T23:34:42.084Z",
+    "placements": [
+      {
+        "route": "/ireland/galway/connemara-and-kylemore-abbey-tours-from-galway",
+        "path": "content/articles/ireland/galway/connemara-and-kylemore-abbey-tours-from-galway.md",
+        "key": "klook-galway-b6613a0f1f02f1d58867",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/mfloPV2A",
+        "label": "View the Leenane and Kylemore itinerary",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "viator-galway-0a505cd0596adc0092f0",

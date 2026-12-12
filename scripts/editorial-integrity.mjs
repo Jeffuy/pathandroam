@@ -3,6 +3,7 @@ import { execFileSync } from "node:child_process";
 import { readFile } from "node:fs/promises";
 import matter from "gray-matter";
 import { getAllContent, getContentRoute, renderMarkdown } from "../lib/content.js";
+import { getEditorialImage } from "../data/editorial-images.js";
 
 const base = process.argv[2];
 assert.ok(base && !base.startsWith("-") && !base.includes(":"), "Pass the Git revision before the edit");
@@ -13,6 +14,12 @@ const protectedFields = new Set([
   "slug", "draft", "noindex", "contentType", "country", "city", "title", "seoTitle",
   "description", "seoDescription", "author", "publishedAt", "heroImage", "heroAlt", "sources",
 ]);
+const editableMetadata = new Map();
+for (const option of process.argv.slice(3)) {
+  const match = option.match(/^--allow-metadata=(\/[\w/-]+):((?:title|seoTitle|description|seoDescription)(?:,(?:title|seoTitle|description|seoDescription))*)$/);
+  assert.ok(match, "Use --allow-metadata=/explicit/route:title,description for approved changes");
+  editableMetadata.set(match[1], new Set(match[2].split(",")));
+}
 const affiliateFields = new Set([
   "affiliateLinks", "affiliateWidgets", "affiliateKeys", "primaryAffiliateKeys", "affiliateDisclosure",
 ]);
@@ -41,7 +48,10 @@ for (const file of markdown.filter(file => file.endsWith(".md"))) {
   assert.equal(inventory.get(file), route);
   routes++;
 
-  for (const field of protectedFields) assert.deepEqual(next.data[field], old.data[field], `${route}: ${field}`);
+  for (const field of protectedFields) {
+    if (!editableMetadata.get(route)?.has(field)) assert.deepEqual(next.data[field], old.data[field], `${route}: ${field}`);
+  }
+  editableMetadata.delete(route);
   assert.deepEqual(rawAffiliateFields(after), rawAffiliateFields(before), `${route}: exact affiliate frontmatter`);
   const shortcode = /\{\{affiliate-(?:link|widget):[^}\n]+\}\}/g;
   assert.deepEqual(next.content.match(shortcode), old.content.match(shortcode), `${route}: affiliate shortcodes and order`);
@@ -52,8 +62,16 @@ for (const file of markdown.filter(file => file.endsWith(".md"))) {
   widgets += old.data.affiliateWidgets?.length || 0;
 }
 
-for (const file of ["data/affiliates.js", "data/editorial-images.js", "components/affiliate/AffiliateLink.js", "components/affiliate/AffiliateWidget.js"]) {
+assert.equal(editableMetadata.size, 0, "Approved metadata exceptions name published baseline routes");
+for (const file of ["data/affiliates.js", "components/affiliate/AffiliateLink.js", "components/affiliate/AffiliateWidget.js"]) {
   assert.equal(await current(file), original(file), `${file}: exact existing configuration or attributes`);
+}
+const baselineImageSource = original("data/editorial-images.js");
+const { getEditorialImage: getBaselineImage } = await import(
+  "data:text/javascript;base64," + Buffer.from(baselineImageSource).toString("base64")
+);
+for (const [, path] of baselineImageSource.matchAll(/^  "(\/images\/[^"]+)": \{/gm)) {
+  assert.deepEqual(getEditorialImage(path), getBaselineImage(path), path + ": preserve credits and captions");
 }
 const layout = "app/layout.js";
 const loader = /<Script\s+id="travelpayouts-drive"[\s\S]*?\/>/;

@@ -49,7 +49,7 @@ export default async function CityPage({ params }) {
       { label: entry.country, href: `/${country}` },
       { label: entry.city },
     ],
-    practicalInfo: [],
+    practicalInfo: entry.planningFacts,
     sections: entry.tableOfContents.filter((item) => item.depth === 2),
     commercialArticles: commercialEntries.map((item) => ({
       label: commercialGuideLabel(item),

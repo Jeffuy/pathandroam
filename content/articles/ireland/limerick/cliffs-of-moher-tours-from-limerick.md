@@ -270,6 +270,8 @@ For a tighter budget, I'd work through the public bus timetable before paying fo
 
 For another day in the city, follow the [one-day Limerick walking itinerary](/ireland/limerick/one-day-itinerary). If you are arriving by air, the [Shannon Airport to Limerick guide](/ireland/limerick/shannon-airport-to-limerick) compares the bus, taxi and private transfer options.
 
+Still choosing where to go from the city? Compare [other day trips from Limerick without a car](/ireland/limerick/best-day-trips-from-limerick-without-a-car). From Galway, see the [separate comparison of Cliffs tours departing Galway](/ireland/galway/cliffs-of-moher-tours-from-galway).
+
 ## Frequently asked questions
 
 ### What is the best Cliffs of Moher tour from Limerick?

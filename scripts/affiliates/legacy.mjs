@@ -55,10 +55,11 @@ const legacy = {
   "shannon-airport-to-limerick-kiwitaxi": { origin: "Shannon Airport", destination: "Limerick", category: "airport-transfer" },
 };
 
-export async function legacyRecords() {
+export async function legacyRecords({ excludeKeys = new Set() } = {}) {
   const groups = new Map();
   function add(entry, path, route, country, city, title, widget = false) {
     const { key, url, scriptSrc } = entry;
+    if (excludeKeys.has(key)) return;
     const provider = affiliateRegistry[entry.provider]?.provider || entry.provider;
     const selected = legacy[key] || {};
     const record = groups.get(key) || {
@@ -93,13 +94,15 @@ export async function legacyRecords() {
 }
 
 export async function verifyLegacy(records) {
-  const index = new Map(records.filter(item => item.status === "EXISTING").map(item => [item.affiliateKey, item]));
+  const index = new Map(records.filter(item => ["EXISTING", "GENERATED"].includes(item.status))
+    .map(item => [item.affiliateKey, item]));
   for (const record of await legacyRecords()) {
     const catalog = index.get(record.affiliateKey);
-    if (!catalog || catalog.affiliateUrl !== record.affiliateUrl ||
-        JSON.stringify(catalog.placements) !== JSON.stringify(record.placements) ||
-        JSON.stringify(catalog.approvedAlternates) !== JSON.stringify(record.approvedAlternates)) {
-      throw new Error("Existing affiliate placement has changed: " + record.affiliateKey);
+    const urls = new Set([catalog?.affiliateUrl, ...(catalog?.approvedAlternates || [])]);
+    const placements = new Set(catalog?.placements?.map(place => JSON.stringify(place)));
+    if (!catalog || record.provider !== catalog.provider || record.productType === "widget" && catalog.productType !== "widget" ||
+        record.placements.some(place => !placements.has(JSON.stringify(place)) || (place.url && !urls.has(place.url)))) {
+      throw new Error("Editorial affiliate placement differs from the approved catalog: " + record.affiliateKey);
     }
   }
 }

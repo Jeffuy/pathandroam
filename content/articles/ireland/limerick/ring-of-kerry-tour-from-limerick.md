@@ -432,6 +432,8 @@ Before choosing, check the exact stops, live price, cancellation terms and any o
 
 {{affiliate-link:ring-of-kerry-from-limerick-klook}}
 
+For a shorter outing, [compare the car-free day trips from Limerick](/ireland/limerick/best-day-trips-from-limerick-without-a-car).
+
 ## Frequently asked questions
 
 ### Does the Ring of Kerry tour leave from Limerick?

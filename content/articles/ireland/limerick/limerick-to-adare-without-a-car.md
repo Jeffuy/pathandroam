@@ -383,6 +383,8 @@ For me, that scale is a reason to plan a short outing, rather than try to fill t
 - **Leaving the cottages until the busiest part of the day.** Photograph them soon after arrival if that is a priority.
 - **Ignoring rain.** Much of the appeal is outdoors.
 
+If you have time for only one outing, [compare Adare with the other car-free day trips from Limerick](/ireland/limerick/best-day-trips-from-limerick-without-a-car).
+
 ## Frequently asked questions
 
 ### Can you get from Limerick to Adare by bus?

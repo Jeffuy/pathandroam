@@ -252,6 +252,8 @@ Route 343 also serves Bunratty. The [Bunratty bus and ticket guide](/ireland/lim
 
 You can also return to the [Limerick Travel Guide](/ireland/limerick) for the wider destination overview.
 
+Heading north from the terminal? See the [Shannon Airport to Galway guide](/ireland/galway/shannon-airport-to-galway) for the direct coach and late-arrival options.
+
 ## Frequently asked questions
 
 ### Is there a direct bus from Shannon Airport to Limerick?

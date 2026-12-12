@@ -1,4 +1,34 @@
 const editorialImages = {
+  "/images/galway/long-walk.webp": {
+    alt: "The colourful houses of Galway’s Long Walk along the waterfront",
+    credit: {
+      author: "Nadia Prigoda-Lee",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:The_Long_Walk,_Galway.jpg",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/galway/kylemore-abbey.webp": {
+    alt: "Kylemore Abbey on the lakeshore beneath the Connemara hills",
+    credit: {
+      author: "Dieglop",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:County_Galway_-_Kylemore_Abbey_-_20180707130302.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/galway/diamond-hill.webp": {
+    alt: "Hikers on Diamond Hill above the hills and coastline of Connemara",
+    credit: {
+      author: "Karie Kuiper",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Connemara_National_Park_Diamond_Hill.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
   "/images/limerick/king-johns-castle.webp": {
     alt: "King John's Castle beside the River Shannon in Limerick",
     credit: {

@@ -179,7 +179,18 @@
     "priority": "primary",
     "notes": "Confirm the selected vehicle and pickup details.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:41:47.821Z"
+    "attemptedAt": "2026-12-11T23:41:47.821Z",
+    "placements": [
+      {
+        "route": "/ireland/galway/shannon-airport-to-galway",
+        "path": "content/articles/ireland/galway/shannon-airport-to-galway.md",
+        "key": "gettransfer-shannon-aa0f88c8428513abf584",
+        "provider": "gettransfer",
+        "url": "https://gettransfer.tpx.lv/zDBkoMRC",
+        "label": "Compare transfer quotes",
+        "context": "airport-transfer"
+      }
+    ]
   },
   {
     "affiliateKey": "kiwitaxi-shannon-20e35b25d535bc05fb9d",
@@ -231,7 +242,18 @@
     "priority": "primary",
     "notes": "Exact city destination from the official airport transfer page.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:39:39.278Z"
+    "attemptedAt": "2026-12-11T23:39:39.278Z",
+    "placements": [
+      {
+        "route": "/ireland/galway/shannon-airport-to-galway",
+        "path": "content/articles/ireland/galway/shannon-airport-to-galway.md",
+        "key": "kiwitaxi-shannon-31c361aec6329ef64e75",
+        "provider": "kiwitaxi",
+        "url": "https://kiwitaxi.tpx.lv/cBiuytl5",
+        "label": "Check Shannon to Galway transfer prices",
+        "context": "airport-transfer"
+      }
+    ]
   },
   {
     "affiliateKey": "viator-shannon-106a74e872bde5f08145",

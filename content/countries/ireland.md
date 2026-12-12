@@ -1,7 +1,7 @@
 ---
-title: "Ireland Travel Planning: Start in Limerick"
+title: "Ireland Travel Planning: Limerick and Galway"
 slug: ireland
-description: My Ireland guides start in Limerick, with walking routes, Shannon Airport transport and day trips you can plan without a car.
+description: Plan a car-free trip in western Ireland. Compare Limerick and Galway as bases for walking days, Shannon Airport arrivals and trips to the coast and countryside.
 country: Ireland
 city:
 region: Europe
@@ -10,7 +10,7 @@ primaryKeyword: ireland travel guide
 secondaryKeywords:
   - ireland trip planning
 publishedAt: 2026-08-07
-updatedAt: 2026-10-28
+updatedAt: 2026-12-11
 author: mara-vale
 heroImage: /images/destinations/ireland-coast-placeholder.webp
 heroAlt: Illustrative green coastal landscape with a winding road
@@ -22,19 +22,24 @@ affiliateKeys: []
 heroIllustrative: true
 relatedRoutes:
   - /ireland/limerick
+  - /ireland/galway
   - /ireland/limerick/limerick-without-a-car
 sources: []
 ---
 
-## Where I would start
+## Choose between Limerick and Galway
 
-My Ireland guides currently focus on Limerick and trips you can plan from there. If that is part of your route, I would work out your arrival, give the city some time on foot and then choose the day trips that fit the connections available.
+Start in Limerick if you want a city day by the Shannon and straightforward outings to Adare or Bunratty. Choose Galway if your plans lean towards Connemara, the Aran Islands or a tour to the Cliffs of Moher. Both cities work without a car. The trips you can make easily from each one are different.
 
 The [Limerick city guide](/ireland/limerick) brings the sights and planning choices together. Use it to decide how much time to allow, then follow the more detailed guides for the journeys you need. Each has a different job: a walking itinerary for the city, transport instructions for an independent trip, or a comparison of organised options.
+
+The [Galway travel guide](/ireland/galway) starts with arriving and getting around the centre and Salthill. Its [car-free day trips](/ireland/galway/best-day-trips-from-galway-without-a-car) compare the places where public transport gives you plenty of time with the trips where a guided route simplifies the day.
 
 ## Sort out the airport journey first
 
 Arriving through Shannon? My [Shannon Airport to Limerick guide](/ireland/limerick/shannon-airport-to-limerick) compares buses, taxis and transfers, including what to check if your flight arrives late. I would settle that part before deciding where to stay, especially if the onward bus or walk with luggage matters to you.
+
+Heading north instead? [Shannon Airport to Galway](/ireland/galway/shannon-airport-to-galway) covers the direct Expressway coach and the options for a late arrival.
 
 For the rest of the stay, [getting around Limerick without a car](/ireland/limerick/limerick-without-a-car) covers walking, local buses and the limits of using the city as a base. Being able to walk around the centre does not make every trip into the countryside equally straightforward.
 
@@ -45,6 +50,8 @@ I would avoid treating Limerick only as the place to catch a tour bus. The [one-
 If you prefer to choose individual sights rather than follow a schedule, start with the [things to see in Limerick](/ireland/limerick#things-to-see-in-limerick).
 
 ## Choose a day trip by the journey it needs
+
+The [Limerick day-trip guide](/ireland/limerick/best-day-trips-from-limerick-without-a-car) helps choose between shorter outings and a full day. For Galway departures, compare [Cliffs of Moher tours](/ireland/galway/cliffs-of-moher-tours-from-galway) and [Connemara and Kylemore Abbey tours](/ireland/galway/connemara-and-kylemore-abbey-tours-from-galway).
 
 | The kind of day you want | Guide I would use | Main planning question |
 | --- | --- | --- |

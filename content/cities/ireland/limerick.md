@@ -26,6 +26,7 @@ affiliateDisclosure: false
 affiliateKeys: []
 relatedRoutes:
   - /ireland
+  - /ireland/limerick/best-day-trips-from-limerick-without-a-car
   - /ireland/limerick/limerick-without-a-car
   - /ireland/limerick/one-day-itinerary
   - /ireland/limerick/shannon-airport-to-limerick
@@ -128,6 +129,8 @@ Without a car, I would put a central location ahead of parking. Look at the city
 Clayton Hotel Limerick and Limerick Strand Hotel are examples of riverfront locations, not personal hotel recommendations. I have not added a stay review here. The useful comparison is whether a property makes the centre, station and evening venues accessible without arranging transport for every outing.
 
 ## Day trips from Limerick
+
+My [car-free day trips from Limerick](/ireland/limerick/best-day-trips-from-limerick-without-a-car) compares the easy half-days with trips that need a full day or a planned connection.
 
 For a shorter outing, I would compare [Adare by direct bus](/ireland/limerick/limerick-to-adare-without-a-car) with [Bunratty Castle and Folk Park](/ireland/limerick/limerick-to-bunratty-castle-without-a-car). Adare suits a compact village visit; Bunratty needs time for both the admission plan and the grounds.
 

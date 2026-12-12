@@ -22,39 +22,57 @@ Protect the bus and car-free intents that already show visibility, especially Bu
 
 ## Publication roadmap
 
-These are working titles. Validate the title, geographic scope, search intent, available exact affiliate URLs and overlap before publishing. Upcoming hubs are Galway, Killarney, Dublin, Italy and Rome. Only publish useful hubs with qualifying live guides.
+Validate the title, geographic scope, search intent, available exact affiliate URLs and overlap before publishing. The Galway hub accompanies the first international growth release. Upcoming hubs are Killarney, Dublin, Italy and Rome. Only publish useful hubs with qualifying live guides.
+
+### International growth phase 1
+
+- [Cliffs of Moher tours from Galway](/ireland/galway/cliffs-of-moher-tours-from-galway) compares a half-day coach, a longer Burren route and an island cruise. The overlapping second half-day product was omitted.
+- [Day trips from Limerick without a car](/ireland/limerick/best-day-trips-from-limerick-without-a-car) links the existing independent transport and tour guides to a single planning page. It reuses six approved Klook, GetTransfer and KKday offers.
+- [Shannon Airport to Galway](/ireland/galway/shannon-airport-to-galway) leads with Expressway Route 51 and compares the two exact-route transfers from Kiwitaxi and GetTransfer.
+- [Connemara and Kylemore Abbey tours from Galway](/ireland/galway/connemara-and-kylemore-abbey-tours-from-galway) compares three cataloged Klook tours by their estate stop, village stops and sheepdog demonstration.
+- [Day trips from Galway without a car](/ireland/galway/best-day-trips-from-galway-without-a-car) compares tours with independent trips by bus, rail and ferry. It reuses three Klook offers from the two tour guides.
+- The [Galway travel hub](/ireland/galway) covers arrival, walking, day trips and tours. The Ireland hub introduces both Galway and Limerick. The homepage, navigation and sitemap discover the new published content through the existing inventory.
+
+The five guides use 14 distinct approved URLs across 17 frontmatter placements. The catalog records each article route and exact URL. No offers were generated for this release. Future commercial work includes separate estate and ferry options, broader accommodation choice, and exact-route rail and coach offers where approved. The current priorities are the Aran Islands ferry guide, car-free stays in Galway and Limerick, and independent Limerick–Galway transport.
+
+The local release audit checked 24 HTTP pages and 34 browser views, with a final four-view review of the two adjusted tour guides. All five guides place the first affiliate link after the answer and disclosure. Measured from the document top with disclosures closed:
+
+| Guide | First CTA at 390 × 844 | First CTA at 1440 × 900 |
+| --- | ---: | ---: |
+| Cliffs of Moher tours from Galway | 1,141 px | 1,031 px |
+| Day trips from Limerick | 978 px | 920 px |
+| Shannon Airport to Galway | 1,112 px | 975 px |
+| Connemara and Kylemore Abbey tours from Galway | 1,092 px | 1,002 px |
+| Day trips from Galway | 1,011 px | 954 px |
+
+The browser check covered keyboard disclosures, mobile sticky controls, image loading and table scrolling while blocking external requests. The editorial preservation audit allowed the Ireland title and description to describe both clusters. The original article metadata, 54 image references, 17 affiliate placements, both widgets and the exact Drive loader matched the baseline. The dated growth inventory captures 13 articles, including all five new guides.
 
 ### Batch 1
 
-1. Best Cliffs of Moher Tours from Galway
-2. Shannon Airport to Galway: Bus, Taxi and Private Transfers
-3. Best Day Trips from Limerick Without a Car
-4. Where to Stay in Limerick Without a Car
-5. Limerick to Galway: Bus or Train?
+1. Where to Stay in Limerick Without a Car
+2. Limerick to Galway: Bus or Train?
 
 ### Batch 2
 
-6. Aran Islands Day Trip from Galway: Ferry or Guided Tour?
-7. Best Connemara and Kylemore Abbey Tours from Galway
-8. Best Day Trips from Galway Without a Car
-9. Where to Stay in Galway Without a Car
-10. Best Ring of Kerry Tours from Killarney
+3. Aran Islands Day Trip from Galway: Ferry or Guided Tour?
+4. Where to Stay in Galway Without a Car
+5. Best Ring of Kerry Tours from Killarney
 
 ### Batch 3
 
-11. Best Dingle Peninsula Tours from Killarney
-12. Limerick to Killarney Without a Car
-13. Dublin Airport to Galway: Direct Bus and Transfer Options
-14. Dublin Airport to Limerick: Bus, Train and Private Transfers
-15. Rome Fiumicino Airport to the City Centre at Night
+6. Best Dingle Peninsula Tours from Killarney
+7. Limerick to Killarney Without a Car
+8. Dublin Airport to Galway: Direct Bus and Transfer Options
+9. Dublin Airport to Limerick: Bus, Train and Private Transfers
+10. Rome Fiumicino Airport to the City Centre at Night
 
 ### Batch 4
 
-16. Ciampino Airport to Rome: Bus, Train or Private Transfer?
-17. Luggage Storage Near Rome Termini: Best Options Compared
-18. Tivoli Day Trip from Rome: Villa d'Este and Hadrian's Villa
-19. Ostia Antica Day Trip from Rome Without a Car
-20. Rome Airport to Civitavecchia Cruise Port: Train or Private Transfer?
+11. Ciampino Airport to Rome: Bus, Train or Private Transfer?
+12. Luggage Storage Near Rome Termini: Best Options Compared
+13. Tivoli Day Trip from Rome: Villa d'Este and Hadrian's Villa
+14. Ostia Antica Day Trip from Rome Without a Car
+15. Rome Airport to Civitavecchia Cruise Port: Train or Private Transfer?
 
 ## Foundation verification, 10 December 2026
 

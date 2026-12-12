@@ -159,12 +159,17 @@ async function main() {
       let incoming;
       if (command === "sync-existing") {
         const { legacyRecords } = await import("./legacy.mjs");
-        incoming = await legacyRecords();
+        const generatedKeys = new Set(current.filter(row => row.status === "GENERATED").map(row => row.affiliateKey));
+        incoming = await legacyRecords({ excludeKeys: generatedKeys });
         const legacy = new Map(current.filter(row => row.status === "EXISTING").map(row => [row.affiliateKey, row]));
         for (const item of incoming) {
           const prior = legacy.get(item.affiliateKey);
           if (prior) {
             item.relevantPublications = [...new Set([...item.relevantPublications, ...prior.relevantPublications])].sort();
+            const latestPlacements = item.placements;
+            Object.assign(item, prior, { relevantPublications: item.relevantPublications });
+            item.placements = [...new Map([...prior.placements, ...latestPlacements]
+              .map(placement => [JSON.stringify(placement), placement])).values()];
           }
         }
         // Keep historical products even when removed from public editorial placements.

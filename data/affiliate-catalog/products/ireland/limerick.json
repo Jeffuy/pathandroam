@@ -31,6 +31,15 @@
         "url": "https://gettransfer.tpx.lv/eiXDp7uX",
         "label": "Check private transfer options from Limerick",
         "context": "private-transfer"
+      },
+      {
+        "route": "/ireland/limerick/best-day-trips-from-limerick-without-a-car",
+        "path": "content/articles/ireland/limerick/best-day-trips-from-limerick-without-a-car.md",
+        "key": "adare-gettransfer-private",
+        "provider": "gettransfer",
+        "url": "https://gettransfer.tpx.lv/eiXDp7uX",
+        "label": "Request a private quote for Adare",
+        "context": "private-transfer"
       }
     ]
   },
@@ -65,6 +74,15 @@
         "provider": "kkday",
         "url": "https://kkday.tpx.lv/0gtkiwxY",
         "label": "Check custom private day-trip options",
+        "context": "private-day-trip"
+      },
+      {
+        "route": "/ireland/limerick/best-day-trips-from-limerick-without-a-car",
+        "path": "content/articles/ireland/limerick/best-day-trips-from-limerick-without-a-car.md",
+        "key": "adare-kkday-private-day-trip",
+        "provider": "kkday",
+        "url": "https://kkday.tpx.lv/0gtkiwxY",
+        "label": "View the custom day-trip option",
         "context": "private-day-trip"
       }
     ]
@@ -511,6 +529,15 @@
         "url": "https://www.klook.com/activity/123191-cliffs-of-moher-tour-from-limerick/?aid=api%7C13694%7C4b50e22f99d9403080b9cf5d4-761778%7Cpid%7C761778&spm=Home.SearchSuggest_LIST&aff_pid=761778&aff_sid=&aff_adid=1375100&utm_content=&aff_klick_id=137455677468-api%7C13694%7C4b50e22f99d9403080b9cf5d4-761778%7Cpid%7C761778-1375100-c482eca",
         "label": "Check Cliffs of Moher tours from Limerick",
         "context": "tour"
+      },
+      {
+        "route": "/ireland/limerick/best-day-trips-from-limerick-without-a-car",
+        "path": "content/articles/ireland/limerick/best-day-trips-from-limerick-without-a-car.md",
+        "key": "cliffs-of-moher-tour-from-limerick-klook",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/A9P7tkqw",
+        "label": "View the tour from Limerick",
+        "context": "day-tour"
       }
     ],
     "approvedAlternates": [
@@ -648,6 +675,15 @@
         "provider": "gettransfer",
         "url": "https://gettransfer.tpx.lv/2QYj4Lv8",
         "label": "Check private transfer options from Limerick",
+        "context": "private-transfer"
+      },
+      {
+        "route": "/ireland/limerick/best-day-trips-from-limerick-without-a-car",
+        "path": "content/articles/ireland/limerick/best-day-trips-from-limerick-without-a-car.md",
+        "key": "limerick-cliffs-private-transfer-gettransfer",
+        "provider": "gettransfer",
+        "url": "https://gettransfer.tpx.lv/2QYj4Lv8",
+        "label": "Compare a private quote to the Cliffs",
         "context": "private-transfer"
       }
     ]
@@ -838,6 +874,15 @@
         "provider": "klook",
         "url": "https://klook.tpx.lv/6Dn9B7yO",
         "label": "Check Ring of Kerry tour prices and availability on Klook",
+        "context": "day-tour"
+      },
+      {
+        "route": "/ireland/limerick/best-day-trips-from-limerick-without-a-car",
+        "path": "content/articles/ireland/limerick/best-day-trips-from-limerick-without-a-car.md",
+        "key": "ring-of-kerry-from-limerick-klook",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/6Dn9B7yO",
+        "label": "View the Ring of Kerry coach itinerary",
         "context": "day-tour"
       }
     ]
