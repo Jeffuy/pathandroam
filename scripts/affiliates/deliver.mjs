@@ -30,7 +30,7 @@ function asMarkdown(records, publications) {
   const clean = value => String(value).replaceAll("|", "\\|");
   const names = items => items.length ? items.slice(0, 3).map(item => clean(item.productName + " (" + item.provider + ")")).join("<br>") : "—";
   const lines = [
-    "# Coverage for the next twenty guides", "",
+    "# Affiliate catalog coverage by guide", "",
     "Commercial readiness is a drafting signal based on an exact primary offer or a usable primary search where applicable. Review offers, operating hours and booking conditions before publication.",
     "",
     "| Guide | Products | Existing | Generated | Linked providers | Primary decision and available options | Alternatives | Pending links | Commercial readiness |",

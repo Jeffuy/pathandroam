@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "airalo-croatia-115caa872993c9f27539",
+    "productId": null,
+    "provider": "Airalo",
+    "productName": "Croatia eSIM plans",
+    "country": "Croatia",
+    "city": null,
+    "origin": null,
+    "destination": "Croatia",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://www.airalo.com/croatia-esim",
+    "affiliateUrl": "https://airalo.tpx.lv/c1TmyE2J",
+    "subId": "pnr-airalo-croatia-115caa872993c9f27539",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:47:31.463Z",
+    "source": "https://www.airalo.com/local-esim",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-croatia-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific or regional coverage. Compare supported networks and package conditions before publication.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:47:31.463Z"
+  }
+]

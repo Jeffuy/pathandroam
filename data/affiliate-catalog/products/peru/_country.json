@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "airalo-peru-32a19668e82b70fa21dc",
+    "productId": null,
+    "provider": "Airalo",
+    "productName": "Peru eSIM plans",
+    "country": "Peru",
+    "city": null,
+    "origin": null,
+    "destination": "Peru",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://www.airalo.com/peru-esim",
+    "affiliateUrl": "https://airalo.tpx.lv/uUyt81r8",
+    "subId": "pnr-airalo-peru-32a19668e82b70fa21dc",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:47:35.465Z",
+    "source": "https://www.airalo.com/local-esim",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-peru-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific or regional coverage. Compare supported networks and package conditions before publication.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:47:35.465Z"
+  }
+]

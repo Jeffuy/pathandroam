@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "airalo-iceland-28c95c83c4024fe2826c",
+    "productId": null,
+    "provider": "Airalo",
+    "productName": "Iceland eSIM plans",
+    "country": "Iceland",
+    "city": null,
+    "origin": null,
+    "destination": "Iceland",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://www.airalo.com/iceland-esim",
+    "affiliateUrl": "https://airalo.tpx.lv/nBdnPtE0",
+    "subId": "pnr-airalo-iceland-28c95c83c4024fe2826c",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:47:33.464Z",
+    "source": "https://www.airalo.com/local-esim",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-iceland-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific or regional coverage. Compare supported networks and package conditions before publication.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:47:33.464Z"
+  }
+]

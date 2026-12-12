@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "tiqets-girona-05faa55ca1abde83b98c",
+    "productId": "1112022",
+    "provider": "Tiqets",
+    "productName": "Girona Airport Roundtrip",
+    "country": "Spain",
+    "city": "Girona",
+    "origin": null,
+    "destination": "Girona",
+    "category": "attraction-ticket",
+    "productType": "product",
+    "originalUrl": "https://www.tiqets.com/en/girona-attractions-c66285/tickets-for-girona-airport-roundtrip-p1112022/",
+    "affiliateUrl": "https://tiqets.tpx.lv/ZpQvgUnQ",
+    "subId": "pnr-tiqets-girona-05faa55ca1abde83b98c",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:46:32.783Z",
+    "source": "https://www.tiqets.com/en/girona-attractions-c66285/",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-girona-attraction-tickets"
+    ],
+    "priority": "secondary",
+    "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:46:32.783Z"
+  }
+]

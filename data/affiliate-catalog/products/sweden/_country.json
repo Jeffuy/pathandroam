@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "airalo-sweden-69caadf6f8e800f3b34c",
+    "productId": null,
+    "provider": "Airalo",
+    "productName": "Sweden eSIM plans",
+    "country": "Sweden",
+    "city": null,
+    "origin": null,
+    "destination": "Sweden",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://www.airalo.com/sweden-esim",
+    "affiliateUrl": "https://airalo.tpx.lv/ZsI8cORR",
+    "subId": "pnr-airalo-sweden-69caadf6f8e800f3b34c",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:47:37.233Z",
+    "source": "https://www.airalo.com/local-esim",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-sweden-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific or regional coverage. Compare supported networks and package conditions before publication.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:47:37.233Z"
+  }
+]

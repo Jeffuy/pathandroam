@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "airalo-uruguay-60196eaf1509702f2ba1",
+    "productId": null,
+    "provider": "Airalo",
+    "productName": "Uruguay eSIM plans",
+    "country": "Uruguay",
+    "city": null,
+    "origin": null,
+    "destination": "Uruguay",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://www.airalo.com/uruguay-esim",
+    "affiliateUrl": "https://airalo.tpx.lv/Mkl69gAM",
+    "subId": "pnr-airalo-uruguay-60196eaf1509702f2ba1",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:47:37.233Z",
+    "source": "https://www.airalo.com/local-esim",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-uruguay-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific or regional coverage. Compare supported networks and package conditions before publication.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:47:37.233Z"
+  }
+]

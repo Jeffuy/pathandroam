@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "airalo-czechia-67371f156dab395ce9f1",
+    "productId": null,
+    "provider": "Airalo",
+    "productName": "Czechia eSIM plans",
+    "country": "Czechia",
+    "city": null,
+    "origin": null,
+    "destination": "Czechia",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://www.airalo.com/czech-republic-esim",
+    "affiliateUrl": "https://airalo.tpx.lv/ySydiJcq",
+    "subId": "pnr-airalo-czechia-67371f156dab395ce9f1",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:47:31.463Z",
+    "source": "https://www.airalo.com/local-esim",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-czechia-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific or regional coverage. Compare supported networks and package conditions before publication.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:47:31.463Z"
+  }
+]

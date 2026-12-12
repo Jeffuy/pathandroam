@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "tiqets-krakow-08d7461b6fb9fa1f8ea2",
+    "productId": "1015504",
+    "provider": "Tiqets",
+    "productName": "The Krakow Pass",
+    "country": "Poland",
+    "city": "Kraków",
+    "origin": null,
+    "destination": "Kraków",
+    "category": "city-pass",
+    "productType": "product",
+    "originalUrl": "https://www.tiqets.com/en/krakow-attractions-c46/the-krakow-pass-p1015504/",
+    "affiliateUrl": "https://tiqets.tpx.lv/Ih3pV7nU",
+    "subId": "pnr-tiqets-krakow-08d7461b6fb9fa1f8ea2",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:46:21.755Z",
+    "source": "https://www.tiqets.com/en/krakow-attractions-c46/",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-krakow-passes-and-combination-tickets"
+    ],
+    "priority": "secondary",
+    "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:46:21.755Z"
+  }
+]

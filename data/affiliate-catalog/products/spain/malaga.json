@@ -1,0 +1,80 @@
+[
+  {
+    "affiliateKey": "economybookings-malaga-0061e4c2b22240463f5c",
+    "productId": null,
+    "provider": "EconomyBookings",
+    "productName": "Car Rental at Malaga Airport (AGP)",
+    "country": "Spain",
+    "city": "Malaga",
+    "origin": "Malaga Airport (AGP)",
+    "destination": "Malaga",
+    "category": "car-rental",
+    "productType": "search",
+    "originalUrl": "https://www.economybookings.com/car-rental/europe/spain-mainland/malaga/agp",
+    "affiliateUrl": "https://economybookings.tpx.lv/gzFQrbRU",
+    "subId": "pnr-economybookings-malaga-0061e4c2b22240463f5c",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:45:25.744Z",
+    "source": "https://www.economybookings.com/car-rental/europe/spain-mainland/malaga/agp",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-malaga-airport-car-hire"
+    ],
+    "priority": "secondary",
+    "notes": "Airport-origin or named market booking search. Select the destination and pickup details when quoting.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:45:25.744Z"
+  },
+  {
+    "affiliateKey": "kiwitaxi-malaga-8c2e20edeade06799e4e",
+    "productId": null,
+    "provider": "Kiwitaxi",
+    "productName": "Malaga Airport (AGP) to Malaga private transfer",
+    "country": "Spain",
+    "city": "Malaga",
+    "origin": "Malaga Airport (AGP)",
+    "destination": "Malaga",
+    "category": "airport-transfer",
+    "productType": "product",
+    "originalUrl": "https://kiwitaxi.com/en/spain/cheap-malaga-airport-transfers",
+    "affiliateUrl": "https://kiwitaxi.tpx.lv/ytH5Ek0Z",
+    "subId": "pnr-kiwitaxi-malaga-8c2e20edeade06799e4e",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:45:50.395Z",
+    "source": "https://kiwitaxi.com/en/spain/cheap-malaga-airport-transfers",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-malaga-airport-transfers"
+    ],
+    "priority": "secondary",
+    "notes": "First-party Kiwitaxi product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:45:50.395Z"
+  },
+  {
+    "affiliateKey": "welcome-pickups-malaga-1f3f50abe44e1d87904c",
+    "productId": null,
+    "provider": "Welcome Pickups",
+    "productName": "Malaga Airport Transfer | Book Online",
+    "country": "Spain",
+    "city": "Malaga",
+    "origin": "Malaga Airport (AGP)",
+    "destination": null,
+    "category": "airport-transfer",
+    "productType": "search",
+    "originalUrl": "https://www.welcomepickups.com/malaga/airport-transfer/",
+    "affiliateUrl": "https://tpx.lv/x4PVKktG",
+    "subId": "pnr-welcome-pickups-malaga-1f3f50abe44e1d87904c",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:47:27.647Z",
+    "source": "https://www.welcomepickups.com/malaga/airport-transfer/",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-malaga-airport-transfers"
+    ],
+    "priority": "secondary",
+    "notes": "Airport-origin or named market booking search. Select the destination and pickup details when quoting.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:47:27.647Z"
+  }
+]

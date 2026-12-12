@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "airalo-indonesia-4e4f9167994f3a27eb4d",
+    "productId": null,
+    "provider": "Airalo",
+    "productName": "Indonesia eSIM plans",
+    "country": "Indonesia",
+    "city": null,
+    "origin": null,
+    "destination": "Indonesia",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://www.airalo.com/indonesia-esim",
+    "affiliateUrl": "https://airalo.tpx.lv/wqY4Kk6F",
+    "subId": "pnr-airalo-indonesia-4e4f9167994f3a27eb4d",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:47:33.464Z",
+    "source": "https://www.airalo.com/local-esim",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-indonesia-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific or regional coverage. Compare supported networks and package conditions before publication.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:47:33.464Z"
+  }
+]

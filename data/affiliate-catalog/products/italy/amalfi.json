@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "gettransfer-amalfi-3ca10b8a8f07d1302277",
+    "productId": null,
+    "provider": "GetTransfer",
+    "productName": "Amalfi to Sorrento private transfer",
+    "country": "Italy",
+    "city": "Amalfi",
+    "origin": "Amalfi",
+    "destination": "Sorrento",
+    "category": "private-transfer",
+    "productType": "product",
+    "originalUrl": "https://gettransfer.com/en/directions/italy/amalfi/populars/sorrento",
+    "affiliateUrl": "https://gettransfer.tpx.lv/ggs8fKWX",
+    "subId": "pnr-gettransfer-amalfi-3ca10b8a8f07d1302277",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:49:24.821Z",
+    "source": "https://gettransfer.com/en/directions/italy/amalfi/populars/sorrento",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-amalfi-to-sorrento-private-transfer"
+    ],
+    "priority": "primary",
+    "notes": "Public route-specific offer. Confirm the pickup point, quote and wait terms before publication.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:49:24.821Z"
+  }
+]

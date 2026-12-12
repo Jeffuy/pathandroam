@@ -1,0 +1,80 @@
+[
+  {
+    "affiliateKey": "tiqets-bruges-5e0f2e6620db8d832a38",
+    "productId": "975587",
+    "provider": "Tiqets",
+    "productName": "Choco-Story Bruges: Entry Ticket + Audio Guide",
+    "country": "Belgium",
+    "city": "Bruges",
+    "origin": null,
+    "destination": "Bruges",
+    "category": "attraction-ticket",
+    "productType": "product",
+    "originalUrl": "https://www.tiqets.com/en/bruges-attractions-c60844/tickets-for-choco-story-bruges-p975587/",
+    "affiliateUrl": "https://tiqets.tpx.lv/2EVgtfYs",
+    "subId": "pnr-tiqets-bruges-5e0f2e6620db8d832a38",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:45:59.328Z",
+    "source": "https://www.tiqets.com/en/choco-story-bruges-tickets-l146608/",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-bruges-attraction-tickets"
+    ],
+    "priority": "secondary",
+    "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:45:59.328Z"
+  },
+  {
+    "affiliateKey": "tiqets-bruges-80bd5ac2c91c36216a27",
+    "productId": "976324",
+    "provider": "Tiqets",
+    "productName": "Fries Museum Bruges",
+    "country": "Belgium",
+    "city": "Bruges",
+    "origin": null,
+    "destination": "Bruges",
+    "category": "museum-ticket",
+    "productType": "product",
+    "originalUrl": "https://www.tiqets.com/en/bruges-attractions-c60844/tickets-for-fries-museum-bruges-p976324/",
+    "affiliateUrl": "https://tiqets.tpx.lv/iSCcWo46",
+    "subId": "pnr-tiqets-bruges-80bd5ac2c91c36216a27",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:45:59.328Z",
+    "source": "https://www.tiqets.com/en/frietmuseum-brugge-tickets-l147078/",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-bruges-museum-tickets"
+    ],
+    "priority": "secondary",
+    "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:45:59.328Z"
+  },
+  {
+    "affiliateKey": "tiqets-bruges-8c687506cccc36e3a1b0",
+    "productId": "1012556",
+    "provider": "Tiqets",
+    "productName": "Workshop at Choco-Story Bruges",
+    "country": "Belgium",
+    "city": "Bruges",
+    "origin": null,
+    "destination": null,
+    "category": "guided-tour",
+    "productType": "product",
+    "originalUrl": "https://www.tiqets.com/en/bruges-attractions-c60844/tickets-for-workshop-in-choco-story-bruges-p1012556/",
+    "affiliateUrl": "https://tiqets.tpx.lv/yc53dKGd",
+    "subId": "pnr-tiqets-bruges-8c687506cccc36e3a1b0",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:45:59.328Z",
+    "source": "https://www.tiqets.com/en/choco-story-bruges-tickets-l146608/",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-bruges-guided-walks-and-visits"
+    ],
+    "priority": "secondary",
+    "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:45:59.328Z"
+  }
+]

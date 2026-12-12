@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "airalo-netherlands-25d7309857b3762b0efb",
+    "productId": null,
+    "provider": "Airalo",
+    "productName": "Netherlands eSIM plans",
+    "country": "Netherlands",
+    "city": null,
+    "origin": null,
+    "destination": "Netherlands",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://www.airalo.com/netherlands-esim",
+    "affiliateUrl": "https://airalo.tpx.lv/4qFvsNRp",
+    "subId": "pnr-airalo-netherlands-25d7309857b3762b0efb",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:47:35.465Z",
+    "source": "https://www.airalo.com/local-esim",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-netherlands-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific or regional coverage. Compare supported networks and package conditions before publication.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:47:35.465Z"
+  }
+]

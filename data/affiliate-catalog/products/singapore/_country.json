@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "airalo-singapore-5f9c17467249da4a712d",
+    "productId": null,
+    "provider": "Airalo",
+    "productName": "Singapore eSIM plans",
+    "country": "Singapore",
+    "city": null,
+    "origin": null,
+    "destination": "Singapore",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://www.airalo.com/singapore-esim",
+    "affiliateUrl": "https://airalo.tpx.lv/PlGvRlA6",
+    "subId": "pnr-airalo-singapore-5f9c17467249da4a712d",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:47:35.465Z",
+    "source": "https://www.airalo.com/local-esim",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-singapore-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific or regional coverage. Compare supported networks and package conditions before publication.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:47:35.465Z"
+  }
+]

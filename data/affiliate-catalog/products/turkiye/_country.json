@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "airalo-turkiye-c8fcc27f37b4f0deebf8",
+    "productId": null,
+    "provider": "Airalo",
+    "productName": "Türkiye eSIM plans",
+    "country": "Türkiye",
+    "city": null,
+    "origin": null,
+    "destination": "Türkiye",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://www.airalo.com/turkey-esim",
+    "affiliateUrl": "https://airalo.tpx.lv/a1UiW3D9",
+    "subId": "pnr-airalo-turkiye-c8fcc27f37b4f0deebf8",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:47:37.233Z",
+    "source": "https://www.airalo.com/local-esim",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-turkiye-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific or regional coverage. Compare supported networks and package conditions before publication.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:47:37.233Z"
+  }
+]

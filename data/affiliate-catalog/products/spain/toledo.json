@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "tiqets-toledo-891467918b19f15fccdc",
+    "productId": "1104459",
+    "provider": "Tiqets",
+    "productName": "Iluziona + Puy du Fou",
+    "country": "Spain",
+    "city": "Toledo",
+    "origin": null,
+    "destination": "Toledo",
+    "category": "attraction-ticket",
+    "productType": "product",
+    "originalUrl": "https://www.tiqets.com/en/toledo-attractions-c170113/tickets-for-iluziona-puy-du-fou-p1104459/",
+    "affiliateUrl": "https://tiqets.tpx.lv/xbRVWnIn",
+    "subId": "pnr-tiqets-toledo-891467918b19f15fccdc",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:46:39.648Z",
+    "source": "https://www.tiqets.com/en/toledo-attractions-c170113/",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-toledo-attraction-tickets"
+    ],
+    "priority": "secondary",
+    "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:46:39.648Z"
+  }
+]

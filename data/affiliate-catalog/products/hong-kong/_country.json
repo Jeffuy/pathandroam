@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "airalo-hong-kong-cf653ab2525e59369996",
+    "productId": null,
+    "provider": "Airalo",
+    "productName": "Hong Kong eSIM plans",
+    "country": "Hong Kong",
+    "city": null,
+    "origin": null,
+    "destination": "Hong Kong",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://www.airalo.com/hong-kong-esim",
+    "affiliateUrl": "https://airalo.tpx.lv/w3hGE2zT",
+    "subId": "pnr-airalo-hong-kong-cf653ab2525e59369996",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:47:33.464Z",
+    "source": "https://www.airalo.com/local-esim",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-hong-kong-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific or regional coverage. Compare supported networks and package conditions before publication.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:47:33.464Z"
+  }
+]

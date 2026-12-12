@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "airalo-norway-83c11f9ff3a093981aa2",
+    "productId": null,
+    "provider": "Airalo",
+    "productName": "Norway eSIM plans",
+    "country": "Norway",
+    "city": null,
+    "origin": null,
+    "destination": "Norway",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://www.airalo.com/norway-esim",
+    "affiliateUrl": "https://airalo.tpx.lv/zPCg2m2I",
+    "subId": "pnr-airalo-norway-83c11f9ff3a093981aa2",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:47:35.465Z",
+    "source": "https://www.airalo.com/local-esim",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-norway-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific or regional coverage. Compare supported networks and package conditions before publication.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:47:35.465Z"
+  }
+]

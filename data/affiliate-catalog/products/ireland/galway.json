@@ -853,6 +853,58 @@
     "attemptedAt": "2026-12-11T23:41:46.110Z"
   },
   {
+    "affiliateKey": "klook-galway-18d82423e16efffb593a",
+    "productId": "276778",
+    "provider": "Klook",
+    "productName": "Eyre Square Townhouse",
+    "country": "Ireland",
+    "city": "Galway",
+    "origin": null,
+    "destination": "Galway",
+    "category": "hotel",
+    "productType": "product",
+    "originalUrl": "https://www.klook.com/en-AE/hotels/detail/276778-eyre-square-townhouse/",
+    "affiliateUrl": "https://klook.tpx.lv/4QhsX3Xx",
+    "subId": "pnr-klook-galway-18d82423e16efffb593a",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:45:38.901Z",
+    "source": "https://www.klook.com/en-AE/hotels/detail/276778-eyre-square-townhouse/",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-galway-where-to-stay-without-a-car"
+    ],
+    "priority": "primary",
+    "notes": "First-party Klook product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:45:38.901Z"
+  },
+  {
+    "affiliateKey": "klook-galway-4191f15e16944ebab0a3",
+    "productId": "1114559",
+    "provider": "Klook",
+    "productName": "The Snug Townhouse",
+    "country": "Ireland",
+    "city": "Galway",
+    "origin": null,
+    "destination": "Galway",
+    "category": "hotel",
+    "productType": "product",
+    "originalUrl": "https://www.klook.com/en-CA/hotels/detail/1114559-the-snug-townhouse/",
+    "affiliateUrl": "https://klook.tpx.lv/B56PBTPd",
+    "subId": "pnr-klook-galway-4191f15e16944ebab0a3",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:45:38.901Z",
+    "source": "https://www.klook.com/en-CA/hotels/detail/1114559-the-snug-townhouse/",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-galway-where-to-stay-without-a-car"
+    ],
+    "priority": "primary",
+    "notes": "First-party Klook product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:45:38.901Z"
+  },
+  {
     "affiliateKey": "klook-galway-5182e957cd9c95eb25a2",
     "productId": "511639",
     "provider": "Klook",
@@ -1039,6 +1091,32 @@
         "context": "day-tour"
       }
     ]
+  },
+  {
+    "affiliateKey": "klook-galway-8e4f57ba6841ea2a2450",
+    "productId": "432244",
+    "provider": "Klook",
+    "productName": "Eyre Square Hotel",
+    "country": "Ireland",
+    "city": "Galway",
+    "origin": null,
+    "destination": "Galway",
+    "category": "hotel",
+    "productType": "product",
+    "originalUrl": "https://www.klook.com/hotels/detail/432244-eyre-square-hotel/",
+    "affiliateUrl": "https://klook.tpx.lv/9adfDIBk",
+    "subId": "pnr-klook-galway-8e4f57ba6841ea2a2450",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:45:38.901Z",
+    "source": "https://www.klook.com/hotels/detail/432244-eyre-square-hotel/",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-galway-where-to-stay-without-a-car"
+    ],
+    "priority": "primary",
+    "notes": "First-party Klook product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:45:38.901Z"
   },
   {
     "affiliateKey": "klook-galway-955fc33b206daa467e22",

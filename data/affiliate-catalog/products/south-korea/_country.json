@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "airalo-south-korea-ce79d33d44681961cb95",
+    "productId": null,
+    "provider": "Airalo",
+    "productName": "South Korea eSIM plans",
+    "country": "South Korea",
+    "city": null,
+    "origin": null,
+    "destination": "South Korea",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://www.airalo.com/south-korea-esim",
+    "affiliateUrl": "https://airalo.tpx.lv/SgvUTVWt",
+    "subId": "pnr-airalo-south-korea-ce79d33d44681961cb95",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:47:35.465Z",
+    "source": "https://www.airalo.com/local-esim",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-south-korea-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific or regional coverage. Compare supported networks and package conditions before publication.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:47:35.465Z"
+  }
+]

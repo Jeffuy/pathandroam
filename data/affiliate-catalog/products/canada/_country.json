@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "airalo-canada-97f415d667b2f8af1039",
+    "productId": null,
+    "provider": "Airalo",
+    "productName": "Canada eSIM plans",
+    "country": "Canada",
+    "city": null,
+    "origin": null,
+    "destination": "Canada",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://www.airalo.com/canada-esim",
+    "affiliateUrl": "https://airalo.tpx.lv/7O0PAsgF",
+    "subId": "pnr-airalo-canada-97f415d667b2f8af1039",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:47:31.463Z",
+    "source": "https://www.airalo.com/local-esim",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-canada-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific or regional coverage. Compare supported networks and package conditions before publication.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:47:31.463Z"
+  }
+]

@@ -1,5 +1,57 @@
 [
   {
+    "affiliateKey": "kiwitaxi-amsterdam-744df2f67f3d1773794e",
+    "productId": null,
+    "provider": "Kiwitaxi",
+    "productName": "Schiphol Airport (AMS) Taxi Transfer at a Fixed Price",
+    "country": "Netherlands",
+    "city": "Amsterdam",
+    "origin": "Schiphol Airport (AMS)",
+    "destination": null,
+    "category": "airport-transfer",
+    "productType": "search",
+    "originalUrl": "https://kiwitaxi.com/en/netherlands/schiphol-airport-transfers",
+    "affiliateUrl": "https://kiwitaxi.tpx.lv/5chqS52g",
+    "subId": "pnr-kiwitaxi-amsterdam-744df2f67f3d1773794e",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:45:48.110Z",
+    "source": "https://kiwitaxi.com/en/netherlands/schiphol-airport-transfers",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-amsterdam-airport-transfers"
+    ],
+    "priority": "secondary",
+    "notes": "Airport-origin or named market booking search. Select the destination and pickup details when quoting.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:45:48.110Z"
+  },
+  {
+    "affiliateKey": "kiwitaxi-amsterdam-a1abebdd2e04cbfc872d",
+    "productId": null,
+    "provider": "Kiwitaxi",
+    "productName": "Schiphol Airport (AMS) to Passenger Terminal Amsterdam private transfer",
+    "country": "Netherlands",
+    "city": "Amsterdam",
+    "origin": "Schiphol Airport (AMS)",
+    "destination": "Passenger Terminal Amsterdam",
+    "category": "airport-transfer",
+    "productType": "product",
+    "originalUrl": "https://kiwitaxi.com/en/netherlands/schiphol-airport-passenger-terminal-port",
+    "affiliateUrl": "https://kiwitaxi.tpx.lv/5YPTON03",
+    "subId": "pnr-kiwitaxi-amsterdam-a1abebdd2e04cbfc872d",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:45:50.395Z",
+    "source": "https://kiwitaxi.com/en/netherlands/schiphol-airport-passenger-terminal-port",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-amsterdam-airport-transfers"
+    ],
+    "priority": "secondary",
+    "notes": "First-party Kiwitaxi product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:45:50.395Z"
+  },
+  {
     "affiliateKey": "tiqets-amsterdam-00df37e12038bdbb48bd",
     "productId": "706076",
     "provider": "Tiqets",

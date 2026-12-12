@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "airalo-germany-dff9274713d18f47d4d4",
+    "productId": null,
+    "provider": "Airalo",
+    "productName": "Germany eSIM plans",
+    "country": "Germany",
+    "city": null,
+    "origin": null,
+    "destination": "Germany",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://www.airalo.com/germany-esim",
+    "affiliateUrl": "https://airalo.tpx.lv/A7TDQDh1",
+    "subId": "pnr-airalo-germany-dff9274713d18f47d4d4",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:47:33.464Z",
+    "source": "https://www.airalo.com/local-esim",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-germany-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific or regional coverage. Compare supported networks and package conditions before publication.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:47:33.464Z"
+  }
+]

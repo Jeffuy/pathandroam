@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "airalo-belgium-d03404a9e03560021e81",
+    "productId": null,
+    "provider": "Airalo",
+    "productName": "Belgium eSIM plans",
+    "country": "Belgium",
+    "city": null,
+    "origin": null,
+    "destination": "Belgium",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://www.airalo.com/belgium-esim",
+    "affiliateUrl": "https://airalo.tpx.lv/aryRA3UQ",
+    "subId": "pnr-airalo-belgium-d03404a9e03560021e81",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:47:31.463Z",
+    "source": "https://www.airalo.com/local-esim",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-belgium-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific or regional coverage. Compare supported networks and package conditions before publication.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:47:31.463Z"
+  }
+]

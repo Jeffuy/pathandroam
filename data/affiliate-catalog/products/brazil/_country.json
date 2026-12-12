@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "airalo-brazil-c164b00ad2016064a4ec",
+    "productId": null,
+    "provider": "Airalo",
+    "productName": "Brazil eSIM plans",
+    "country": "Brazil",
+    "city": null,
+    "origin": null,
+    "destination": "Brazil",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://www.airalo.com/brazil-esim",
+    "affiliateUrl": "https://airalo.tpx.lv/c358pPbE",
+    "subId": "pnr-airalo-brazil-c164b00ad2016064a4ec",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:47:31.463Z",
+    "source": "https://www.airalo.com/local-esim",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-brazil-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific or regional coverage. Compare supported networks and package conditions before publication.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:47:31.463Z"
+  }
+]

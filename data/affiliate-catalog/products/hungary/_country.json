@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "airalo-hungary-1bc829d6e2c147eac535",
+    "productId": null,
+    "provider": "Airalo",
+    "productName": "Hungary eSIM plans",
+    "country": "Hungary",
+    "city": null,
+    "origin": null,
+    "destination": "Hungary",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://www.airalo.com/hungary-esim",
+    "affiliateUrl": "https://airalo.tpx.lv/Bker3WfT",
+    "subId": "pnr-airalo-hungary-1bc829d6e2c147eac535",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:47:33.464Z",
+    "source": "https://www.airalo.com/local-esim",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-hungary-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific or regional coverage. Compare supported networks and package conditions before publication.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:47:33.464Z"
+  }
+]

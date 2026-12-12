@@ -1,0 +1,54 @@
+[
+  {
+    "affiliateKey": "economybookings-faro-07ae8cbfe3c3f3b92438",
+    "productId": null,
+    "provider": "EconomyBookings",
+    "productName": "Car Rental at Faro Airport (FAO)",
+    "country": "Portugal",
+    "city": "Faro",
+    "origin": "Faro Airport (FAO)",
+    "destination": "Faro",
+    "category": "car-rental",
+    "productType": "search",
+    "originalUrl": "https://www.economybookings.com/car-rental/europe/portugal/faro/fao",
+    "affiliateUrl": "https://economybookings.tpx.lv/F1oOfX7C",
+    "subId": "pnr-economybookings-faro-07ae8cbfe3c3f3b92438",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:45:25.744Z",
+    "source": "https://www.economybookings.com/car-rental/europe/portugal/faro/fao",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-faro-airport-car-hire"
+    ],
+    "priority": "secondary",
+    "notes": "Airport-origin or named market booking search. Select the destination and pickup details when quoting.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:45:25.744Z"
+  },
+  {
+    "affiliateKey": "kiwitaxi-faro-5354e17746036e1786d7",
+    "productId": null,
+    "provider": "Kiwitaxi",
+    "productName": "Taxi-transfer from Faro Airport (FAO) with fixed fare",
+    "country": "Portugal",
+    "city": "Faro",
+    "origin": "Faro Airport (FAO)",
+    "destination": null,
+    "category": "airport-transfer",
+    "productType": "search",
+    "originalUrl": "https://kiwitaxi.com/en/portugal/faro-airport",
+    "affiliateUrl": "https://kiwitaxi.tpx.lv/bP6NVy7Q",
+    "subId": "pnr-kiwitaxi-faro-5354e17746036e1786d7",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:45:50.395Z",
+    "source": "https://kiwitaxi.com/en/portugal/faro-airport",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-faro-airport-transfers"
+    ],
+    "priority": "secondary",
+    "notes": "Airport-origin or named market booking search. Select the destination and pickup details when quoting.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:45:50.395Z"
+  }
+]

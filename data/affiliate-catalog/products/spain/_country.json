@@ -1,0 +1,54 @@
+[
+  {
+    "affiliateKey": "airalo-spain-bd5d6da284474a79bf5c",
+    "productId": null,
+    "provider": "Airalo",
+    "productName": "Spain eSIM plans",
+    "country": "Spain",
+    "city": null,
+    "origin": null,
+    "destination": "Spain",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://www.airalo.com/spain-esim",
+    "affiliateUrl": "https://airalo.tpx.lv/LNSrYS3D",
+    "subId": "pnr-airalo-spain-bd5d6da284474a79bf5c",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:47:35.465Z",
+    "source": "https://www.airalo.com/local-esim",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-spain-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific or regional coverage. Compare supported networks and package conditions before publication.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:47:35.465Z"
+  },
+  {
+    "affiliateKey": "yesim-spain-0db383d4415943e2d43b",
+    "productId": null,
+    "provider": "Yesim",
+    "productName": "Spain eSIM plans",
+    "country": "Spain",
+    "city": null,
+    "origin": null,
+    "destination": "Spain",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://yesim.app/country/spain/",
+    "affiliateUrl": "https://yesim.tpx.lv/E4Gjepkf",
+    "subId": "pnr-yesim-spain-0db383d4415943e2d43b",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:49:22.899Z",
+    "source": "https://yesim.app/country/spain/",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-spain-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific package selection. No plan-specific links or assumed roaming allowances.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:49:22.899Z"
+  }
+]

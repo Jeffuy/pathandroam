@@ -1,0 +1,54 @@
+[
+  {
+    "affiliateKey": "airalo-united-kingdom-f2e2fb170b21630f3d79",
+    "productId": null,
+    "provider": "Airalo",
+    "productName": "United Kingdom eSIM plans",
+    "country": "United Kingdom",
+    "city": null,
+    "origin": null,
+    "destination": "United Kingdom",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://www.airalo.com/united-kingdom-esim",
+    "affiliateUrl": "https://airalo.tpx.lv/7cnZhEt9",
+    "subId": "pnr-airalo-united-kingdom-f2e2fb170b21630f3d79",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:47:37.233Z",
+    "source": "https://www.airalo.com/local-esim",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-united-kingdom-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific or regional coverage. Compare supported networks and package conditions before publication.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:47:37.233Z"
+  },
+  {
+    "affiliateKey": "yesim-united-kingdom-efd6bafbae6a5dbe1c44",
+    "productId": null,
+    "provider": "Yesim",
+    "productName": "United Kingdom eSIM plans",
+    "country": "United Kingdom",
+    "city": null,
+    "origin": null,
+    "destination": "United Kingdom",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://yesim.app/country/united-kingdom/",
+    "affiliateUrl": "https://yesim.tpx.lv/NmSKHDTk",
+    "subId": "pnr-yesim-united-kingdom-efd6bafbae6a5dbe1c44",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:49:22.899Z",
+    "source": "https://yesim.app/country/united-kingdom/",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-united-kingdom-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific package selection. No plan-specific links or assumed roaming allowances.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:49:22.899Z"
+  }
+]

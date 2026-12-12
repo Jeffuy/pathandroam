@@ -1,5 +1,57 @@
 [
   {
+    "affiliateKey": "kiwitaxi-porto-7c38f128d34fbf09e41a",
+    "productId": null,
+    "provider": "Kiwitaxi",
+    "productName": "Porto Airport (OPO) to Porto private transfer",
+    "country": "Portugal",
+    "city": "Porto",
+    "origin": "Porto Airport (OPO)",
+    "destination": "Porto",
+    "category": "airport-transfer",
+    "productType": "product",
+    "originalUrl": "https://kiwitaxi.com/en/portugal/porto-airport-porto",
+    "affiliateUrl": "https://kiwitaxi.tpx.lv/cwipIcYC",
+    "subId": "pnr-kiwitaxi-porto-7c38f128d34fbf09e41a",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:45:50.395Z",
+    "source": "https://kiwitaxi.com/en/portugal/porto-airport-porto",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-porto-airport-transfers"
+    ],
+    "priority": "secondary",
+    "notes": "First-party Kiwitaxi product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:45:50.395Z"
+  },
+  {
+    "affiliateKey": "klook-porto-94a52520724ade5be635",
+    "productId": "716840",
+    "provider": "Klook",
+    "productName": "Mercure Porto Centro Aliados",
+    "country": "Portugal",
+    "city": "Porto",
+    "origin": null,
+    "destination": "Porto",
+    "category": "hotel",
+    "productType": "product",
+    "originalUrl": "https://www.klook.com/en-SG/hotels/detail/716840-mercure-porto-centro-aliados/",
+    "affiliateUrl": "https://klook.tpx.lv/virFtWpz",
+    "subId": "pnr-klook-porto-94a52520724ade5be635",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:45:44.571Z",
+    "source": "https://www.klook.com/en-SG/hotels/detail/716840-mercure-porto-centro-aliados/",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-porto-where-to-stay-without-a-car"
+    ],
+    "priority": "secondary",
+    "notes": "First-party Klook product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:45:44.571Z"
+  },
+  {
     "affiliateKey": "tiqets-porto-01d69075c736c5afb1fe",
     "productId": "1038676",
     "provider": "Tiqets",
@@ -46,6 +98,32 @@
     "notes": null,
     "generationResult": "api-success",
     "attemptedAt": "2026-12-11T23:37:01.696Z"
+  },
+  {
+    "affiliateKey": "tiqets-porto-0dae93eec9fb0e284998",
+    "productId": "989324",
+    "provider": "Tiqets",
+    "productName": "Porto Train Tours: Entry Ticket",
+    "country": "Portugal",
+    "city": "Porto",
+    "origin": null,
+    "destination": null,
+    "category": "transport",
+    "productType": "product",
+    "originalUrl": "https://www.tiqets.com/en/porto-attractions-c76573/tickets-for-porto-magic-train-p989324/",
+    "affiliateUrl": "https://tiqets.tpx.lv/C5AYyfDw",
+    "subId": "pnr-tiqets-porto-0dae93eec9fb0e284998",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:46:21.755Z",
+    "source": "https://www.tiqets.com/en/porto-attractions-c76573/",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-porto-transport-tickets"
+    ],
+    "priority": "secondary",
+    "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:46:21.755Z"
   },
   {
     "affiliateKey": "tiqets-porto-1af04a55f8d74647776e",
@@ -142,6 +220,32 @@
     "notes": null,
     "generationResult": "api-success",
     "attemptedAt": "2026-12-11T23:37:03.663Z"
+  },
+  {
+    "affiliateKey": "tiqets-porto-45244c07373ad0889ac9",
+    "productId": "1093076",
+    "provider": "Tiqets",
+    "productName": "Fado Maior do Porto: Intimate Fado Concert",
+    "country": "Portugal",
+    "city": "Porto",
+    "origin": null,
+    "destination": "Porto",
+    "category": "attraction-ticket",
+    "productType": "product",
+    "originalUrl": "https://www.tiqets.com/en/porto-attractions-c76573/tickets-for-fado-maior-intimate-fado-concert-p1093076/",
+    "affiliateUrl": "https://tiqets.tpx.lv/Ze9AkW3T",
+    "subId": "pnr-tiqets-porto-45244c07373ad0889ac9",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:46:21.755Z",
+    "source": "https://www.tiqets.com/en/porto-attractions-c76573/",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-porto-attraction-tickets"
+    ],
+    "priority": "secondary",
+    "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:46:21.755Z"
   },
   {
     "affiliateKey": "tiqets-porto-5951655403af20a2bb98",
@@ -312,6 +416,32 @@
     "attemptedAt": "2026-12-11T23:37:03.663Z"
   },
   {
+    "affiliateKey": "tiqets-porto-c6bf4be5eec6a3a45543",
+    "productId": "1013362",
+    "provider": "Tiqets",
+    "productName": "Porto: Douro River Six Bridges Cruise from Ribeira",
+    "country": "Portugal",
+    "city": "Porto",
+    "origin": null,
+    "destination": null,
+    "category": "boat-trip",
+    "productType": "product",
+    "originalUrl": "https://www.tiqets.com/en/porto-attractions-c76573/tickets-for-boat-cruise-from-porto-six-bridges-p1013362/",
+    "affiliateUrl": "https://tiqets.tpx.lv/9YT3TzZq",
+    "subId": "pnr-tiqets-porto-c6bf4be5eec6a3a45543",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:46:21.755Z",
+    "source": "https://www.tiqets.com/en/porto-attractions-c76573/",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-porto-boat-trips"
+    ],
+    "priority": "secondary",
+    "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:46:21.755Z"
+  },
+  {
     "affiliateKey": "tiqets-porto-ca5ba3159f4bd226d17d",
     "productId": "978074",
     "provider": "Tiqets",
@@ -358,5 +488,57 @@
     "notes": null,
     "generationResult": "api-success",
     "attemptedAt": "2026-12-11T23:37:05.383Z"
+  },
+  {
+    "affiliateKey": "tiqets-porto-e713fc3a3a57b1067f76",
+    "productId": "1075477",
+    "provider": "Tiqets",
+    "productName": "Porto: A Casa do Fado - Sao Joao Novo",
+    "country": "Portugal",
+    "city": "Porto",
+    "origin": null,
+    "destination": "Porto",
+    "category": "attraction-ticket",
+    "productType": "product",
+    "originalUrl": "https://www.tiqets.com/en/porto-attractions-c76573/tickets-for-a-casa-do-fado-sao-joao-novo-p1075477/",
+    "affiliateUrl": "https://tiqets.tpx.lv/9PUeFfAb",
+    "subId": "pnr-tiqets-porto-e713fc3a3a57b1067f76",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:46:21.755Z",
+    "source": "https://www.tiqets.com/en/porto-attractions-c76573/",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-porto-attraction-tickets"
+    ],
+    "priority": "secondary",
+    "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:46:21.755Z"
+  },
+  {
+    "affiliateKey": "tiqets-porto-ecafe2bec96a086cfbbf",
+    "productId": "1109407",
+    "provider": "Tiqets",
+    "productName": "Porto: Fado Show at Destino Fado",
+    "country": "Portugal",
+    "city": "Porto",
+    "origin": null,
+    "destination": "Porto",
+    "category": "attraction-ticket",
+    "productType": "product",
+    "originalUrl": "https://www.tiqets.com/en/porto-attractions-c76573/tickets-for-porto-fado-show-at-destino-fado-p1109407/",
+    "affiliateUrl": "https://tiqets.tpx.lv/fcZsxwr9",
+    "subId": "pnr-tiqets-porto-ecafe2bec96a086cfbbf",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:46:23.797Z",
+    "source": "https://www.tiqets.com/en/porto-attractions-c76573/",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-porto-attraction-tickets"
+    ],
+    "priority": "secondary",
+    "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:46:23.797Z"
   }
 ]

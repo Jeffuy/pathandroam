@@ -1,19 +1,19 @@
 {
   "version": 1,
   "stats": {
-    "products": 611,
+    "products": 1285,
     "widgets": 2,
-    "affiliateLinks": 462,
+    "affiliateLinks": 1136,
     "pendingLinks": 131,
     "byStatus": {
       "EXISTING": 12,
-      "GENERATED": 450,
+      "GENERATED": 1124,
       "PENDING_APPROVAL": 127,
       "PENDING_GENERATION": 4,
       "UNSUPPORTED": 18
     },
     "byProvider": {
-      "Airalo": 2,
+      "Airalo": 41,
       "Aran Island Ferries": 3,
       "Booking.com": 56,
       "Bounce": 3,
@@ -23,130 +23,383 @@
       "Civitavecchia Port of Rome": 1,
       "Discover Cars": 1,
       "Dublin Coach": 1,
-      "EconomyBookings": 4,
+      "EconomyBookings": 13,
       "Expedia": 1,
       "Galway Tour Company": 1,
-      "GetTransfer": 3,
+      "GetTransfer": 5,
       "GetYourGuide": 20,
       "Hostelworld": 4,
       "Irish Rail": 1,
       "Irish Transfer": 2,
-      "Kiwitaxi": 10,
-      "KKday": 5,
-      "Klook": 38,
+      "Kiwitaxi": 40,
+      "KKday": 51,
+      "Klook": 77,
       "Omio": 4,
       "Parco Archeologico di Ostia Antica": 1,
       "Priority Pass": 3,
-      "Radical Storage": 3,
+      "Radical Storage": 10,
       "Rome Cruise Shuttle": 1,
       "Saily": 1,
-      "Tiqets": 395,
+      "Tiqets": 882,
       "Trenitalia": 1,
       "Viator": 37,
       "Villae": 1,
-      "Welcome Pickups": 1,
-      "Yesim": 1
+      "Welcome Pickups": 11,
+      "Yesim": 6
     },
     "byCountry": {
-      "Austria": 22,
-      "Czechia": 15,
-      "France": 35,
+      "Argentina": 7,
+      "Austria": 29,
+      "Belgium": 24,
+      "Brazil": 1,
+      "Canada": 1,
+      "Chile": 1,
+      "Croatia": 1,
+      "Czechia": 16,
+      "Denmark": 16,
+      "Europe": 1,
+      "Finland": 5,
+      "France": 46,
+      "Germany": 33,
       "Global": 2,
-      "Hungary": 2,
-      "Ireland": 178,
-      "Italy": 189,
-      "Netherlands": 31,
-      "Portugal": 47,
-      "Spain": 56,
-      "United Kingdom": 27,
-      "Vatican City": 7
+      "Greece": 22,
+      "Hong Kong": 1,
+      "Hungary": 3,
+      "Iceland": 1,
+      "Indonesia": 7,
+      "Ireland": 200,
+      "Italy": 286,
+      "Japan": 1,
+      "Malta": 1,
+      "Mexico": 20,
+      "Netherlands": 34,
+      "Norway": 1,
+      "Peru": 1,
+      "Poland": 2,
+      "Portugal": 70,
+      "Singapore": 30,
+      "Slovenia": 1,
+      "South Korea": 1,
+      "Spain": 129,
+      "Sweden": 1,
+      "Switzerland": 1,
+      "Taiwan": 1,
+      "Thailand": 8,
+      "Türkiye": 1,
+      "United Arab Emirates": 23,
+      "United Kingdom": 65,
+      "United States": 179,
+      "Uruguay": 1,
+      "Vatican City": 11
     },
     "byCity": {
-      "Austria / Vienna": 22,
+      "Argentina": 1,
+      "Argentina / Buenos Aires": 6,
+      "Austria": 1,
+      "Austria / Vienna": 28,
+      "Belgium": 1,
+      "Belgium / Bruges": 3,
+      "Belgium / Brussels": 20,
+      "Brazil": 1,
+      "Canada": 1,
+      "Chile": 1,
+      "Croatia": 1,
+      "Czechia": 1,
       "Czechia / Prague": 15,
-      "France / Paris": 35,
+      "Denmark": 1,
+      "Denmark / Copenhagen": 15,
+      "Europe": 1,
+      "Finland": 1,
+      "Finland / Helsinki": 4,
+      "France": 1,
+      "France / Nice": 6,
+      "France / Paris": 39,
+      "Germany": 1,
+      "Germany / Berlin": 27,
+      "Germany / Hamburg": 5,
       "Global": 2,
+      "Greece": 1,
+      "Greece / Athens": 21,
+      "Hong Kong": 1,
+      "Hungary": 1,
       "Hungary / Budapest": 2,
-      "Ireland": 1,
+      "Iceland": 1,
+      "Indonesia": 1,
+      "Indonesia / Bali": 6,
+      "Ireland": 2,
       "Ireland / Adare": 4,
       "Ireland / Bunratty": 1,
-      "Ireland / Cork": 5,
+      "Ireland / Cork": 11,
       "Ireland / Dingle": 2,
       "Ireland / Doolin": 1,
-      "Ireland / Dublin": 39,
-      "Ireland / Galway": 53,
-      "Ireland / Killarney": 26,
-      "Ireland / Limerick": 33,
+      "Ireland / Dublin": 48,
+      "Ireland / Galway": 56,
+      "Ireland / Killarney": 28,
+      "Ireland / Limerick": 34,
       "Ireland / Liscannor": 1,
       "Ireland / Shannon": 11,
       "Ireland / Waterford": 1,
-      "Italy": 1,
+      "Italy": 2,
+      "Italy / Amalfi": 1,
+      "Italy / Bari": 6,
+      "Italy / Bologna": 3,
       "Italy / Caserta": 1,
+      "Italy / Catania": 3,
       "Italy / Civitavecchia": 9,
       "Italy / Ercolano": 4,
-      "Italy / Florence": 31,
-      "Italy / Milan": 20,
-      "Italy / Naples": 20,
+      "Italy / Florence": 47,
+      "Italy / Genoa": 18,
+      "Italy / Milan": 25,
+      "Italy / Naples": 36,
       "Italy / Ostia Antica": 5,
+      "Italy / Palermo": 2,
       "Italy / Pisa": 1,
       "Italy / Pompeii": 2,
-      "Italy / Rome": 58,
+      "Italy / Rome": 75,
       "Italy / Sorrento": 1,
       "Italy / Tivoli": 2,
-      "Italy / Venice": 34,
-      "Netherlands / Amsterdam": 30,
+      "Italy / Venice": 43,
+      "Japan": 1,
+      "Malta": 1,
+      "Mexico": 1,
+      "Mexico / Cancun": 9,
+      "Mexico / Mexico City": 10,
+      "Netherlands": 1,
+      "Netherlands / Amsterdam": 32,
       "Netherlands / Volendam": 1,
-      "Portugal / Lisbon": 20,
-      "Portugal / Porto": 15,
+      "Norway": 1,
+      "Peru": 1,
+      "Poland": 1,
+      "Poland / Kraków": 1,
+      "Portugal": 2,
+      "Portugal / Faro": 2,
+      "Portugal / Lisbon": 32,
+      "Portugal / Porto": 22,
       "Portugal / Sintra": 8,
       "Portugal / Vila Nova de Gaia": 4,
-      "Spain / Barcelona": 35,
-      "Spain / Madrid": 20,
+      "Singapore": 1,
+      "Singapore / Singapore": 29,
+      "Slovenia": 1,
+      "South Korea": 1,
+      "Spain": 2,
+      "Spain / Barcelona": 49,
+      "Spain / Córdoba": 10,
+      "Spain / Girona": 1,
+      "Spain / Madrid": 27,
+      "Spain / Malaga": 3,
       "Spain / San Ildefonso": 1,
-      "United Kingdom / Belfast": 5,
-      "United Kingdom / Edinburgh": 1,
-      "United Kingdom / London": 20,
+      "Spain / Seville": 25,
+      "Spain / Toledo": 1,
+      "Spain / Valencia": 10,
+      "Sweden": 1,
+      "Switzerland": 1,
+      "Taiwan": 1,
+      "Thailand": 1,
+      "Thailand / Bangkok": 7,
+      "Türkiye": 1,
+      "United Arab Emirates": 1,
+      "United Arab Emirates / Dubai": 22,
+      "United Kingdom": 2,
+      "United Kingdom / Belfast": 9,
+      "United Kingdom / Edinburgh": 16,
+      "United Kingdom / Liverpool": 5,
+      "United Kingdom / London": 32,
       "United Kingdom / Windsor": 1,
-      "Vatican City / Vatican City": 7
+      "United States": 1,
+      "United States / Boston": 13,
+      "United States / Chicago": 22,
+      "United States / Las Vegas": 21,
+      "United States / Los Angeles": 18,
+      "United States / Miami": 21,
+      "United States / New York": 34,
+      "United States / Orlando": 15,
+      "United States / San Francisco": 34,
+      "Uruguay": 1,
+      "Vatican City / Vatican City": 11
     },
     "byCategory": {
       "activity": 1,
       "airport-lounge": 3,
-      "airport-transfer": 23,
+      "airport-transfer": 65,
       "apartment": 4,
-      "attraction-ticket": 157,
-      "boat-trip": 34,
+      "attraction-ticket": 397,
+      "boat-trip": 79,
       "bus": 15,
-      "car-rental": 5,
-      "city-pass": 26,
+      "car-rental": 14,
+      "city-pass": 64,
       "cycling": 1,
-      "day-trip": 76,
-      "esim": 4,
+      "day-trip": 142,
+      "esim": 48,
       "ferry": 4,
-      "food-tour": 22,
+      "food-tour": 39,
       "guesthouse": 2,
-      "guided-tour": 39,
+      "guided-tour": 97,
       "hostel": 5,
-      "hotel": 56,
-      "luggage-storage": 8,
-      "museum-ticket": 74,
+      "hotel": 82,
+      "luggage-storage": 15,
+      "museum-ticket": 131,
       "outdoor-activity": 1,
-      "private-transfer": 4,
+      "private-transfer": 5,
       "show": 29,
       "train": 3,
-      "transport": 15
+      "transport": 39
     }
   },
   "files": [
     {
-      "file": "products/austria/vienna.json",
-      "country": "Austria",
-      "city": "Vienna",
-      "products": 22,
+      "file": "products/argentina/_country.json",
+      "country": "Argentina",
+      "city": null,
+      "products": 1,
+      "providers": [
+        "Airalo"
+      ],
+      "publications": [
+        "exp2-argentina-esim-options"
+      ]
+    },
+    {
+      "file": "products/argentina/buenos-aires.json",
+      "country": "Argentina",
+      "city": "Buenos Aires",
+      "products": 6,
       "providers": [
         "Tiqets"
       ],
-      "publications": []
+      "publications": [
+        "exp2-buenos-aires-attraction-tickets",
+        "exp2-buenos-aires-boat-trips",
+        "exp2-buenos-aires-day-trips",
+        "exp2-buenos-aires-guided-walks-and-visits"
+      ]
+    },
+    {
+      "file": "products/austria/_country.json",
+      "country": "Austria",
+      "city": null,
+      "products": 1,
+      "providers": [
+        "Airalo"
+      ],
+      "publications": [
+        "exp2-austria-esim-options"
+      ]
+    },
+    {
+      "file": "products/austria/vienna.json",
+      "country": "Austria",
+      "city": "Vienna",
+      "products": 28,
+      "providers": [
+        "Kiwitaxi",
+        "Tiqets"
+      ],
+      "publications": [
+        "exp2-vienna-airport-transfers",
+        "exp2-vienna-attraction-tickets"
+      ]
+    },
+    {
+      "file": "products/belgium/_country.json",
+      "country": "Belgium",
+      "city": null,
+      "products": 1,
+      "providers": [
+        "Airalo"
+      ],
+      "publications": [
+        "exp2-belgium-esim-options"
+      ]
+    },
+    {
+      "file": "products/belgium/bruges.json",
+      "country": "Belgium",
+      "city": "Bruges",
+      "products": 3,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": [
+        "exp2-bruges-attraction-tickets",
+        "exp2-bruges-guided-walks-and-visits",
+        "exp2-bruges-museum-tickets"
+      ]
+    },
+    {
+      "file": "products/belgium/brussels.json",
+      "country": "Belgium",
+      "city": "Brussels",
+      "products": 20,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": [
+        "exp2-brussels-attraction-tickets",
+        "exp2-brussels-day-trips",
+        "exp2-brussels-museum-tickets",
+        "exp2-brussels-passes-and-combination-tickets",
+        "exp2-brussels-transport-tickets"
+      ]
+    },
+    {
+      "file": "products/brazil/_country.json",
+      "country": "Brazil",
+      "city": null,
+      "products": 1,
+      "providers": [
+        "Airalo"
+      ],
+      "publications": [
+        "exp2-brazil-esim-options"
+      ]
+    },
+    {
+      "file": "products/canada/_country.json",
+      "country": "Canada",
+      "city": null,
+      "products": 1,
+      "providers": [
+        "Airalo"
+      ],
+      "publications": [
+        "exp2-canada-esim-options"
+      ]
+    },
+    {
+      "file": "products/chile/_country.json",
+      "country": "Chile",
+      "city": null,
+      "products": 1,
+      "providers": [
+        "Airalo"
+      ],
+      "publications": [
+        "exp2-chile-esim-options"
+      ]
+    },
+    {
+      "file": "products/croatia/_country.json",
+      "country": "Croatia",
+      "city": null,
+      "products": 1,
+      "providers": [
+        "Airalo"
+      ],
+      "publications": [
+        "exp2-croatia-esim-options"
+      ]
+    },
+    {
+      "file": "products/czechia/_country.json",
+      "country": "Czechia",
+      "city": null,
+      "products": 1,
+      "providers": [
+        "Airalo"
+      ],
+      "publications": [
+        "exp2-czechia-esim-options"
+      ]
     },
     {
       "file": "products/czechia/prague.json",
@@ -159,14 +412,160 @@
       "publications": []
     },
     {
-      "file": "products/france/paris.json",
-      "country": "France",
-      "city": "Paris",
-      "products": 35,
+      "file": "products/denmark/_country.json",
+      "country": "Denmark",
+      "city": null,
+      "products": 1,
+      "providers": [
+        "Airalo"
+      ],
+      "publications": [
+        "exp2-denmark-esim-options"
+      ]
+    },
+    {
+      "file": "products/denmark/copenhagen.json",
+      "country": "Denmark",
+      "city": "Copenhagen",
+      "products": 15,
       "providers": [
         "Tiqets"
       ],
-      "publications": []
+      "publications": [
+        "exp2-copenhagen-attraction-tickets",
+        "exp2-copenhagen-boat-trips",
+        "exp2-copenhagen-day-trips",
+        "exp2-copenhagen-guided-walks-and-visits",
+        "exp2-copenhagen-museum-tickets",
+        "exp2-copenhagen-passes-and-combination-tickets",
+        "exp2-copenhagen-transport-tickets"
+      ]
+    },
+    {
+      "file": "products/europe/_country.json",
+      "country": "Europe",
+      "city": null,
+      "products": 1,
+      "providers": [
+        "Airalo"
+      ],
+      "publications": [
+        "exp2-europe-esim-options"
+      ]
+    },
+    {
+      "file": "products/finland/_country.json",
+      "country": "Finland",
+      "city": null,
+      "products": 1,
+      "providers": [
+        "Airalo"
+      ],
+      "publications": [
+        "exp2-finland-esim-options"
+      ]
+    },
+    {
+      "file": "products/finland/helsinki.json",
+      "country": "Finland",
+      "city": "Helsinki",
+      "products": 4,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": [
+        "exp2-helsinki-attraction-tickets",
+        "exp2-helsinki-museum-tickets"
+      ]
+    },
+    {
+      "file": "products/france/_country.json",
+      "country": "France",
+      "city": null,
+      "products": 1,
+      "providers": [
+        "Airalo"
+      ],
+      "publications": [
+        "exp2-france-esim-options"
+      ]
+    },
+    {
+      "file": "products/france/nice.json",
+      "country": "France",
+      "city": "Nice",
+      "products": 6,
+      "providers": [
+        "EconomyBookings",
+        "KKday",
+        "Kiwitaxi",
+        "Klook",
+        "Welcome Pickups"
+      ],
+      "publications": [
+        "exp2-monaco-and-eze-from-nice",
+        "exp2-nice-airport-car-hire",
+        "exp2-nice-airport-transfers",
+        "exp2-nice-day-trips"
+      ]
+    },
+    {
+      "file": "products/france/paris.json",
+      "country": "France",
+      "city": "Paris",
+      "products": 39,
+      "providers": [
+        "KKday",
+        "Kiwitaxi",
+        "Klook",
+        "Tiqets"
+      ],
+      "publications": [
+        "exp2-mont-saint-michel-from-paris",
+        "exp2-paris-airport-transfers",
+        "exp2-paris-day-trips"
+      ]
+    },
+    {
+      "file": "products/germany/_country.json",
+      "country": "Germany",
+      "city": null,
+      "products": 1,
+      "providers": [
+        "Airalo"
+      ],
+      "publications": [
+        "exp2-germany-esim-options"
+      ]
+    },
+    {
+      "file": "products/germany/berlin.json",
+      "country": "Germany",
+      "city": "Berlin",
+      "products": 27,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": [
+        "exp2-berlin-attraction-tickets",
+        "exp2-berlin-boat-trips",
+        "exp2-berlin-museum-tickets",
+        "exp2-berlin-passes-and-combination-tickets",
+        "exp2-berlin-transport-tickets"
+      ]
+    },
+    {
+      "file": "products/germany/hamburg.json",
+      "country": "Germany",
+      "city": "Hamburg",
+      "products": 5,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": [
+        "exp2-hamburg-attraction-tickets",
+        "exp2-hamburg-guided-walks-and-visits"
+      ]
     },
     {
       "file": "products/global/_country.json",
@@ -180,6 +579,61 @@
       "publications": []
     },
     {
+      "file": "products/greece/_country.json",
+      "country": "Greece",
+      "city": null,
+      "products": 1,
+      "providers": [
+        "Airalo"
+      ],
+      "publications": [
+        "exp2-greece-esim-options"
+      ]
+    },
+    {
+      "file": "products/greece/athens.json",
+      "country": "Greece",
+      "city": "Athens",
+      "products": 21,
+      "providers": [
+        "Kiwitaxi",
+        "Tiqets"
+      ],
+      "publications": [
+        "exp2-athens-airport-transfers",
+        "exp2-athens-attraction-tickets",
+        "exp2-athens-day-trips",
+        "exp2-athens-guided-walks-and-visits",
+        "exp2-athens-museum-tickets",
+        "exp2-athens-passes-and-combination-tickets",
+        "exp2-athens-transport-tickets"
+      ]
+    },
+    {
+      "file": "products/hong-kong/_country.json",
+      "country": "Hong Kong",
+      "city": null,
+      "products": 1,
+      "providers": [
+        "Airalo"
+      ],
+      "publications": [
+        "exp2-hong-kong-esim-options"
+      ]
+    },
+    {
+      "file": "products/hungary/_country.json",
+      "country": "Hungary",
+      "city": null,
+      "products": 1,
+      "providers": [
+        "Airalo"
+      ],
+      "publications": [
+        "exp2-hungary-esim-options"
+      ]
+    },
+    {
       "file": "products/hungary/budapest.json",
       "country": "Hungary",
       "city": "Budapest",
@@ -191,14 +645,53 @@
       "publications": []
     },
     {
-      "file": "products/ireland/_country.json",
-      "country": "Ireland",
+      "file": "products/iceland/_country.json",
+      "country": "Iceland",
       "city": null,
       "products": 1,
       "providers": [
         "Airalo"
       ],
-      "publications": []
+      "publications": [
+        "exp2-iceland-esim-options"
+      ]
+    },
+    {
+      "file": "products/indonesia/_country.json",
+      "country": "Indonesia",
+      "city": null,
+      "products": 1,
+      "providers": [
+        "Airalo"
+      ],
+      "publications": [
+        "exp2-indonesia-esim-options"
+      ]
+    },
+    {
+      "file": "products/indonesia/bali.json",
+      "country": "Indonesia",
+      "city": "Bali",
+      "products": 6,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": [
+        "exp2-bali-attraction-tickets"
+      ]
+    },
+    {
+      "file": "products/ireland/_country.json",
+      "country": "Ireland",
+      "city": null,
+      "products": 2,
+      "providers": [
+        "Airalo",
+        "Yesim"
+      ],
+      "publications": [
+        "exp2-ireland-esim-options"
+      ]
     },
     {
       "file": "products/ireland/adare.json",
@@ -226,13 +719,19 @@
       "file": "products/ireland/cork.json",
       "country": "Ireland",
       "city": "Cork",
-      "products": 5,
+      "products": 11,
       "providers": [
+        "EconomyBookings",
         "GetYourGuide",
         "KKday",
         "Klook"
       ],
-      "publications": []
+      "publications": [
+        "exp2-blarney-and-cobh-from-cork",
+        "exp2-cork-airport-car-hire",
+        "exp2-cork-day-trips",
+        "exp2-cork-where-to-stay-without-a-car"
+      ]
     },
     {
       "file": "products/ireland/dingle.json",
@@ -264,29 +763,37 @@
       "file": "products/ireland/dublin.json",
       "country": "Ireland",
       "city": "Dublin",
-      "products": 39,
+      "products": 48,
       "providers": [
         "Busbud",
         "Citylink",
         "Dublin Coach",
+        "EconomyBookings",
         "GetYourGuide",
         "KKday",
         "Kiwitaxi",
         "Klook",
         "Priority Pass",
         "Tiqets",
-        "Viator"
+        "Viator",
+        "Welcome Pickups"
       ],
       "publications": [
         "dublin-airport-galway",
-        "dublin-airport-limerick"
+        "dublin-airport-limerick",
+        "exp2-cliffs-of-moher-day-trips-from-dublin",
+        "exp2-dublin-airport-car-hire",
+        "exp2-dublin-airport-transfers",
+        "exp2-dublin-day-trips",
+        "exp2-dublin-food-walks-and-tastings",
+        "exp2-dublin-where-to-stay-without-a-car"
       ]
     },
     {
       "file": "products/ireland/galway.json",
       "country": "Ireland",
       "city": "Galway",
-      "products": 53,
+      "products": 56,
       "providers": [
         "Aran Island Ferries",
         "Booking.com",
@@ -297,6 +804,7 @@
         "Viator"
       ],
       "publications": [
+        "exp2-galway-where-to-stay-without-a-car",
         "galway-aran-islands",
         "galway-cliffs-tours",
         "galway-connemara-tours",
@@ -308,15 +816,19 @@
       "file": "products/ireland/killarney.json",
       "country": "Ireland",
       "city": "Killarney",
-      "products": 26,
+      "products": 28,
       "providers": [
         "Booking.com",
         "GetYourGuide",
         "Irish Transfer",
+        "KKday",
         "Klook",
         "Viator"
       ],
       "publications": [
+        "exp2-killarney-day-trips",
+        "exp2-killarney-transport-tickets",
+        "exp2-ring-of-kerry-tours-from-killarney",
         "killarney-dingle",
         "killarney-ring-of-kerry",
         "limerick-killarney"
@@ -326,7 +838,7 @@
       "file": "products/ireland/limerick.json",
       "country": "Ireland",
       "city": "Limerick",
-      "products": 35,
+      "products": 36,
       "providers": [
         "Booking.com",
         "Bus Éireann",
@@ -344,6 +856,7 @@
         "Viator"
       ],
       "publications": [
+        "exp2-limerick-where-to-stay-without-a-car",
         "limerick-day-trips",
         "limerick-galway",
         "limerick-killarney",
@@ -395,11 +908,60 @@
       "file": "products/italy/_country.json",
       "country": "Italy",
       "city": null,
+      "products": 2,
+      "providers": [
+        "Airalo",
+        "Yesim"
+      ],
+      "publications": [
+        "exp2-italy-esim-options"
+      ]
+    },
+    {
+      "file": "products/italy/amalfi.json",
+      "country": "Italy",
+      "city": "Amalfi",
       "products": 1,
       "providers": [
-        "Airalo"
+        "GetTransfer"
       ],
-      "publications": []
+      "publications": [
+        "exp2-amalfi-to-sorrento-private-transfer"
+      ]
+    },
+    {
+      "file": "products/italy/bari.json",
+      "country": "Italy",
+      "city": "Bari",
+      "products": 6,
+      "providers": [
+        "EconomyBookings",
+        "KKday",
+        "Kiwitaxi"
+      ],
+      "publications": [
+        "exp2-alberobello-and-matera-from-bari",
+        "exp2-bari-airport-car-hire",
+        "exp2-bari-airport-transfers",
+        "exp2-bari-day-trips"
+      ]
+    },
+    {
+      "file": "products/italy/bologna.json",
+      "country": "Italy",
+      "city": "Bologna",
+      "products": 3,
+      "providers": [
+        "KKday",
+        "Kiwitaxi",
+        "Klook"
+      ],
+      "publications": [
+        "exp2-bologna-airport-transfers",
+        "exp2-bologna-food-walks-and-tastings",
+        "exp2-bologna-guided-walks-and-visits",
+        "exp2-parmesan-and-balsamic-tours-from-bologna"
+      ]
     },
     {
       "file": "products/italy/caserta.json",
@@ -410,6 +972,20 @@
         "Tiqets"
       ],
       "publications": []
+    },
+    {
+      "file": "products/italy/catania.json",
+      "country": "Italy",
+      "city": "Catania",
+      "products": 3,
+      "providers": [
+        "EconomyBookings",
+        "Kiwitaxi"
+      ],
+      "publications": [
+        "exp2-catania-airport-car-hire",
+        "exp2-catania-airport-transfers"
+      ]
     },
     {
       "file": "products/italy/civitavecchia.json",
@@ -442,34 +1018,85 @@
       "file": "products/italy/florence.json",
       "country": "Italy",
       "city": "Florence",
-      "products": 31,
+      "products": 47,
+      "providers": [
+        "KKday",
+        "Kiwitaxi",
+        "Klook",
+        "Tiqets",
+        "Welcome Pickups"
+      ],
+      "publications": [
+        "exp2-florence-airport-transfers",
+        "exp2-florence-attraction-tickets",
+        "exp2-florence-day-trips",
+        "exp2-florence-museum-tickets",
+        "exp2-florence-where-to-stay-without-a-car",
+        "exp2-tuscany-day-trips-from-florence"
+      ]
+    },
+    {
+      "file": "products/italy/genoa.json",
+      "country": "Italy",
+      "city": "Genoa",
+      "products": 18,
       "providers": [
         "Tiqets"
       ],
-      "publications": []
+      "publications": [
+        "exp2-aquarium-and-maritime-museum-tickets",
+        "exp2-genoa-attraction-tickets",
+        "exp2-genoa-boat-trips",
+        "exp2-genoa-food-walks-and-tastings",
+        "exp2-genoa-guided-walks-and-visits",
+        "exp2-genoa-museum-tickets",
+        "exp2-genoa-passes-and-combination-tickets",
+        "exp2-genoa-transport-tickets"
+      ]
     },
     {
       "file": "products/italy/milan.json",
       "country": "Italy",
       "city": "Milan",
-      "products": 20,
+      "products": 25,
       "providers": [
         "GetYourGuide",
+        "KKday",
+        "Kiwitaxi",
+        "Klook",
         "Tiqets"
       ],
-      "publications": []
+      "publications": [
+        "exp2-lake-como-day-trips-from-milan",
+        "exp2-milan-airport-transfers",
+        "exp2-milan-day-trips",
+        "exp2-milan-guided-walks-and-visits",
+        "exp2-milan-where-to-stay-without-a-car"
+      ]
     },
     {
       "file": "products/italy/naples.json",
       "country": "Italy",
       "city": "Naples",
-      "products": 20,
+      "products": 36,
       "providers": [
+        "EconomyBookings",
+        "GetTransfer",
         "GetYourGuide",
+        "KKday",
+        "Kiwitaxi",
         "Klook",
         "Tiqets"
       ],
-      "publications": []
+      "publications": [
+        "exp2-naples-airport-car-hire",
+        "exp2-naples-airport-to-sorrento-private-transfer",
+        "exp2-naples-airport-transfers",
+        "exp2-naples-day-trips",
+        "exp2-naples-food-walks-and-tastings",
+        "exp2-naples-where-to-stay-without-a-car",
+        "exp2-pompeii-vesuvius-day-trips-from-naples"
+      ]
     },
     {
       "file": "products/italy/ostia-antica.json",
@@ -484,6 +1111,19 @@
       ],
       "publications": [
         "rome-ostia-antica"
+      ]
+    },
+    {
+      "file": "products/italy/palermo.json",
+      "country": "Italy",
+      "city": "Palermo",
+      "products": 2,
+      "providers": [
+        "KKday"
+      ],
+      "publications": [
+        "exp2-monreale-and-cefalu-from-palermo",
+        "exp2-palermo-day-trips"
       ]
     },
     {
@@ -510,9 +1150,11 @@
       "file": "products/italy/rome.json",
       "country": "Italy",
       "city": "Rome",
-      "products": 58,
+      "products": 75,
       "providers": [
         "Bounce",
+        "EconomyBookings",
+        "KKday",
         "Kiwitaxi",
         "Klook",
         "Priority Pass",
@@ -524,6 +1166,15 @@
       ],
       "publications": [
         "ciampino-rome",
+        "exp2-colosseum-arena-and-underground-tours",
+        "exp2-rome-airport-car-hire",
+        "exp2-rome-airport-transfers",
+        "exp2-rome-attraction-tickets",
+        "exp2-rome-food-walks-and-tastings",
+        "exp2-rome-guided-walks-and-visits",
+        "exp2-rome-luggage-storage",
+        "exp2-rome-transport-tickets",
+        "exp2-rome-where-to-stay-without-a-car",
         "fiumicino-rome-night",
         "rome-ostia-antica",
         "rome-termini-luggage",
@@ -557,21 +1208,114 @@
       "file": "products/italy/venice.json",
       "country": "Italy",
       "city": "Venice",
-      "products": 34,
+      "products": 43,
+      "providers": [
+        "KKday",
+        "Kiwitaxi",
+        "Klook",
+        "Tiqets",
+        "Welcome Pickups"
+      ],
+      "publications": [
+        "exp2-murano-burano-and-torcello-from-venice",
+        "exp2-venice-airport-transfers",
+        "exp2-venice-attraction-tickets",
+        "exp2-venice-boat-trips",
+        "exp2-venice-day-trips",
+        "exp2-venice-guided-walks-and-visits",
+        "exp2-venice-passes-and-combination-tickets",
+        "exp2-venice-where-to-stay-without-a-car"
+      ]
+    },
+    {
+      "file": "products/japan/_country.json",
+      "country": "Japan",
+      "city": null,
+      "products": 1,
+      "providers": [
+        "Airalo"
+      ],
+      "publications": [
+        "exp2-japan-esim-options"
+      ]
+    },
+    {
+      "file": "products/malta/_country.json",
+      "country": "Malta",
+      "city": null,
+      "products": 1,
+      "providers": [
+        "Airalo"
+      ],
+      "publications": [
+        "exp2-malta-esim-options"
+      ]
+    },
+    {
+      "file": "products/mexico/_country.json",
+      "country": "Mexico",
+      "city": null,
+      "products": 1,
+      "providers": [
+        "Airalo"
+      ],
+      "publications": [
+        "exp2-mexico-esim-options"
+      ]
+    },
+    {
+      "file": "products/mexico/cancun.json",
+      "country": "Mexico",
+      "city": "Cancun",
+      "products": 9,
       "providers": [
         "Tiqets"
       ],
-      "publications": []
+      "publications": [
+        "exp2-cancun-attraction-tickets",
+        "exp2-cancun-day-trips",
+        "exp2-cancun-guided-walks-and-visits"
+      ]
+    },
+    {
+      "file": "products/mexico/mexico-city.json",
+      "country": "Mexico",
+      "city": "Mexico City",
+      "products": 10,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": [
+        "exp2-mexico-city-attraction-tickets",
+        "exp2-mexico-city-day-trips",
+        "exp2-mexico-city-guided-walks-and-visits",
+        "exp2-mexico-city-museum-tickets"
+      ]
+    },
+    {
+      "file": "products/netherlands/_country.json",
+      "country": "Netherlands",
+      "city": null,
+      "products": 1,
+      "providers": [
+        "Airalo"
+      ],
+      "publications": [
+        "exp2-netherlands-esim-options"
+      ]
     },
     {
       "file": "products/netherlands/amsterdam.json",
       "country": "Netherlands",
       "city": "Amsterdam",
-      "products": 30,
+      "products": 32,
       "providers": [
+        "Kiwitaxi",
         "Tiqets"
       ],
-      "publications": []
+      "publications": [
+        "exp2-amsterdam-airport-transfers"
+      ]
     },
     {
       "file": "products/netherlands/volendam.json",
@@ -584,25 +1328,118 @@
       "publications": []
     },
     {
+      "file": "products/norway/_country.json",
+      "country": "Norway",
+      "city": null,
+      "products": 1,
+      "providers": [
+        "Airalo"
+      ],
+      "publications": [
+        "exp2-norway-esim-options"
+      ]
+    },
+    {
+      "file": "products/peru/_country.json",
+      "country": "Peru",
+      "city": null,
+      "products": 1,
+      "providers": [
+        "Airalo"
+      ],
+      "publications": [
+        "exp2-peru-esim-options"
+      ]
+    },
+    {
+      "file": "products/poland/_country.json",
+      "country": "Poland",
+      "city": null,
+      "products": 1,
+      "providers": [
+        "Airalo"
+      ],
+      "publications": [
+        "exp2-poland-esim-options"
+      ]
+    },
+    {
+      "file": "products/poland/krakow.json",
+      "country": "Poland",
+      "city": "Kraków",
+      "products": 1,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": [
+        "exp2-krakow-passes-and-combination-tickets"
+      ]
+    },
+    {
+      "file": "products/portugal/_country.json",
+      "country": "Portugal",
+      "city": null,
+      "products": 2,
+      "providers": [
+        "Airalo",
+        "Yesim"
+      ],
+      "publications": [
+        "exp2-portugal-esim-options"
+      ]
+    },
+    {
+      "file": "products/portugal/faro.json",
+      "country": "Portugal",
+      "city": "Faro",
+      "products": 2,
+      "providers": [
+        "EconomyBookings",
+        "Kiwitaxi"
+      ],
+      "publications": [
+        "exp2-faro-airport-car-hire",
+        "exp2-faro-airport-transfers"
+      ]
+    },
+    {
       "file": "products/portugal/lisbon.json",
       "country": "Portugal",
       "city": "Lisbon",
-      "products": 20,
+      "products": 32,
       "providers": [
         "GetYourGuide",
-        "Tiqets"
+        "KKday",
+        "Kiwitaxi",
+        "Klook",
+        "Tiqets",
+        "Welcome Pickups"
       ],
-      "publications": []
+      "publications": [
+        "exp2-lisbon-airport-transfers",
+        "exp2-lisbon-attraction-tickets",
+        "exp2-lisbon-day-trips",
+        "exp2-lisbon-where-to-stay-without-a-car",
+        "exp2-sintra-and-cascais-from-lisbon"
+      ]
     },
     {
       "file": "products/portugal/porto.json",
       "country": "Portugal",
       "city": "Porto",
-      "products": 15,
+      "products": 22,
       "providers": [
+        "Kiwitaxi",
+        "Klook",
         "Tiqets"
       ],
-      "publications": []
+      "publications": [
+        "exp2-porto-airport-transfers",
+        "exp2-porto-attraction-tickets",
+        "exp2-porto-boat-trips",
+        "exp2-porto-transport-tickets",
+        "exp2-porto-where-to-stay-without-a-car"
+      ]
     },
     {
       "file": "products/portugal/sintra.json",
@@ -625,24 +1462,154 @@
       "publications": []
     },
     {
-      "file": "products/spain/barcelona.json",
-      "country": "Spain",
-      "city": "Barcelona",
-      "products": 35,
+      "file": "products/singapore/_country.json",
+      "country": "Singapore",
+      "city": null,
+      "products": 1,
+      "providers": [
+        "Airalo"
+      ],
+      "publications": [
+        "exp2-singapore-esim-options"
+      ]
+    },
+    {
+      "file": "products/singapore/singapore.json",
+      "country": "Singapore",
+      "city": "Singapore",
+      "products": 29,
       "providers": [
         "Tiqets"
       ],
-      "publications": []
+      "publications": [
+        "exp2-singapore-attraction-tickets",
+        "exp2-singapore-boat-trips",
+        "exp2-singapore-food-walks-and-tastings",
+        "exp2-singapore-guided-walks-and-visits",
+        "exp2-singapore-museum-tickets",
+        "exp2-singapore-passes-and-combination-tickets",
+        "exp2-singapore-transport-tickets"
+      ]
+    },
+    {
+      "file": "products/slovenia/_country.json",
+      "country": "Slovenia",
+      "city": null,
+      "products": 1,
+      "providers": [
+        "Airalo"
+      ],
+      "publications": [
+        "exp2-slovenia-esim-options"
+      ]
+    },
+    {
+      "file": "products/south-korea/_country.json",
+      "country": "South Korea",
+      "city": null,
+      "products": 1,
+      "providers": [
+        "Airalo"
+      ],
+      "publications": [
+        "exp2-south-korea-esim-options"
+      ]
+    },
+    {
+      "file": "products/spain/_country.json",
+      "country": "Spain",
+      "city": null,
+      "products": 2,
+      "providers": [
+        "Airalo",
+        "Yesim"
+      ],
+      "publications": [
+        "exp2-spain-esim-options"
+      ]
+    },
+    {
+      "file": "products/spain/barcelona.json",
+      "country": "Spain",
+      "city": "Barcelona",
+      "products": 49,
+      "providers": [
+        "KKday",
+        "Kiwitaxi",
+        "Klook",
+        "Tiqets",
+        "Welcome Pickups"
+      ],
+      "publications": [
+        "exp2-barcelona-airport-transfers",
+        "exp2-barcelona-attraction-tickets",
+        "exp2-barcelona-boat-trips",
+        "exp2-barcelona-day-trips",
+        "exp2-barcelona-guided-walks-and-visits",
+        "exp2-barcelona-passes-and-combination-tickets",
+        "exp2-barcelona-transport-tickets",
+        "exp2-barcelona-where-to-stay-without-a-car",
+        "exp2-montserrat-and-girona-from-barcelona"
+      ]
+    },
+    {
+      "file": "products/spain/cordoba.json",
+      "country": "Spain",
+      "city": "Córdoba",
+      "products": 10,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": [
+        "exp2-cordoba-attraction-tickets",
+        "exp2-cordoba-day-trips",
+        "exp2-cordoba-guided-walks-and-visits"
+      ]
+    },
+    {
+      "file": "products/spain/girona.json",
+      "country": "Spain",
+      "city": "Girona",
+      "products": 1,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": [
+        "exp2-girona-attraction-tickets"
+      ]
     },
     {
       "file": "products/spain/madrid.json",
       "country": "Spain",
       "city": "Madrid",
-      "products": 20,
+      "products": 27,
       "providers": [
-        "Tiqets"
+        "KKday",
+        "Kiwitaxi",
+        "Tiqets",
+        "Welcome Pickups"
       ],
-      "publications": []
+      "publications": [
+        "exp2-madrid-airport-transfers",
+        "exp2-madrid-day-trips",
+        "exp2-madrid-museum-tickets",
+        "exp2-toledo-and-segovia-tours-from-madrid"
+      ]
+    },
+    {
+      "file": "products/spain/malaga.json",
+      "country": "Spain",
+      "city": "Malaga",
+      "products": 3,
+      "providers": [
+        "EconomyBookings",
+        "Kiwitaxi",
+        "Welcome Pickups"
+      ],
+      "publications": [
+        "exp2-malaga-airport-car-hire",
+        "exp2-malaga-airport-transfers"
+      ]
     },
     {
       "file": "products/spain/san-ildefonso.json",
@@ -655,35 +1622,237 @@
       "publications": []
     },
     {
+      "file": "products/spain/seville.json",
+      "country": "Spain",
+      "city": "Seville",
+      "products": 25,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": [
+        "exp2-seville-airport-transfers",
+        "exp2-seville-attraction-tickets",
+        "exp2-seville-boat-trips",
+        "exp2-seville-food-walks-and-tastings",
+        "exp2-seville-guided-walks-and-visits",
+        "exp2-seville-museum-tickets",
+        "exp2-seville-passes-and-combination-tickets",
+        "exp2-seville-transport-tickets"
+      ]
+    },
+    {
+      "file": "products/spain/toledo.json",
+      "country": "Spain",
+      "city": "Toledo",
+      "products": 1,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": [
+        "exp2-toledo-attraction-tickets"
+      ]
+    },
+    {
+      "file": "products/spain/valencia.json",
+      "country": "Spain",
+      "city": "Valencia",
+      "products": 10,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": [
+        "exp2-valencia-attraction-tickets",
+        "exp2-valencia-guided-walks-and-visits",
+        "exp2-valencia-museum-tickets",
+        "exp2-valencia-passes-and-combination-tickets"
+      ]
+    },
+    {
+      "file": "products/sweden/_country.json",
+      "country": "Sweden",
+      "city": null,
+      "products": 1,
+      "providers": [
+        "Airalo"
+      ],
+      "publications": [
+        "exp2-sweden-esim-options"
+      ]
+    },
+    {
+      "file": "products/switzerland/_country.json",
+      "country": "Switzerland",
+      "city": null,
+      "products": 1,
+      "providers": [
+        "Airalo"
+      ],
+      "publications": [
+        "exp2-switzerland-esim-options"
+      ]
+    },
+    {
+      "file": "products/taiwan/_country.json",
+      "country": "Taiwan",
+      "city": null,
+      "products": 1,
+      "providers": [
+        "Airalo"
+      ],
+      "publications": [
+        "exp2-taiwan-esim-options"
+      ]
+    },
+    {
+      "file": "products/thailand/_country.json",
+      "country": "Thailand",
+      "city": null,
+      "products": 1,
+      "providers": [
+        "Airalo"
+      ],
+      "publications": [
+        "exp2-thailand-esim-options"
+      ]
+    },
+    {
+      "file": "products/thailand/bangkok.json",
+      "country": "Thailand",
+      "city": "Bangkok",
+      "products": 7,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": [
+        "exp2-bangkok-attraction-tickets",
+        "exp2-bangkok-passes-and-combination-tickets"
+      ]
+    },
+    {
+      "file": "products/turkiye/_country.json",
+      "country": "Türkiye",
+      "city": null,
+      "products": 1,
+      "providers": [
+        "Airalo"
+      ],
+      "publications": [
+        "exp2-turkiye-esim-options"
+      ]
+    },
+    {
+      "file": "products/united-arab-emirates/_country.json",
+      "country": "United Arab Emirates",
+      "city": null,
+      "products": 1,
+      "providers": [
+        "Airalo"
+      ],
+      "publications": [
+        "exp2-united-arab-emirates-esim-options"
+      ]
+    },
+    {
+      "file": "products/united-arab-emirates/dubai.json",
+      "country": "United Arab Emirates",
+      "city": "Dubai",
+      "products": 22,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": [
+        "exp2-dubai-attraction-tickets",
+        "exp2-dubai-boat-trips",
+        "exp2-dubai-day-trips",
+        "exp2-dubai-food-walks-and-tastings",
+        "exp2-dubai-guided-walks-and-visits",
+        "exp2-dubai-museum-tickets",
+        "exp2-dubai-passes-and-combination-tickets"
+      ]
+    },
+    {
+      "file": "products/united-kingdom/_country.json",
+      "country": "United Kingdom",
+      "city": null,
+      "products": 2,
+      "providers": [
+        "Airalo",
+        "Yesim"
+      ],
+      "publications": [
+        "exp2-united-kingdom-esim-options"
+      ]
+    },
+    {
       "file": "products/united-kingdom/belfast.json",
       "country": "United Kingdom",
       "city": "Belfast",
-      "products": 5,
+      "products": 9,
       "providers": [
         "GetYourGuide",
+        "KKday",
         "Klook"
       ],
-      "publications": []
+      "publications": [
+        "exp2-belfast-attraction-tickets",
+        "exp2-belfast-day-trips",
+        "exp2-giants-causeway-tours-from-belfast"
+      ]
     },
     {
       "file": "products/united-kingdom/edinburgh.json",
       "country": "United Kingdom",
       "city": "Edinburgh",
-      "products": 1,
+      "products": 16,
+      "providers": [
+        "KKday",
+        "Kiwitaxi",
+        "Tiqets",
+        "Welcome Pickups"
+      ],
+      "publications": [
+        "exp2-edinburgh-airport-transfers",
+        "exp2-edinburgh-attraction-tickets",
+        "exp2-edinburgh-day-trips",
+        "exp2-edinburgh-guided-walks-and-visits",
+        "exp2-edinburgh-museum-tickets",
+        "exp2-edinburgh-transport-tickets",
+        "exp2-scottish-highlands-loch-ness-tours"
+      ]
+    },
+    {
+      "file": "products/united-kingdom/liverpool.json",
+      "country": "United Kingdom",
+      "city": "Liverpool",
+      "products": 5,
       "providers": [
         "Tiqets"
       ],
-      "publications": []
+      "publications": [
+        "exp2-liverpool-attraction-tickets",
+        "exp2-liverpool-guided-walks-and-visits",
+        "exp2-liverpool-passes-and-combination-tickets"
+      ]
     },
     {
       "file": "products/united-kingdom/london.json",
       "country": "United Kingdom",
       "city": "London",
-      "products": 20,
+      "products": 32,
       "providers": [
-        "Tiqets"
+        "KKday",
+        "Kiwitaxi",
+        "Klook",
+        "Tiqets",
+        "Welcome Pickups"
       ],
-      "publications": []
+      "publications": [
+        "exp2-london-airport-transfers",
+        "exp2-london-attraction-tickets",
+        "exp2-london-day-trips",
+        "exp2-london-guided-walks-and-visits",
+        "exp2-windsor-bath-and-stonehenge-tours"
+      ]
     },
     {
       "file": "products/united-kingdom/windsor.json",
@@ -696,14 +1865,172 @@
       "publications": []
     },
     {
-      "file": "products/vatican-city/vatican-city.json",
-      "country": "Vatican City",
-      "city": "Vatican City",
-      "products": 7,
+      "file": "products/united-states/_country.json",
+      "country": "United States",
+      "city": null,
+      "products": 1,
+      "providers": [
+        "Airalo"
+      ],
+      "publications": [
+        "exp2-united-states-esim-options"
+      ]
+    },
+    {
+      "file": "products/united-states/boston.json",
+      "country": "United States",
+      "city": "Boston",
+      "products": 13,
       "providers": [
         "Tiqets"
       ],
-      "publications": []
+      "publications": [
+        "exp2-boston-attraction-tickets",
+        "exp2-boston-boat-trips",
+        "exp2-boston-food-walks-and-tastings",
+        "exp2-boston-guided-walks-and-visits",
+        "exp2-boston-passes-and-combination-tickets",
+        "exp2-boston-transport-tickets"
+      ]
+    },
+    {
+      "file": "products/united-states/chicago.json",
+      "country": "United States",
+      "city": "Chicago",
+      "products": 22,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": [
+        "exp2-chicago-attraction-tickets",
+        "exp2-chicago-boat-trips",
+        "exp2-chicago-museum-tickets",
+        "exp2-chicago-passes-and-combination-tickets"
+      ]
+    },
+    {
+      "file": "products/united-states/las-vegas.json",
+      "country": "United States",
+      "city": "Las Vegas",
+      "products": 21,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": [
+        "exp2-las-vegas-attraction-tickets",
+        "exp2-las-vegas-boat-trips",
+        "exp2-las-vegas-museum-tickets"
+      ]
+    },
+    {
+      "file": "products/united-states/los-angeles.json",
+      "country": "United States",
+      "city": "Los Angeles",
+      "products": 18,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": [
+        "exp2-los-angeles-attraction-tickets",
+        "exp2-los-angeles-boat-trips",
+        "exp2-los-angeles-guided-walks-and-visits",
+        "exp2-los-angeles-museum-tickets",
+        "exp2-los-angeles-passes-and-combination-tickets"
+      ]
+    },
+    {
+      "file": "products/united-states/miami.json",
+      "country": "United States",
+      "city": "Miami",
+      "products": 21,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": [
+        "exp2-miami-attraction-tickets",
+        "exp2-miami-boat-trips",
+        "exp2-miami-day-trips",
+        "exp2-miami-food-walks-and-tastings",
+        "exp2-miami-guided-walks-and-visits",
+        "exp2-miami-museum-tickets"
+      ]
+    },
+    {
+      "file": "products/united-states/new-york.json",
+      "country": "United States",
+      "city": "New York",
+      "products": 34,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": [
+        "exp2-new-york-attraction-tickets",
+        "exp2-new-york-boat-trips",
+        "exp2-new-york-guided-walks-and-visits",
+        "exp2-new-york-museum-tickets",
+        "exp2-new-york-passes-and-combination-tickets",
+        "exp2-new-york-transport-tickets"
+      ]
+    },
+    {
+      "file": "products/united-states/orlando.json",
+      "country": "United States",
+      "city": "Orlando",
+      "products": 15,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": [
+        "exp2-orlando-attraction-tickets",
+        "exp2-orlando-guided-walks-and-visits"
+      ]
+    },
+    {
+      "file": "products/united-states/san-francisco.json",
+      "country": "United States",
+      "city": "San Francisco",
+      "products": 34,
+      "providers": [
+        "Tiqets"
+      ],
+      "publications": [
+        "exp2-san-francisco-attraction-tickets",
+        "exp2-san-francisco-boat-trips",
+        "exp2-san-francisco-day-trips",
+        "exp2-san-francisco-food-walks-and-tastings",
+        "exp2-san-francisco-guided-walks-and-visits",
+        "exp2-san-francisco-museum-tickets",
+        "exp2-san-francisco-passes-and-combination-tickets",
+        "exp2-san-francisco-transport-tickets"
+      ]
+    },
+    {
+      "file": "products/uruguay/_country.json",
+      "country": "Uruguay",
+      "city": null,
+      "products": 1,
+      "providers": [
+        "Airalo"
+      ],
+      "publications": [
+        "exp2-uruguay-esim-options"
+      ]
+    },
+    {
+      "file": "products/vatican-city/vatican-city.json",
+      "country": "Vatican City",
+      "city": "Vatican City",
+      "products": 11,
+      "providers": [
+        "KKday",
+        "Klook",
+        "Tiqets"
+      ],
+      "publications": [
+        "exp2-vatican-city-day-trips",
+        "exp2-vatican-city-museum-tickets",
+        "exp2-vatican-museums-and-sistine-chapel-tickets"
+      ]
     }
   ]
 }

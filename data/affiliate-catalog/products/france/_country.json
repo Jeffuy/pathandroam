@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "airalo-france-16aa34e84a4c5ee9c320",
+    "productId": null,
+    "provider": "Airalo",
+    "productName": "France eSIM plans",
+    "country": "France",
+    "city": null,
+    "origin": null,
+    "destination": "France",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://www.airalo.com/france-esim",
+    "affiliateUrl": "https://airalo.tpx.lv/yXeyznYV",
+    "subId": "pnr-airalo-france-16aa34e84a4c5ee9c320",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:47:33.464Z",
+    "source": "https://www.airalo.com/local-esim",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-france-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific or regional coverage. Compare supported networks and package conditions before publication.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:47:33.464Z"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "affiliateKey": "economybookings-catania-32d5113a95d888de88df",
+    "productId": null,
+    "provider": "EconomyBookings",
+    "productName": "Car Rental at Catania Fontanarossa Airport (CTA)",
+    "country": "Italy",
+    "city": "Catania",
+    "origin": "Catania Airport (CTA)",
+    "destination": "Catania",
+    "category": "car-rental",
+    "productType": "search",
+    "originalUrl": "https://www.economybookings.com/car-rental/europe/italy/catania-sicily/cta",
+    "affiliateUrl": "https://economybookings.tpx.lv/5fSHYyLn",
+    "subId": "pnr-economybookings-catania-32d5113a95d888de88df",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:45:25.744Z",
+    "source": "https://www.economybookings.com/car-rental/europe/italy/catania-sicily/cta",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-catania-airport-car-hire"
+    ],
+    "priority": "primary",
+    "notes": "Airport-origin or named market booking search. Select the destination and pickup details when quoting.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:45:25.744Z"
+  },
+  {
+    "affiliateKey": "kiwitaxi-catania-6566374383973567bd0e",
+    "productId": null,
+    "provider": "Kiwitaxi",
+    "productName": "Catania Airport (CTA) to Palermo private transfer",
+    "country": "Italy",
+    "city": "Catania",
+    "origin": "Catania Airport (CTA)",
+    "destination": "Palermo",
+    "category": "airport-transfer",
+    "productType": "product",
+    "originalUrl": "https://kiwitaxi.com/en/italy/catania-airport-palermo",
+    "affiliateUrl": "https://kiwitaxi.tpx.lv/LuEUAWb2",
+    "subId": "pnr-kiwitaxi-catania-6566374383973567bd0e",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:45:46.327Z",
+    "source": "https://kiwitaxi.com/en/italy/catania-airport-palermo",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-catania-airport-transfers"
+    ],
+    "priority": "primary",
+    "notes": "First-party Kiwitaxi product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:45:46.327Z"
+  },
+  {
+    "affiliateKey": "kiwitaxi-catania-fd749d5fe1d812c619a4",
+    "productId": null,
+    "provider": "Kiwitaxi",
+    "productName": "Catania Airport (CTA) taxi-transfer with fixed fare",
+    "country": "Italy",
+    "city": "Catania",
+    "origin": "Catania Airport (CTA)",
+    "destination": null,
+    "category": "airport-transfer",
+    "productType": "search",
+    "originalUrl": "https://kiwitaxi.com/en/italy/catania-airport",
+    "affiliateUrl": "https://kiwitaxi.tpx.lv/9Idnqegi",
+    "subId": "pnr-kiwitaxi-catania-fd749d5fe1d812c619a4",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:45:46.327Z",
+    "source": "https://kiwitaxi.com/en/italy/catania-airport",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-catania-airport-transfers"
+    ],
+    "priority": "primary",
+    "notes": "Airport-origin or named market booking search. Select the destination and pickup details when quoting.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:45:46.327Z"
+  }
+]

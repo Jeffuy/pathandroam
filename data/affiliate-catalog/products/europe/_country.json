@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "airalo-europe-cb024d48eeabf03061fc",
+    "productId": null,
+    "provider": "Airalo",
+    "productName": "Europe eSIM plans",
+    "country": "Europe",
+    "city": null,
+    "origin": null,
+    "destination": "Europe",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://www.airalo.com/europe-esim",
+    "affiliateUrl": "https://airalo.tpx.lv/rY3SZCuC",
+    "subId": "pnr-airalo-europe-cb024d48eeabf03061fc",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:47:31.463Z",
+    "source": "https://www.airalo.com/local-esim",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-europe-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific or regional coverage. Compare supported networks and package conditions before publication.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:47:31.463Z"
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "airalo-greece-fb892c0b3719c13ed919",
+    "productId": null,
+    "provider": "Airalo",
+    "productName": "Greece eSIM plans",
+    "country": "Greece",
+    "city": null,
+    "origin": null,
+    "destination": "Greece",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://www.airalo.com/greece-esim",
+    "affiliateUrl": "https://airalo.tpx.lv/wp92m7FZ",
+    "subId": "pnr-airalo-greece-fb892c0b3719c13ed919",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:47:33.464Z",
+    "source": "https://www.airalo.com/local-esim",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-greece-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific or regional coverage. Compare supported networks and package conditions before publication.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:47:33.464Z"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "affiliateKey": "kiwitaxi-bologna-5a8377a2881781ec7488",
+    "productId": null,
+    "provider": "Kiwitaxi",
+    "productName": "Bologna Airport (BLQ) taxi-transfer with fixed price",
+    "country": "Italy",
+    "city": "Bologna",
+    "origin": "Bologna Airport (BLQ)",
+    "destination": null,
+    "category": "airport-transfer",
+    "productType": "search",
+    "originalUrl": "https://kiwitaxi.com/en/italy/bologna-airport",
+    "affiliateUrl": "https://kiwitaxi.tpx.lv/oO8szdgf",
+    "subId": "pnr-kiwitaxi-bologna-5a8377a2881781ec7488",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:45:46.327Z",
+    "source": "https://kiwitaxi.com/en/italy/bologna-airport",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-bologna-airport-transfers"
+    ],
+    "priority": "primary",
+    "notes": "Airport-origin or named market booking search. Select the destination and pickup details when quoting.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:45:46.327Z"
+  },
+  {
+    "affiliateKey": "kkday-bologna-f4469b7ed63b4f49eb0a",
+    "productId": "865868",
+    "provider": "KKday",
+    "productName": "Bologna Food Tour: Parmigiano, Vinegar, and Wine with Lunch",
+    "country": "Italy",
+    "city": "Bologna",
+    "origin": null,
+    "destination": null,
+    "category": "food-tour",
+    "productType": "product",
+    "originalUrl": "https://www.kkday.com/en/product/865868",
+    "affiliateUrl": "https://kkday.tpx.lv/YXF7anxC",
+    "subId": "pnr-kkday-bologna-f4469b7ed63b4f49eb0a",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:45:29.679Z",
+    "source": "https://www.kkday.com/en/product/865868",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-bologna-food-walks-and-tastings",
+      "exp2-parmesan-and-balsamic-tours-from-bologna"
+    ],
+    "priority": "primary",
+    "notes": "First-party KKday product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:45:29.679Z"
+  },
+  {
+    "affiliateKey": "klook-bologna-15f8c646500093ef85b3",
+    "productId": "221536",
+    "provider": "Klook",
+    "productName": "Parmigiano Reggiano Factory & Modena Balsamic Guided Tour with Traditional Lunch",
+    "country": "Italy",
+    "city": "Bologna",
+    "origin": null,
+    "destination": null,
+    "category": "guided-tour",
+    "productType": "product",
+    "originalUrl": "https://www.klook.com/activity/221536-bologna-food-wine-full-day-tour-with-traditional-lunch/",
+    "affiliateUrl": "https://klook.tpx.lv/HNxsGGxU",
+    "subId": "pnr-klook-bologna-15f8c646500093ef85b3",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:45:38.901Z",
+    "source": "https://www.klook.com/activity/221536-bologna-food-wine-full-day-tour-with-traditional-lunch/",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-bologna-guided-walks-and-visits",
+      "exp2-parmesan-and-balsamic-tours-from-bologna"
+    ],
+    "priority": "primary",
+    "notes": "First-party Klook product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:45:38.901Z"
+  }
+]

@@ -22,5 +22,31 @@
     "notes": null,
     "generationResult": "api-success",
     "attemptedAt": "2026-12-11T23:36:42.811Z"
+  },
+  {
+    "affiliateKey": "yesim-italy-724601d81bde2353ec53",
+    "productId": null,
+    "provider": "Yesim",
+    "productName": "Italy eSIM plans",
+    "country": "Italy",
+    "city": null,
+    "origin": null,
+    "destination": "Italy",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://yesim.app/it/country/italy/",
+    "affiliateUrl": "https://yesim.tpx.lv/UWe8Zm2l",
+    "subId": "pnr-yesim-italy-724601d81bde2353ec53",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:49:22.899Z",
+    "source": "https://yesim.app/it/country/italy/",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-italy-esim-options"
+    ],
+    "priority": "primary",
+    "notes": "Country-specific package selection. No plan-specific links or assumed roaming allowances.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:49:22.899Z"
   }
 ]

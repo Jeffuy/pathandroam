@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "airalo-thailand-f6eaaf94e6844783954c",
+    "productId": null,
+    "provider": "Airalo",
+    "productName": "Thailand eSIM plans",
+    "country": "Thailand",
+    "city": null,
+    "origin": null,
+    "destination": "Thailand",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://www.airalo.com/thailand-esim",
+    "affiliateUrl": "https://airalo.tpx.lv/NJGfzVPv",
+    "subId": "pnr-airalo-thailand-f6eaaf94e6844783954c",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:47:37.233Z",
+    "source": "https://www.airalo.com/local-esim",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-thailand-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific or regional coverage. Compare supported networks and package conditions before publication.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:47:37.233Z"
+  }
+]

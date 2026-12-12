@@ -645,6 +645,32 @@
     "notes": "Direct operator reference."
   },
   {
+    "affiliateKey": "klook-limerick-64cf94c19ba70d132f92",
+    "productId": "423628",
+    "provider": "Klook",
+    "productName": "Limerick City Hotel",
+    "country": "Ireland",
+    "city": "Limerick",
+    "origin": null,
+    "destination": "Limerick",
+    "category": "hotel",
+    "productType": "product",
+    "originalUrl": "https://www.klook.com/hotels/detail/423628-limerick-city-hotel/",
+    "affiliateUrl": "https://klook.tpx.lv/WLy84aT4",
+    "subId": "pnr-klook-limerick-64cf94c19ba70d132f92",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:45:38.901Z",
+    "source": "https://www.klook.com/hotels/detail/423628-limerick-city-hotel/",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-limerick-where-to-stay-without-a-car"
+    ],
+    "priority": "primary",
+    "notes": "First-party Klook product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:45:38.901Z"
+  },
+  {
     "affiliateKey": "limerick-cliffs-private-transfer-gettransfer",
     "productId": null,
     "provider": "GetTransfer",

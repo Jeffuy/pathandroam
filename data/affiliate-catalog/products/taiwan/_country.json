@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "airalo-taiwan-c0d0b584ba89bad548fb",
+    "productId": null,
+    "provider": "Airalo",
+    "productName": "Taiwan eSIM plans",
+    "country": "Taiwan",
+    "city": null,
+    "origin": null,
+    "destination": "Taiwan",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://www.airalo.com/taiwan-esim",
+    "affiliateUrl": "https://airalo.tpx.lv/i837RiAX",
+    "subId": "pnr-airalo-taiwan-c0d0b584ba89bad548fb",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:47:37.233Z",
+    "source": "https://www.airalo.com/local-esim",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-taiwan-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific or regional coverage. Compare supported networks and package conditions before publication.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:47:37.233Z"
+  }
+]

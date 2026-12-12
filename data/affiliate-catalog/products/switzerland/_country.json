@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "airalo-switzerland-dab20b65538e252f2ffe",
+    "productId": null,
+    "provider": "Airalo",
+    "productName": "Switzerland eSIM plans",
+    "country": "Switzerland",
+    "city": null,
+    "origin": null,
+    "destination": "Switzerland",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://www.airalo.com/switzerland-esim",
+    "affiliateUrl": "https://airalo.tpx.lv/LfZrSv8s",
+    "subId": "pnr-airalo-switzerland-dab20b65538e252f2ffe",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:47:37.233Z",
+    "source": "https://www.airalo.com/local-esim",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-switzerland-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific or regional coverage. Compare supported networks and package conditions before publication.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:47:37.233Z"
+  }
+]

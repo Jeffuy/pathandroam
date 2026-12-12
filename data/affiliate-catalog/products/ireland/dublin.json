@@ -100,6 +100,32 @@
     "notes": "City departure. Find a separate airport leg before presenting the route."
   },
   {
+    "affiliateKey": "economybookings-dublin-138c1fda867bdbca0995",
+    "productId": null,
+    "provider": "EconomyBookings",
+    "productName": "Car Rental at Dublin Airport (DUB)",
+    "country": "Ireland",
+    "city": "Dublin",
+    "origin": "Dublin Airport (DUB)",
+    "destination": "Dublin",
+    "category": "car-rental",
+    "productType": "search",
+    "originalUrl": "https://www.economybookings.com/car-rental/europe/ireland/dublin/dub",
+    "affiliateUrl": "https://economybookings.tpx.lv/yZookZr1",
+    "subId": "pnr-economybookings-dublin-138c1fda867bdbca0995",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:45:25.744Z",
+    "source": "https://www.economybookings.com/car-rental/europe/ireland/dublin/dub",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-dublin-airport-car-hire"
+    ],
+    "priority": "primary",
+    "notes": "Airport-origin or named market booking search. Select the destination and pickup details when quoting.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:45:25.744Z"
+  },
+  {
     "affiliateKey": "getyourguide-dublin-1e23ca8fcc886d2e83ed",
     "productId": "217488",
     "provider": "GetYourGuide",
@@ -198,6 +224,32 @@
     "attemptedAt": "2026-12-11T23:34:34.951Z"
   },
   {
+    "affiliateKey": "kiwitaxi-dublin-a18c1b56b4670501ee0f",
+    "productId": null,
+    "provider": "Kiwitaxi",
+    "productName": "Dublin Airport (DUB) taxi-transfer with fixed fare",
+    "country": "Ireland",
+    "city": "Dublin",
+    "origin": "Dublin Airport (DUB)",
+    "destination": null,
+    "category": "airport-transfer",
+    "productType": "search",
+    "originalUrl": "https://kiwitaxi.com/en/ireland/dublin-airport-transfers",
+    "affiliateUrl": "https://kiwitaxi.tpx.lv/OkVqut2a",
+    "subId": "pnr-kiwitaxi-dublin-a18c1b56b4670501ee0f",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:45:46.327Z",
+    "source": "https://kiwitaxi.com/en/ireland/dublin-airport-transfers",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-dublin-airport-transfers"
+    ],
+    "priority": "primary",
+    "notes": "Airport-origin or named market booking search. Select the destination and pickup details when quoting.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:45:46.327Z"
+  },
+  {
     "affiliateKey": "kiwitaxi-dublin-d46433e0f25ece6243ea",
     "productId": null,
     "provider": "Kiwitaxi",
@@ -224,6 +276,33 @@
     "attemptedAt": "2026-12-11T23:34:34.951Z"
   },
   {
+    "affiliateKey": "kkday-dublin-27e14eab99ffc276c2b4",
+    "productId": "608838",
+    "provider": "KKday",
+    "productName": "Cliffs of Moher, Aillwee Cave & Boat Cruise Day Trip from Dublin",
+    "country": "Ireland",
+    "city": "Dublin",
+    "origin": "Dublin",
+    "destination": null,
+    "category": "day-trip",
+    "productType": "product",
+    "originalUrl": "https://www.kkday.com/en/product/608838",
+    "affiliateUrl": "https://kkday.tpx.lv/5g2KFgnw",
+    "subId": "pnr-kkday-dublin-27e14eab99ffc276c2b4",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:45:27.779Z",
+    "source": "https://www.kkday.com/en/product/608838",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-dublin-day-trips",
+      "exp2-cliffs-of-moher-day-trips-from-dublin"
+    ],
+    "priority": "primary",
+    "notes": "First-party KKday product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:45:27.779Z"
+  },
+  {
     "affiliateKey": "kkday-dublin-5b7ff91007f4c46e4f98",
     "productId": "843025",
     "provider": "KKday",
@@ -246,6 +325,33 @@
     "notes": null,
     "generationResult": "api-success",
     "attemptedAt": "2026-12-11T23:41:49.748Z"
+  },
+  {
+    "affiliateKey": "kkday-dublin-909c2c4131e044f32841",
+    "productId": "843224",
+    "provider": "KKday",
+    "productName": "Cliffs of Moher, Burren & Galway Tour from Dublin",
+    "country": "Ireland",
+    "city": "Dublin",
+    "origin": "Dublin",
+    "destination": null,
+    "category": "day-trip",
+    "productType": "product",
+    "originalUrl": "https://www.kkday.com/en/product/843224",
+    "affiliateUrl": "https://kkday.tpx.lv/ZRIT90Ue",
+    "subId": "pnr-kkday-dublin-909c2c4131e044f32841",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:45:27.779Z",
+    "source": "https://www.kkday.com/en/product/843224",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-dublin-day-trips",
+      "exp2-cliffs-of-moher-day-trips-from-dublin"
+    ],
+    "priority": "primary",
+    "notes": "First-party KKday product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:45:27.779Z"
   },
   {
     "affiliateKey": "kkday-dublin-a6e5de51841a1905685d",
@@ -296,6 +402,32 @@
     "attemptedAt": "2026-12-11T23:41:49.748Z"
   },
   {
+    "affiliateKey": "kkday-dublin-f65caf3ab3b67bf11c7d",
+    "productId": "585121",
+    "provider": "KKday",
+    "productName": "Giant's Causeway & Belfast Small Group Tour from Dublin",
+    "country": "Ireland",
+    "city": "Dublin",
+    "origin": "Dublin",
+    "destination": null,
+    "category": "day-trip",
+    "productType": "product",
+    "originalUrl": "https://www.kkday.com/en-nz/product/585121",
+    "affiliateUrl": "https://kkday.tpx.lv/jWpE9HW5",
+    "subId": "pnr-kkday-dublin-f65caf3ab3b67bf11c7d",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:45:27.779Z",
+    "source": "https://www.kkday.com/en-nz/product/585121",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-dublin-day-trips"
+    ],
+    "priority": "primary",
+    "notes": "First-party KKday product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:45:27.779Z"
+  },
+  {
     "affiliateKey": "klook-dublin-03d6ba87631d9741ad86",
     "productId": "143648",
     "provider": "Klook",
@@ -342,6 +474,32 @@
     "notes": null,
     "generationResult": "api-success",
     "attemptedAt": "2026-12-11T23:34:42.084Z"
+  },
+  {
+    "affiliateKey": "klook-dublin-6c5c2b50d5d5b7d2e5b8",
+    "productId": "273528",
+    "provider": "Klook",
+    "productName": "The Address Connolly",
+    "country": "Ireland",
+    "city": "Dublin",
+    "origin": null,
+    "destination": "Dublin",
+    "category": "hotel",
+    "productType": "product",
+    "originalUrl": "https://www.klook.com/hotels/detail/273528-the-address-connolly/",
+    "affiliateUrl": "https://klook.tpx.lv/WIIwQc5q",
+    "subId": "pnr-klook-dublin-6c5c2b50d5d5b7d2e5b8",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:45:38.901Z",
+    "source": "https://www.klook.com/hotels/detail/273528-the-address-connolly/",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-dublin-where-to-stay-without-a-car"
+    ],
+    "priority": "primary",
+    "notes": "First-party Klook product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:45:38.901Z"
   },
   {
     "affiliateKey": "klook-dublin-b83bca0d9f3902cc7d09",
@@ -702,6 +860,58 @@
     "attemptedAt": "2026-12-11T23:35:00.419Z"
   },
   {
+    "affiliateKey": "tiqets-dublin-b0760a47f40d849a7931",
+    "productId": "1097813",
+    "provider": "Tiqets",
+    "productName": "Jameson Distillery + Guinness Storehouse",
+    "country": "Ireland",
+    "city": "Dublin",
+    "origin": null,
+    "destination": null,
+    "category": "food-tour",
+    "productType": "product",
+    "originalUrl": "https://www.tiqets.com/en/dublin-attractions-c68616/tickets-for-jameson-distillery-and-guinness-storehouse-experience-p1097813/",
+    "affiliateUrl": "https://tiqets.tpx.lv/GYavUEzO",
+    "subId": "pnr-tiqets-dublin-b0760a47f40d849a7931",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:45:52.152Z",
+    "source": "https://www.tiqets.com/en/dublin-attractions-c68616/",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-dublin-food-walks-and-tastings"
+    ],
+    "priority": "primary",
+    "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:45:52.152Z"
+  },
+  {
+    "affiliateKey": "tiqets-dublin-be0c3787275da579a834",
+    "productId": "977103",
+    "provider": "Tiqets",
+    "productName": "Pearse Lyons Distillery: Guided Tour with 6 Tastings",
+    "country": "Ireland",
+    "city": "Dublin",
+    "origin": null,
+    "destination": null,
+    "category": "food-tour",
+    "productType": "product",
+    "originalUrl": "https://www.tiqets.com/en/dublin-attractions-c68616/tickets-for-pearse-lyons-distillery-legacy-tour-p977103/",
+    "affiliateUrl": "https://tiqets.tpx.lv/vNfRqKLB",
+    "subId": "pnr-tiqets-dublin-be0c3787275da579a834",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:45:52.152Z",
+    "source": "https://www.tiqets.com/en/dublin-attractions-c68616/",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-dublin-food-walks-and-tastings"
+    ],
+    "priority": "primary",
+    "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:45:52.152Z"
+  },
+  {
     "affiliateKey": "tiqets-dublin-bf2fa8156d5fcaf7766b",
     "productId": "1015466",
     "provider": "Tiqets",
@@ -946,5 +1156,31 @@
     "notes": null,
     "generationResult": "project-not-subscribed",
     "attemptedAt": "2026-12-11T23:34:36.679Z"
+  },
+  {
+    "affiliateKey": "welcome-pickups-dublin-4c2eca974139907c628c",
+    "productId": null,
+    "provider": "Welcome Pickups",
+    "productName": "Dublin Airport Transfer | Book Online",
+    "country": "Ireland",
+    "city": "Dublin",
+    "origin": "Dublin Airport (DUB)",
+    "destination": null,
+    "category": "airport-transfer",
+    "productType": "search",
+    "originalUrl": "https://www.welcomepickups.com/dublin/airport-transfer/",
+    "affiliateUrl": "https://tpx.lv/ELx3IvJS",
+    "subId": "pnr-welcome-pickups-dublin-4c2eca974139907c628c",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:47:27.647Z",
+    "source": "https://www.welcomepickups.com/dublin/airport-transfer/",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-dublin-airport-transfers"
+    ],
+    "priority": "primary",
+    "notes": "Airport-origin or named market booking search. Select the destination and pickup details when quoting.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:47:27.647Z"
   }
 ]

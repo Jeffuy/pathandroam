@@ -123,5 +123,1727 @@
     "title": "Rome Airport to Civitavecchia Cruise Port",
     "primary": "Airport-specific transfer to port",
     "alternative": "Shared van, Rome pickup or station-to-port combination"
+  },
+  {
+    "id": "exp2-dublin-day-trips",
+    "title": "Day trips in Dublin",
+    "primary": "Choose a day trip by departure point, time at each stop and independent alternatives.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-cliffs-of-moher-day-trips-from-dublin",
+    "title": "Cliffs of Moher Day Trips from Dublin",
+    "primary": "Compare a clifftop visit with routes via Galway or a Burren stop.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-cork-day-trips",
+    "title": "Day trips in Cork",
+    "primary": "Choose a day trip by departure point, time at each stop and independent alternatives.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-blarney-and-cobh-from-cork",
+    "title": "Blarney and Cobh Day Trips from Cork",
+    "primary": "Fit Blarney Castle or the harbour towns into a half or full day.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-killarney-day-trips",
+    "title": "Day trips in Killarney",
+    "primary": "Choose a day trip by departure point, time at each stop and independent alternatives.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-ring-of-kerry-tours-from-killarney",
+    "title": "Ring of Kerry Tours from Killarney",
+    "primary": "Compare Kerry circuits by departure and time off the coach.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-killarney-transport-tickets",
+    "title": "Transport tickets in Killarney",
+    "primary": "Find the station, route and intended ticket coverage.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-belfast-day-trips",
+    "title": "Day trips in Belfast",
+    "primary": "Choose a day trip by departure point, time at each stop and independent alternatives.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-giants-causeway-tours-from-belfast",
+    "title": "Giant's Causeway Tours from Belfast",
+    "primary": "Compare a coast-only route with Titanic Belfast or cruise-port pickup.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-belfast-attraction-tickets",
+    "title": "Attraction tickets in Belfast",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-vatican-city-museum-tickets",
+    "title": "Museum tickets in Vatican City",
+    "primary": "Compare timed entry and substantial visit differences.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-vatican-museums-and-sistine-chapel-tickets",
+    "title": "Vatican Museums and Sistine Chapel Tickets",
+    "primary": "Choose timed museum entry or a guided visit with a basilica stop.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-rome-guided-walks-and-visits",
+    "title": "Guided walks and visits in Rome",
+    "primary": "Decide whether a guide, independent entry or a shorter walk fits.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-colosseum-arena-and-underground-tours",
+    "title": "Colosseum Arena and Underground Tours",
+    "primary": "Decide which archaeological areas and access levels suit your visit.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-rome-attraction-tickets",
+    "title": "Attraction tickets in Rome",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-vatican-city-day-trips",
+    "title": "Day trips in Vatican City",
+    "primary": "Choose a day trip by departure point, time at each stop and independent alternatives.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-florence-day-trips",
+    "title": "Day trips in Florence",
+    "primary": "Choose a day trip by departure point, time at each stop and independent alternatives.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-tuscany-day-trips-from-florence",
+    "title": "Tuscany Day Trips from Florence",
+    "primary": "Compare a wine-country day with a longer circuit of towns.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-venice-guided-walks-and-visits",
+    "title": "Guided walks and visits in Venice",
+    "primary": "Decide whether a guide, independent entry or a shorter walk fits.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-murano-burano-and-torcello-from-venice",
+    "title": "Murano, Burano and Torcello from Venice",
+    "primary": "Decide which lagoon islands to visit and when a boat tour saves time.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-venice-day-trips",
+    "title": "Day trips in Venice",
+    "primary": "Choose a day trip by departure point, time at each stop and independent alternatives.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-naples-day-trips",
+    "title": "Day trips in Naples",
+    "primary": "Choose a day trip by departure point, time at each stop and independent alternatives.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-pompeii-vesuvius-day-trips-from-naples",
+    "title": "Pompeii and Vesuvius Day Trips from Naples",
+    "primary": "Compare archaeology, the crater and routes with a coastal stop.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-milan-day-trips",
+    "title": "Day trips in Milan",
+    "primary": "Choose a day trip by departure point, time at each stop and independent alternatives.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-lake-como-day-trips-from-milan",
+    "title": "Lake Como Day Trips from Milan",
+    "primary": "Compare time in the lakeside towns and whether the boat is included.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-palermo-day-trips",
+    "title": "Day trips in Palermo",
+    "primary": "Choose a day trip by departure point, time at each stop and independent alternatives.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-monreale-and-cefalu-from-palermo",
+    "title": "Monreale and Cefalù Day Trips from Palermo",
+    "primary": "Compare a half-day seaside visit with a cathedral-and-coast circuit.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-bologna-guided-walks-and-visits",
+    "title": "Guided walks and visits in Bologna",
+    "primary": "Decide whether a guide, independent entry or a shorter walk fits.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-parmesan-and-balsamic-tours-from-bologna",
+    "title": "Parmesan and Balsamic Tours from Bologna",
+    "primary": "Compare factory visits, tastings and whether lunch is included.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-bologna-food-walks-and-tastings",
+    "title": "Food walks and tastings in Bologna",
+    "primary": "Compare what you will visit, eat or make and how long it takes.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-bari-day-trips",
+    "title": "Day trips in Bari",
+    "primary": "Choose a day trip by departure point, time at each stop and independent alternatives.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-alberobello-and-matera-from-bari",
+    "title": "Alberobello and Matera Day Trips from Bari",
+    "primary": "Choose the two inland stops or an additional coastal stop.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-barcelona-day-trips",
+    "title": "Day trips in Barcelona",
+    "primary": "Choose a day trip by departure point, time at each stop and independent alternatives.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-montserrat-and-girona-from-barcelona",
+    "title": "Montserrat and Girona Day Trips from Barcelona",
+    "primary": "Compare monastery-only days with longer Girona and coast circuits.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-madrid-day-trips",
+    "title": "Day trips in Madrid",
+    "primary": "Choose a day trip by departure point, time at each stop and independent alternatives.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-toledo-and-segovia-tours-from-madrid",
+    "title": "Toledo and Segovia Tours from Madrid",
+    "primary": "Compare one or two towns and cathedral and Alcázar ticket inclusions.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-lisbon-day-trips",
+    "title": "Day trips in Lisbon",
+    "primary": "Choose a day trip by departure point, time at each stop and independent alternatives.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-sintra-and-cascais-from-lisbon",
+    "title": "Sintra and Cascais Day Trips from Lisbon",
+    "primary": "Decide how many palace interiors fit and how much time to leave for Cascais.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-lisbon-attraction-tickets",
+    "title": "Attraction tickets in Lisbon",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-london-day-trips",
+    "title": "Day trips in London",
+    "primary": "Choose a day trip by departure point, time at each stop and independent alternatives.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-windsor-bath-and-stonehenge-tours",
+    "title": "Windsor, Bath and Stonehenge Tours from London",
+    "primary": "Compare admissions and the combined travel time before choosing three stops.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-edinburgh-day-trips",
+    "title": "Day trips in Edinburgh",
+    "primary": "Choose a day trip by departure point, time at each stop and independent alternatives.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-scottish-highlands-loch-ness-tours",
+    "title": "Scottish Highlands and Loch Ness Tours from Edinburgh",
+    "primary": "Compare day tours with multi-day routes that give Skye its own time.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-edinburgh-attraction-tickets",
+    "title": "Attraction tickets in Edinburgh",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-nice-day-trips",
+    "title": "Day trips in Nice",
+    "primary": "Choose a day trip by departure point, time at each stop and independent alternatives.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-monaco-and-eze-from-nice",
+    "title": "Monaco and Èze Day Trips from Nice",
+    "primary": "Compare time in Monaco and hill villages with longer Riviera loops.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-paris-day-trips",
+    "title": "Day trips in Paris",
+    "primary": "Choose a day trip by departure point, time at each stop and independent alternatives.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-mont-saint-michel-from-paris",
+    "title": "Mont-Saint-Michel Day Trips from Paris",
+    "primary": "Compare a long single day with a wider Normandy and Loire trip.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-dublin-airport-transfers",
+    "title": "Airport transfers in Dublin",
+    "primary": "Choose how to travel from the specific airport to the city, station or port.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-florence-airport-transfers",
+    "title": "Airport transfers in Florence",
+    "primary": "Choose how to travel from the specific airport to the city, station or port.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-rome-airport-transfers",
+    "title": "Airport transfers in Rome",
+    "primary": "Choose how to travel from the specific airport to the city, station or port.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-venice-airport-transfers",
+    "title": "Airport transfers in Venice",
+    "primary": "Choose how to travel from the specific airport to the city, station or port.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-naples-airport-transfers",
+    "title": "Airport transfers in Naples",
+    "primary": "Choose how to travel from the specific airport to the city, station or port.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-bari-airport-transfers",
+    "title": "Airport transfers in Bari",
+    "primary": "Choose how to travel from the specific airport to the city, station or port.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-milan-airport-transfers",
+    "title": "Airport transfers in Milan",
+    "primary": "Choose how to travel from the specific airport to the city, station or port.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-catania-airport-transfers",
+    "title": "Airport transfers in Catania",
+    "primary": "Choose how to travel from the specific airport to the city, station or port.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-madrid-airport-transfers",
+    "title": "Airport transfers in Madrid",
+    "primary": "Choose how to travel from the specific airport to the city, station or port.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-barcelona-airport-transfers",
+    "title": "Airport transfers in Barcelona",
+    "primary": "Choose how to travel from the specific airport to the city, station or port.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-bologna-airport-transfers",
+    "title": "Airport transfers in Bologna",
+    "primary": "Choose how to travel from the specific airport to the city, station or port.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-malaga-airport-transfers",
+    "title": "Airport transfers in Malaga",
+    "primary": "Choose how to travel from the specific airport to the city, station or port.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-faro-airport-transfers",
+    "title": "Airport transfers in Faro",
+    "primary": "Choose how to travel from the specific airport to the city, station or port.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-porto-airport-transfers",
+    "title": "Airport transfers in Porto",
+    "primary": "Choose how to travel from the specific airport to the city, station or port.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-lisbon-airport-transfers",
+    "title": "Airport transfers in Lisbon",
+    "primary": "Choose how to travel from the specific airport to the city, station or port.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-london-airport-transfers",
+    "title": "Airport transfers in London",
+    "primary": "Choose how to travel from the specific airport to the city, station or port.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-paris-airport-transfers",
+    "title": "Airport transfers in Paris",
+    "primary": "Choose how to travel from the specific airport to the city, station or port.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-edinburgh-airport-transfers",
+    "title": "Airport transfers in Edinburgh",
+    "primary": "Choose how to travel from the specific airport to the city, station or port.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-nice-airport-transfers",
+    "title": "Airport transfers in Nice",
+    "primary": "Choose how to travel from the specific airport to the city, station or port.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-athens-airport-transfers",
+    "title": "Airport transfers in Athens",
+    "primary": "Choose how to travel from the specific airport to the city, station or port.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-amsterdam-airport-transfers",
+    "title": "Airport transfers in Amsterdam",
+    "primary": "Choose how to travel from the specific airport to the city, station or port.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-vienna-airport-transfers",
+    "title": "Airport transfers in Vienna",
+    "primary": "Choose how to travel from the specific airport to the city, station or port.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-turkiye-esim-options",
+    "title": "Mobile data and eSIMs in Türkiye",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-united-states-esim-options",
+    "title": "Mobile data and eSIMs in United States",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-thailand-esim-options",
+    "title": "Mobile data and eSIMs in Thailand",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-united-arab-emirates-esim-options",
+    "title": "Mobile data and eSIMs in United Arab Emirates",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-brazil-esim-options",
+    "title": "Mobile data and eSIMs in Brazil",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-united-kingdom-esim-options",
+    "title": "Mobile data and eSIMs in United Kingdom",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-japan-esim-options",
+    "title": "Mobile data and eSIMs in Japan",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-europe-esim-options",
+    "title": "Mobile data and eSIMs in Europe",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-argentina-esim-options",
+    "title": "Mobile data and eSIMs in Argentina",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-austria-esim-options",
+    "title": "Mobile data and eSIMs in Austria",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-belgium-esim-options",
+    "title": "Mobile data and eSIMs in Belgium",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-canada-esim-options",
+    "title": "Mobile data and eSIMs in Canada",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-chile-esim-options",
+    "title": "Mobile data and eSIMs in Chile",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-croatia-esim-options",
+    "title": "Mobile data and eSIMs in Croatia",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-czechia-esim-options",
+    "title": "Mobile data and eSIMs in Czechia",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-denmark-esim-options",
+    "title": "Mobile data and eSIMs in Denmark",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-finland-esim-options",
+    "title": "Mobile data and eSIMs in Finland",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-france-esim-options",
+    "title": "Mobile data and eSIMs in France",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-germany-esim-options",
+    "title": "Mobile data and eSIMs in Germany",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-greece-esim-options",
+    "title": "Mobile data and eSIMs in Greece",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-hong-kong-esim-options",
+    "title": "Mobile data and eSIMs in Hong Kong",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-hungary-esim-options",
+    "title": "Mobile data and eSIMs in Hungary",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-iceland-esim-options",
+    "title": "Mobile data and eSIMs in Iceland",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-indonesia-esim-options",
+    "title": "Mobile data and eSIMs in Indonesia",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-malta-esim-options",
+    "title": "Mobile data and eSIMs in Malta",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-mexico-esim-options",
+    "title": "Mobile data and eSIMs in Mexico",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-netherlands-esim-options",
+    "title": "Mobile data and eSIMs in Netherlands",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-norway-esim-options",
+    "title": "Mobile data and eSIMs in Norway",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-peru-esim-options",
+    "title": "Mobile data and eSIMs in Peru",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-poland-esim-options",
+    "title": "Mobile data and eSIMs in Poland",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-portugal-esim-options",
+    "title": "Mobile data and eSIMs in Portugal",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-singapore-esim-options",
+    "title": "Mobile data and eSIMs in Singapore",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-slovenia-esim-options",
+    "title": "Mobile data and eSIMs in Slovenia",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-south-korea-esim-options",
+    "title": "Mobile data and eSIMs in South Korea",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-spain-esim-options",
+    "title": "Mobile data and eSIMs in Spain",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-sweden-esim-options",
+    "title": "Mobile data and eSIMs in Sweden",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-switzerland-esim-options",
+    "title": "Mobile data and eSIMs in Switzerland",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-taiwan-esim-options",
+    "title": "Mobile data and eSIMs in Taiwan",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-uruguay-esim-options",
+    "title": "Mobile data and eSIMs in Uruguay",
+    "primary": "Choose coverage for the countries on the trip and check device compatibility.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-galway-where-to-stay-without-a-car",
+    "title": "Where to Stay in Galway Without a Car",
+    "primary": "Find a base by station, walking access and evening transport.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-limerick-where-to-stay-without-a-car",
+    "title": "Where to Stay in Limerick Without a Car",
+    "primary": "Find a base by station, walking access and evening transport.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-cork-where-to-stay-without-a-car",
+    "title": "Where to Stay in Cork Without a Car",
+    "primary": "Find a base by station, walking access and evening transport.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-dublin-where-to-stay-without-a-car",
+    "title": "Where to Stay in Dublin Without a Car",
+    "primary": "Find a base by station, walking access and evening transport.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-florence-where-to-stay-without-a-car",
+    "title": "Where to Stay in Florence Without a Car",
+    "primary": "Find a base by station, walking access and evening transport.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-rome-where-to-stay-without-a-car",
+    "title": "Where to Stay in Rome Without a Car",
+    "primary": "Find a base by station, walking access and evening transport.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-venice-where-to-stay-without-a-car",
+    "title": "Where to Stay in Venice Without a Car",
+    "primary": "Find a base by station, walking access and evening transport.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-barcelona-where-to-stay-without-a-car",
+    "title": "Where to Stay in Barcelona Without a Car",
+    "primary": "Find a base by station, walking access and evening transport.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-naples-where-to-stay-without-a-car",
+    "title": "Where to Stay in Naples Without a Car",
+    "primary": "Find a base by station, walking access and evening transport.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-milan-where-to-stay-without-a-car",
+    "title": "Where to Stay in Milan Without a Car",
+    "primary": "Find a base by station, walking access and evening transport.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-lisbon-where-to-stay-without-a-car",
+    "title": "Where to Stay in Lisbon Without a Car",
+    "primary": "Find a base by station, walking access and evening transport.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-dublin-airport-car-hire",
+    "title": "Airport car hire in Dublin",
+    "primary": "Find the pickup desk and decide whether the itinerary needs a car.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-porto-where-to-stay-without-a-car",
+    "title": "Where to Stay in Porto Without a Car",
+    "primary": "Find a base by station, walking access and evening transport.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-cork-airport-car-hire",
+    "title": "Airport car hire in Cork",
+    "primary": "Find the pickup desk and decide whether the itinerary needs a car.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-catania-airport-car-hire",
+    "title": "Airport car hire in Catania",
+    "primary": "Find the pickup desk and decide whether the itinerary needs a car.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-bari-airport-car-hire",
+    "title": "Airport car hire in Bari",
+    "primary": "Find the pickup desk and decide whether the itinerary needs a car.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-rome-airport-car-hire",
+    "title": "Airport car hire in Rome",
+    "primary": "Find the pickup desk and decide whether the itinerary needs a car.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-faro-airport-car-hire",
+    "title": "Airport car hire in Faro",
+    "primary": "Find the pickup desk and decide whether the itinerary needs a car.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-malaga-airport-car-hire",
+    "title": "Airport car hire in Malaga",
+    "primary": "Find the pickup desk and decide whether the itinerary needs a car.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-naples-airport-car-hire",
+    "title": "Airport car hire in Naples",
+    "primary": "Find the pickup desk and decide whether the itinerary needs a car.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-nice-airport-car-hire",
+    "title": "Airport car hire in Nice",
+    "primary": "Find the pickup desk and decide whether the itinerary needs a car.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-florence-museum-tickets",
+    "title": "Museum tickets in Florence",
+    "primary": "Compare timed entry and substantial visit differences.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-florence-attraction-tickets",
+    "title": "Attraction tickets in Florence",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-genoa-food-walks-and-tastings",
+    "title": "Food walks and tastings in Genoa",
+    "primary": "Compare what you will visit, eat or make and how long it takes.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-aquarium-and-maritime-museum-tickets",
+    "title": "Aquarium and Maritime Museum Tickets in Genoa",
+    "primary": "Compare aquarium entry with maritime museum, submarine or harbour add-ons.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-genoa-transport-tickets",
+    "title": "Transport tickets in Genoa",
+    "primary": "Find the station, route and intended ticket coverage.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-genoa-attraction-tickets",
+    "title": "Attraction tickets in Genoa",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-genoa-boat-trips",
+    "title": "Boat trips in Genoa",
+    "primary": "Compare the route, time on the water and boarding point.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-genoa-passes-and-combination-tickets",
+    "title": "City passes and combination tickets in Genoa",
+    "primary": "Compare pass inclusions, duration and timed entry.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-genoa-guided-walks-and-visits",
+    "title": "Guided walks and visits in Genoa",
+    "primary": "Decide whether a guide, independent entry or a shorter walk fits.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-genoa-museum-tickets",
+    "title": "Museum tickets in Genoa",
+    "primary": "Compare timed entry and substantial visit differences.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-milan-guided-walks-and-visits",
+    "title": "Guided walks and visits in Milan",
+    "primary": "Decide whether a guide, independent entry or a shorter walk fits.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-naples-food-walks-and-tastings",
+    "title": "Food walks and tastings in Naples",
+    "primary": "Compare what you will visit, eat or make and how long it takes.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-rome-transport-tickets",
+    "title": "Transport tickets in Rome",
+    "primary": "Find the station, route and intended ticket coverage.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-rome-food-walks-and-tastings",
+    "title": "Food walks and tastings in Rome",
+    "primary": "Compare what you will visit, eat or make and how long it takes.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-rome-luggage-storage",
+    "title": "Luggage storage in Rome",
+    "primary": "Find the closest useful drop-off and confirm the collection window.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-venice-attraction-tickets",
+    "title": "Attraction tickets in Venice",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-venice-boat-trips",
+    "title": "Boat trips in Venice",
+    "primary": "Compare the route, time on the water and boarding point.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-venice-passes-and-combination-tickets",
+    "title": "City passes and combination tickets in Venice",
+    "primary": "Compare pass inclusions, duration and timed entry.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-barcelona-attraction-tickets",
+    "title": "Attraction tickets in Barcelona",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-barcelona-guided-walks-and-visits",
+    "title": "Guided walks and visits in Barcelona",
+    "primary": "Decide whether a guide, independent entry or a shorter walk fits.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-barcelona-boat-trips",
+    "title": "Boat trips in Barcelona",
+    "primary": "Compare the route, time on the water and boarding point.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-barcelona-passes-and-combination-tickets",
+    "title": "City passes and combination tickets in Barcelona",
+    "primary": "Compare pass inclusions, duration and timed entry.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-barcelona-transport-tickets",
+    "title": "Transport tickets in Barcelona",
+    "primary": "Find the station, route and intended ticket coverage.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-london-guided-walks-and-visits",
+    "title": "Guided walks and visits in London",
+    "primary": "Decide whether a guide, independent entry or a shorter walk fits.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-london-attraction-tickets",
+    "title": "Attraction tickets in London",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-dublin-food-walks-and-tastings",
+    "title": "Food walks and tastings in Dublin",
+    "primary": "Compare what you will visit, eat or make and how long it takes.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-cordoba-guided-walks-and-visits",
+    "title": "Guided walks and visits in Córdoba",
+    "primary": "Decide whether a guide, independent entry or a shorter walk fits.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-cordoba-attraction-tickets",
+    "title": "Attraction tickets in Córdoba",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-cordoba-day-trips",
+    "title": "Day trips in Córdoba",
+    "primary": "Choose a day trip by departure point, time at each stop and independent alternatives.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-girona-attraction-tickets",
+    "title": "Attraction tickets in Girona",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-madrid-museum-tickets",
+    "title": "Museum tickets in Madrid",
+    "primary": "Compare timed entry and substantial visit differences.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-porto-boat-trips",
+    "title": "Boat trips in Porto",
+    "primary": "Compare the route, time on the water and boarding point.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-porto-transport-tickets",
+    "title": "Transport tickets in Porto",
+    "primary": "Find the station, route and intended ticket coverage.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-porto-attraction-tickets",
+    "title": "Attraction tickets in Porto",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-seville-attraction-tickets",
+    "title": "Attraction tickets in Seville",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-seville-boat-trips",
+    "title": "Boat trips in Seville",
+    "primary": "Compare the route, time on the water and boarding point.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-seville-guided-walks-and-visits",
+    "title": "Guided walks and visits in Seville",
+    "primary": "Decide whether a guide, independent entry or a shorter walk fits.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-seville-transport-tickets",
+    "title": "Transport tickets in Seville",
+    "primary": "Find the station, route and intended ticket coverage.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-seville-museum-tickets",
+    "title": "Museum tickets in Seville",
+    "primary": "Compare timed entry and substantial visit differences.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-seville-food-walks-and-tastings",
+    "title": "Food walks and tastings in Seville",
+    "primary": "Compare what you will visit, eat or make and how long it takes.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-seville-passes-and-combination-tickets",
+    "title": "City passes and combination tickets in Seville",
+    "primary": "Compare pass inclusions, duration and timed entry.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-seville-airport-transfers",
+    "title": "Airport transfers in Seville",
+    "primary": "Choose how to travel from the specific airport to the city, station or port.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-toledo-attraction-tickets",
+    "title": "Attraction tickets in Toledo",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-valencia-passes-and-combination-tickets",
+    "title": "City passes and combination tickets in Valencia",
+    "primary": "Compare pass inclusions, duration and timed entry.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-valencia-attraction-tickets",
+    "title": "Attraction tickets in Valencia",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-valencia-museum-tickets",
+    "title": "Museum tickets in Valencia",
+    "primary": "Compare timed entry and substantial visit differences.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-valencia-guided-walks-and-visits",
+    "title": "Guided walks and visits in Valencia",
+    "primary": "Decide whether a guide, independent entry or a shorter walk fits.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-athens-transport-tickets",
+    "title": "Transport tickets in Athens",
+    "primary": "Find the station, route and intended ticket coverage.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-athens-attraction-tickets",
+    "title": "Attraction tickets in Athens",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-athens-guided-walks-and-visits",
+    "title": "Guided walks and visits in Athens",
+    "primary": "Decide whether a guide, independent entry or a shorter walk fits.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-athens-passes-and-combination-tickets",
+    "title": "City passes and combination tickets in Athens",
+    "primary": "Compare pass inclusions, duration and timed entry.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-athens-day-trips",
+    "title": "Day trips in Athens",
+    "primary": "Choose a day trip by departure point, time at each stop and independent alternatives.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-athens-museum-tickets",
+    "title": "Museum tickets in Athens",
+    "primary": "Compare timed entry and substantial visit differences.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-berlin-attraction-tickets",
+    "title": "Attraction tickets in Berlin",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-berlin-transport-tickets",
+    "title": "Transport tickets in Berlin",
+    "primary": "Find the station, route and intended ticket coverage.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-berlin-boat-trips",
+    "title": "Boat trips in Berlin",
+    "primary": "Compare the route, time on the water and boarding point.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-berlin-museum-tickets",
+    "title": "Museum tickets in Berlin",
+    "primary": "Compare timed entry and substantial visit differences.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-berlin-passes-and-combination-tickets",
+    "title": "City passes and combination tickets in Berlin",
+    "primary": "Compare pass inclusions, duration and timed entry.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-bruges-attraction-tickets",
+    "title": "Attraction tickets in Bruges",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-bruges-guided-walks-and-visits",
+    "title": "Guided walks and visits in Bruges",
+    "primary": "Decide whether a guide, independent entry or a shorter walk fits.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-bruges-museum-tickets",
+    "title": "Museum tickets in Bruges",
+    "primary": "Compare timed entry and substantial visit differences.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-brussels-transport-tickets",
+    "title": "Transport tickets in Brussels",
+    "primary": "Find the station, route and intended ticket coverage.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-brussels-attraction-tickets",
+    "title": "Attraction tickets in Brussels",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-brussels-day-trips",
+    "title": "Day trips in Brussels",
+    "primary": "Choose a day trip by departure point, time at each stop and independent alternatives.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-brussels-museum-tickets",
+    "title": "Museum tickets in Brussels",
+    "primary": "Compare timed entry and substantial visit differences.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-brussels-passes-and-combination-tickets",
+    "title": "City passes and combination tickets in Brussels",
+    "primary": "Compare pass inclusions, duration and timed entry.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-copenhagen-passes-and-combination-tickets",
+    "title": "City passes and combination tickets in Copenhagen",
+    "primary": "Compare pass inclusions, duration and timed entry.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-copenhagen-guided-walks-and-visits",
+    "title": "Guided walks and visits in Copenhagen",
+    "primary": "Decide whether a guide, independent entry or a shorter walk fits.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-copenhagen-museum-tickets",
+    "title": "Museum tickets in Copenhagen",
+    "primary": "Compare timed entry and substantial visit differences.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-copenhagen-attraction-tickets",
+    "title": "Attraction tickets in Copenhagen",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-copenhagen-boat-trips",
+    "title": "Boat trips in Copenhagen",
+    "primary": "Compare the route, time on the water and boarding point.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-copenhagen-day-trips",
+    "title": "Day trips in Copenhagen",
+    "primary": "Choose a day trip by departure point, time at each stop and independent alternatives.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-copenhagen-transport-tickets",
+    "title": "Transport tickets in Copenhagen",
+    "primary": "Find the station, route and intended ticket coverage.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-hamburg-attraction-tickets",
+    "title": "Attraction tickets in Hamburg",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-hamburg-guided-walks-and-visits",
+    "title": "Guided walks and visits in Hamburg",
+    "primary": "Decide whether a guide, independent entry or a shorter walk fits.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-helsinki-attraction-tickets",
+    "title": "Attraction tickets in Helsinki",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-helsinki-museum-tickets",
+    "title": "Museum tickets in Helsinki",
+    "primary": "Compare timed entry and substantial visit differences.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-krakow-passes-and-combination-tickets",
+    "title": "City passes and combination tickets in Kraków",
+    "primary": "Compare pass inclusions, duration and timed entry.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-vienna-attraction-tickets",
+    "title": "Attraction tickets in Vienna",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-edinburgh-guided-walks-and-visits",
+    "title": "Guided walks and visits in Edinburgh",
+    "primary": "Decide whether a guide, independent entry or a shorter walk fits.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-edinburgh-transport-tickets",
+    "title": "Transport tickets in Edinburgh",
+    "primary": "Find the station, route and intended ticket coverage.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-edinburgh-museum-tickets",
+    "title": "Museum tickets in Edinburgh",
+    "primary": "Compare timed entry and substantial visit differences.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-liverpool-passes-and-combination-tickets",
+    "title": "City passes and combination tickets in Liverpool",
+    "primary": "Compare pass inclusions, duration and timed entry.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-liverpool-attraction-tickets",
+    "title": "Attraction tickets in Liverpool",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-liverpool-guided-walks-and-visits",
+    "title": "Guided walks and visits in Liverpool",
+    "primary": "Decide whether a guide, independent entry or a shorter walk fits.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-boston-guided-walks-and-visits",
+    "title": "Guided walks and visits in Boston",
+    "primary": "Decide whether a guide, independent entry or a shorter walk fits.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-boston-boat-trips",
+    "title": "Boat trips in Boston",
+    "primary": "Compare the route, time on the water and boarding point.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-boston-attraction-tickets",
+    "title": "Attraction tickets in Boston",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-boston-transport-tickets",
+    "title": "Transport tickets in Boston",
+    "primary": "Find the station, route and intended ticket coverage.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-boston-passes-and-combination-tickets",
+    "title": "City passes and combination tickets in Boston",
+    "primary": "Compare pass inclusions, duration and timed entry.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-boston-food-walks-and-tastings",
+    "title": "Food walks and tastings in Boston",
+    "primary": "Compare what you will visit, eat or make and how long it takes.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-chicago-attraction-tickets",
+    "title": "Attraction tickets in Chicago",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-chicago-boat-trips",
+    "title": "Boat trips in Chicago",
+    "primary": "Compare the route, time on the water and boarding point.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-chicago-museum-tickets",
+    "title": "Museum tickets in Chicago",
+    "primary": "Compare timed entry and substantial visit differences.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-chicago-passes-and-combination-tickets",
+    "title": "City passes and combination tickets in Chicago",
+    "primary": "Compare pass inclusions, duration and timed entry.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-las-vegas-attraction-tickets",
+    "title": "Attraction tickets in Las Vegas",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-las-vegas-museum-tickets",
+    "title": "Museum tickets in Las Vegas",
+    "primary": "Compare timed entry and substantial visit differences.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-las-vegas-boat-trips",
+    "title": "Boat trips in Las Vegas",
+    "primary": "Compare the route, time on the water and boarding point.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-los-angeles-attraction-tickets",
+    "title": "Attraction tickets in Los Angeles",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-los-angeles-boat-trips",
+    "title": "Boat trips in Los Angeles",
+    "primary": "Compare the route, time on the water and boarding point.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-los-angeles-guided-walks-and-visits",
+    "title": "Guided walks and visits in Los Angeles",
+    "primary": "Decide whether a guide, independent entry or a shorter walk fits.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-los-angeles-museum-tickets",
+    "title": "Museum tickets in Los Angeles",
+    "primary": "Compare timed entry and substantial visit differences.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-los-angeles-passes-and-combination-tickets",
+    "title": "City passes and combination tickets in Los Angeles",
+    "primary": "Compare pass inclusions, duration and timed entry.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-miami-attraction-tickets",
+    "title": "Attraction tickets in Miami",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-miami-day-trips",
+    "title": "Day trips in Miami",
+    "primary": "Choose a day trip by departure point, time at each stop and independent alternatives.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-miami-boat-trips",
+    "title": "Boat trips in Miami",
+    "primary": "Compare the route, time on the water and boarding point.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-miami-museum-tickets",
+    "title": "Museum tickets in Miami",
+    "primary": "Compare timed entry and substantial visit differences.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-miami-food-walks-and-tastings",
+    "title": "Food walks and tastings in Miami",
+    "primary": "Compare what you will visit, eat or make and how long it takes.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-miami-guided-walks-and-visits",
+    "title": "Guided walks and visits in Miami",
+    "primary": "Decide whether a guide, independent entry or a shorter walk fits.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-new-york-attraction-tickets",
+    "title": "Attraction tickets in New York",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-new-york-boat-trips",
+    "title": "Boat trips in New York",
+    "primary": "Compare the route, time on the water and boarding point.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-new-york-museum-tickets",
+    "title": "Museum tickets in New York",
+    "primary": "Compare timed entry and substantial visit differences.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-new-york-guided-walks-and-visits",
+    "title": "Guided walks and visits in New York",
+    "primary": "Decide whether a guide, independent entry or a shorter walk fits.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-new-york-passes-and-combination-tickets",
+    "title": "City passes and combination tickets in New York",
+    "primary": "Compare pass inclusions, duration and timed entry.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-new-york-transport-tickets",
+    "title": "Transport tickets in New York",
+    "primary": "Find the station, route and intended ticket coverage.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-orlando-attraction-tickets",
+    "title": "Attraction tickets in Orlando",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-orlando-guided-walks-and-visits",
+    "title": "Guided walks and visits in Orlando",
+    "primary": "Decide whether a guide, independent entry or a shorter walk fits.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-san-francisco-museum-tickets",
+    "title": "Museum tickets in San Francisco",
+    "primary": "Compare timed entry and substantial visit differences.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-san-francisco-guided-walks-and-visits",
+    "title": "Guided walks and visits in San Francisco",
+    "primary": "Decide whether a guide, independent entry or a shorter walk fits.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-san-francisco-boat-trips",
+    "title": "Boat trips in San Francisco",
+    "primary": "Compare the route, time on the water and boarding point.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-san-francisco-attraction-tickets",
+    "title": "Attraction tickets in San Francisco",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-san-francisco-transport-tickets",
+    "title": "Transport tickets in San Francisco",
+    "primary": "Find the station, route and intended ticket coverage.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-san-francisco-day-trips",
+    "title": "Day trips in San Francisco",
+    "primary": "Choose a day trip by departure point, time at each stop and independent alternatives.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-san-francisco-food-walks-and-tastings",
+    "title": "Food walks and tastings in San Francisco",
+    "primary": "Compare what you will visit, eat or make and how long it takes.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-san-francisco-passes-and-combination-tickets",
+    "title": "City passes and combination tickets in San Francisco",
+    "primary": "Compare pass inclusions, duration and timed entry.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-bali-attraction-tickets",
+    "title": "Attraction tickets in Bali",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-bangkok-passes-and-combination-tickets",
+    "title": "City passes and combination tickets in Bangkok",
+    "primary": "Compare pass inclusions, duration and timed entry.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-bangkok-attraction-tickets",
+    "title": "Attraction tickets in Bangkok",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-buenos-aires-day-trips",
+    "title": "Day trips in Buenos Aires",
+    "primary": "Choose a day trip by departure point, time at each stop and independent alternatives.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-buenos-aires-boat-trips",
+    "title": "Boat trips in Buenos Aires",
+    "primary": "Compare the route, time on the water and boarding point.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-buenos-aires-guided-walks-and-visits",
+    "title": "Guided walks and visits in Buenos Aires",
+    "primary": "Decide whether a guide, independent entry or a shorter walk fits.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-buenos-aires-attraction-tickets",
+    "title": "Attraction tickets in Buenos Aires",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-cancun-guided-walks-and-visits",
+    "title": "Guided walks and visits in Cancun",
+    "primary": "Decide whether a guide, independent entry or a shorter walk fits.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-cancun-attraction-tickets",
+    "title": "Attraction tickets in Cancun",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-cancun-day-trips",
+    "title": "Day trips in Cancun",
+    "primary": "Choose a day trip by departure point, time at each stop and independent alternatives.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-dubai-attraction-tickets",
+    "title": "Attraction tickets in Dubai",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-dubai-passes-and-combination-tickets",
+    "title": "City passes and combination tickets in Dubai",
+    "primary": "Compare pass inclusions, duration and timed entry.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-dubai-museum-tickets",
+    "title": "Museum tickets in Dubai",
+    "primary": "Compare timed entry and substantial visit differences.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-dubai-boat-trips",
+    "title": "Boat trips in Dubai",
+    "primary": "Compare the route, time on the water and boarding point.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-dubai-food-walks-and-tastings",
+    "title": "Food walks and tastings in Dubai",
+    "primary": "Compare what you will visit, eat or make and how long it takes.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-dubai-guided-walks-and-visits",
+    "title": "Guided walks and visits in Dubai",
+    "primary": "Decide whether a guide, independent entry or a shorter walk fits.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-dubai-day-trips",
+    "title": "Day trips in Dubai",
+    "primary": "Choose a day trip by departure point, time at each stop and independent alternatives.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-mexico-city-guided-walks-and-visits",
+    "title": "Guided walks and visits in Mexico City",
+    "primary": "Decide whether a guide, independent entry or a shorter walk fits.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-mexico-city-museum-tickets",
+    "title": "Museum tickets in Mexico City",
+    "primary": "Compare timed entry and substantial visit differences.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-mexico-city-day-trips",
+    "title": "Day trips in Mexico City",
+    "primary": "Choose a day trip by departure point, time at each stop and independent alternatives.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-mexico-city-attraction-tickets",
+    "title": "Attraction tickets in Mexico City",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-singapore-attraction-tickets",
+    "title": "Attraction tickets in Singapore",
+    "primary": "Plan entry by place and what a ticket covers.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-singapore-boat-trips",
+    "title": "Boat trips in Singapore",
+    "primary": "Compare the route, time on the water and boarding point.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-singapore-museum-tickets",
+    "title": "Museum tickets in Singapore",
+    "primary": "Compare timed entry and substantial visit differences.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-singapore-transport-tickets",
+    "title": "Transport tickets in Singapore",
+    "primary": "Find the station, route and intended ticket coverage.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-singapore-guided-walks-and-visits",
+    "title": "Guided walks and visits in Singapore",
+    "primary": "Decide whether a guide, independent entry or a shorter walk fits.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-singapore-food-walks-and-tastings",
+    "title": "Food walks and tastings in Singapore",
+    "primary": "Compare what you will visit, eat or make and how long it takes.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-singapore-passes-and-combination-tickets",
+    "title": "City passes and combination tickets in Singapore",
+    "primary": "Compare pass inclusions, duration and timed entry.",
+    "alternative": "Compare the independent route, official operator or venue terms when relevant."
+  },
+  {
+    "id": "exp2-ireland-esim-options",
+    "title": "Mobile Data and eSIMs in Ireland",
+    "primary": "Match coverage to the countries on the trip and check device compatibility.",
+    "alternative": "Check independent options and terms for the travel date."
+  },
+  {
+    "id": "exp2-italy-esim-options",
+    "title": "Mobile Data and eSIMs in Italy",
+    "primary": "Match coverage to the countries on the trip and check device compatibility.",
+    "alternative": "Check independent options and terms for the travel date."
+  },
+  {
+    "id": "exp2-naples-airport-to-sorrento-private-transfer",
+    "title": "Naples Airport (NAP) to Sorrento by Private Transfer",
+    "primary": "Compare where the driver can pick you up with the public transport alternatives and the time at either end.",
+    "alternative": "Check independent options and terms for the travel date."
+  },
+  {
+    "id": "exp2-amalfi-to-sorrento-private-transfer",
+    "title": "Amalfi to Sorrento by Private Transfer",
+    "primary": "Compare where the driver can pick you up with the public transport alternatives and the time at either end.",
+    "alternative": "Check independent options and terms for the travel date."
   }
 ]

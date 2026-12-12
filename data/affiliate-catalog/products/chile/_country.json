@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "airalo-chile-fe22ae1e93dc0f65cee5",
+    "productId": null,
+    "provider": "Airalo",
+    "productName": "Chile eSIM plans",
+    "country": "Chile",
+    "city": null,
+    "origin": null,
+    "destination": "Chile",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://www.airalo.com/chile-esim",
+    "affiliateUrl": "https://airalo.tpx.lv/1reoDlQF",
+    "subId": "pnr-airalo-chile-fe22ae1e93dc0f65cee5",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:47:31.463Z",
+    "source": "https://www.airalo.com/local-esim",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-chile-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific or regional coverage. Compare supported networks and package conditions before publication.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:47:31.463Z"
+  }
+]

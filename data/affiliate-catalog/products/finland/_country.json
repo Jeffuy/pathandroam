@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "airalo-finland-d50c5f2588cdbb5ae601",
+    "productId": null,
+    "provider": "Airalo",
+    "productName": "Finland eSIM plans",
+    "country": "Finland",
+    "city": null,
+    "origin": null,
+    "destination": "Finland",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://www.airalo.com/finland-esim",
+    "affiliateUrl": "https://airalo.tpx.lv/GOoaKmCY",
+    "subId": "pnr-airalo-finland-d50c5f2588cdbb5ae601",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:47:33.464Z",
+    "source": "https://www.airalo.com/local-esim",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-finland-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific or regional coverage. Compare supported networks and package conditions before publication.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:47:33.464Z"
+  }
+]

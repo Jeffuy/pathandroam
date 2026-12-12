@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "airalo-mexico-58c9803c449bf7fdc157",
+    "productId": null,
+    "provider": "Airalo",
+    "productName": "Mexico eSIM plans",
+    "country": "Mexico",
+    "city": null,
+    "origin": null,
+    "destination": "Mexico",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://www.airalo.com/mexico-esim",
+    "affiliateUrl": "https://airalo.tpx.lv/lF7tb0Ao",
+    "subId": "pnr-airalo-mexico-58c9803c449bf7fdc157",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:47:35.465Z",
+    "source": "https://www.airalo.com/local-esim",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-mexico-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific or regional coverage. Compare supported networks and package conditions before publication.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:47:35.465Z"
+  }
+]

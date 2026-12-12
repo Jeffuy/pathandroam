@@ -1,5 +1,83 @@
 [
   {
+    "affiliateKey": "kiwitaxi-vienna-203e67bf83201e7bc983",
+    "productId": null,
+    "provider": "Kiwitaxi",
+    "productName": "Vienna to Bratislava Airport (BTS) private transfer",
+    "country": "Austria",
+    "city": "Vienna",
+    "origin": "Vienna",
+    "destination": "Bratislava Airport (BTS)",
+    "category": "airport-transfer",
+    "productType": "product",
+    "originalUrl": "https://kiwitaxi.com/en/austria/vienna-bratislava-airport",
+    "affiliateUrl": "https://kiwitaxi.tpx.lv/8gkqdmXO",
+    "subId": "pnr-kiwitaxi-vienna-203e67bf83201e7bc983",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:45:48.110Z",
+    "source": "https://kiwitaxi.com/en/austria/vienna-bratislava-airport",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-vienna-airport-transfers"
+    ],
+    "priority": "secondary",
+    "notes": "First-party Kiwitaxi product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:45:48.110Z"
+  },
+  {
+    "affiliateKey": "kiwitaxi-vienna-48b5cfea7bee56f43812",
+    "productId": null,
+    "provider": "Kiwitaxi",
+    "productName": "Vienna Airport (VIE) to Vienna city centre private transfer",
+    "country": "Austria",
+    "city": "Vienna",
+    "origin": "Vienna Airport (VIE)",
+    "destination": "Vienna city centre",
+    "category": "airport-transfer",
+    "productType": "product",
+    "originalUrl": "https://kiwitaxi.com/en/austria/taxi-from-vienna-airport-to-city-centre",
+    "affiliateUrl": "https://kiwitaxi.tpx.lv/d5vlrFDe",
+    "subId": "pnr-kiwitaxi-vienna-48b5cfea7bee56f43812",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:45:48.110Z",
+    "source": "https://kiwitaxi.com/en/austria/taxi-from-vienna-airport-to-city-centre",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-vienna-airport-transfers"
+    ],
+    "priority": "secondary",
+    "notes": "First-party Kiwitaxi product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:45:48.110Z"
+  },
+  {
+    "affiliateKey": "kiwitaxi-vienna-b2dbd3ca68bf78fc2d17",
+    "productId": null,
+    "provider": "Kiwitaxi",
+    "productName": "Vienna Airport (VIE) to Bratislava private transfer",
+    "country": "Austria",
+    "city": "Vienna",
+    "origin": "Vienna Airport (VIE)",
+    "destination": "Bratislava",
+    "category": "airport-transfer",
+    "productType": "product",
+    "originalUrl": "https://kiwitaxi.com/en/austria/taxi-from-vienna-airport-to-bratislava",
+    "affiliateUrl": "https://kiwitaxi.tpx.lv/GnvJ7cOu",
+    "subId": "pnr-kiwitaxi-vienna-b2dbd3ca68bf78fc2d17",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:45:48.110Z",
+    "source": "https://kiwitaxi.com/en/austria/taxi-from-vienna-airport-to-bratislava",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-vienna-airport-transfers"
+    ],
+    "priority": "secondary",
+    "notes": "First-party Kiwitaxi product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:45:48.110Z"
+  },
+  {
     "affiliateKey": "tiqets-vienna-04b0bf8f44ff31fe2579",
     "productId": "1035172",
     "provider": "Tiqets",
@@ -216,6 +294,32 @@
     "attemptedAt": "2026-12-11T23:34:51.892Z"
   },
   {
+    "affiliateKey": "tiqets-vienna-5d203a74343a56c4a725",
+    "productId": "1090943",
+    "provider": "Tiqets",
+    "productName": "St. Stephen's Cathedral Vienna: Giant Organ Concert",
+    "country": "Austria",
+    "city": "Vienna",
+    "origin": null,
+    "destination": "Vienna",
+    "category": "attraction-ticket",
+    "productType": "product",
+    "originalUrl": "https://www.tiqets.com/en/vienna-attractions-c60335/tickets-for-st-stephens-cathedral-giant-organ-concert-p1090943/",
+    "affiliateUrl": "https://tiqets.tpx.lv/PHM9KThw",
+    "subId": "pnr-tiqets-vienna-5d203a74343a56c4a725",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:45:59.328Z",
+    "source": "https://www.tiqets.com/en/vienna-attractions-c60335/",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-vienna-attraction-tickets"
+    ],
+    "priority": "secondary",
+    "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:45:59.328Z"
+  },
+  {
     "affiliateKey": "tiqets-vienna-60fa378fd8451fbcad42",
     "productId": "1098272",
     "provider": "Tiqets",
@@ -288,6 +392,32 @@
     "attemptedAt": "2026-12-11T23:34:51.892Z"
   },
   {
+    "affiliateKey": "tiqets-vienna-7ed49924048c8a510704",
+    "productId": "1105193",
+    "provider": "Tiqets",
+    "productName": "Minoritenkirche Vienna: Advent, Christmas & New Year Classical Concerts",
+    "country": "Austria",
+    "city": "Vienna",
+    "origin": null,
+    "destination": "Vienna",
+    "category": "attraction-ticket",
+    "productType": "product",
+    "originalUrl": "https://www.tiqets.com/en/vienna-attractions-c60335/tickets-for-minoritenkirche-vienna-advent-christmas-new-year-classical-concerts-p1105193/",
+    "affiliateUrl": "https://tiqets.tpx.lv/tYuNwjwg",
+    "subId": "pnr-tiqets-vienna-7ed49924048c8a510704",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:45:59.328Z",
+    "source": "https://www.tiqets.com/en/vienna-attractions-c60335/",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-vienna-attraction-tickets"
+    ],
+    "priority": "secondary",
+    "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:45:59.328Z"
+  },
+  {
     "affiliateKey": "tiqets-vienna-7f8102e5d5216f5fb76e",
     "productId": "974335",
     "provider": "Tiqets",
@@ -358,6 +488,32 @@
     "notes": null,
     "generationResult": "api-success",
     "attemptedAt": "2026-12-11T23:34:55.163Z"
+  },
+  {
+    "affiliateKey": "tiqets-vienna-aaf26af9b91fd3a360d9",
+    "productId": "1091613",
+    "provider": "Tiqets",
+    "productName": "St. Anne's Church Vienna: Magic Trumpet Christmas Concert",
+    "country": "Austria",
+    "city": "Vienna",
+    "origin": null,
+    "destination": "Vienna",
+    "category": "attraction-ticket",
+    "productType": "product",
+    "originalUrl": "https://www.tiqets.com/en/vienna-attractions-c60335/tickets-for-st-annes-church-magic-trumpet-christmas-concert-p1091613/",
+    "affiliateUrl": "https://tiqets.tpx.lv/FgWVvIhc",
+    "subId": "pnr-tiqets-vienna-aaf26af9b91fd3a360d9",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:45:59.328Z",
+    "source": "https://www.tiqets.com/en/vienna-attractions-c60335/",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-vienna-attraction-tickets"
+    ],
+    "priority": "secondary",
+    "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:45:59.328Z"
   },
   {
     "affiliateKey": "tiqets-vienna-aec225754ead706615e2",

@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "airalo-denmark-9b0469dc26e3c9e472b2",
+    "productId": null,
+    "provider": "Airalo",
+    "productName": "Denmark eSIM plans",
+    "country": "Denmark",
+    "city": null,
+    "origin": null,
+    "destination": "Denmark",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://www.airalo.com/denmark-esim",
+    "affiliateUrl": "https://airalo.tpx.lv/RNqQm0DF",
+    "subId": "pnr-airalo-denmark-9b0469dc26e3c9e472b2",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:47:31.463Z",
+    "source": "https://www.airalo.com/local-esim",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-denmark-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific or regional coverage. Compare supported networks and package conditions before publication.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:47:31.463Z"
+  }
+]

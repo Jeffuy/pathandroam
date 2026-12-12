@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "airalo-united-arab-emirates-9d849a2b3d5bb5acff66",
+    "productId": null,
+    "provider": "Airalo",
+    "productName": "United Arab Emirates eSIM plans",
+    "country": "United Arab Emirates",
+    "city": null,
+    "origin": null,
+    "destination": "United Arab Emirates",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://www.airalo.com/united-arab-emirates-esim",
+    "affiliateUrl": "https://airalo.tpx.lv/acJNxDzL",
+    "subId": "pnr-airalo-united-arab-emirates-9d849a2b3d5bb5acff66",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:47:37.233Z",
+    "source": "https://www.airalo.com/local-esim",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-united-arab-emirates-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific or regional coverage. Compare supported networks and package conditions before publication.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:47:37.233Z"
+  }
+]

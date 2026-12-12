@@ -1,0 +1,54 @@
+[
+  {
+    "affiliateKey": "airalo-portugal-99a6de0de6dd04823918",
+    "productId": null,
+    "provider": "Airalo",
+    "productName": "Portugal eSIM plans",
+    "country": "Portugal",
+    "city": null,
+    "origin": null,
+    "destination": "Portugal",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://www.airalo.com/portugal-esim",
+    "affiliateUrl": "https://airalo.tpx.lv/tgoHFlr4",
+    "subId": "pnr-airalo-portugal-99a6de0de6dd04823918",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:47:35.465Z",
+    "source": "https://www.airalo.com/local-esim",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-portugal-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific or regional coverage. Compare supported networks and package conditions before publication.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:47:35.465Z"
+  },
+  {
+    "affiliateKey": "yesim-portugal-21e3fa0f4ca79a904297",
+    "productId": null,
+    "provider": "Yesim",
+    "productName": "Portugal eSIM plans",
+    "country": "Portugal",
+    "city": null,
+    "origin": null,
+    "destination": "Portugal",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://yesim.app/country/portugal/",
+    "affiliateUrl": "https://yesim.tpx.lv/iGlHmh9W",
+    "subId": "pnr-yesim-portugal-21e3fa0f4ca79a904297",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:49:22.899Z",
+    "source": "https://yesim.app/country/portugal/",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-portugal-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific package selection. No plan-specific links or assumed roaming allowances.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:49:22.899Z"
+  }
+]

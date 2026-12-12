@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "airalo-united-states-19a86948ee2a2c3521f6",
+    "productId": null,
+    "provider": "Airalo",
+    "productName": "United States eSIM plans",
+    "country": "United States",
+    "city": null,
+    "origin": null,
+    "destination": "United States",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://www.airalo.com/united-states-esim",
+    "affiliateUrl": "https://airalo.tpx.lv/BP26pOtU",
+    "subId": "pnr-airalo-united-states-19a86948ee2a2c3521f6",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:47:37.233Z",
+    "source": "https://www.airalo.com/local-esim",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-united-states-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific or regional coverage. Compare supported networks and package conditions before publication.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:47:37.233Z"
+  }
+]

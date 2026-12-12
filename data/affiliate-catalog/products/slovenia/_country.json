@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "airalo-slovenia-4ddf27ec591edda30264",
+    "productId": null,
+    "provider": "Airalo",
+    "productName": "Slovenia eSIM plans",
+    "country": "Slovenia",
+    "city": null,
+    "origin": null,
+    "destination": "Slovenia",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://www.airalo.com/slovenia-esim",
+    "affiliateUrl": "https://airalo.tpx.lv/2nm6kuHY",
+    "subId": "pnr-airalo-slovenia-4ddf27ec591edda30264",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:47:35.465Z",
+    "source": "https://www.airalo.com/local-esim",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-slovenia-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific or regional coverage. Compare supported networks and package conditions before publication.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:47:35.465Z"
+  }
+]

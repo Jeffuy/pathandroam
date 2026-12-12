@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "airalo-argentina-c8a7b17f61d4217c7eea",
+    "productId": null,
+    "provider": "Airalo",
+    "productName": "Argentina eSIM plans",
+    "country": "Argentina",
+    "city": null,
+    "origin": null,
+    "destination": "Argentina",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://www.airalo.com/argentina-esim",
+    "affiliateUrl": "https://airalo.tpx.lv/G31mkPFf",
+    "subId": "pnr-airalo-argentina-c8a7b17f61d4217c7eea",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:47:31.463Z",
+    "source": "https://www.airalo.com/local-esim",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-argentina-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific or regional coverage. Compare supported networks and package conditions before publication.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:47:31.463Z"
+  }
+]

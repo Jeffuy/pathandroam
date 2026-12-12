@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "airalo-austria-9a161a06862b501e8310",
+    "productId": null,
+    "provider": "Airalo",
+    "productName": "Austria eSIM plans",
+    "country": "Austria",
+    "city": null,
+    "origin": null,
+    "destination": "Austria",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://www.airalo.com/austria-esim",
+    "affiliateUrl": "https://airalo.tpx.lv/wbCVcwaa",
+    "subId": "pnr-airalo-austria-9a161a06862b501e8310",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:47:31.463Z",
+    "source": "https://www.airalo.com/local-esim",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-austria-esim-options"
+    ],
+    "priority": "secondary",
+    "notes": "Country-specific or regional coverage. Compare supported networks and package conditions before publication.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:47:31.463Z"
+  }
+]

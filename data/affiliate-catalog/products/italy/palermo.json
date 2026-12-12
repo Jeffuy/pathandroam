@@ -1,0 +1,56 @@
+[
+  {
+    "affiliateKey": "kkday-palermo-51c21660a3df1812d306",
+    "productId": "600738",
+    "provider": "KKday",
+    "productName": "Cefalù and Monreale Tour from Palermo with Optional Boat Trip",
+    "country": "Italy",
+    "city": "Palermo",
+    "origin": "Palermo",
+    "destination": null,
+    "category": "day-trip",
+    "productType": "product",
+    "originalUrl": "https://www.kkday.com/en/product/600738",
+    "affiliateUrl": "https://kkday.tpx.lv/zRVivr2s",
+    "subId": "pnr-kkday-palermo-51c21660a3df1812d306",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:45:31.599Z",
+    "source": "https://www.kkday.com/en/product/600738",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-palermo-day-trips",
+      "exp2-monreale-and-cefalu-from-palermo"
+    ],
+    "priority": "primary",
+    "notes": "First-party KKday product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:45:31.599Z"
+  },
+  {
+    "affiliateKey": "kkday-palermo-7a58b4783d33a879f614",
+    "productId": "608860",
+    "provider": "KKday",
+    "productName": "Cefalù Afternoon Tour from Palermo | Guided Day Trip",
+    "country": "Italy",
+    "city": "Palermo",
+    "origin": "Palermo",
+    "destination": null,
+    "category": "day-trip",
+    "productType": "product",
+    "originalUrl": "https://www.kkday.com/en-sg/product/608860",
+    "affiliateUrl": "https://kkday.tpx.lv/0p1ShExn",
+    "subId": "pnr-kkday-palermo-7a58b4783d33a879f614",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:45:31.599Z",
+    "source": "https://www.kkday.com/en-sg/product/608860",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-palermo-day-trips",
+      "exp2-monreale-and-cefalu-from-palermo"
+    ],
+    "priority": "primary",
+    "notes": "First-party KKday product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:45:31.599Z"
+  }
+]

@@ -49,5 +49,31 @@
         "context": "connectivity"
       }
     ]
+  },
+  {
+    "affiliateKey": "yesim-ireland-65ace866a3af13515ba2",
+    "productId": null,
+    "provider": "Yesim",
+    "productName": "Ireland eSIM plans",
+    "country": "Ireland",
+    "city": null,
+    "origin": null,
+    "destination": "Ireland",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://yesim.app/country/ireland/",
+    "affiliateUrl": "https://yesim.tpx.lv/WY4I4Hil",
+    "subId": "pnr-yesim-ireland-65ace866a3af13515ba2",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-12T04:49:22.899Z",
+    "source": "https://yesim.app/country/ireland/",
+    "researchedAt": "2026-12-12",
+    "relevantPublications": [
+      "exp2-ireland-esim-options"
+    ],
+    "priority": "primary",
+    "notes": "Country-specific package selection. No plan-specific links or assumed roaming allowances.",
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-12T04:49:22.899Z"
   }
 ]
