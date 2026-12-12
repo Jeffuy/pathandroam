@@ -23,7 +23,18 @@
     "priority": "primary",
     "notes": "Check ticket options for the applicable villa.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:39:32.327Z"
+    "attemptedAt": "2026-12-11T23:39:32.327Z",
+    "placements": [
+      {
+        "route": "/italy/rome/tivoli-day-trip-from-rome",
+        "path": "content/articles/italy/rome/tivoli-day-trip-from-rome.md",
+        "key": "klook-tivoli-06f5e988859b2de68d42",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/V6lCV4l5",
+        "label": "Compare entry tickets for the Tivoli villas",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "villae-tivoli-3b230198249e69020787",

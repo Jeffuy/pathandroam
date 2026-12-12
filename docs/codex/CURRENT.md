@@ -22,7 +22,7 @@ Protect the bus and car-free intents that already show visibility, especially Bu
 
 ## Publication roadmap
 
-Validate the title, geographic scope, search intent, available exact affiliate URLs and overlap before publishing. The Galway hub accompanies the first international growth release. Upcoming hubs are Killarney, Dublin, Italy and Rome. Only publish useful hubs with qualifying live guides.
+Validate the title, geographic scope, search intent, available exact affiliate URLs and overlap before publishing. Galway joined the first international growth release. Italy and Rome joined the second. Killarney and Dublin are upcoming hubs. Only publish useful hubs with qualifying live guides.
 
 ### International growth phase 1
 
@@ -47,6 +47,27 @@ The local release audit checked 24 HTTP pages and 34 browser views, with a final
 
 The browser check covered keyboard disclosures, mobile sticky controls, image loading and table scrolling while blocking external requests. The editorial preservation audit allowed the Ireland title and description to describe both clusters. The original article metadata, 54 image references, 17 affiliate placements, both widgets and the exact Drive loader matched the baseline. The dated growth inventory captures 13 articles, including all five new guides.
 
+### International growth phase 2: Rome
+
+- [Italy](/italy) opens with Rome as its first destination. The [Rome hub](/italy/rome) covers arrivals, local travel, day trips, luggage and cruise connections. The homepage includes Italy in Destinations and Tivoli in Trips and transfers. Navigation, related guides and the sitemap use the existing inventory.
+- [Fiumicino to Rome at night](/italy/rome/fiumicino-airport-to-rome-at-night) starts from the time the traveller is ready to leave arrivals. The late rail example has a timetable end date. SIT and Cotral are distinct overnight options.
+- [Ciampino to Rome](/italy/rome/ciampino-airport-to-rome) distinguishes the direct coach, bus-and-train Airlink and bus-to-Metro routes.
+- [Tivoli from Rome](/italy/rome/tivoli-day-trip-from-rome) compares two independent entrance plans with one guided itinerary that includes the journey from Rome and both admissions.
+- [Luggage storage near Termini](/italy/rome/luggage-storage-near-rome-termini) compares the official station desk, nearby staffed locations and lockers by entrance, price and pickup deadline.
+- [Rome airports to Civitavecchia](/italy/rome/rome-airport-to-civitavecchia-cruise-port) distinguishes the airports, the railway station and the cruise berth. The Ciampino-area catalog listing requires choosing CIA explicitly as the pickup. The guide links to the operator’s public airport-specific route as an alternative.
+
+Rome uses 12 approved catalog placements from Kiwitaxi, Tiqets, Klook and Radical Storage, with the original affiliate URLs recorded by route. The dated private growth inventory contains 18 articles. Ostia Antica remains a future Rome day trip.
+
+The production-build review covered 48 browser views, followed by 16 views across the affected pages after the photo, route label and homepage refinements. External requests were intercepted. The first visible sponsored anchors measured from the top of each document with booking details closed were:
+
+| Guide | 390 × 844 | 1440 × 900 |
+| --- | ---: | ---: |
+| [Fiumicino at night](/italy/rome/fiumicino-airport-to-rome-at-night) | 910 px | 887 px |
+| [Ciampino to Rome](/italy/rome/ciampino-airport-to-rome) | 881 px | 864 px |
+| [Tivoli day trip](/italy/rome/tivoli-day-trip-from-rome) | 910 px | 864 px |
+| [Termini luggage storage](/italy/rome/luggage-storage-near-rome-termini) | 881 px | 930 px |
+| [Civitavecchia cruise port](/italy/rome/rome-airport-to-civitavecchia-cruise-port) | 911 px | 963 px |
+
 ### Batch 1
 
 1. Where to Stay in Limerick Without a Car
@@ -64,15 +85,10 @@ The browser check covered keyboard disclosures, mobile sticky controls, image lo
 7. Limerick to Killarney Without a Car
 8. Dublin Airport to Galway: Direct Bus and Transfer Options
 9. Dublin Airport to Limerick: Bus, Train and Private Transfers
-10. Rome Fiumicino Airport to the City Centre at Night
 
 ### Batch 4
 
-11. Ciampino Airport to Rome: Bus, Train or Private Transfer?
-12. Luggage Storage Near Rome Termini: Best Options Compared
-13. Tivoli Day Trip from Rome: Villa d'Este and Hadrian's Villa
-14. Ostia Antica Day Trip from Rome Without a Car
-15. Rome Airport to Civitavecchia Cruise Port: Train or Private Transfer?
+10. Ostia Antica Day Trip from Rome Without a Car
 
 ## Foundation verification, 10 December 2026
 

@@ -73,7 +73,18 @@
     "priority": "primary",
     "notes": "Confirm that airport pickup is selectable.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:34:34.951Z"
+    "attemptedAt": "2026-12-11T23:34:34.951Z",
+    "placements": [
+      {
+        "route": "/italy/rome/rome-airport-to-civitavecchia-cruise-port",
+        "path": "content/articles/italy/rome/rome-airport-to-civitavecchia-cruise-port.md",
+        "key": "kiwitaxi-civitavecchia-86dc8e246e26f3fdcd6b",
+        "provider": "kiwitaxi",
+        "url": "https://kiwitaxi.tpx.lv/ItGgsUeI",
+        "label": "Get a Ciampino-area to port quote",
+        "context": "private-transfer"
+      }
+    ]
   },
   {
     "affiliateKey": "kiwitaxi-civitavecchia-bbd026a5039cc2b355f7",
@@ -99,7 +110,18 @@
     "priority": "primary",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:34:34.951Z"
+    "attemptedAt": "2026-12-11T23:34:34.951Z",
+    "placements": [
+      {
+        "route": "/italy/rome/rome-airport-to-civitavecchia-cruise-port",
+        "path": "content/articles/italy/rome/rome-airport-to-civitavecchia-cruise-port.md",
+        "key": "kiwitaxi-civitavecchia-bbd026a5039cc2b355f7",
+        "provider": "kiwitaxi",
+        "url": "https://kiwitaxi.tpx.lv/sSQQkT7t",
+        "label": "Get the Fiumicino (FCO) to port quote",
+        "context": "private-transfer"
+      }
+    ]
   },
   {
     "affiliateKey": "omio-civitavecchia-4fb56381af6eb1164815",

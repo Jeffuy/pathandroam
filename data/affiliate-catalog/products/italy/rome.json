@@ -121,7 +121,18 @@
     "priority": "primary",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:34:34.951Z"
+    "attemptedAt": "2026-12-11T23:34:34.951Z",
+    "placements": [
+      {
+        "route": "/italy/rome/ciampino-airport-to-rome",
+        "path": "content/articles/italy/rome/ciampino-airport-to-rome.md",
+        "key": "kiwitaxi-rome-6c6e0f5ab73d0f099e37",
+        "provider": "kiwitaxi",
+        "url": "https://kiwitaxi.tpx.lv/zv7zLiyU",
+        "label": "Get a quote from Ciampino to your address",
+        "context": "private-transfer"
+      }
+    ]
   },
   {
     "affiliateKey": "kiwitaxi-rome-963d72ce2d9d957521d7",
@@ -147,7 +158,18 @@
     "priority": "primary",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:34:34.951Z"
+    "attemptedAt": "2026-12-11T23:34:34.951Z",
+    "placements": [
+      {
+        "route": "/italy/rome/ciampino-airport-to-rome",
+        "path": "content/articles/italy/rome/ciampino-airport-to-rome.md",
+        "key": "kiwitaxi-rome-963d72ce2d9d957521d7",
+        "provider": "kiwitaxi",
+        "url": "https://kiwitaxi.tpx.lv/a1ppoqdo",
+        "label": "Get a quote from Ciampino Airport to Termini",
+        "context": "private-transfer"
+      }
+    ]
   },
   {
     "affiliateKey": "kiwitaxi-rome-c8ace26e85888a3f1064",
@@ -173,7 +195,18 @@
     "priority": "primary",
     "notes": "Select exact arrival destination and vehicle.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:34:34.951Z"
+    "attemptedAt": "2026-12-11T23:34:34.951Z",
+    "placements": [
+      {
+        "route": "/italy/rome/fiumicino-airport-to-rome-at-night",
+        "path": "content/articles/italy/rome/fiumicino-airport-to-rome-at-night.md",
+        "key": "kiwitaxi-rome-c8ace26e85888a3f1064",
+        "provider": "kiwitaxi",
+        "url": "https://kiwitaxi.tpx.lv/HKZCUGEX",
+        "label": "Get a quote from Fiumicino to your address",
+        "context": "private-transfer"
+      }
+    ]
   },
   {
     "affiliateKey": "klook-rome-1440591df52f4ce5b188",
@@ -199,7 +232,18 @@
     "priority": "primary",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:34:42.084Z"
+    "attemptedAt": "2026-12-11T23:34:42.084Z",
+    "placements": [
+      {
+        "route": "/italy/rome/ciampino-airport-to-rome",
+        "path": "content/articles/italy/rome/ciampino-airport-to-rome.md",
+        "key": "klook-rome-1440591df52f4ce5b188",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/hsV4ijLd",
+        "label": "Check the Terravision coach to Termini",
+        "context": "airport-transfer"
+      }
+    ]
   },
   {
     "affiliateKey": "klook-rome-683caaa558f918050deb",
@@ -225,7 +269,18 @@
     "priority": "primary",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:34:42.084Z"
+    "attemptedAt": "2026-12-11T23:34:42.084Z",
+    "placements": [
+      {
+        "route": "/italy/rome/luggage-storage-near-rome-termini",
+        "path": "content/articles/italy/rome/luggage-storage-near-rome-termini.md",
+        "key": "klook-rome-683caaa558f918050deb",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/6D4u3n67",
+        "label": "Check the Hotel California luggage option",
+        "context": "luggage-storage"
+      }
+    ]
   },
   {
     "affiliateKey": "klook-rome-7a3da4ee9b2764d4b127",
@@ -327,7 +382,18 @@
     "priority": "primary",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:39:32.327Z"
+    "attemptedAt": "2026-12-11T23:39:32.327Z",
+    "placements": [
+      {
+        "route": "/italy/rome/tivoli-day-trip-from-rome",
+        "path": "content/articles/italy/rome/tivoli-day-trip-from-rome.md",
+        "key": "klook-rome-f270ae15e135e1fa9794",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/Yo8VanwN",
+        "label": "Check dates for the guided trip from Rome",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "priority-pass-rome-7546d44897e8aa570785",
@@ -397,7 +463,18 @@
     "priority": "primary",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:39:41.448Z"
+    "attemptedAt": "2026-12-11T23:39:41.448Z",
+    "placements": [
+      {
+        "route": "/italy/rome/luggage-storage-near-rome-termini",
+        "path": "content/articles/italy/rome/luggage-storage-near-rome-termini.md",
+        "key": "radical-storage-rome-7aadef33d51fbd3120f7",
+        "provider": "radicalstorage",
+        "url": "https://radicalstorage.tpx.lv/itkKOk3i",
+        "label": "Check the Radical Storage Termini office",
+        "context": "luggage-storage"
+      }
+    ]
   },
   {
     "affiliateKey": "radical-storage-rome-9e4a4efb5d38589f1b7d",
@@ -813,7 +890,18 @@
     "priority": "primary",
     "notes": "Confirm the last coach for the actual date.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:34:50.017Z"
+    "attemptedAt": "2026-12-11T23:34:50.017Z",
+    "placements": [
+      {
+        "route": "/italy/rome/fiumicino-airport-to-rome-at-night",
+        "path": "content/articles/italy/rome/fiumicino-airport-to-rome-at-night.md",
+        "key": "tiqets-rome-a66b2e093d45a64ce872",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/ibJYiQVT",
+        "label": "Check the SIT coach to Termini",
+        "context": "airport-transfer"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-rome-a821594c62091704395f",
@@ -911,7 +999,18 @@
     "priority": "primary",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:34:50.017Z"
+    "attemptedAt": "2026-12-11T23:34:50.017Z",
+    "placements": [
+      {
+        "route": "/italy/rome/luggage-storage-near-rome-termini",
+        "path": "content/articles/italy/rome/luggage-storage-near-rome-termini.md",
+        "key": "tiqets-rome-b0c4c9b29703c878a846",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/hPy6CQ2H",
+        "label": "Check the price at Via Giovanni Giolitti 127",
+        "context": "luggage-storage"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-rome-b3867d7c8ac118f3416c",

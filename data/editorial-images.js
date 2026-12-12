@@ -350,6 +350,86 @@ const editorialImages = {
     illustrative: true,
     label: "Illustrative wet-weather village walk",
   },
+  "/images/rome/fiumicino-terminal.webp": {
+    alt: "Aircraft and passenger bridges seen from the terminal at Rome Fiumicino Airport",
+    credit: {
+      author: "Air fans",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Aeroporto_di_Roma-Fiumicino_(2024)_1.jpg",
+      license: "CC0 1.0",
+      licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/rome/ciampino-airlink.webp": {
+    alt: "Ciampino Airlink bus parked outside Rome Ciampino Airport",
+    credit: {
+      author: "CAPTAIN RAJU",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Ciampino_Airlink_(Roma_Ciampino_Airport)_in_2026.01.jpg",
+      license: "CC0 1.0",
+      licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/rome/villa-deste-fountains.webp": {
+    alt: "Carved stone spouts and basins at the Hundred Fountains in Villa d’Este, Tivoli",
+    credit: {
+      author: "Daderot",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Cento_fontane_-_Villa_d'Este_-_Tivoli%2C_Italy_-_DSC04025.jpg",
+      license: "CC0 1.0",
+      licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/rome/hadrians-villa-canopus.webp": {
+    alt: "Statues and a stone colonnade beside the Canopus pool at Hadrian’s Villa in Tivoli",
+    credit: {
+      author: "Daderot",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Canopo_-_Villa_Adriana_-_Tivoli%2C_Italy_-_DSC03650.jpg",
+      license: "CC0 1.0",
+      licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/rome/roma-termini.webp": {
+    alt: "Trains and covered platforms inside Roma Termini station",
+    credit: {
+      author: "Maksym Kozlenko",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Roma_Termini_train_station.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/rome/civitavecchia-port.webp": {
+    alt: "Cruise ships at their berths in the port of Civitavecchia",
+    credit: {
+      author: "AK-Bino",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Schiffe_im_Hafen_von_Civitavecchia_(_Italien_).jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/rome/roman-forum.webp": {
+    alt: "Ruins of the Roman Forum seen from above in central Rome",
+    credit: {
+      author: "Mariordo",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Forum_panorama_04_2024_Rome_8009.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/rome/piazza-del-popolo.webp": {
+    alt: "Piazza del Popolo and its obelisk seen from the Pincio terrace in Rome",
+    credit: {
+      author: "SRP1998",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Rome_-_Piazza_del_Popolo_seen_from_the_Pincio.jpg",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
 };
 
 export function getEditorialImage(src) {
