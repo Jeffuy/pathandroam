@@ -35,7 +35,7 @@ sources:
 
 ## Start in Rome
 
-Rome is a good starting point for Italy without a car. Plan the airport trip around your neighbourhood, give yourself time to walk the centre and save a day for Tivoli if gardens or Roman architecture are high on your list. The [Rome travel guide](/italy/rome) connects the journeys you are likely to need.
+Get to know one stretch of Rome on foot first. The lanes around the Pantheon and Piazza Navona make an easy addition to an arrival day. Set aside more time for the Forum, or leave the city for the gardens and ruins at Tivoli. The [Rome travel guide](/italy/rome) connects those days with the airport and station journeys.
 
 ## Choose the airport route before you choose a base
 
@@ -45,4 +45,4 @@ Rome has two airports. From **Fiumicino (FCO)**, direct trains and airport buses
 
 The [day trip to Tivoli](/italy/rome/tivoli-day-trip-from-rome) is about two very different places. Villa d’Este has fountains and terraces in the hill town, and Hadrian’s Villa has the remains of an imperial estate outside it. Give the pair a full independent day or pick one for a more leisurely visit. If you have time in Rome between trains, the [Termini luggage guide](/italy/rome/luggage-storage-near-rome-termini) compares the station counter with nearby shops and lockers.
 
-Embarking on a cruise? [Civitavecchia](/italy/rome/rome-airport-to-civitavecchia-cruise-port) is a separate journey along the coast. Check your ship’s terminal and check-in time before you settle flights or decide whether to spend a night in Rome.
+If you’re joining a ship, [Civitavecchia](/italy/rome/rome-airport-to-civitavecchia-cruise-port) has its own rail journey and a last ride to the berth. Look at your ship’s check-in time before settling the flight or deciding where to spend the night.

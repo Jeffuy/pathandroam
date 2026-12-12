@@ -2,6 +2,8 @@
 
 The internal inventory lives in `data/affiliate-catalog/`. The index locates country and city files by guide and provider. The products, exported panel and CSV are internal editorial material. The website continues to use approved article frontmatter and its affiliate components. Import only the exact offers selected for a publication into its frontmatter. Preserve the existing URL, placement and disclosure requirements. [Commercial guides](COMMERCIAL-GUIDES.md), [Measurement](MEASUREMENT.md)
 
+Catalog notes, commercial variants and decisions about duplicates are internal. Public guides, cards, summaries and metadata explain what changes for the traveller. Attribute operator facts and keep the required disclosure.
+
 ## Before drafting
 
 1. Look up the working guide ID in [publications.json](../../data/affiliate-catalog/publications.json). Query its offers and use a location, provider or service filter when expanding the shortlist.

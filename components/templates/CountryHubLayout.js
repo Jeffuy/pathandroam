@@ -19,7 +19,7 @@ export default function CountryHubLayout({ country, children }) {
             </div>
           </section>
         )}
-        <CommercialGuideLinks articles={country.commercialArticles} eyebrow="Plan & book" title="Trips & booking guides"
+        <CommercialGuideLinks articles={country.commercialArticles} eyebrow="Plan & book" title="Journeys and day trips"
           id="country-booking-guides" placement="country_hub_bookable_guides" />
       </div>
       <div className="page-width hub-reading">

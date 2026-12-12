@@ -4,7 +4,7 @@ const authors = {
     role: "Travel writer",
     initials: "MV",
     href: "/authors/mara-vale",
-    bio: "I write Path & Roam under the pen name Mara Vale, bringing together route research, practical comparisons and clearly identified firsthand notes.",
+    bio: "I write Path & Roam as Mara Vale. I like journeys you can make under your own steam, with time for the places between the stops.",
   },
 };
 

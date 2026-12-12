@@ -80,8 +80,7 @@ bookingOptions:
       A fixed departure and return remove the bus change in Ennis. Check the
       time at the cliffs and the city pickup before booking.
     details: >-
-      The recorded listing is specifically for Limerick. The Galway tour has a
-      different departure and itinerary.
+      The coach leaves from Limerick. A fixed return is useful if the public bus connection through Ennis is tight.
 relatedRoutes:
   - /ireland/limerick
   - /ireland/limerick/limerick-without-a-car
@@ -113,7 +112,7 @@ sources:
     url: 'https://www.klook.com/activity/149006-ring-of-kerry-tour-from-limerick/'
 ---
 
-From Limerick, I’d pick **Adare for half a day**, **Bunratty for a half-day with a proper visit**, and **the Cliffs of Moher for a full day**. Galway works as an independent city outing if the return services suit you. I’d leave the Ring of Kerry for a day when the landscape seen from the road is part of the appeal.
+Adare is close enough for a morning among the cottages and a walk to the park. Bunratty is also a short bus ride, but the castle and Folk Park give you more reason to stay. Give the Cliffs of Moher a full day for the Ennis connection, or take the train or coach to Galway for a city day. The Ring of Kerry is for a day when the landscape seen from the road is part of the appeal.
 
 ## Choose a trip by the time you have
 
@@ -161,10 +160,10 @@ Check direct rail departures between Colbert and Galway Ceannt, or compare the c
 
 The Limerick coach itinerary makes sense if you want the spread of coastline, villages and hills in one day. I value the way the scenery changes along the route, but the pauses are brief. Anyone who wants a long walk or a leisurely village visit will get more out of selecting a single destination, or staying in Kerry.
 
-Allow about eleven hours for the listed Limerick departure and check the meeting point and stops for your ticket. My [Ring of Kerry tour from Limerick](/ireland/limerick/ring-of-kerry-tour-from-limerick) looks at the balance between coach time, breaks and viewpoints.
+Allow about eleven hours for the Limerick coach trip. You’ll spend a good part of that looking out the window. The [Ring of Kerry guide](/ireland/limerick/ring-of-kerry-tour-from-limerick) shows which pauses are long enough to get off and look around.
 
 {{affiliate-link:ring-of-kerry-from-limerick-klook}}
 
 If you only have two days in the area, leave one for [Limerick itself](/ireland/limerick/one-day-itinerary). I’d give the second to Adare or Bunratty for an easy departure, or to the cliffs if the forecast and return journey are on your side.
 
-*Transport and booking sources checked 11 December 2026. Confirm departure stops, opening hours and exact ticket terms for your date.*
+*Transport and booking sources checked 11 December 2026.*

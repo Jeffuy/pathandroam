@@ -93,7 +93,7 @@ sources:
       https://www.comune.roma.it/web-resources/cms/documents/TariffarioTaxi_giugno2026.pdf
 ---
 
-For a stay near Termini, I would start with a direct coach from Ciampino. With a light bag, the €2.70 Airlink is good value if the bus and train line up. The airport has no railway station, so that ticket always starts with a bus ride.
+Ciampino is small enough that you can walk from arrivals to an airport coach and put your bag straight in the hold. That’s the simplest route to Termini. The €2.70 Airlink works well if you’re travelling light and the train follows soon after the bus from the terminal to Ciampino station.
 
 ## Which route suits your arrival?
 
@@ -109,7 +109,7 @@ For a stay near Termini, I would start with a direct coach from Ciampino. With a
 
 **Terravision** and **SIT Bus Shuttle** board outside the airport terminal. Terravision advertises fares from **€6.50**. Its Termini stop is on **Via Giovanni Giolitti**. SIT serves the opposite side of the station around **Via Marsala**. Check the address on your ticket, especially if you are meeting someone. The coach is often the easiest choice with a sizeable suitcase when you are staying within walking distance of Termini. The luggage goes in the hold, and you only load it once. Ask the operator ahead of time about mobility equipment or oversized luggage.
 
-Treat the published journey time as time on the road. It excludes waiting for the bus, and a weekday queue into Rome can eat the time you thought you had saved. For a delayed flight, Terravision says you can use the next available departure if there is space. Once the final service has left, that flexibility cannot get you into town. Check the [operator's timetable](https://www.terravision.eu/airport_transfer/bus-ciampino-airport-rome/) and [SIT's airport departures](https://www.sitbusshuttle.com/en/stops-and-timetables/timetable-ciampino-rome/) for the date on your ticket.
+The 40 minutes is time on the road. Add the wait for the coach and leave room for city traffic. Terravision allows you to take the next departure after a delay if there’s space, so look up the last bus on the [Terravision timetable](https://www.terravision.eu/airport_transfer/bus-ciampino-airport-rome/) or [SIT timetable](https://www.sitbusshuttle.com/en/stops-and-timetables/timetable-ciampino-rome/) before deciding whether to rely on it.
 
 ## Airlink and the local bus routes
 
@@ -119,7 +119,7 @@ For **Metro A**, take the **520** towards Cinecittà and check the stop for your
 
 ## Early arrivals, late arrivals and taxis
 
-Coach times vary by weekday. For an early flight into Ciampino, compare the first **airport-to-Rome** departure with the first usable Airlink combination. The early coaches sent from Termini to the airport will not help you in this direction. At night, check both the last bus and the last onward train or Metro. A bus that makes it to a station after the last connection is only useful if you have another way from there.
+Early and late services vary by weekday. Search in the **airport-to-Rome** direction and look for the first or last combination that also gets you to your hotel. A coach to Termini can work after your last Metro only if you can finish on foot or in a taxi.
 
 If the timetable falls apart, follow the signs to the licensed taxi rank outside arrivals. The municipal **€40** applies to the fixed area within the Aurelian Walls, so confirm your address and total before you leave. With a family or several cases, the door-to-door ride can be worth the higher total. A booked ride to **Termini** is useful for an onward train. If you are sleeping elsewhere, request a quote to the actual address and check the wait terms and any child seat needs.
 

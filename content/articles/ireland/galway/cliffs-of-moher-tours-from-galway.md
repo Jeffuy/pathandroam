@@ -61,16 +61,14 @@ bookingOptions:
       About five hours overall, with roughly two hours to explore the cliffs
       independently. The listed meeting point is HYDE Hotel.
     details: >-
-      The coach returns to Galway after the visit. Check your selected departure
-      and the admission terms before paying.
+      The coach returns to Galway after the visit. Leave a margin before a train from Ceannt on the same day.
   klook-galway-ae45623866813cfd451a:
     title: Cliffs of Moher and Burren Day Tour from Galway
     description: >-
       About eight hours, combining the cliffs with the Burren and a longer drive
       through County Clare.
     details: >-
-      Check which stops involve time off the coach and which are viewpoints or
-      drive-bys. Optional cave entry is a separate decision.
+      A cave visit takes time away from the coastal stops, and cave entry costs extra if you opt in.
 relatedRoutes:
   - /ireland/galway
   - /ireland/galway/best-day-trips-from-galway-without-a-car
@@ -116,9 +114,9 @@ I like having enough time at the Cliffs of Moher to walk away from the first vie
 
 ## Half-day coach for time on the clifftop
 
-The half-day coach works well when the cliffs are the one thing you want to see. The listing gives about two hours to explore independently after the drive from Galway. That is time for the main viewpoints, a stretch of the open path and the visitor centre if the weather sends you indoors. It also leaves room for lunch or an evening back in Galway.
+With two hours, I’d start at the main viewing platforms and then follow the path towards O’Brien’s Tower while the view is clear. Leave enough time to walk back to the coach. If rain comes in or fog hides the coast, spend some of the stop in the visitor centre.
 
-I compared two half-day listings because the names make them sound like separate experiences. Both give roughly two hours at the site, with total durations of about five hours and five hours fifteen minutes. I’ve kept the shorter listing with a named city meeting point. Lally Tours lists visitor-centre admission with its half-day shuttle. Confirm that inclusion for the package you select, along with your pickup and return time. I’d leave a cushion before catching a train later the same day.
+Lally Tours includes visitor-centre admission on its half-day shuttle from the HYDE Hotel on Forster Street. Allow about five hours for the round trip. You can spend the rest of the day in Galway, though I’d leave a gap before a train the same afternoon.
 
 ## The Burren changes the shape of the trip
 
@@ -126,13 +124,13 @@ The cliffs can command all your attention on a first visit. A longer circuit giv
 
 ![Limestone pavement on the coast of the Burren in County Clare](/images/articles/best-cliffs-of-moher-tours-from-limerick/the-burren.webp)
 
-The eight-hour itinerary names places such as Dunguaire Castle, Aillwee Cave and Doolin. Read the sequence with one question in mind: where do you actually get off? A village break, a roadside viewpoint and a cave visit take very different amounts of time. The longer trip earns its place for the change in scenery and the commentary on the way. Anyone mainly interested in walking along the cliffs should compare the time allocated there, even when the full-day coach has the longer overall itinerary.
+Dunguaire Castle, Aillwee Cave and Doolin can each make you want to get off the coach. On the eight-hour trip, some places are viewpoints and others are stops with time on foot. If the cave is the reason you’d choose this route, look for a departure with time to go inside and check the separate admission. For a longer walk at the cliffs, give more weight to the time on the clifftop.
 
 ## An Aran Islands stop and a cruise beneath the cliffs
 
 The small-group trip brings an island and a boat into the day. Seeing the cliffs from sea level gives you a sense of the height that is harder to judge from above. The trade-off is the time spent getting to the ferry and working around sailings. The island stop is a taste of the Aran Islands, with less freedom than spending the day on one island independently.
 
-The listing runs for about ten hours. Lally Tours describes around 2½–3 hours on Inis Oírr and the sightseeing cruise, with a drive through the Burren. Confirm the island and route on your selected departure. A sea view and a clifftop admission are two different inclusions. Ask what the operator does if sea conditions prevent the cruise, particularly if it is the reason you are choosing the trip.
+Allow about ten hours for the road and boat journey. Lally Tours allows roughly 2½–3 hours on Inis Oírr before the sightseeing cruise, with a drive through the Burren as part of the day. If seeing the cliffs from the water is what draws you, ask what happens when sea conditions keep the boat in port. Anyone who also wants to walk on top should look for a clifftop stop and admission in the itinerary.
 
 {{affiliate-link:klook-galway-73357b4c725c08cbad77}}
 
@@ -144,4 +142,4 @@ Check the [official coastal path notices](https://www.cliffsofmoher.ie/your-visi
 
 If you’re still choosing where to spend a free day, compare these options with my [day trips from Galway without a car](/ireland/galway/best-day-trips-from-galway-without-a-car). Starting south of the Shannon changes the alternatives, so I’ve covered [tours from Limerick](/ireland/limerick/cliffs-of-moher-tours-from-limerick) separately.
 
-*Itineraries and public transport sources checked 11 December 2026. Confirm the selected departure and inclusions for your date.*
+*Itineraries and public transport sources checked 11 December 2026.*

@@ -36,8 +36,7 @@ primaryAffiliateKeys:
   - kiwitaxi-shannon-31c361aec6329ef64e75
   - gettransfer-shannon-aa0f88c8428513abf584
 bookingIntro: >-
-  Check the northbound coach first. If your flight lands after the last useful
-  departure, compare a direct transfer to your Galway address.
+  A ride to your door is worth comparing if the last northbound coach leaves too close to your arrival.
 affiliateLinks:
   - key: kiwitaxi-shannon-31c361aec6329ef64e75
     provider: kiwitaxi
@@ -100,15 +99,15 @@ sources:
     url: 'https://shannonairportcab.com/about-us/'
 ---
 
-Take the **direct Expressway Route 51 coach** from Shannon Airport if it fits your flight. It runs north through Ennis and takes about **1 hour 50 minutes** to Galway Bus Station beside Ceannt railway station. For a late arrival or a group with several bags, an airport taxi or a pre-booked transfer takes you straight to your address.
+At Shannon, look for **Expressway Route 51 towards Galway**. The coach runs north through Ennis and takes about **1 hour 50 minutes** to Galway Bus Station, beside Ceannt railway station. If you land close to the last departure or have too many bags for the walk from Ceannt, price a ride to your address.
 
 ## Taking the direct bus to Galway
 
-Follow the airport signs to the bus stops outside the terminal. Check the airport’s live board for **Route 51 towards Galway** and the stop number. The same route number also serves Limerick and Cork in the opposite direction. At the December source check, the airport departure list identified stop **609581** for the Galway direction. Use the displayed stop information if there’s a service change.
+Follow the airport signs to the bus stops outside the terminal. Check the airport’s live board for **Route 51 towards Galway** and the stop number. The same route number also serves Limerick and Cork in the opposite direction. The airport departure list showed stop **609581** for Galway on 11 December 2026. Follow the departure board if it gives a different stand.
 
 Expressway lists frequent service between the airport and Galway, generally around hourly during much of the day. Search the airport as your origin on the operator’s timetable for your actual date. The 51 serves intermediate stops, so allow longer than you would for a car. Some older itineraries refer to the X51. Use the current departure board and timetable when choosing a service.
 
-An advance coach ticket can make a straightforward arrival easier to plan. Before choosing a departure, leave time for passport control and baggage collection and read the operator’s change rules. Allow extra time if you have checked luggage, and check ahead for oversized equipment or ramp access.
+Leave time for passport control and baggage collection before picking an advance ticket. The operator’s change rules matter most if there’s a long gap before the next coach. Ask about ramp access or oversized equipment before you travel if either affects your journey.
 
 ### Where you get off in Galway
 
@@ -118,7 +117,7 @@ Use **Galway Bus Station** beside the railway station for Eyre Square and the ci
 
 Check the last northbound departure for your landing date, then work backward from it. A flight scheduled to land shortly before the last bus gives you very little room for a queue at arrivals, a delayed bag or a change of stand. Look up the next coach while you still have a choice. If you reach the terminal after it has gone, a late public bus marked Limerick will take you away from Galway.
 
-For a late flight I’d make the fallback specific: either a taxi from the terminal or a driver who has agreed to handle delays. Before paying, ask how long the driver waits, where you will meet and whether waiting, additional bags or a nighttime pickup change the quote. Arrange the destination address in advance so you can go straight there.
+Once you’ve missed the last northbound coach, the terminal taxi rank or a driver expecting your flight is more practical. For a pre-booked ride, agree where to meet, how long the driver waits and what extra bags or a late pickup would cost. Give the driver the full address, especially for a stay outside central Galway.
 
 ## Taxi or advance transfer?
 
@@ -137,4 +136,4 @@ There is no railway station at the airport. A train involves getting to a statio
 
 Pick up a hire car if a later rural itinerary genuinely needs one. For a few days in Galway city, walking and the day-trip services cover a lot of ground. My [Galway travel guide](/ireland/galway) explains how the stations, city centre and Salthill fit together. If your first stop is south of the airport, use the [Shannon Airport to Limerick guide](/ireland/limerick/shannon-airport-to-limerick) for the separate Route 343 journey.
 
-*Transport and transfer sources checked 11 December 2026. Confirm your flight-day departures and quote terms.*
+*Transport and transfer sources checked 11 December 2026.*

@@ -52,7 +52,7 @@ bookingOptions:
       01:15 departure.
   kiwitaxi-rome-c8ace26e85888a3f1064:
     title: Private ride to your address
-    description: An option if you would otherwise need a separate ride from the city stop.
+    description: Useful for a stay beyond walking distance from the stations.
     details: >-
       Set Fiumicino as the pickup and enter your destination. Check the vehicle
       capacity and flight-delay terms.
@@ -90,7 +90,7 @@ sources:
       https://www.comune.roma.it/web-resources/cms/documents/TariffarioTaxi_giugno2026.pdf
 ---
 
-At Fiumicino after 22:00, check the next train to Termini once you know when you can leave arrivals. The SIT coach runs later, and Cotral serves Rome in the small hours. A licensed taxi makes more sense if two or more of you are going straight to a hotel well beyond the station.
+The time that matters at Fiumicino is when you walk out of baggage reclaim. If the trains are still running, look for the next one to the part of Rome where you’re staying. SIT serves Termini after midnight and Cotral runs later in the night. For a hotel a long way from either bus stop, price the whole journey, including the last ride to the door.
 
 ## What is running when you land?
 
@@ -101,17 +101,17 @@ At Fiumicino after 22:00, check the next train to Termini once you know when you
 | After the last SIT coach | Cotral night bus if the next one fits, or the official taxi rank | Terminal and stop location, the wait, and transport from Termini or Tiburtina |
 | Any time, with an awkward final leg | Official taxi or a pre-arranged ride to the address | The full fare, luggage space and how to get into your accommodation |
 
-These are times to be **out of baggage reclaim**, with time to walk to the platform or bay. A 23:30 landing can still mean searching for a coach after midnight.
+A 23:30 landing can mean reaching the coach bay on a different date. Leave enough time between collecting your bag and reaching the airport station or Terminal 3.
 
 ## The last trains to Rome
 
-The **Leonardo Express** takes about 32 minutes to **Roma Termini** and the standard one-way fare is **€14**. The late train to look for first is the 00:23 in the regional service plan through 12 December 2026. Published airport hours and seasonal timetables do not always show the same last departure. Check [Trenitalia for your exact date](https://www.trenitalia.com/en/services/leonardo-express.html), including the overnight date change, and use the train the live search actually offers. Look at the station departure board when you arrive. A reseller's round-trip Leonardo Express ticket covers two journeys. For a single arrival, buy the one-way fare.
+The **Leonardo Express** takes about 32 minutes to **Roma Termini** and the standard one-way fare is **€14**. Look up the last train in [Trenitalia’s journey search](https://www.trenitalia.com/en/services/leonardo-express.html) using your actual departure date, including the date after midnight. The regional service plan through 12 December 2026 included a 00:23 departure, while [Trenitalia’s published timetable for that period](https://www.trenitalia.com/content/dam/trenitalia/allegati/info/orario-digitale/collegamenti/orari-leonardo-express.pdf) showed 23:53 as the last train. If the search shows nothing after you expect to reach the station, plan on the coach or taxi. Look at the station departure board when you arrive. A reseller's round-trip Leonardo Express ticket covers two journeys. For a single arrival, buy the one-way fare.
 
 The **FL1** serves **Roma Trastevere, Ostiense and Tiburtina** and costs about **€8** to Rome. It can suit a stay near one of those stations, but check the stop list on late runs. The airport service charter lists a last FL1 at 23:27 that finishes at Ostiense. It skips Termini entirely. Roma Trastevere station also sits south of the neighbourhood's busiest streets, so put the hotel's actual address into a map before choosing this train.
 
 ## Coaches after midnight
 
-**SIT Bus Shuttle** lists airport departures at **23:50, 00:15, 00:40 and 01:15**. Confirm that your run serves the stop you want. Board at **Terminal 3, bay 16** and look for the Termini stop on **Via Marsala**. Via Crescenzio can be a better drop for Prati if your run calls there. Choose the one-way option if you only need to go into Rome. Tiqets lists a shorter operating window than SIT. For the 01:15, check and book with SIT directly if the reseller does not show it.
+**SIT Bus Shuttle** lists airport departures at **23:50, 00:15, 00:40 and 01:15**. Board at **Terminal 3, bay 16** for **Termini on Via Marsala**. Some runs stop on Via Crescenzio, closer to Prati. Tiqets offers a one-way ticket and lists a shorter operating window. If you’re aiming for the 01:15, look for that departure directly with SIT.
 
 **Cotral** runs night airport buses to **Termini and Tiburtina**. Check the [Cotral planner](https://cotralspa.it/) for the airport-to-city direction and the date after midnight. Use the departure stop in the itinerary and check the airport signs. Cotral lists the night fare at **€5** in its app or at ticket outlets and **€7** onboard. Allow for a gap between the last commercial coach and the next Cotral departure.
 
@@ -119,7 +119,7 @@ The **FL1** serves **Roma Trastevere, Ostiense and Tiburtina** and costs about *
 
 Follow the airport signs to the white licensed taxis at the **Terminal 1 and Terminal 3 arrivals ranks**. The Rome municipal fixed fare from Fiumicino to an address **within the Aurelian Walls** is **€55 per vehicle**. Confirm the fare at the rank with your address. Destinations outside the fixed area can cost a different amount. Ignore approaches from drivers inside the terminal.
 
-For a solo traveller staying close to Termini, I would usually take the train or coach that is already running. A couple travelling light can make the same choice. With three or four people, several cases, or an apartment well beyond the station, compare the cost of the whole trip. A train ticket only gets you to Termini. Check the [ATAC route planner](https://www.atac.roma.it/en/) or plan for a taxi onward if your Metro connection has finished. If you have pre-booked a car, give the operator your flight number and check the included wait, the meeting point and the luggage allowance. A separate airport-to-Termini car is useful when your onward trip starts there. For a hotel elsewhere, request the hotel address as the drop-off.
+A traveller with one suitcase and a room near Termini can usually take the next train or coach. With three or four people and several cases, price the ride to the address against the total cost of tickets and onward transport. Check the [ATAC route planner](https://www.atac.roma.it/en/) if your room needs another Metro ride from Termini. For an airport pickup, give the driver your flight number and confirm the waiting time, meeting point and space for the bags.
 
 If the flight slips, check public transport again while you wait for bags. Contact the driver or dispatcher with the revised arrival time if you booked a ride, and ask your host for late check-in instructions. Keep the official rank as a fallback if your coach and train have both gone.
 

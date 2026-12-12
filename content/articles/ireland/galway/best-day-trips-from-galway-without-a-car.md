@@ -52,8 +52,7 @@ bookingOptions:
   klook-galway-5899d9e374627ec57184:
     title: Connemara and Kylemore Abbey Full-Day Tour from Galway
     description: >-
-      This is the useful organised option when you want the abbey and the
-      Killary area in one day. The listing includes abbey admission.
+      See Kylemore Abbey and Killary Harbour in a day. Abbey admission is included in this package.
     details: >-
       For a day walking from Letterfrack, check the bus connections instead. The
       abbey tour has a fixed schedule.
@@ -87,7 +86,7 @@ sources:
       https://www.transportforireland.ie/news/nta-and-bus-eireann-announce-further-improvements-to-route-424-services/
 ---
 
-Choose the day trip by how you want to spend the hours away from Galway. Take a bus to the **Cliffs of Moher** for an Atlantic day, a ferry to **one Aran island** for a day with room to wander, or a tour to **Connemara and Kylemore Abbey** if you want several stops without piecing together connections. For a shorter outing, **Athenry by train** or **Spiddal by bus** leaves the rest of the day free.
+Galway gives you three quite different days by the water. From the Cliffs of Moher you look out over the Atlantic, on an Aran island you can spend the day walking or cycling, and at Kylemore Abbey you have a lake and mountains as the backdrop. Give any of those a full day. Athenry by train and Spiddal by bus work when you only have an afternoon.
 
 ## Which trip fits your day?
 
@@ -118,7 +117,7 @@ Pick an island where the outward and return sailings leave room to walk or cycle
 
 ## Kylemore Abbey or a walk in Connemara?
 
-Give the two trips different jobs. Choose Kylemore for the estate, the lakeside setting and the chance to see more of the region from the road. A guided loop helps if you’d also like Leenane or a sheepdog demonstration. My [Connemara and Kylemore Abbey comparison](/ireland/galway/connemara-and-kylemore-abbey-tours-from-galway) explains the differences in stops and admission.
+Go to Kylemore for the estate and the mountain roads around it. A guided loop makes sense if you also want to see Leenane or spend time at a sheepdog demonstration. The [Connemara and Kylemore Abbey guide](/ireland/galway/connemara-and-kylemore-abbey-tours-from-galway) explains how the tours divide their time.
 
 For a day outdoors, aim for Letterfrack and the trails in [Connemara National Park](https://www.nationalparks.ie/connemara/). Check a bus that actually calls in Letterfrack in both directions. The park has walks of different lengths, so choose one that leaves a comfortable margin for the bus back. Save the higher part of Diamond Hill for conditions that suit your group. A short lower walk still gives the day a purpose when visibility is poor.
 
@@ -132,4 +131,4 @@ Take Route 424 towards Spiddal for a shorter village outing. I’d leave time to
 
 From the [Galway travel guide](/ireland/galway), you can check which station or part of the city to start from. Arriving on the same day? The [Shannon Airport route](/ireland/galway/shannon-airport-to-galway) is a separate journey. I’d keep the first outing close to the city until the onward trip is settled.
 
-*Transport and visitor sources checked 11 December 2026. Recheck sailings, park notices and the final bus or train on the date you travel.*
+*Transport and visitor sources checked 11 December 2026.*

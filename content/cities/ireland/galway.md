@@ -65,7 +65,7 @@ Salthill is worth allowing time for when you want a longer walk along Galway Bay
 
 ## Day trips
 
-The advantage of Galway as a base is the choice between a day on the water, a walk in the mountains and a much shorter local outing. On a first car-free visit, I’d choose one full day out and leave time for the city itself. My [Galway day-trip guide](/ireland/galway/best-day-trips-from-galway-without-a-car) compares the public bus to the cliffs, the island ferries, a train to Athenry and a coastal outing to Spiddal.
+I’d save a full day for the boat to an island or a walk in Connemara, and leave the city its own evening. When all you have is an afternoon, Athenry works by train and Spiddal by bus. The [Galway day trips](/ireland/galway/best-day-trips-from-galway-without-a-car) help you see how the bus to the cliffs and the two ferry ports fit into the day.
 
 Check both legs before leaving town. An infrequent last bus can matter more than how long the outward journey takes. For the Aran Islands, look up whether your boat leaves from Galway City or Rossaveel. The ports need different morning plans.
 
@@ -77,7 +77,7 @@ The [Connemara and Kylemore Abbey guide](/ireland/galway/connemara-and-kylemore-
 
 ## Practical travel planning
 
-A short city stay works best when you make the waterfront and the centre your first plan, then choose the longer trip with the forecast in mind. Keep an inland or city afternoon free if you’ve set your heart on a ferry or the cliffs. Check admission hours for rural attractions alongside the transport times.
+Leave the forecast some room to change your plans. Galway City Museum makes sense on a wet afternoon near the Spanish Arch. For a day farther afield, use the opening hours of the abbey or castle alongside the timetable.
 
 If you’re deciding where to base yourself in western Ireland, [Limerick](/ireland/limerick) has a different set of short outings, including Bunratty and Adare. The [Ireland hub](/ireland) brings both bases together.
 

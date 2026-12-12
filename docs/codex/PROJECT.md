@@ -18,8 +18,8 @@ Use `draft: false` to publish. Mark a public but nonindexable route with `noinde
 
 ## Verification
 
-1. Run the focused Node test or `npm run seo` while editing. Resolve blocking audit errors and review each warning in context.
-2. Run `npm run check` (lint, SEO audit and Node tests) and `npm run build` for a publication or shared rendering, indexability or routing change.
+1. Run the focused Node test, `npm run seo` or `npm run voice` while editing. Resolve blocking audit errors and review each warning in context. The source voice audit checks public Markdown fields. The production HTTP audit checks rendered content and shared UI for unambiguous internal notes and placeholders.
+2. Run `npm run check` (lint, SEO audit, editorial voice audit and Node tests) and `npm run build` for a publication or shared rendering, indexability or routing change.
 3. Start the production build on loopback with `npm start -- --hostname 127.0.0.1 --port 3100`. Run `node scripts/production-audit.mjs http://127.0.0.1:3100`. Use matching build-time flags for a staging audit.
 4. For a preservation pass, run `node scripts/editorial-integrity.mjs <base-revision>`. It compares existing Markdown routes, protected metadata, image references, affiliate definitions, shortcodes and integration code with Git. Investigate any difference and record its authorization when deliberately changing a protected field.
 5. Run `node scripts/browser-audit.mjs http://127.0.0.1:3100` with Chromium or Edge. On Windows the script defaults to Edge and on other platforms it uses `chromium`. Override the executable with `BROWSER_EXECUTABLE`. The output directory defaults to `.tmp-visual/current`. Pass a different directory as the second argument and optional full routes after it for a focused pass.

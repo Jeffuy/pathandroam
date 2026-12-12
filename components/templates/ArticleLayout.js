@@ -105,7 +105,7 @@ export default function ArticleLayout({ article, children }) {
             )}
             <CommercialGuideLinks
               articles={article.commercialRelatedArticles}
-              title="Related trips and booking guides"
+              title="Trips that fit this route"
               id="bookable-next-steps"
               placement="article_commercial_related"
             />

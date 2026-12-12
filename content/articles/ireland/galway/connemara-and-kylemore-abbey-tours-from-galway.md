@@ -66,8 +66,7 @@ bookingOptions:
       The operator’s eight-hour small-group day sets aside about two hours at
       Kylemore and includes a working sheepdog demonstration.
     details: >-
-      The operator describes a maximum of 25 guests. Check the date-specific
-      package and the length of the abbey stop before paying.
+      The operator describes a maximum of 25 guests. With about two hours at Kylemore, pick the house, the garden or time by the lake as your priority.
 relatedRoutes:
   - /ireland/galway
   - /ireland/galway/best-day-trips-from-galway-without-a-car
@@ -109,7 +108,7 @@ Kylemore Abbey is where I’d leave the most room in a Connemara day. The house,
 
 ## When the abbey is the reason you’re going
 
-The guided day with admission listed is the clearest option for a first visit centred on Kylemore. The grounds have more going on than the view from the far side of the water. Give the house some time, then decide whether you’d rather see the Gothic church, make for the walled garden or simply follow the lakeside path. A long café stop can make getting to all three feel hurried.
+When the abbey is the reason for the journey, start with the guided day that includes the estate. The grounds have more going on than the view from the far side of the water. Give the house some time, then decide whether you’d rather see the Gothic church, make for the walled garden or simply follow the lakeside path. A long café stop can make getting to all three feel hurried.
 
 The garden is set apart from the house. Check the estate’s [accessibility information](https://www.kylemoreabbey.com/tickets-information/accessibility) and shuttle arrangements if walking distance or step-free access matters. Anyone with mobility requirements should check boarding arrangements with the tour operator as well. Getting onto the coach and getting around the grounds are separate questions.
 
@@ -117,11 +116,11 @@ The garden is set apart from the house. Check the estate’s [accessibility info
 
 A working sheepdog demonstration gives the day a different rhythm. You’re watching how people use and work on this landscape, then returning to the more formal setting of Kylemore. The operator’s itinerary allows around half an hour in Leenane and two hours at the estate. That works for a focused visit. I’d leave an independent day free if sitting by the lake or doing the garden slowly was the part I cared most about.
 
-The listing’s URL still mentions Aughnanure Castle. The programme to compare is the current description and departure details, which feature Kylemore and the sheepdogs. Ask directly before choosing this ticket for an extra castle stop or a particular farm demonstration.
+The sheepdog demonstration and the abbey are the stops to plan around. If a separate castle visit or a particular farm matters to you, ask what the operator plans for your departure.
 
 ## When Leenane and Spiddal tip the balance
 
-The Leenane listing overlaps with the first itinerary around Killary and Kylemore. Its published description also includes Spiddal on the coast. I’d use that distinction only if the village stop is one you want. Check how long it lasts and whether abbey admission is part of the selected package. A longer list of places can mean more glimpses out the window and less time wandering.
+Spiddal is the reason to choose this loop. It adds time in a coastal village after Killary Harbour and Kylemore. Find out how long you have in Spiddal and whether abbey admission is included, especially if you want to see the garden as well as the house.
 
 Around Leenane, the view opens down Killary Harbour between steep slopes. That change of landscape is part of the pleasure of the drive. The route has a different feel from the open Atlantic edge on a [Cliffs of Moher tour from Galway](/ireland/galway/cliffs-of-moher-tours-from-galway).
 
@@ -133,4 +132,4 @@ Kylemore Abbey lists public-bus access on selected Bus Éireann services. Check 
 
 An independent day works well when the abbey is your only destination and the connections line up. Choose the guided comparison if you’d also like Leenane or the sheepdogs and want the connections handled. If the goal is walking, compare a separate day at Connemara National Park based in Letterfrack in my [Galway day-trip guide](/ireland/galway/best-day-trips-from-galway-without-a-car). A stop at Kylemore leaves a different amount of time outdoors than a day built around a walk.
 
-*Itineraries and venue sources checked 11 December 2026. Confirm the exact departure, access needs and ticket inclusions before booking.*
+*Itineraries and venue sources checked 11 December 2026.*

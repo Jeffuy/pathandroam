@@ -29,11 +29,11 @@ sources: []
 
 ## Choose between Limerick and Galway
 
-Start in Limerick if you want a city day by the Shannon and straightforward outings to Adare or Bunratty. Choose Galway if your plans lean towards Connemara, the Aran Islands or a tour to the Cliffs of Moher. Both cities work without a car. The trips you can make easily from each one are different.
+In Limerick you can spend a day by the Shannon and get a direct bus out to Adare or Bunratty. Galway puts you on the bay, with ferries towards the Aran Islands and roads into Connemara. Both make good bases on foot. Choose by what you want to get to on your days away from town.
 
-The [Limerick city guide](/ireland/limerick) brings the sights and planning choices together. Use it to decide how much time to allow, then follow the more detailed guides for the journeys you need. Each has a different job: a walking itinerary for the city, transport instructions for an independent trip, or a comparison of organised options.
+The [Limerick city guide](/ireland/limerick) starts at the river and shows how to fit the market and the medieval streets around it.
 
-The [Galway travel guide](/ireland/galway) starts with arriving and getting around the centre and Salthill. Its [car-free day trips](/ireland/galway/best-day-trips-from-galway-without-a-car) compare the places where public transport gives you plenty of time with the trips where a guided route simplifies the day.
+The [Galway travel guide](/ireland/galway) follows the centre down to the waterfront and out towards Salthill. Its [car-free day trips](/ireland/galway/best-day-trips-from-galway-without-a-car) range from an afternoon in Athenry to a full day out on an Aran island.
 
 ## Sort out the airport journey first
 
@@ -61,8 +61,8 @@ The [Limerick day-trip guide](/ireland/limerick/best-day-trips-from-limerick-wit
 | The Cliffs with arranged transport | [Coach tours and private transport](/ireland/limerick/cliffs-of-moher-tours-from-limerick) | Is the fixed schedule or the private quote a better fit? |
 | A longer organised trip | [The Ring of Kerry tour comparison](/ireland/limerick/ring-of-kerry-tour-from-limerick) | Is the coach time worthwhile for the stops you want? |
 
-These guides keep the practical alternatives alongside the booking options. I would compare the time spent travelling, the time at the destination and how much control you want over the day, rather than choose from the headline price alone.
+For the coast, think about whether you want a couple of hours at a viewpoint or a longer stretch on foot. The easier ride is sometimes worth paying for, but a fixed departure also fixes the time you have there.
 
 ## Keep the connections realistic
 
-For a car-free plan, the return trip deserves as much attention as the outward one. Check the operator's timetable for your date, leave room for a delayed connection and avoid building a day around the last possible bus. The individual transport guides link to the sources you need; their published observations are context, rather than a promise that a fare or departure remains unchanged.
+Pick the way back while there’s still a choice. On a trip through Ennis, leave some room between buses and keep an earlier departure in mind. In places with only a few services, a missed connection can take away the evening as well as the afternoon.

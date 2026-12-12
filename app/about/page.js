@@ -12,25 +12,25 @@ export default function AboutPage() {
   return (
     <EditorialPage
       eyebrow="About Path & Roam"
-      title="Why I put these guides together"
-      intro="I write Path & Roam under the pen name Mara Vale. My guides help independent travellers work out how to get there, where to stay and what they can see without a car."
+      title="How I like to travel"
+      intro="I write Path & Roam as Mara Vale. I enjoy planning a day around a walk, a train or a local bus, with time left to look around once I get there."
     >
       <section>
-        <h2>The questions I start with</h2>
+        <h2>Leave time for the place itself</h2>
         <p>
-          How do I get there? What happens if I miss the connection? Is a tour worth
-          the loss of flexibility? Those are the questions I try to answer before
-          adding a booking option. Browse the <Link href="/#destinations">destination guides</Link> to
-          find a route that suits your trip.
+          A bus can leave you with an afternoon on the cliffs. A coach tour may
+          get you there more easily and give you less time on foot. I’m interested
+          in what each journey lets you do once you arrive. Start with the {" "}
+          <Link href="/#destinations">destination guides</Link> to find a route that suits your trip.
         </p>
       </section>
       <section>
         <h2>Research and firsthand notes</h2>
         <p>
-          I use official timetables, attraction information and provider listings for
-          details that can change. I distinguish that research from confirmed firsthand
-          observations. A comparison of tours does not mean I took those tours, and a
-          past bus journey cannot guarantee the same timetable today. My {" "}
+          For details that can change, I use the operator’s timetable or the
+          attraction’s visitor information. When I describe a bus ride I took,
+          the fare and crowding belong to that journey. Tour comparisons explain
+          what you can expect from each route and what the operator includes. My {" "}
           <Link href="/editorial-policy">editorial policy</Link> explains the approach.
         </p>
       </section>
@@ -47,9 +47,7 @@ export default function AboutPage() {
       <section>
         <h2>The byline</h2>
         <p>
-          Mara Vale is an editorial pen name, not a separate traveller persona or
-          a claim to experience I have not documented. You can find the guides and
-          more about the byline on the {" "}
+          Mara Vale is my pen name. You can find my guides together on the {" "}
           <Link href="/authors/mara-vale">Mara Vale author page</Link>.
         </p>
       </section>

@@ -4,11 +4,10 @@ export default function Hero({ hasDestinations, exploreHref }) {
   return (
     <section className="hero page-width" aria-labelledby="hero-title">
       <div className="hero__content">
-        <p className="eyebrow route-kicker">See more. Plan smarter.</p>
-        <h1 id="hero-title">Explore more.<br />Travel independently.</h1>
+        <p className="eyebrow route-kicker">Path &amp; Roam</p>
+        <h1 id="hero-title">Find your own way</h1>
         <p className="hero__intro">
-          Find your way from the airport, compare day trips and plan what you
-          can see without a car.
+          Get from the airport to your room, explore a city on foot and find day trips you can make without a car.
         </p>
         <div className="hero__links">
           {hasDestinations && <a className="text-link" href="#destinations">Explore destinations <span aria-hidden="true">→</span></a>}

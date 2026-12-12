@@ -46,13 +46,13 @@ Match the arrival to the hotel address before choosing a ticket. **Fiumicino (FC
 
 ## Getting around Rome
 
-I would build a first walk around one part of the centre. The Pantheon, Piazza Navona and Campo de’ Fiori fit into one stretch on foot. Give the Forum and Colosseum a different part of the day, especially if you want to go inside. Rome’s river is another useful reference point. Prati and the Vatican sit west of the Tiber, and Termini is well east of it. A fast airport journey can still leave you with a slow last leg across town.
+The Pantheon, Piazza Navona and Campo de’ Fiori fit into one walk. Give the Forum and Colosseum a separate stretch of the day, especially if you plan to go inside. The Tiber helps you get your bearings. Prati and the Vatican are on one side, with Termini well to the east. Take that last stretch across town into account when deciding which airport service to use.
 
 Use the [ATAC planner](https://www.atac.roma.it/en/) for the bus or Metro hop you actually need. **Termini** is an interchange between Metro A and B. **Tiburtina**, **Ostiense** and **Trastevere** are separate railway stations. Look for the full station name on your train ticket. With wheels or heavy bags, check step-free routes in advance. Even a short city walk can mean kerbs, cobbles and a busy crossing with limited room to stop.
 
 ## Day trips
 
-For a day outside Rome, start with [Tivoli and its two villas](/italy/rome/tivoli-day-trip-from-rome). The terraces of Villa d’Este are in town. Hadrian’s Villa lies farther out and rewards a slower walk around the ruins. The guide sets out how to do both by public transport and how to trim the day if you only have half of it.
+The [day trip to Tivoli](/italy/rome/tivoli-day-trip-from-rome) takes you from the gravity-fed fountains of Villa d’Este to the long walks across Hadrian’s Villa. Use a whole day for both, or let the garden or ruins have the afternoon to themselves.
 
 ## Luggage storage
 

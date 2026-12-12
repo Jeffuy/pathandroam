@@ -66,19 +66,19 @@ sources:
     url: https://www.transportforireland.ie/plan-a-journey/live-departures/
 ---
 
-Bus Éireann Route 343 runs directly from Shannon Airport to Limerick, including through the night. I'd check it first for a central stay with manageable luggage, allowing roughly an hour for the bus journey rather than planning a tight connection.
+Even after a late flight, look for the 343 outside Shannon arrivals. It runs through the night to Limerick. Allow roughly an hour for the ride and choose your city stop by where you’re staying. Colbert makes sense if you have a train or another bus to catch.
 
-I used the bus on a nighttime arrival: the stop outside the terminal was easy to find, I paid the driver in cash and there was luggage space on that bus. Those are details of that trip, not a guarantee about the next departure or vehicle.
+I took it after a nighttime flight. I found the stop outside the terminal, paid the driver in cash and put my suitcase in the luggage space. A different bus can have a different layout.
 
-I'd consider a taxi for a quicker door-to-door departure, or a private transfer if having a pickup arranged in advance matters more than the price. Neither is automatically necessary just because the flight arrives late.
+A taxi saves the wait between night buses. A private transfer is useful when you want someone expecting you after the flight. Both can take you straight to the door if the last walk is awkward with bags.
 
-The service and payment information quoted here comes from the August 2026 guide. Check Bus Éireann and TFI for your travel date; my nighttime journey describes one arrival, not the conditions on every departure.
+The service and fare rules cited here are from August 2026. Use Bus Éireann and TFI for your own departures and payment options.
 
 For the rest of the stay, [Limerick without a car](/ireland/limerick/limerick-without-a-car) covers walking, local buses and where a central location helps.
 
 ## Want a door-to-door option instead?
 
-If you are carrying a lot of luggage or need to reach your accommodation quickly, compare private transfer availability below.
+With heavy bags or a room well away from a 343 stop, get a price to your door. Allow for flight delays when you agree where the driver will meet you.
 
 {{affiliate-widget:shannon-airport-to-limerick-kiwitaxi}}
 
@@ -188,15 +188,7 @@ My destination in Limerick was close enough to reach on foot from the bus. I'd c
 
 ## How reliable is the Shannon Airport to Limerick bus?
 
-The 343 is a regular public transport service. I'd still leave room for delays or cancellations rather than treat an airport route as a guaranteed connection.
-
-Traffic, roadworks, operational problems and temporary diversions can affect individual departures.
-
-This matters most if you are working with a strict connection.
-
-After landing, check the current departure rather than relying only on a screenshot of a timetable saved days earlier.
-
-If the next departure is running and the timing works, I would use it. A long wait or a strict onward connection is a reason to compare the alternatives again.
+Traffic, roadworks and diversions can affect the ride into town. For an onward train, look at the live departure after landing and leave room for a later arrival at Colbert. If the bus would leave you tight on time, ask at the taxi rank about the drive to the station.
 
 ## Taxi from Shannon Airport to Limerick
 
@@ -230,15 +222,9 @@ Travelling alone with one suitcase to a central address, I'd still check the 343
 
 If convenience is more important, use the private transfer comparison earlier in this guide.
 
-## Bus, taxi or transfer: which should you choose?
+## Choose by your last stretch in Limerick
 
-I'd lean toward the 343 alone or as a couple, with manageable luggage and a central address.
-
-A taxi becomes more appealing if you need to leave quickly, have a lot of luggage or want to go directly to an address away from the useful stops.
-
-A private transfer suits a plan where the pickup is settled before arrival and you are willing to pay for it.
-
-The decision I'd make after landing is whether the next bus and the final walk suit the arrival I actually have, rather than the ideal one on a timetable.
+Alone with one suitcase, the bus lets me get close to the centre without paying for a car. I’d rethink it for an address far from the 343, a long wait after landing or several cases to move together. A taxi is useful for leaving straight away. A pre-booked car is for a pickup you want settled before the flight.
 
 ## What to do after arriving in Limerick
 

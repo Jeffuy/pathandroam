@@ -75,11 +75,9 @@ sources:
     url: https://www.limerick.ie/discover/eat-see-do/dining-nightlife/pubs/jj-bowles
 ---
 
-You do not need a car for a short stay in central Limerick. I'd choose a central place to stay, walk between the main sights and use a bus for Shannon Airport or trips beyond the centre.
+Limerick works on foot if you stay close to the Shannon or the city centre. From there you can fit the Medieval Quarter, the castle and the Milk Market into a day, and use Route 343 for Shannon Airport. The question of a car comes up once you start joining rural stops together.
 
-King John’s Castle, the Medieval Quarter, the Milk Market, the River Shannon and several traditional pubs fit into a day on foot. The harder question is what you want to do outside the city: rural stops can take much more planning than the walkable centre suggests.
-
-This page is about that practical choice: where to stay, when to walk and when a bus or taxi helps. For an overview of the sights and individual guides, start with the [Limerick city guide](/ireland/limerick).
+The [Limerick city guide](/ireland/limerick) is a starting point for the sights. For a stay without a car, think about where you’ll sleep and how far you want to go beyond the city.
 
 For a short outing, [Adare is a half-day bus trip](/ireland/limerick/limerick-to-adare-without-a-car); [Bunratty Castle has a direct bus too](/ireland/limerick/limerick-to-bunratty-castle-without-a-car). The [Cliffs of Moher journey by bus](/ireland/limerick/limerick-to-cliffs-of-moher-without-a-car) needs a change in Ennis and closer attention to the return. A [Ring of Kerry tour from Limerick](/ireland/limerick/ring-of-kerry-tour-from-limerick) covers a much longer day on an organised itinerary.
 
@@ -109,9 +107,7 @@ The journey has several stops in Limerick before or around the main station. All
 
 If I were arriving with manageable luggage and staying centrally, the 343 is the first option I'd check.
 
-A taxi or pre-booked transfer is more convenient if you have a lot of luggage, are travelling as a group or simply want door-to-door transport. Private transfers between Shannon Airport and Limerick are also commercially available.
-
-If door-to-door travel suits your arrival better, the comparison below shows private transfer options.
+With heavy bags, a family or a room far from a Route 343 stop, compare a taxi from the airport with a ride booked to your address. The stop nearest the room matters more than whether the bus reaches Colbert.
 
 {{affiliate-widget:shannon-limerick-kiwitaxi}}
 
@@ -119,13 +115,11 @@ If door-to-door travel suits your arrival better, the comparison below shows pri
 
 I'd keep the central part of the day on foot. Several sights are close together, and repeated bus waits would interrupt the walk rather than simplify it.
 
-A useful first walk is along the River Shannon and through the Medieval Quarter. The river is not simply a boundary around the city. It is one of the defining parts of Limerick and gives you some of the best views of its historic buildings.
+From the river you can see King John’s Castle against the skyline before you turn into the Medieval Quarter. I’d start there and keep the walk loose enough to cross a bridge or double back to a view.
 
 There are several official walking routes around the city, including riverside trails and the Three Bridges area.
 
-Wear comfortable shoes and keep one thing in mind: the weather can change quickly.
-
-A morning that looks dry does not guarantee a dry afternoon. Check the forecast before leaving, but plan on the possibility that conditions will change while you are outside.
+A hooded jacket leaves you free to keep walking when a shower comes off the Shannon.
 
 ## Where to stay without a car
 
@@ -221,7 +215,7 @@ If you stay in a pub after local buses have finished, a regular taxi is the simp
 
 ## Staying connected in Ireland
 
-Travellers who need mobile data may consider arranging an eSIM before departure or during the trip, provided their device supports eSIMs. Before purchasing, confirm that your phone supports eSIM and is unlocked for use with another mobile provider.
+Live departures are useful at the end of a long evening or on the way out to Plassey. If you need Irish mobile data for those journeys, check that your phone is unlocked and can take an eSIM.
 
 {{affiliate-link:airalo-ireland}}
 

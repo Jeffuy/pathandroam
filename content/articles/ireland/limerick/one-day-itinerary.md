@@ -68,13 +68,13 @@ sources:
     url: https://crescentshoppingcentre.ie/directions/
 ---
 
-With one day in Limerick, I'd keep the route in the centre: the Milk Market if it's Saturday, St Mary's Cathedral when open, King John's Castle, the Medieval Quarter and time beside the Shannon. You can connect those places on foot without spending the day crossing the city.
+Start at the Milk Market on Saturday and beside the Shannon on other mornings. From either start, St Mary’s Cathedral, King John’s Castle and the Medieval Quarter fit into one walk. On Sunday the cathedral is closed to sightseeing, which leaves more time by the river.
 
-I'd give the castle the largest part of the afternoon and leave the river walks flexible. That's more appealing to me than adding stops just to make the list longer. A Sunday visit needs a different order because of the cathedral's sightseeing closure.
+The castle is the place I’d give the largest part of the afternoon. The river can take whatever time is left before the evening.
 
-This is a suggested route, using confirmed local observations alongside official attraction and venue information. The opening hours below were carried in the August 2026 guide; check the linked official pages for your date, especially for winter visits and music sessions.
+The visitor hours are from August 2026. The cathedral, winter closing time at the castle and the evening music programme are the three dates and times to settle before starting.
 
-For buses, arrival points and where to base a longer stay, see [Limerick without a car](/ireland/limerick/limerick-without-a-car). This page puts those central sights into a single day's route.
+For buses, arrival points and where to base a longer stay, see [Limerick without a car](/ireland/limerick/limerick-without-a-car).
 
 ## One day in Limerick at a glance
 
@@ -98,7 +98,7 @@ The time that shapes the morning is St Mary's Cathedral's published 11:00 openin
 
 ## Staying overnight in Limerick?
 
-A central base makes it easier to walk this route from the hotel. Limerick Strand Hotel is one riverfront option to compare; its location fits the plan, without making it a necessary part of the day.
+Limerick Strand Hotel is on the river. A central bed makes it easy to go back after the castle and head out again to the pubs, wherever you choose to stay.
 
 {{affiliate-link:limerick-strand-klook}}
 
@@ -140,17 +140,7 @@ If Sunday is your only day in Limerick, give that time to the river, King John's
 
 ## Around 12:00: stop for lunch
 
-Allow around an hour for lunch and stay central. The next part of the route is around King's Island and the Medieval Quarter, so crossing town to eat would use up time better spent there.
-
-If you want a convenient named option, The Locke is beside the Abbey River in the Medieval Quarter and serves food seven days a week.
-
-It also places you very close to St Mary's Cathedral and King John's Castle.
-
-The Locke is a convenient suggestion, not a required stop. Any central option that fits your appetite and budget can work.
-
-Another practical possibility is the Siege Café at King John's Castle, which the castle says can be accessed without an attraction ticket.
-
-There's enough choice nearby to decide when you get hungry without rebuilding the route around a particular table.
+Leave about an hour for lunch near King’s Island. The Locke serves food seven days a week beside the Abbey River, close to the cathedral and castle. The castle also says you can use the Siege Café without an admission ticket. Both keep you near the start of the afternoon walk.
 
 ## Early afternoon: give King John's Castle proper time
 
@@ -212,9 +202,7 @@ Use a bus or taxi to get there. Treat it as a few hours out of the weather rathe
 
 ## Staying connected
 
-If you need mobile data while travelling in Ireland, an eSIM can be useful provided your phone supports eSIM technology.
-
-Check device compatibility before purchasing.
+If you plan to use the map on your phone between the river and the Medieval Quarter, make it available offline or set up mobile data. An eSIM needs a compatible phone.
 
 {{affiliate-link:airalo-ireland}}
 

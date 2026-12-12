@@ -10,7 +10,7 @@ export default function CityHubLayout({ city, children }) {
       <DestinationMasthead destination={city} category="City guide" />
       <div className="page-width hub-reading">
         <TableOfContents items={city.sections} title="Plan your visit" />
-        <CommercialGuideLinks articles={city.commercialArticles} eyebrow="Plan & book" title="Trips & booking guides" id="city-booking-guides" placement="city_hub_bookable_guides" />
+        <CommercialGuideLinks articles={city.commercialArticles} eyebrow="Plan & book" title="Journeys and day trips" id="city-booking-guides" placement="city_hub_bookable_guides" />
         <div className="hub-template__body">{children}</div>
         {city.practicalInfo?.length > 1 && <PracticalInfoBlock title="Planning snapshot" items={city.practicalInfo} />}
       </div>

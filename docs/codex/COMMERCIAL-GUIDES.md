@@ -8,6 +8,14 @@ Answer the question briefly, show concrete relevant options with visible context
 
 Use `primaryAffiliateKeys` for up to two early approved placements. A short `bookingIntro` can explain the decision. For specific early recommendations, key `bookingOptions` by those primary keys and include a product `title`, its `description` and optional secondary `details` or an authorized local `image` in the editorial registry. Use the true provider product or route name and explain specific limitations. The first explanation and CTA stay visible and secondary text uses a native, keyboard-operable **See more** disclosure. Everything renders in server HTML. Keep booking messages specific to the service, such as “Check tour availability”, “View ticket options”, “Compare transfer prices” or “Check hotel availability”. Avoid repeated buttons, fabricated prices, guaranteed availability or urgency.
 
+## Meaningful comparisons
+
+Use the full day, direction or visit as the unit of comparison. Explain why time on site, a change of vehicle, an entry restriction or an extra stop matters. A bunk near a station and a room near the last evening bus answer different needs. Two listings for the same coach usually answer the same one. Compare suppliers where the practical service or terms differ. Handle duplicates and unsupported candidates privately in the catalog. Keep approved URLs, shortcodes and configuration intact during copy edits.
+
+Attribute a useful qualification to the source with the evidence. “The operator includes both admissions” is useful; “I kept this listing because admission was included” sends attention back to the selection process. A tour that includes the drive from Rome and both Tivoli entrances saves a connection. With five hours overall it also leaves less time in the ruins. Show that independent alternative beside the tour.
+
+Keep labels focused on the next action. Give booking advice at the point where it affects the trip. For example, “Choose CIA as pickup so the driver goes to the airport” matters to an embarkation, and “Pick up your bags before the desk closes” matters to the last train. General reminders about checking the listing can be grouped. Never swap a fact about a listing for an invented personal booking account.
+
 ## Placement
 
 At 390 × 844, measure the first relevant sponsored anchor's top from the beginning of the document (`getBoundingClientRect().top + scrollY`) with disclosures closed. Aim for 1,200 px or less on commercial pages. Review any distance over 1,688 px and record a route-specific `commercialCtaException` with the reason. Keep decision-critical content. When only a widget is approved, report the widget's top separately. If no approved link matches the exact offer, report the missing product to the owner.

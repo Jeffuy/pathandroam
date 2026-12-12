@@ -5,6 +5,7 @@ import { getAllContent, getContentRoute } from "../lib/content.js";
 import { siteConfig } from "../lib/site-config.js";
 import { isSiteIndexable } from "../lib/seo.js";
 import createSitemap from "../app/sitemap.js";
+import { auditRenderedVoice } from "./editorial-voice-audit.mjs";
 
 const base = process.argv[2] || "http://localhost:3100";
 const entries = (await getAllContent()).filter(entry => !entry.draft);
@@ -29,6 +30,7 @@ for (const route of routes) {
   const response = await fetch(new URL(route, base));
   assert.equal(response.status, 200, route);
   const html = await response.text();
+  assert.deepEqual(auditRenderedVoice(html, route), [], `${route}: rendered copy contains internal notes or placeholders`);
   const links = [...html.matchAll(/<link\b[^>]*>/g)].map(match => attributes(match[0]));
   const meta = [...html.matchAll(/<meta\b[^>]*>/g)].map(match => attributes(match[0]));
   const entry = entriesByRoute.get(route);

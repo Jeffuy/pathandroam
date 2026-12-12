@@ -27,7 +27,7 @@ export default function CommercialGuideLinks({
               <span className="story-label">{article.label}</span>
               <span className="commercial-guides__title">{article.title}</span>
               {article.description && <span className="commercial-guides__description">{article.description}</span>}
-              <span className="commercial-guides__action">Read and compare options <span aria-hidden="true">→</span></span>
+              <span className="commercial-guides__action">Read the guide <span aria-hidden="true">→</span></span>
             </Link>
           </article>
         ))}

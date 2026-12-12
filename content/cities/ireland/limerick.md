@@ -48,7 +48,7 @@ sources:
 
 ## Limerick at a glance
 
-I would give Limerick a day of its own before using it as a base for trips elsewhere. The centre brings the River Shannon, medieval sights, the Milk Market and traditional pubs close enough together to plan much of a visit on foot.
+Give Limerick a day by the river. From King’s Island it’s easy to walk through the medieval streets, stop at the Milk Market when it’s open and head back to the Shannon in the evening. Then decide which part of County Clare or the Limerick countryside you want to see.
 
 King John's Castle and the Medieval Quarter make a useful starting point beside the river. The market and central streets can fit around them, while Colbert Station brings the main bus and rail connections into the city. How you arrange those stops depends on the day of the week and how much time you have.
 
@@ -63,8 +63,6 @@ Use this page to choose what interests you, then pick the detailed guide for the
 | Walking, local buses and using Limerick as a base | [Getting around without a car](/ireland/limerick/limerick-without-a-car) |
 | A suggested order for a day in the city | [The one-day walking itinerary](/ireland/limerick/one-day-itinerary) |
 | Arrival, luggage or a late flight | [Shannon Airport buses, taxis and transfers](/ireland/limerick/shannon-airport-to-limerick) |
-
-The transport guide handles the connections; the itinerary puts the city stops into a sequence. You do not need to follow both as separate sightseeing plans.
 
 ## Things to see in Limerick
 
@@ -82,7 +80,7 @@ The Shannon is a useful thread to follow through the centre. A riverside walk ca
 
 ### The Milk Market
 
-The Milk Market brings together local produce, prepared food and independent stalls. This is the stop I would plan around the day of the week: check when the main stalls are operating before putting a market breakfast into the itinerary.
+Make time for the Milk Market when the main stalls are out. Local produce and cooked food make it a good breakfast stop before you head to King’s Island. The morning plan depends on which day you’re there.
 
 ![The Milk Market in central Limerick](/images/limerick/milk-market.webp)
 
@@ -112,7 +110,7 @@ After late music or dinner, check the last useful bus rather than assume the day
 
 ## How long to spend in Limerick
 
-With one day, I would concentrate on the riverfront, Medieval Quarter, King John's Castle and an evening in a pub. Add the Milk Market when the stalls are operating. The [walking itinerary](/ireland/limerick/one-day-itinerary) shows how those stops can fit together without turning the day into a checklist.
+One day gives you the riverfront, the Medieval Quarter, King John’s Castle and an evening in a pub. The [walking itinerary](/ireland/limerick/one-day-itinerary) puts the Milk Market into the route on days when the stalls are out.
 
 Two days give you room for museums, longer walks or the university and Plassey riverside. More nights make sense if there are specific day trips you want, once you have checked their transport requirements.
 
@@ -124,17 +122,17 @@ The day of the week matters when choosing dates. The Milk Market, attraction hou
 
 ## Where to stay
 
-Without a car, I would put a central location ahead of parking. Look at the city centre, River Shannon, O'Connell Street, Medieval Quarter and Colbert Station area, then check the actual walk between the property, your arrival point and the places you want to visit.
+With no car, look first at O’Connell Street, the river, the Medieval Quarter or Colbert Station. Then measure the walk to the station or evening stop you’ll actually use.
 
-Clayton Hotel Limerick and Limerick Strand Hotel are examples of riverfront locations, not personal hotel recommendations. I have not added a stay review here. The useful comparison is whether a property makes the centre, station and evening venues accessible without arranging transport for every outing.
+Clayton Hotel Limerick and Limerick Strand Hotel are both on the river. Use the actual walk from the room to Colbert, the market and wherever you want to spend the evening to choose between riverfront and station-area stays.
 
 ## Day trips from Limerick
 
-My [car-free day trips from Limerick](/ireland/limerick/best-day-trips-from-limerick-without-a-car) compares the easy half-days with trips that need a full day or a planned connection.
+My guide to [car-free day trips from Limerick](/ireland/limerick/best-day-trips-from-limerick-without-a-car) compares the easy half-days with trips that need a full day or a planned connection.
 
-For a shorter outing, I would compare [Adare by direct bus](/ireland/limerick/limerick-to-adare-without-a-car) with [Bunratty Castle and Folk Park](/ireland/limerick/limerick-to-bunratty-castle-without-a-car). Adare suits a compact village visit; Bunratty needs time for both the admission plan and the grounds.
+For a shorter outing, [Adare by direct bus](/ireland/limerick/limerick-to-adare-without-a-car) gives you a village to walk around, while [Bunratty Castle and Folk Park](/ireland/limerick/limerick-to-bunratty-castle-without-a-car) gives you a whole site to explore. Allow some time outdoors at Bunratty as well as time inside the castle.
 
-The Cliffs of Moher take more planning. The [public-bus route through Ennis](/ireland/limerick/limerick-to-cliffs-of-moher-without-a-car) gives you control over the visit but adds connections. The [coach and private-transport comparison](/ireland/limerick/cliffs-of-moher-tours-from-limerick) covers the alternatives if you prefer arranged transport. Those are different decisions, so I keep them in separate guides.
+The [public bus to the Cliffs through Ennis](/ireland/limerick/limerick-to-cliffs-of-moher-without-a-car) lets you choose your time on the coast within the available timetable. The [coach and private transport routes](/ireland/limerick/cliffs-of-moher-tours-from-limerick) take the connection out of the day.
 
 The [Ring of Kerry tour guide](/ireland/limerick/ring-of-kerry-tour-from-limerick) looks at a much longer coach day, with fixed stops and less time to linger. Galway, Dingle and the wider west coast also need their own transport planning; I would check the full return journey before adding any of them to a car-free stay.
 

@@ -146,11 +146,9 @@ I would not try to fit the whole attraction into 60 to 90 minutes. You could see
 
 ## Bunratty Castle & Folk Park tickets
 
-The Klook general admission listing recorded in August 2026 included the castle and Folk Park, a selected-date ticket, a mobile voucher and instant confirmation. Check those inclusions against the listing before paying.
+The August 2026 Klook ticket covered both the castle and the Folk Park on the date selected. It came as a mobile voucher with instant confirmation. Check Bunratty’s seasonal opening hours before settling on a day.
 
-That listing described the ticket as non-cancellable, with no refunds or changes. I'd read that part before choosing a date, particularly if the weather could change the plan. Child, student, senior and family categories were listed too; confirm the current price and eligibility, and bring student identification if using a student ticket.
-
-Advance booking can be useful for a settled date. I'd keep the decision separate from the bus plan, though: check the attraction's seasonal opening hours and any special programme before buying a ticket.
+The August package allowed no refunds, changes or cancellations. If you’re keeping a wet-weather alternative open, read the current cancellation terms before committing. Child, student, senior and family categories were listed. Check eligibility and bring student ID if you use that fare.
 
 {{affiliate-link:bunratty-castle-folk-park-ticket-klook}}
 
@@ -174,9 +172,7 @@ Village Street is where I'd slow down. The school, shops and houses work togethe
 
 ### Activities and demonstrations
 
-Visitor information recorded for this guide describes village characters, resident musicians and activities such as baking, farming and pottery.
-
-The exact demonstrations and characters vary by day and staffing. Check the programme when you arrive instead of planning the visit around a specific baking session or performance.
+The Village Street is sometimes staffed by costumed characters, and the park describes music and activities such as baking, farming and pottery. Look at the day’s programme when you arrive.
 
 ## Accessibility: castle versus Folk Park
 
@@ -204,9 +200,7 @@ You can also bring a picnic and use the covered or outdoor seating, subject to t
 
 ![Durty Nelly's beside Bunratty Castle](/images/articles/limerick-to-bunratty-castle-without-a-car/durty-nellys-bunratty-castle.webp)
 
-Durty Nelly's sits beside the castle, so it is a convenient option for lunch or a break before the bus. Visit Clare lists it as a pub and restaurant established in 1620, with food and live music. I would not build a meal or music plan around that description without checking the day's opening and programme.
-
-Opening and music times can change. Check the current schedule if a meal or session is important, and leave enough time to walk back to the bus stop without rushing.
+Durty Nelly's is beside the castle, handy for lunch or a break before Route 343. Visit Clare dates the pub to 1620. Look up the day's food and music hours if either is part of your plan, and leave time to walk back to the bus stop.
 
 ## A simple Bunratty day-trip itinerary from Limerick
 
@@ -226,7 +220,7 @@ Check the outward and return departures before leaving. I'd keep a full Bunratty
 
 ## Bus versus an organised tour from Limerick
 
-For Bunratty alone, I'd use the public bus: a direct journey, a short walk and a return departure you choose from the timetable. There is no connection that an organised tour needs to solve.
+For Bunratty alone, I’d take the direct bus. The short walk from the stop leaves you free to choose your own return departure. There is no connection that an organised tour needs to solve.
 
 An organised tour can make sense when Bunratty is one stop in a wider itinerary, perhaps alongside the Cliffs of Moher or the Burren, or when a traveller strongly prefers having all transport managed. It is unnecessary for most independent Bunratty-only visits from Limerick.
 
@@ -234,11 +228,7 @@ The [Cliffs of Moher bus journey](/ireland/limerick/limerick-to-cliffs-of-moher-
 
 ## Is Bunratty worth visiting from Limerick?
 
-I'd choose Bunratty for a day focused on history without a complicated journey. The castle and Folk Park give you two quite different settings to explore, and the direct bus keeps the planning manageable.
-
-Families get more than a succession of castle rooms because the park adds animals, a Fairy Trail and playground. History-focused visitors can compare a medieval stronghold with reconstructed homes and workplaces. Solo travellers and couples have simple transport logistics. Older visitors may find much of the Folk Park manageable, but the castle stairs require caution.
-
-The reasons I'd reconsider are weather, crowded castle stairs and restricted mobility access. Much of the park is outdoors, and a medieval staircase is difficult to work around if it does not suit you. With very little time in Ireland, you may also prefer to use the day for the coast.
+The park is what makes this a longer and more varied outing than a castle visit. Give yourself time to go inside the houses and shops on Village Street after the Great Hall. If the stairs rule out the upper floors, there’s still a visit to make around the farmhouses and garden. In heavy rain, the stretches between buildings change the day quite a bit.
 
 ## Practical mistakes to avoid
 

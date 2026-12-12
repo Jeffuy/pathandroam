@@ -51,8 +51,7 @@ bookingOptions:
   kiwitaxi-civitavecchia-86dc8e246e26f3fdcd6b:
     title: Ciampino area to Civitavecchia Port
     description: >-
-      The listing starts with Ciampino. Set the pickup explicitly to Ciampino
-      Airport (CIA).
+      Ciampino town and the airport are separate pickups. Choose CIA if you’re coming from the terminal.
     details: >-
       Verify CIA and the terminal on the quote. Confirm where the driver can
       drop you at the port.
@@ -92,7 +91,7 @@ sources:
     url: 'https://kiwitaxi.com/en/italy/rome-ciampino-airport-civitavecchia-port'
 ---
 
-From Fiumicino, take the FL1 and change at Roma Trastevere for Civitavecchia. From Ciampino, normally go via Termini. Both train routes leave you at the town station, with a separate ride to the ship. For an embarkation day with little room for delays, I would fly in the day before.
+Put the ship’s check-in deadline at the top of your plan. From Fiumicino, change from the FL1 to the Civitavecchia train at Roma Trastevere. From Ciampino, go via Termini. Both journeys leave you at the town station with another ride to the berth. I’d fly in the day before if a delay at any one of those points could cost me the sailing.
 
 ## The route from each airport
 
@@ -121,7 +120,7 @@ Port Mobility lists a **paid shuttle from the railway station to cruise ships** 
 
 ## Private cars and same-day margins
 
-Rome's municipal taxi schedule lists **€130 between Fiumicino Airport and Civitavecchia Port**. Confirm that tariff and the terminal at the rank. Ciampino Airport to the port needs its own quote. A booked ride can cut out several lifts, platforms and bag transfers for a family. Ask about child seats, space for all cases, flight-delay terms and where the driver can actually enter the port. The FCO listing starts at **Fiumicino Airport**. The catalogued Ciampino listing opens a route from **Ciampino**. Select **Rome-Ciampino International Airport (CIA)** as pickup and verify the terminal on the quote before paying, or use the operator's [airport-specific public route](https://kiwitaxi.com/en/italy/rome-ciampino-airport-civitavecchia-port).
+Rome’s municipal taxi schedule lists **€130 between Fiumicino Airport and Civitavecchia Port**. Agree on the terminal and confirm the fare before setting off. From Ciampino, get a separate price and name **Rome-Ciampino International Airport (CIA)** as the pickup so the driver doesn’t go to the town. For a family, a car can save several changes with suitcases. Give the driver the ship and pier, check where the vehicle can enter the port, and ask about child seats, luggage and delays. Kiwitaxi also gives the [airport-to-port route](https://kiwitaxi.com/en/italy/rome-ciampino-airport-civitavecchia-port) with the airport named as the starting point.
 
 Work backwards from check-in. Include bags and passport control, more than one possible rail connection, the ride from the station and time to find the berth. If one missed connection would leave you scrambling, travel the day before. A night in **Civitavecchia** gets the long transfer out of the way. A night near **Termini** keeps Rome in the trip and gives you several morning trains when the timetable suits. Check what happens if the flight is delayed even when you have a car waiting.
 

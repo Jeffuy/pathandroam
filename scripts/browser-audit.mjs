@@ -5,6 +5,7 @@ import { mkdir, mkdtemp, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { setTimeout as delay } from "node:timers/promises";
 import { getAllContent, getContentRoute } from "../lib/content.js";
+import { siteConfig } from "../lib/site-config.js";
 
 const origin = new URL(process.argv[2] || "http://127.0.0.1:3100");
 assert.ok(["http:", "https:"].includes(origin.protocol) && ["localhost", "127.0.0.1"].includes(origin.hostname),
@@ -117,7 +118,9 @@ try {
   assert.ok(externalBlocked > blockedBeforeProbe, "Chromium third-party request interception is active");
 
   const entries = (await getAllContent()).filter(entry => !entry.draft);
-  const pages = [{ route: "/" }, ...entries.map(entry => ({ route: getContentRoute(entry), entry }))];
+  const staticRoutes = ["/", "/about", "/authors/mara-vale", "/editorial-policy", "/affiliate-disclosure",
+    "/cookies", "/privacy", "/terms", ...(siteConfig.contactEmail ? ["/contact"] : [])];
+  const pages = [...staticRoutes.map(route => ({ route })), ...entries.map(entry => ({ route: getContentRoute(entry), entry }))];
   const requested = process.argv.slice(4);
   const selected = requested.length ? pages.filter(page => requested.includes(page.route)) : pages;
   assert.ok(selected.length && requested.every(route => selected.some(page => page.route === route)), "Unknown audit route");

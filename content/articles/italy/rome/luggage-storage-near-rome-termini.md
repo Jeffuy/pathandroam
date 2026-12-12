@@ -87,7 +87,7 @@ sources:
       https://www.stowyourbags.com/en/shop/rome/luggage-storage-termini-train-station-rome/
 ---
 
-For a few hours between trains, I would use the staffed KiBag counter inside Roma Termini. For a late pickup, choose by closing time first. A cheap reservation on the wrong side of the station can cost more in time than it saves in euros.
+Between trains, the staffed KiBag counter inside Termini keeps the detour short. Coming back in the evening? Start with the closing time and the station exit you’ll use, then compare prices. With several bags, a locker that fits all of them may cost less than paying for each case.
 
 ## Luggage storage at a glance
 
@@ -107,11 +107,11 @@ Walking time depends on where you start. From a platform deep in Termini, allow 
 
 **Tiqets** sells the **Capital Luggage Deposit** service on Via Giovanni Giolitti 127. Booking directly with Capital takes you to the same desk. The operator publishes coverage up to €500 per bag subject to its terms. The Tiqets listing allows cancellation or changes up to 23:59 the day before. Check the pickup time on your ticket before you leave the area. You can also ask at the desk about a walk-in if it has space.
 
-**Klook** lists a different location, **Hotel California**, on Via Principe Amedeo. Its package includes one day of storage and operator-provided protection. The luggage listing sends a separate email with the exact drop-off point, so follow that confirmation and check when reception will release bags. A hotel's reception hours alone do not guarantee late access to this service. Ask about bulky items and read the policy exclusions and claim conditions before buying.
+For the **Via Principe Amedeo** side, Klook sells one day of storage at **Hotel California**, with protection supplied by the operator. Follow the operator’s email to the exact drop-off point and check the collection deadline. A reception desk can stay open after the luggage service closes. Ask about bulky items if you have them, and read the protection terms for items you plan to leave.
 
 ## Online partners and self-service lockers
 
-**Radical Storage** uses local shops, hotels and other partners. The linked Termini listing is a specific office and requires payment online. It gives you the address in the confirmation. The listed hours belong to that office, so opening hours from another Radical location do not carry over. Check the final price including the protection fee, the per-item limit and exclusions at checkout. Keep passports, medication and valuables with you.
+**Radical Storage** works with local shops, hotels and offices. The Termini office above takes online payment and sends the address with your reservation. Its collection window is shorter than some other stores nearby. Compare the total per bag, including the protection fee and what it covers. Keep passports, medication and valuables with you.
 
 {{affiliate-link:radical-storage-rome-7aadef33d51fbd3120f7}}
 

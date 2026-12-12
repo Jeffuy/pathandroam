@@ -48,8 +48,7 @@ bookingOptions:
     title: Guided trip to both villas
     description: 'About five hours, including transport and admission to both sites.'
     details: >-
-      English or Spanish packages. Check time at each villa and the Rome meeting
-      point.
+      Choose English or Spanish. The five hours include the drive, so leave a longer look around Tivoli town for an independent visit.
 planningFacts:
   - label: Both villas
     value: Allow a full independent day
@@ -85,13 +84,13 @@ sources:
       https://www.klook.com/en-US/activity/18906-hadrians-villa-entrance-ticket-tivoli-rome/
 ---
 
-I like Tivoli because its two villas ask for different kinds of attention. At Villa d’Este, follow the water downhill. At Hadrian’s Villa, leave time to look at the spaces between the ruins. Give the pair a full day if you are travelling independently. With half a day, I would choose one.
+The two villas at Tivoli invite different kinds of attention. At Villa d’Este, follow the water downhill. At Hadrian’s Villa, leave time to look at the spaces between the ruins. Give the pair a full day if you are travelling independently. With half a day, I would choose one.
 
 ## The gardens and the ruins
 
 **Villa d’Este** makes a good first visit if what draws you to Tivoli is the garden. Cardinal Ippolito II d’Este commissioned the villa in the sixteenth century. The hillside makes the gardens work. Water descends under gravity through terraces, long rows of spouts and fountains built to be seen from several levels. The Hundred Fountains are worth looking at from close up before you head for the grander views. Leave time to climb back out.
 
-**Hadrian’s Villa**, or **Villa Adriana**, was a second-century imperial residence on a different scale. UNESCO describes a complex covering more than 120 hectares. The excavated remains include baths, halls and the long pool known as the Canopus. I find it more rewarding to pick a few places and think about how they fitted together than to race around every ruin. Start with the site's map and give the Canopus its own stop.
+**Hadrian’s Villa**, or **Villa Adriana**, was a second-century imperial residence on a different scale. UNESCO describes a complex covering more than 120 hectares. The excavated remains include baths, halls and the long pool known as the Canopus. Start with the site’s map and pick a handful of stops. At the Canopus, stop to take in the length of the pool before moving on.
 
 ![Arched colonnade, statues and a long reflecting pool at the Canopus at Hadrian's Villa](/images/rome/hadrians-villa-canopus.webp)
 
@@ -115,9 +114,9 @@ The official [VILLÆ hours and tickets](https://villae.cultura.gov.it/en/opening
 
 ## Independent tickets or a guided trip
 
-The five-hour Klook group itinerary includes return transport from Rome, a guide and entry to both sites. It solves the trip between the villas, but the five hours include the drive from Rome and back. The listing gives a meeting point and language choice by package. Check how much time is assigned inside each site and whether there is a lunch break before choosing. I would make my own way if my priority were an unhurried visit or time in the town.
+Five hours with a guided group is enough to get a sense of both places. The Klook tour includes the drive from Rome and back, the ride between the villas, a guide and both admissions. That leaves less time in the ruins or for lunch in Tivoli town. I’d go independently if I wanted to take the garden terraces slowly or linger near the Canopus. The meeting point and language depend on the tour you choose.
 
-Klook's separate ticket listing is for **entry in Tivoli**. Select the package for the site you want and check whether it covers one entrance or both. Tickets shown on the same listing do not necessarily have the same inclusions. You still need to arrange your own travel from Rome and between the villas.
+If you’re making your own way, Klook sells admission in Tivoli. Pick the entrance you need and check whether your ticket covers one or both sites. Then allow time for the journey between them, especially if you’ve booked an entry slot for the second villa.
 
 {{affiliate-link:klook-tivoli-06f5e988859b2de68d42}}
 

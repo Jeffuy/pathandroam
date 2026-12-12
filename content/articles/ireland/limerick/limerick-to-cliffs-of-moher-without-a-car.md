@@ -70,11 +70,11 @@ sources:
     url: https://www.cliffsofmoher.ie/your-visit/beyond-the-cliffs-places-to-see/cliffs-of-moher-coastal-walk/
 ---
 
-Yes, you can get from Limerick to the Cliffs of Moher by public bus: take Route 51 from Colbert Station to Ennis, then change to Route 350. The final stop is almost at the entrance to the Cliffs of Moher Experience.
+The change at Ennis is what makes or breaks a day at the Cliffs of Moher by bus. Take Route 51 from Limerick Colbert and switch to Route 350. The stop at the far end is beside the visitor area. Pick a return from the cliffs before you set off so you know how long you can stay.
 
 I made this journey on a spring Wednesday. Allowing roughly 2 hours 15 minutes to 2 hours 30 minutes each way made it a long day, but the Ennis connection worked well on that trip. I'd consider the bus if keeping the cost down mattered more than having flexible departure times.
 
-The timings, fare and conditions I describe are an account of that day, not a timetable or a price guarantee. The transport and closure details carried in the August 2026 guide also need checking against the linked official pages before you travel.
+The times and fare below are from that spring trip. Look up the scheduled connections and the official path notices for your own date. The operator and closure details in this guide are from August 2026.
 
 For the rest of your stay, I've covered local walking and transport separately in [Limerick without a car](/ireland/limerick/limerick-without-a-car).
 
@@ -96,7 +96,7 @@ There is no direct public bus for this trip. Check both legs of this route in ea
 
 The linked Bus Éireann route pages describe Expressway Route 51 as a Cork to Galway service calling at Limerick, Shannon Airport and Ennis, and Route 350 as the Ennis to Galway service via the Cliffs of Moher.
 
-I'd start with the TFI journey planner for the travel date, then check both operator route pages. The sample day below shows how the connection worked for me; don't build your day around those times without checking them again.
+Use the TFI journey planner to pair the buses for your date, then look at each route’s service notices. Even a small delay to Route 51 matters when the buses are close together in Ennis.
 
 I'd choose the return Route 350 before deciding when to leave Limerick. Missing it can mean a long wait or no useful connection home that evening.
 
@@ -206,11 +206,7 @@ Mobile data is useful for checking live departures, following the connection in 
 
 ## Public bus or organised tour: which is better?
 
-I'd use the bus plan if keeping costs down was the priority and I was comfortable making the Ennis change in each direction.
-
-If the connection would make the whole day stressful, an organised tour is worth comparing. Family needs, mobility and the amount of time you want at the Cliffs matter more than a broad label such as "best option". The [coach and private transport comparison](/ireland/limerick/cliffs-of-moher-tours-from-limerick) covers those booking questions.
-
-The bus gives you control while you are onsite, but only within the limits of the return timetable. A tour gives up some independence in exchange for simpler transport.
+With an early bus out and a useful return, you can spend longer at the cliffs for less money. The coach cuts out the change at Ennis and sets your time on the clifftop. Families with bags or anyone who finds changes tiring might prefer that arrangement. The [coach and private transport guide](/ireland/limerick/cliffs-of-moher-tours-from-limerick) explains what fits into the shorter stop.
 
 ## What I'd plan most carefully
 

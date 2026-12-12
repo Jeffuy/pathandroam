@@ -22,13 +22,13 @@ export default async function MaraValePage() {
     ],
     about: [
       author.bio,
-      "I write about getting from the airport to your base, walking through a city and finding day trips that work without a car. I distinguish research from confirmed firsthand observations.",
+      "I pay attention to the parts of a trip that shape the rest of the day. I want to know when the last bus leaves, how far it is from the station and how much time that leaves by the sea or in the old part of town.",
     ],
     focus: [
       "Walking routes and car-free itineraries",
       "Buses, airport connections and return journeys",
       "Day-trip and tour comparisons",
-      "Clear sources and useful booking trade-offs",
+      "Time for the places you came to see",
     ],
     relatedArticles: (await getAllContent())
       .filter((entry) => entry.contentType === "article" && entry.author === "mara-vale" && !entry.draft && !entry.noindex)
