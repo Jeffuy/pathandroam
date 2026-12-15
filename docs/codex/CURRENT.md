@@ -112,6 +112,25 @@ Phase 4 adds 16 approved catalog placements (14 distinct `GENERATED` products fr
 | [Florence Duomo tickets and passes](/italy/florence/duomo-tickets-and-passes) | 1,220 px | 1,125 px |
 | [Palazzo Pitti and Boboli Gardens](/italy/florence/palazzo-pitti-and-boboli-gardens) | 1,197 px | 1,074 px |
 
+### International growth phase 5: Naples, Pompeii and Vesuvius
+
+- Inaugurated the [Naples travel hub](/italy/naples) organized by Archaeological sites, Day trips from Naples, Mount Vesuvius, Underground Naples and Independent travel, and updated the [Italy hub](/italy) to connect Rome, Florence and Naples along Italy’s high-speed rail spine.
+- [Best Pompeii and Vesuvius tours from Naples](/italy/naples/pompeii-vesuvius-day-trips-from-naples) compares city-centre guided tours, transfer+ticket independent options, Naples cruise-port excursions and Sorrento pickups, distinguishing crater rim hikes from lower-slope wine tastings.
+- [Pompeii tickets and guided tours](/italy/naples/pompeii-tickets-and-guided-tours) covers official 2026 tiers (Express ~€20, Plus €25, 3-Day ~€30), the announced January 2027 transition to a €26 multi-site 30-day pass, nominative ID checks, the 20,000 daily visitor cap, seasonal hours and 2.5- vs 5-hour walking routes.
+- [Mount Vesuvius from Naples without a car](/italy/naples/mount-vesuvius-without-a-car) separates mandatory Vivaticket Gran Cono admission (€11.68 full / €9.55 under-25, no ticket office at gate) from Circumvesuviana + Vesuvio Express shuttles via Ercolano Scavi and direct Naples transfers.
+- [Herculaneum day trip from Naples](/italy/naples/herculaneum-day-trip-from-naples) covers the 15- to 20-minute Circumvesuviana ride to Ercolano Scavi, €16 official tickets, preserved carbonised timber and beachfront vaults, and a concise Herculaneum vs Pompeii comparison.
+- [Naples underground tours](/italy/naples/naples-underground-tours) differentiates Napoli Sotterranea (Piazza San Gaetano), Galleria Borbonica (€15, Morelli lift partial accessibility), Catacombs of San Gennaro (€13 incl. San Gaudioso) and Spanish Quarters Underground by era, stairs and accessibility.
+
+Phase 5 adds 15 approved catalog placements (`GENERATED` products from Tiqets, KKday and Klook across `naples.json`, `pompeii.json` and `ercolano.json`). The dated private growth inventory captures 33 published articles. `npm run check` passed (40 Markdown pages, 0 voice errors/warnings, 33 tests), editorial integrity passed against `b7155d8`, production HTTP audit passed 48 pages, and browser visual review passed 14 views at 390 × 844 and 1440 × 900 with third-party requests intercepted:
+
+| Guide | 390 × 844 | 1440 × 900 |
+| --- | ---: | ---: |
+| [Best Pompeii and Vesuvius tours from Naples](/italy/naples/pompeii-vesuvius-day-trips-from-naples) | 1,286 px | 1,141 px |
+| [Pompeii tickets and guided tours](/italy/naples/pompeii-tickets-and-guided-tours) | 1,226 px | 1,107 px |
+| [Mount Vesuvius from Naples without a car](/italy/naples/mount-vesuvius-without-a-car) | 1,221 px | 1,122 px |
+| [Herculaneum day trip from Naples](/italy/naples/herculaneum-day-trip-from-naples) | 1,281 px | 1,113 px |
+| [Naples underground tours](/italy/naples/naples-underground-tours) | 1,271 px | 1,158 px |
+
 ### Batch 1
 
 1. Where to Stay in Limerick Without a Car
