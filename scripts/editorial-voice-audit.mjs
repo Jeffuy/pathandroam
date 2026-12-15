@@ -11,6 +11,8 @@ const advisory = [
   ["internal-workflow", /\b(?:i (?:compared|selected|kept|included|excluded|found) (?:another|several|two|three|this|the (?:shorter|longer)|an affiliate) (?:[\w-]+ ){0,3}(?:listing|product|affiliate)\w*|catalog(?:ue)?(?:ed|d)? (?:affiliate|product|listing|record)|(?:affiliate|product) deduplication|keyword research|search intent|content generation)\b/i],
   ["promotional", /\b(?:book now|don['’]t miss out|unforgettable adventure|ultimate experience|perfect for everyone|hidden gem|once-in-a-lifetime experience|embark on a journey|nestled in the heart of|experience the magic|unbeatable value)\b/i],
   ["formulaic-opening", /^(?:if you['’]re looking for|whether you['’]re|planning a trip to|in this guide|when it comes to|one of the best ways to)\b/i],
+  ["unverified-savings", /\b(?:guaranteed to save|you will (?:always )?save money|automatically saves? you money|guaranteed savings)\b/i],
+  ["categorical-overstatement", /\b(?:sells out within minutes|disappear(?:s)? within minutes|zero queues|no queues at all|every official [a-z]+ ticket includes|guarantees? (?:museum fatigue|no lines|instant entry))\b/i],
 ];
 const caveat = /\b(?:check (?:before booking|availability|the listing|the (?:current|latest) timetable)|confirm (?:the inclusion|with the operator)|verify the current timetable|make sure to check|review the listing)\b/gi;
 const preference = /\b(?:I would|I’d|I'd|I think|personally|what I like)\b/gi;

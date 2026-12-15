@@ -141,7 +141,7 @@ One underrated advantage for Fiumicino arrivals: the regional **FL1 train** runs
 
 ## Prati and the Vatican area
 
-Immediately east of the Vatican walls, **Prati** trades medieval alleys for wide, flat nineteenth-century avenues, reliable lift-equipped buildings and calmer evenings. **Metro Line A** stops at **Ottaviano** and **Lepanto**, linking you cleanly to Piazza del Popolo, Barberini and Termini. It is the simplest base if you have an 08:00 entry slot at the Vatican Museums or prefer smoother pavements with a stroller or wheeled suitcase. The **SIT airport bus** from Fiumicino also stops at Piazza Cavour on the southern edge of Prati.
+Immediately east of the Vatican walls, **Prati** trades narrow medieval lanes for wide, flat nineteenth-century avenues and a calmer evening pace than Trastevere. Apartment buildings here more often include lifts than older Centro Storico walk-ups, though individual properties still vary and are worth checking before booking. **Metro Line A** stops at **Ottaviano** and **Lepanto**, linking you cleanly to Piazza del Popolo, Barberini and Termini. It is a practical base for an early entry slot at the Vatican Museums or for rolling luggage on smoother pavements. The **SIT airport bus** from Fiumicino also stops near Piazza Cavour on the southern edge of Prati.
 
 ## Testaccio and Ostiense
 

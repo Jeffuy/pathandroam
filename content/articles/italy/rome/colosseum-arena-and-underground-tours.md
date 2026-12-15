@@ -108,37 +108,38 @@ The Colosseum ticket you buy decides which parts of the building open to you, no
 
 ## What each access level actually lets you see
 
-Every official Colosseum ticket pairs the amphitheatre with the neighbouring **Roman Forum** and **Palatine Hill**, which together form one archaeological park. The differences sit inside the Colosseum itself and in how many days you have to finish the visit.
+Most standard and Full Experience Colosseum tickets pair the amphitheatre with the neighbouring **Roman Forum** and **Palatine Hill**, which together form one archaeological park. The key differences sit inside the Colosseum itself, in how long you can remain inside, and in whether restricted **SUPER sites** are included.
 
 | Access level | Colosseum zones | Forum, Palatine and extras | Validity and time inside | Official price (checked Dec 2026) |
 | --- | --- | --- | --- | --- |
 | Standard 24h | 1st and 2nd seating tiers | Roman Forum, Palatine Hill and ongoing exhibitions | 24 hours from first scan; up to 75 min in Colosseum | €18 (+ online fee) |
+| 24h Only Arena | Arena floor only (no upper tiers) | Forum, Palatine Hill and open SUPER sites | 24 hours; 20 min on the Arena floor | €18 (+ online fee) |
 | Full Experience Arena | Arena floor plus 1st and 2nd tiers | Forum, Palatine Hill and open SUPER sites | 2 consecutive days; up to 90 min in Colosseum | €24 (+ online fee) |
 | Full Experience Underground & Arena | Underground hypogeum, arena floor, 1st and 2nd tiers | Forum, Palatine Hill and open SUPER sites | 2 consecutive days; up to 90 min in Colosseum | €24 (+ online fee) |
 | Guided tour (third-party) | Depends strictly on the tour tier booked | Usually Forum and Palatine Hill; check if guided or self-paced | Timed entry; typically 2.5 to 3.5 hours guided | Varies by operator and date |
 
-**Standard entry** gives you the classic elevated ring walk looking down into the exposed masonry below. You can still see the entire subterranean maze from above, and for many visitors the upper walkways and small museum displays are plenty.
+**Standard entry** gives you the classic elevated ring walk looking down over the exposed masonry below. From the upper walkways you can trace the layout of the subterranean walls clearly, and for a first look at the architecture those tiers and small upper displays are often enough.
 
-**Arena floor access** brings you through the eastern gate onto the partial timber-and-sand stage built over the northern end of the oval. Standing at ground level changes the sense of scale immediately. Instead of peering down at the arches, you look up at the full height of the travertine seating rings.
+**Arena floor access** brings you through the eastern gate onto the partial timber-and-sand stage built over the northern end of the oval. Standing at ground level changes the sense of scale immediately: instead of peering down at the arches, you look up at the full height of the travertine seating rings. Note that the official **24h Only Arena** ticket limits you to 20 minutes on the floor without upper-tier access, whereas **Full Experience** combines the arena with the upper levels.
 
-**Underground (hypogeum) access** takes you down below that stage into the two-level stone corridors where stagehands operated trapdoors, counterweights and animal lifts. Groups are small, routes are strictly supervised, and you cannot wander down on your own.
+**Underground (hypogeum) access** takes you down below that stage into the two-level stone corridors where stagehands operated trapdoors, counterweights and animal lifts. Groups are tightly capped, routes are supervised, and you cannot wander down on your own.
 
 ## Why the Roman Forum and Palatine Hill deserve half your energy
 
-Many visitors spend their focus on the Colosseum and treat the Forum as a quick walk-through afterwards. That usually sells the better half of the ticket short. The **Roman Forum** was the civic, legal and religious core of republican and imperial Rome: the Curia (Senate house), the Temple of Saturn, the Arch of Titus and the House of the Vestal Virgins all sit in the valley floor.
+I would give the **Roman Forum** and **Palatine Hill** at least as much attention as the Colosseum itself. The amphitheatre is dramatic, but the ruins next door give you a much clearer sense of how civic, legal and everyday life in ancient Rome actually worked: the Curia (Senate house), the Temple of Saturn, the Arch of Titus and the quiet courtyard of the House of the Vestal Virgins all sit in the valley floor.
 
-Above it rises **Palatine Hill**, where emperors built sprawling brick palaces looking over both the Forum and the Circus Maximus. On a **Full Experience** ticket, you also gain access to the **SUPER sites** that are open on your travel date, such as the House of Augustus or Santa Maria Antiqua, which preserve frescoes and painted plaster rarely seen in the open-air ruins. Because Full Experience tickets run for two consecutive days, splitting the Colosseum onto one morning and the Forum and Palatine Hill onto the next is much easier on your legs.
+Above it rises **Palatine Hill**, where imperial residences looked out over both the Forum and the Circus Maximus. On a **Full Experience** or **24h Only Arena** ticket (or a standalone **Forum Pass SUPER**, which skips the Colosseum), you also gain access to the **SUPER sites** open on your date, such as the House of Augustus or Santa Maria Antiqua, where painted frescoes and interior plaster survive in a way the open-air ruins cannot show. Because Full Experience tickets run for two consecutive days, splitting the Colosseum onto one morning and the Forum and Palatine Hill onto the next is far easier on your legs.
 
 ## Official tickets versus guided tours
 
 If your dates are fixed a month ahead, check the official [Parco archeologico del Colosseo ticketing portal](https://ticketing.colosseo.it/en/) first. Standard and Full Experience tickets normally release on a rolling **30-day window**. Reduced tickets (€2) apply to EU citizens aged 18 to 25, and visitors under 18 enter free with a booked zero-euro slot.
 
-Two official rules trip people up:
+Two official rules catch travellers off guard:
 
-- **Nominative tickets:** Every ticket carries the visitor's full name and is checked against a passport or national ID card at the gate. Names cannot be swapped casually on the day.
-- **Security queues still exist:** Timed entry reserves your admission window, not an instant walk-in. Airport-style bag screening is mandatory for everyone, and Underground ticket holders are instructed to reach the checkpoint 30 minutes before their slot. Large backpacks and wheeled suitcases are not permitted inside.
+- **Nominative tickets:** Official tickets carry each visitor's full name and are checked against a passport or national ID card at the gate. Names cannot be swapped casually on the day.
+- **Security queues still apply:** Timed entry reserves your admission window, not an instant walk-in. Airport-style bag screening is mandatory, and Underground ticket holders are instructed to reach the checkpoint 30 minutes before their slot. Large backpacks and wheeled suitcases are not permitted inside.
 
-When official Underground or Arena slots disappear within minutes of release, or when you want a historian explaining what the brick walls of the Forum actually were, a guided tour is the practical fallback. Do not assume a guided Colosseum tour includes the underground just because it mentions restricted areas; check the exact itinerary line by line.
+Because Underground allocations are small and frequently sell out quickly on the official calendar, a guided tour is the practical fallback when official slots have gone or when you want a historian reading the brick ruins of the Forum with you. Do not assume a guided Colosseum tour includes the underground just because it mentions restricted areas; check the exact itinerary line by line.
 
 If you want a live guide on the Arena floor and through the Roman Forum and Palatine Hill without chasing the scarcer underground allocation, KKday runs a dedicated Arena and park itinerary.
 

@@ -47,26 +47,26 @@ affiliateLinks:
     context: attraction-ticket
 bookingIntro: >-
   Ostia Antica rarely sells out on the day, so you can buy at the park gate or
-  lock in a digital admission ticket before boarding the Metromare train.
+  book standard digital admission in advance through Tiqets or Klook (both cover
+  the same park entry on different booking platforms).
 bookingOptions:
   tiqets-ostia-antica-867da93958f3ef939fa9:
     title: Ostia Antica Archaeological Park Entry Ticket (Tiqets)
     description: >-
-      Digital entry ticket for the main archaeological excavations of ancient
-      Ostia.
+      Standard digital entry ticket for the main archaeological excavations of
+      ancient Ostia.
     details: >-
-      The archaeological park is closed on Mondays. Check seasonal last-entry
-      times and whether your ticket includes the affiliated port sites or main
-      park only.
+      The park is closed on Mondays. Check seasonal last-entry times and compare
+      the total against the €18 official multi-site gate ticket before booking.
   klook-ostia-antica-073b73fa060a260c2da6:
     title: Archaeological Park of Ostia Antica Ticket (Klook)
     description: >-
-      Advance mobile admission voucher for independent visitors arriving by
-      Metromare train from Rome.
+      Alternative booking platform for standard digital park admission if you
+      already keep your Italy vouchers on Klook.
     details: >-
-      Verify opening hours for your month and note that EU 18–25 reduced tickets
-      (€2) and free under-18 or first-Sunday admissions are handled directly
-      through official park channels.
+      Offers essentially the same park admission as other third-party resellers.
+      EU 18–25 reduced tickets (€2) and free under-18 or first-Sunday admissions
+      are handled directly through official park channels.
 routeStops:
   - label: Metro Line B
     detail: Ride to Piramide
@@ -146,6 +146,12 @@ Highlights worth building your walk around:
 - **Thermopolium (Via di Diana):** An ancient street-food counter with marble shelving, wall frescoes and recessed terracotta jars (*dolia*) still in place.
 - **Casa di Diana and the Insulae:** Walk inside the ground floors of brick tenement blocks to see how ordinary Romans lived above street-level shops.
 - **Forum, Capitolium and Museo Ostiense:** The tall brick podium of the Capitolium anchors the town centre, with the on-site museum displaying marble sculpture, portraits and reliefs recovered from the harbour.
+
+## Seasonal winter mosaic protection
+
+If you visit between roughly **mid-December and mid-March** (exact dates shift each winter with weather conditions), the archaeological park rolls out breathable protective covers over its most fragile outdoor mosaic floors to shield them from frost, standing moisture and algae. That routine winter conservation typically covers the marine mosaics of the **Baths of Neptune** and the merchant emblems in the **Piazzale delle Corporazioni**.
+
+Ostia is still well worth the train ride in winter. The **Roman Theatre**, the multi-storey brick *insulae*, the **Thermopolium**, the **Capitolium**, the **Museo Ostiense** and several sheltered or more robust mosaic floors (such as the House of Cupid and Psyche) remain visible, and crisp winter light under the umbrella pines makes the site feel remarkably peaceful. Check the official [Parco Archeologico di Ostia Antica](https://www.ostiaantica.beniculturali.it/en/) notices before travelling in winter if specific mosaics are your main reason for going.
 
 ## Practical tips, accessibility and nearby pairings
 

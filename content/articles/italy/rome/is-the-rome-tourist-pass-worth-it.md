@@ -103,51 +103,62 @@ sources:
     url: 'https://www.tiqets.com/en/rome-attractions-c71631/tickets-for-omnia-card-vatican-museums-24-hour-bus-tour-p974743/'
 ---
 
-For a standard three-day trip covering the Colosseum, the Vatican Museums, the Pantheon and a handful of Metro rides, buying individual official tickets is almost always cheaper than buying a Rome sightseeing pass. Passes only earn their keep in specific cases: heavy use of Rome's civic and state museums alongside ATAC transit on the **Roma Pass**, or bundled convenience when official Colosseum and Vatican calendars have already run dry.
+For a standard three-day visit covering the Colosseum, the Vatican Museums, the Pantheon and a handful of Metro rides, buying individual official tickets costs significantly less than buying any Rome sightseeing pass. Passes only make sense in two narrower cases: a dense run of participating civic and state museums paired with heavy ATAC transit on the **Roma Pass**, or paying a clear convenience premium for one-checkout digital bundles when you prefer not to manage separate calendars.
 
 ## The main Rome passes side by side
 
-Rome does not have one single official pass that covers everything effortlessly, largely because **Vatican City** is a separate state outside the municipal **Roma Pass** network. All prices below are adult full rates in EUR verified in December 2026.
+Rome does not have one single official pass that covers everything seamlessly, largely because **Vatican City** is a separate state outside the municipal **Roma Pass** network. All prices below are adult full rates in EUR verified in December 2026 (note that the official Vatican Museums online fare rises from €25.00 to €27.00 on **1 January 2027**).
 
 | Pass | Price (Dec 2026) | Public transport (ATAC) | Vatican Museums | Colosseum & Forum | Mandatory reservations |
 | --- | --- | --- | --- | --- | --- |
-| Roma Pass 48h (official) | €38.00 | Included (48h) | Excluded | Counts as 1st free site | Required for Colosseum & Borghese |
-| Roma Pass 72h (official) | €62.90 | Included (72h) | Excluded | Counts as 1st or 2nd free site | Required for Colosseum & Borghese |
+| Roma Pass 48h (official) | €38.00 | Included (48h) | Excluded | Counts as 1st free site (+ €2 booking fee) | Required for Colosseum & Borghese |
+| Roma Pass 72h (official) | €62.90 | Included (72h) | Excluded | Counts as 1st or 2nd free site (+ €2 booking fee) | Required for Colosseum & Borghese |
 | OMNIA Vatican & Rome 72h | €149.00 | Included via 72h Roma Pass | Included | Included via Roma Pass | Required for Vatican & Colosseum |
 | Rome Tourist Card (Tiqets) | ~€85.50–€93.00 | Excluded | Included (or Castel Sant’Angelo) | Included | Selected during online checkout |
 | Klook Pass Rome | Varies by attraction count | Excluded | Available as attraction choice | Available as attraction choice | Must reserve slots per attraction |
 
-Note the **reservation trap** on every Rome pass: owning a pass never lets you walk straight into the Colosseum or the Borghese Gallery without a pre-booked time slot. On the official Roma Pass, you still have to secure a pass-holder reservation online (which carries a small booking fee) before you travel.
+Note the **reservation rule** across every Rome pass: holding a pass does not let you walk straight into the Colosseum or the Borghese Gallery without a pre-booked time slot. On the official Roma Pass, Colosseum pass holders still pay a **€2.00** online reservation fee (and Borghese Gallery reservations are mandatory well ahead), and the pass covers standard 24-hour Colosseum entry only, not the Arena floor or Underground.
 
-## Two realistic itineraries: pass math versus individual tickets
+## Reproducible itinerary math: passes versus individual tickets
 
-To see whether a pass saves money, compare the actual official prices (December 2026, EUR):
+All comparisons below use verified official adult full rates in EUR (checked December 2026):
 
 - **Colosseum, Roman Forum & Palatine Hill (24h standard):** €18.00
-- **Vatican Museums & Sistine Chapel (online):** €25.00 (€20 + €5 booking fee)
+- **Vatican Museums & Sistine Chapel (online):** €25.00 through 31 Dec 2026 (**€27.00** from 1 Jan 2027)
 - **Pantheon:** €7.00
 - **Castel Sant’Angelo:** €18.00
-- **Borghese Gallery (with mandatory booking fee):** €18.00
-- **ATAC single ticket (BIT, 100 min):** €1.50 | **48h pass:** €15.00 | **72h pass:** €22.00
+- **Borghese Gallery (including €2 mandatory booking fee):** €18.00
+- **Capitoline Museums (base non-resident full ticket):** €15.00
+- **ATAC urban transit:** €1.50 per BIT (100 min) | €8.50 (24h) | €15.00 (48h) | €22.00 (72h)
 
-### Scenario 1: Classic 3-day first visit (Colosseum, Vatican Museums, Pantheon + 6 Metro/bus rides)
+### Scenario 1: Classic 3-day first visit (Colosseum, Vatican Museums, Pantheon + 6 BIT rides)
 
-- **Individual official tickets + 6 BIT rides:** €18 + €25 + €7 + €9 = **€59.00**
-- **Roma Pass 72h (€62.90) + Vatican (€25) + Pantheon (€7):** **€94.90** (you lose **€35.90**)
-- **Rome Tourist Card (~€85.50–€93.00) + 6 BIT rides (€9):** **~€94.50–€102.00** (you pay **€35–€43 extra** for bundled convenience and audio guides)
-- **OMNIA 72h Card (€149) + Pantheon (€7):** **€156.00** (you pay **€97 extra**)
+| Strategy | Calculation (2026 / from 1 Jan 2027) | Total | Difference vs individual |
+| --- | --- | --- | --- |
+| Individual official tickets + 6 BIT | €18 + €25 (€27) + €7 + €9 | **€59.00** (€61.00 in 2027) | Baseline |
+| Roma Pass 72h + Vatican + Pantheon | €62.90 + €2 Colosseum fee + €25 (€27) + €7 | **€96.90** (€98.90 in 2027) | **+€37.90** more expensive |
+| Rome Tourist Card + 6 BIT | €85.50–€93.00 + €9 | **€94.50–€102.00** | **+€35.50 to +€43.00** in 2026 |
+| OMNIA 72h + Pantheon | €149.00 + €7 | **€156.00** | **+€97.00** in 2026 (€95.00 in 2027) |
 
-**Verdict:** Buy individual tickets. Walking between the Pantheon, Piazza Navona and Trastevere means most visitors do not even need a 72-hour ATAC pass.
+**Result:** Individual official tickets win by more than €35. I would buy them separately here and put the difference toward a good dinner in Testaccio. Walking between the Pantheon, Piazza Navona and Trastevere also means many visitors never need a 72-hour ATAC pass.
 
-### Scenario 2: Museum-heavy 48 hours without the Vatican (Colosseum + Borghese Gallery + Castel Sant’Angelo + unlimited transit)
+### Scenario 2: 48-hour state-museum sprint with heavy transit (no Vatican)
 
-- **Individual official tickets + ATAC 48h:** €18 (Colosseum) + €18 (Borghese) + €18 (Castel Sant’Angelo) + €15 (ATAC 48h) = **€69.00**
-- **Roma Pass 48h (€38.00)** covers ATAC 48h plus 1 free entry (say €18 Colosseum) and reduced entry on subsequent participating sites. Even with reduced rates on the Borghese Gallery and Castel Sant’Angelo, the Roma Pass 48h comes out roughly even or a few euros ahead once you add a third state museum or heavy bus use.
-- **Roma Pass 72h (€62.90)** covers ATAC 72h (€22) plus **2 free entries** (€18 + €18 = €36), which totals **€58.00** before reduced entries. You only break even on the 72h Roma Pass when you visit at least **three** high-priced participating state/civic sites (such as Colosseum, Borghese Gallery, Castel Sant’Angelo or the Capitoline Museums) within 72 hours.
+Itinerary: Colosseum (24h) + Castel Sant’Angelo + Borghese Gallery + unlimited ATAC 48h transit.
 
-## When a commercial bundle still makes practical sense
+- **Individual total:** €18.00 + €18.00 + €18.00 + €15.00 = **€69.00**.
+- **Roma Pass 48h:** €38.00 + €2.00 (mandatory Colosseum pass-holder booking fee) = **€40.00**, covering ATAC 48h and 1 free site (Colosseum). You then pay Roma Pass reduced rates at Castel Sant’Angelo and the Borghese Gallery (plus Borghese’s €2.00 booking fee). Because exact reduced rates vary by institution and active exhibitions (typically 10%–25% off base entry), those two reduced tickets together would need to stay **below €29.00** to beat individual tickets. That is a tight margin: do not assume the 48h pass saves cash unless you confirm the exact reduced rates for your dates or add a fourth participating museum.
 
-Math alone is not the only reason travellers buy a digital pass. Official tickets for the [Colosseum](/italy/rome/colosseum-arena-and-underground-tours) and [Vatican Museums](/italy/rome/vatican-museums-and-sistine-chapel-tickets) sell out weeks ahead in peak months. When official calendars are empty, a bundled digital product like the **Rome Tourist Card** or **Klook Pass Rome** lets you lock in major sights in one transaction rather than juggling separate reseller bookings, though you are paying a clear convenience premium over official face value.
+### Scenario 3: Intensive 72-hour museum pass (transit user vs walker)
+
+Itinerary: Colosseum (24h) + Borghese Gallery + Castel Sant’Angelo + Capitoline Museums.
+
+- **Heavy transit user (ATAC 72h = €22.00):** Individual total = €18 + €18 + €18 + €15 + €22 = **€91.00**. With **Roma Pass 72h (€62.90)** + €2.00 Colosseum booking fee + €2.00 Borghese booking fee = **€66.90** covering ATAC 72h plus 2 free sites. That leaves **€24.10** of headroom for reduced entries at Castel Sant’Angelo and the Capitoline Museums; if those two reduced tickets total less than €24.10, the 72h pass saves money.
+- **Mostly walking (4 BIT rides = €6.00):** Individual total drops to **€75.00**. Against €66.90 for the 72h pass plus booking fees, you would only have **€8.10** left for both remaining museums, so individual tickets clearly win for walkers.
+
+## When a commercial bundle still has a practical role
+
+Cash savings are not the only factor. If official dates for the [Colosseum](/italy/rome/colosseum-arena-and-underground-tours) or [Vatican Museums](/italy/rome/vatican-museums-and-sistine-chapel-tickets) are already booked out on the official portals, check whether a bundled digital product like the **Rome Tourist Card** or **Klook Pass Rome** still shows open time slots for your dates before paying. Neither pass guarantees access to a sold-out slot. When slots are available, you are paying a transparent convenience fee for bundled booking and audio guides rather than a discount.
 
 If your focus is specifically the Vatican Museums paired with a short sightseeing loop rather than the full 72-hour OMNIA package, Tiqets also lists a lighter 24-hour Omnia option covering the Vatican Museums and an open-top bus loop.
 

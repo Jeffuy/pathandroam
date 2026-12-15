@@ -9,6 +9,7 @@ Write in English as one person helping a reader make a practical travel decision
 - Keep confirmed owner-supplied firsthand observations in the first person, within their original scope. A remembered bus, queue or weather condition describes that journey; it does not guarantee the next one. Never add dates or details that were not supplied.
 - Keep three kinds of statements distinct. Firsthand observations describe only the owner-confirmed trip. Personal preferences explain what you would spend time on and why. Researched service details belong to the operator, venue or published ticket. A confirmed visit permits a personal view of the place. It gives no evidence that you used every transport provider, tour variant, hotel or luggage desk. Attribute operator terms and recorded ratings when they matter.
 - Prefer simple words and varied sentence lengths. Remove institutional “we”, generic destination praise, dramatic superlatives, formulaic transitions and repetitive verdicts. A direct question can have a short answer.
+- Let reasoned taste and genuine curiosity show through, as an attentive traveller comparing real trade-offs rather than an encyclopedia or ticket brochure. Avoid unsupported categorical claims (“every ticket”, “sells out within minutes”, “guarantees”, “no queues”) unless the exact scope is verified.
 
 ## Useful before commercial
 

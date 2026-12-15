@@ -73,8 +73,8 @@ bookingOptions:
       crowd rules on the day. Confirm the exact meeting point near Viale
       Vaticano and check cancellation terms before booking.
 planningFacts:
-  - label: Official ticket
-    value: €20 + €5 online fee (€25 total)
+  - label: Official online ticket
+    value: €25 in 2026 (€27 from 1 Jan 2027)
   - label: St. Peter’s Basilica
     value: Free entry via St. Peter’s Square security
   - label: Usual hours
@@ -113,18 +113,21 @@ Confusion over Vatican tickets usually comes from treating three distinct spaces
 
 Do not count on walking straight from the Sistine Chapel into St. Peter’s Basilica as an independent visitor. A passageway on the right side of the chapel is reserved for licensed guided groups and can close without warning during papal events, Wednesday morning audiences or high-security periods. Solo visitors exit back to Viale Vaticano and walk roughly 15 minutes around the Vatican walls to St. Peter’s Square.
 
-## Official tickets, opening hours and free Sundays
+## Official tickets, 2026–2027 prices and free Sundays
 
-For independent visits, book directly on the official [Vatican Museums ticketing site](https://tickets.museivaticani.va/). As checked in December 2026:
+For independent visits, book directly on the official [Vatican Museums ticketing site](https://tickets.museivaticani.va/). The museums have announced a base-fare increase taking effect on **1 January 2027**, so check which year your travel date falls into (verified December 2026):
 
-| Option | Official price | What it includes | Best suited for |
+| Option | Through 31 Dec 2026 | From 1 Jan 2027 | What it covers |
 | --- | --- | --- | --- |
-| Official full ticket (online) | €20 + €5 booking fee (€25) | Timed entry to Vatican Museums and Sistine Chapel | Independent travellers booking weeks ahead |
-| Official reduced ticket | €10 + €5 booking fee (€15) | Ages 7–18 and eligible students up to 25 (with ID) | Families and students with proof of eligibility |
-| Last Sunday of the month | Free (no advance booking) | Entry 09:00–14:00 (last entry 12:30) | Travellers willing to queue early in heavy crowds |
-| Third-party timed or guided tour | Varies by date and group size | Timed entry, guide, headset and sometimes basilica tour | Sold-out official dates or travellers wanting art-history context |
+| Official full ticket (online) | €20 + €5 fee (€25.00) | €22 + €5 fee (€27.00) | Timed entry to Vatican Museums and Sistine Chapel |
+| Official full ticket (at the door) | €20.00 | €22.00 | Walk-up entry; subject to long queues |
+| Official reduced ticket (online) | €10 + €5 fee (€15.00) | €10 + €5 fee (€15.00) | Ages 7–18 and eligible students up to 25 (with valid ID) |
+| Last Sunday of the month | Free (walk-up only) | Free (walk-up only) | 09:00–14:00 (last entry 12:30); cancelled on major feast days |
+| Third-party timed or guided tour | Varies by date | Varies by date | Timed entry, guide, headset and sometimes basilica tour |
 
-Standard museum hours run **Monday to Saturday from 08:00 to 20:00**, with last admission at 18:00. The museums close on regular Sundays and Vatican public holidays. Children under 7 and visitors with a certified disability of at least 67% (plus one companion) enter free on presentation of documentation.
+Standard museum hours run **Monday to Saturday from 08:00 to 20:00**, with last admission at 18:00. The museums close on regular Sundays and Vatican public holidays. Free admission on the **last Sunday of the month** is cancelled whenever that Sunday falls on **Easter Sunday, 29 June (Feast of Saints Peter and Paul), 25 December, 26 December or 31 December**.
+
+Children under 7 enter free. Visitors with a certified disability **greater than 74%** also receive free priority admission, along with one companion when the visitor is not self-sufficient. These free disability tickets cannot be booked online: go directly to the **Special Permits / Welcome Desk** in the entrance hall with official disability certification (such as an EU Disability Card or medical certificate) and photo ID.
 
 If official slots for your dates have sold out, or if you want a structured explanation of the Raphael Rooms and Michelangelo's frescoes without adding a basilica tour, KKday runs a small-group guided visit focused strictly on the museums and Sistine Chapel.
 
@@ -132,11 +135,11 @@ If official slots for your dates have sold out, or if you want a structured expl
 
 ## How to enjoy the galleries without burning out
 
-The Vatican Museums cover several kilometres of corridors, and trying to study every room guarantees museum fatigue long before you reach the Sistine Chapel. Give the museums **2.5 to 3.5 hours**, plus another **1 to 1.5 hours** if you also visit St. Peter’s Basilica and its dome.
+I would not try to see everything in the Vatican Museums in one visit. The corridors stretch for kilometres, and marching past every sculpture just to reach the Sistine Chapel turns an extraordinary collection into a blur. Give the museums **2.5 to 3.5 hours**, plus another **1 to 1.5 hours** if you also visit St. Peter’s Basilica and its dome.
 
-A calm way to pace the visit is to spend your freshest energy in the **Pinacoteca** (paintings by Raphael, Caravaggio and Leonardo, often much quieter than the main corridor) or the **Pio-Clementino Museum** (home to the Laocoön and Apollo Belvedere). From there, follow the upper galleries through the Candelabra, Tapestries and **Gallery of Maps** into the **Raphael Rooms**, which prepare your eye directly for the **Sistine Chapel**.
+A calmer way to pace the morning is to spend your freshest energy in the **Pinacoteca** (paintings by Raphael, Caravaggio and Leonardo, often much quieter than the main wing) or the **Pio-Clementino Museum** (home to the Laocoön and Apollo Belvedere). From there, follow the upper galleries through the Candelabra, Tapestries and **Gallery of Maps** into the **Raphael Rooms**, which prepare your eye directly for the scale and colour of the **Sistine Chapel**.
 
-Inside the Sistine Chapel, guards enforce strict silence and a total ban on photography and video. No guide is allowed to speak inside, so guided tours brief you in the courtyard beforehand using visual boards.
+Inside the Sistine Chapel, guards enforce silence and prohibit photography and video. Guides are not permitted to speak inside the chapel itself, so guided groups receive their briefing in the courtyard beforehand using visual panels.
 
 ## Dress code, security and accessibility
 
