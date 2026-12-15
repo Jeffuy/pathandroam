@@ -77,7 +77,18 @@
     "priority": "primary",
     "notes": "First-party KKday product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:45:29.679Z"
+    "attemptedAt": "2026-12-12T04:45:29.679Z",
+    "placements": [
+      {
+        "route": "/italy/florence/tuscany-day-trips-from-florence",
+        "path": "content/articles/italy/florence/tuscany-day-trips-from-florence.md",
+        "key": "kkday-florence-5bb5f63a5bda6f482943",
+        "provider": "kkday",
+        "url": "https://kkday.tpx.lv/77gTxzBl",
+        "label": "Check Pisa, Siena and San Gimignano day trip",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "kkday-florence-6d15756c6a0855d1e33d",
@@ -262,7 +273,18 @@
     "priority": "primary",
     "notes": "First-party Klook product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:45:40.706Z"
+    "attemptedAt": "2026-12-12T04:45:40.706Z",
+    "placements": [
+      {
+        "route": "/italy/florence/tuscany-day-trips-from-florence",
+        "path": "content/articles/italy/florence/tuscany-day-trips-from-florence.md",
+        "key": "klook-florence-ce953f11c24909f2dd65",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/JynGEp9E",
+        "label": "Check Tuscany walking day tour from Florence",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "klook-florence-fbe568c657c9d6f0167a",
@@ -434,7 +456,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:35:04.048Z"
+    "attemptedAt": "2026-12-11T23:35:04.048Z",
+    "placements": [
+      {
+        "route": "/italy/florence/tuscany-day-trips-from-florence",
+        "path": "content/articles/italy/florence/tuscany-day-trips-from-florence.md",
+        "key": "tiqets-florence-19ade697109b9e8591dc",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/lolAc7rC",
+        "label": "View Val d’Orcia, Montepulciano and Pienza tour",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-florence-1a64720de23ee5dd79c4",
@@ -506,7 +539,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:35:04.048Z"
+    "attemptedAt": "2026-12-11T23:35:04.048Z",
+    "placements": [
+      {
+        "route": "/italy/florence/duomo-tickets-and-passes",
+        "path": "content/articles/italy/florence/duomo-tickets-and-passes.md",
+        "key": "tiqets-florence-2721f0d218b9345bf48e",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/CKkiHqTl",
+        "label": "Check Baptistery and Opera Museum pass",
+        "context": "museum-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-florence-293defc259041fe307b5",
@@ -554,7 +598,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:35:04.048Z"
+    "attemptedAt": "2026-12-11T23:35:04.048Z",
+    "placements": [
+      {
+        "route": "/italy/florence/tuscany-day-trips-from-florence",
+        "path": "content/articles/italy/florence/tuscany-day-trips-from-florence.md",
+        "key": "tiqets-florence-30bf2e5b0ca24b2577ae",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/ECp9Ojdj",
+        "label": "View Chianti wine tasting tour from Florence",
+        "context": "food-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-florence-3e194e68a554c0f7b67e",
@@ -653,7 +708,27 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:35:04.048Z"
+    "attemptedAt": "2026-12-11T23:35:04.048Z",
+    "placements": [
+      {
+        "route": "/italy/florence/uffizi-gallery-tickets-and-tours",
+        "path": "content/articles/italy/florence/uffizi-gallery-tickets-and-tours.md",
+        "key": "tiqets-florence-6effe5dc1d7ee35406b6",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/E15InyI3",
+        "label": "Check 5-day Uffizi, Pitti and Boboli pass",
+        "context": "city-pass"
+      },
+      {
+        "route": "/italy/florence/palazzo-pitti-and-boboli-gardens",
+        "path": "content/articles/italy/florence/palazzo-pitti-and-boboli-gardens.md",
+        "key": "tiqets-florence-6effe5dc1d7ee35406b6",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/E15InyI3",
+        "label": "View 5-day Uffizi, Pitti and Boboli pass",
+        "context": "city-pass"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-florence-6f590ed4d4e2c6032b8a",
@@ -677,7 +752,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:35:04.048Z"
+    "attemptedAt": "2026-12-11T23:35:04.048Z",
+    "placements": [
+      {
+        "route": "/italy/florence/duomo-tickets-and-passes",
+        "path": "content/articles/italy/florence/duomo-tickets-and-passes.md",
+        "key": "tiqets-florence-6f590ed4d4e2c6032b8a",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/8xft3VVr",
+        "label": "View Florence Cathedral guided tour",
+        "context": "guided-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-florence-72f40d5051bc4e7948de",
@@ -701,7 +787,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:35:05.846Z"
+    "attemptedAt": "2026-12-11T23:35:05.846Z",
+    "placements": [
+      {
+        "route": "/italy/florence/accademia-gallery-tickets",
+        "path": "content/articles/italy/florence/accademia-gallery-tickets.md",
+        "key": "tiqets-florence-72f40d5051bc4e7948de",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/2BqBoUeF",
+        "label": "Check Accademia Gallery guided tour options",
+        "context": "guided-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-florence-755a06ca56f9e8b24b83",
@@ -725,7 +822,27 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:35:05.846Z"
+    "attemptedAt": "2026-12-11T23:35:05.846Z",
+    "placements": [
+      {
+        "route": "/italy/florence/uffizi-gallery-tickets-and-tours",
+        "path": "content/articles/italy/florence/uffizi-gallery-tickets-and-tours.md",
+        "key": "tiqets-florence-755a06ca56f9e8b24b83",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/2wnNdThm",
+        "label": "View Uffizi and Accademia combo ticket",
+        "context": "museum-ticket"
+      },
+      {
+        "route": "/italy/florence/accademia-gallery-tickets",
+        "path": "content/articles/italy/florence/accademia-gallery-tickets.md",
+        "key": "tiqets-florence-755a06ca56f9e8b24b83",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/2wnNdThm",
+        "label": "View Uffizi and Accademia combo ticket",
+        "context": "museum-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-florence-75bda36f6b3696228afd",
@@ -773,7 +890,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:35:05.846Z"
+    "attemptedAt": "2026-12-11T23:35:05.846Z",
+    "placements": [
+      {
+        "route": "/italy/florence/palazzo-pitti-and-boboli-gardens",
+        "path": "content/articles/italy/florence/palazzo-pitti-and-boboli-gardens.md",
+        "key": "tiqets-florence-9217320436634a40adf3",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/nWChUoWX",
+        "label": "Check Palazzo Pitti and Palatine Gallery entry",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-florence-9dd5566d7dde256d8de4",
@@ -821,7 +949,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:35:05.846Z"
+    "attemptedAt": "2026-12-11T23:35:05.846Z",
+    "placements": [
+      {
+        "route": "/italy/florence/palazzo-pitti-and-boboli-gardens",
+        "path": "content/articles/italy/florence/palazzo-pitti-and-boboli-gardens.md",
+        "key": "tiqets-florence-b6a7d6f3bc6cc3c7ee07",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/LHt5oI7Z",
+        "label": "View Palazzo Pitti and Boboli Gardens tickets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-florence-b6ad0e668519337ee672",
@@ -845,7 +984,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:35:05.846Z"
+    "attemptedAt": "2026-12-11T23:35:05.846Z",
+    "placements": [
+      {
+        "route": "/italy/florence/duomo-tickets-and-passes",
+        "path": "content/articles/italy/florence/duomo-tickets-and-passes.md",
+        "key": "tiqets-florence-b6ad0e668519337ee672",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/6H83COPv",
+        "label": "View Giotto Bell Tower and Museum pass",
+        "context": "museum-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-florence-b8310e6eb5c071b2331c",
@@ -869,7 +1019,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:35:05.846Z"
+    "attemptedAt": "2026-12-11T23:35:05.846Z",
+    "placements": [
+      {
+        "route": "/italy/florence/uffizi-gallery-tickets-and-tours",
+        "path": "content/articles/italy/florence/uffizi-gallery-tickets-and-tours.md",
+        "key": "tiqets-florence-b8310e6eb5c071b2331c",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/mnU5Q3HG",
+        "label": "View Uffizi Gallery timed entry options",
+        "context": "museum-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-florence-c60eb9c177aac317f9aa",
@@ -917,7 +1078,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:35:05.846Z"
+    "attemptedAt": "2026-12-11T23:35:05.846Z",
+    "placements": [
+      {
+        "route": "/italy/florence/tuscany-day-trips-from-florence",
+        "path": "content/articles/italy/florence/tuscany-day-trips-from-florence.md",
+        "key": "tiqets-florence-c9bb12ab87412c00daa9",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/QJ5bmx7z",
+        "label": "Check Siena, San Gimignano and Chianti tour",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-florence-cf8af03a79e95a9ea731",
@@ -941,7 +1113,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:35:07.645Z"
+    "attemptedAt": "2026-12-11T23:35:07.645Z",
+    "placements": [
+      {
+        "route": "/italy/florence/accademia-gallery-tickets",
+        "path": "content/articles/italy/florence/accademia-gallery-tickets.md",
+        "key": "tiqets-florence-cf8af03a79e95a9ea731",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/Cbw3vlbH",
+        "label": "View Accademia Gallery timed entry tickets",
+        "context": "museum-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-florence-d666384dee495547a0db",
@@ -965,7 +1148,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:35:07.645Z"
+    "attemptedAt": "2026-12-11T23:35:07.645Z",
+    "placements": [
+      {
+        "route": "/italy/florence/duomo-tickets-and-passes",
+        "path": "content/articles/italy/florence/duomo-tickets-and-passes.md",
+        "key": "tiqets-florence-d666384dee495547a0db",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/4QA7jgKV",
+        "label": "Check Brunelleschi Dome climb tickets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-florence-d7e948f687617a8a17bb",

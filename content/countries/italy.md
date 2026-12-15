@@ -22,6 +22,9 @@ affiliateDisclosure: false
 affiliateKeys: []
 relatedRoutes:
   - /italy/rome
+  - /italy/florence
+  - /italy/florence/tuscany-day-trips-from-florence
+  - /italy/florence/uffizi-gallery-tickets-and-tours
   - /italy/rome/colosseum-arena-and-underground-tours
   - /italy/rome/vatican-museums-and-sistine-chapel-tickets
   - /italy/rome/where-to-stay-without-a-car
@@ -37,9 +40,13 @@ sources:
     url: 'https://civitavecchia.portmobility.it/it/le-navette'
 ---
 
-## Start in Rome
+## Start in Rome or Florence
 
-Get to know one stretch of Rome on foot first. The lanes around the Pantheon and Piazza Navona make an easy addition to an arrival day. Set aside separate half-days for the [Colosseum and Roman Forum](/italy/rome/colosseum-arena-and-underground-tours) and for [Vatican City’s museums and Sistine Chapel](/italy/rome/vatican-museums-and-sistine-chapel-tickets), and check the [Rome tourist pass comparison](/italy/rome/is-the-rome-tourist-pass-worth-it) before paying for a multi-attraction bundle. The [Rome travel guide](/italy/rome) connects those days with airport arrivals, neighbourhoods and day trips.
+Italy’s high-speed rail spine links **Roma Termini** and **Firenze Santa Maria Novella** in around 1 hour 35 minutes, making it straightforward to combine Rome’s ancient monuments with Florence’s Renaissance galleries without ever renting a car.
+
+In **Rome**, get to know one stretch on foot first. The lanes around the Pantheon and Piazza Navona make an easy addition to an arrival day. Set aside separate half-days for the [Colosseum and Roman Forum](/italy/rome/colosseum-arena-and-underground-tours) and for [Vatican City’s museums and Sistine Chapel](/italy/rome/vatican-museums-and-sistine-chapel-tickets), and check the [Rome tourist pass comparison](/italy/rome/is-the-rome-tourist-pass-worth-it) before paying for a multi-attraction bundle. The [Rome travel guide](/italy/rome) connects those days with airport arrivals, neighbourhoods and day trips.
+
+In **Florence**, nearly every major gallery sits within walking distance of the station. Start with the [Florence travel guide](/italy/florence) to plan timed entry for the [Uffizi Gallery](/italy/florence/uffizi-gallery-tickets-and-tours) and [Accademia Gallery](/italy/florence/accademia-gallery-tickets), weigh the [Duomo complex passes](/italy/florence/duomo-tickets-and-passes), cross the Arno to [Palazzo Pitti and the Boboli Gardens](/italy/florence/palazzo-pitti-and-boboli-gardens), or head into the countryside with [Tuscany day trips from Florence](/italy/florence/tuscany-day-trips-from-florence).
 
 ## Choose the airport route before you choose a base
 

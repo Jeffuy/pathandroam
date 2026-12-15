@@ -480,6 +480,66 @@ const editorialImages = {
       modification: "Resized and converted to WebP",
     },
   },
+  "/images/florence/florence-skyline.webp": {
+    alt: "Panoramic skyline of Florence with Brunelleschi’s Dome, Palazzo Vecchio and the Arno seen from Piazzale Michelangelo",
+    credit: {
+      author: "Yair Haklai",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Florence_seen_from_Piazzale_Michelangelo.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/florence/tuscany-val-dorcia.webp": {
+    alt: "Cypress-lined gravel lane winding across the rolling hills of the Val d’Orcia in Tuscany",
+    credit: {
+      author: "Matteo Vannacci",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Val_d'Orcia_in_June.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/florence/uffizi-corridor.webp": {
+    alt: "Painted ceiling and marble sculptures along the upper corridor of the Uffizi Gallery in Florence",
+    credit: {
+      author: "Luca Aless",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Firenze_-_Galleria_degli_Uffizi,_corridoio_livello_superiore.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/florence/accademia-david.webp": {
+    alt: "Michelangelo’s original marble David standing under the skylight of the Tribune in the Galleria dell’Accademia, Florence",
+    credit: {
+      author: "Dimitris Kamaras from Athens, Greece",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Michelangelo%27s_David,_Galleria_dell%27Accademia,_Florence_(26651343286).jpg",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/florence/duomo-brunelleschi-dome.webp": {
+    alt: "Interior view looking up at the Last Judgment frescoes inside Brunelleschi’s Dome at Florence Cathedral",
+    credit: {
+      author: "Livioandronico2013",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Dome_of_Cattedrale_di_Santa_Maria_del_Fiore_(Florence).jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/florence/boboli-gardens.webp": {
+    alt: "Terraced amphitheatre and hillside lawns of the Boboli Gardens seen from the courtyard of Palazzo Pitti in Florence",
+    credit: {
+      author: "Ricardo André Frantz (User:Tetraktys)",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Boboli-gardens-from-palazzo.jpg",
+      license: "CC BY-SA 2.5",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/2.5/",
+      modification: "Resized and converted to WebP",
+    },
+  },
 };
 
 export function getEditorialImage(src) {
