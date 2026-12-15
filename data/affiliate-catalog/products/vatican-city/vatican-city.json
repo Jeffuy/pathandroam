@@ -24,7 +24,18 @@
     "priority": "primary",
     "notes": "First-party KKday product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:45:31.599Z"
+    "attemptedAt": "2026-12-12T04:45:31.599Z",
+    "placements": [
+      {
+        "route": "/italy/rome/vatican-museums-and-sistine-chapel-tickets",
+        "path": "content/articles/italy/rome/vatican-museums-and-sistine-chapel-tickets.md",
+        "key": "kkday-vatican-city-4f32428e9104fbca8dc2",
+        "provider": "kkday",
+        "url": "https://kkday.tpx.lv/Sen1SkeY",
+        "label": "Check small-group Vatican Museums tours",
+        "context": "guided-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "klook-vatican-city-054e390630e522fce0a0",
@@ -51,7 +62,18 @@
     "priority": "primary",
     "notes": "First-party Klook product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:45:42.824Z"
+    "attemptedAt": "2026-12-12T04:45:42.824Z",
+    "placements": [
+      {
+        "route": "/italy/rome/vatican-museums-and-sistine-chapel-tickets",
+        "path": "content/articles/italy/rome/vatican-museums-and-sistine-chapel-tickets.md",
+        "key": "klook-vatican-city-054e390630e522fce0a0",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/5i8HuXws",
+        "label": "Check guided Museums and Basilica tours",
+        "context": "guided-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "klook-vatican-city-092c9f8e980cd7fb1a86",
@@ -153,7 +175,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:22.106Z"
+    "attemptedAt": "2026-12-11T23:37:22.106Z",
+    "placements": [
+      {
+        "route": "/italy/rome/vatican-museums-and-sistine-chapel-tickets",
+        "path": "content/articles/italy/rome/vatican-museums-and-sistine-chapel-tickets.md",
+        "key": "tiqets-vatican-city-18ac8bfbf57efac4cd12",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/hY1SrLYa",
+        "label": "View timed Vatican Museums ticket options",
+        "context": "museum-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-vatican-city-57b760d5b762d87fc015",
@@ -201,7 +234,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:22.106Z"
+    "attemptedAt": "2026-12-11T23:37:22.106Z",
+    "placements": [
+      {
+        "route": "/italy/rome/is-the-rome-tourist-pass-worth-it",
+        "path": "content/articles/italy/rome/is-the-rome-tourist-pass-worth-it.md",
+        "key": "tiqets-vatican-city-7c15ca95506b6eff002c",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/3gljhVUD",
+        "label": "View Omnia Vatican and 24-hour bus pass",
+        "context": "city-pass"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-vatican-city-be5ce2d5184f1201c223",

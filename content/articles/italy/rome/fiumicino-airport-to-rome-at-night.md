@@ -68,6 +68,7 @@ planningFacts:
   - label: Licensed taxi
     value: €55 inside the Aurelian Walls
 relatedRoutes:
+  - /italy/rome/where-to-stay-without-a-car
   - /italy/rome/ciampino-airport-to-rome
   - /italy/rome/luggage-storage-near-rome-termini
   - /italy/rome/rome-airport-to-civitavecchia-cruise-port
@@ -125,4 +126,4 @@ If the flight slips, check public transport again while you wait for bags. Conta
 
 ## Other arrivals in Rome
 
-Use the [Ciampino Airport guide](/italy/rome/ciampino-airport-to-rome) if your ticket says **CIA**. For a sailing, use the [airport-to-Civitavecchia guide](/italy/rome/rome-airport-to-civitavecchia-cruise-port) to plan all the way to the cruise terminal. The [Rome travel guide](/italy/rome) brings the other city connections together.
+Use the [Ciampino Airport guide](/italy/rome/ciampino-airport-to-rome) if your ticket says **CIA**, or compare neighbourhoods by airport link in [where to stay in Rome without a car](/italy/rome/where-to-stay-without-a-car). For a sailing, use the [airport-to-Civitavecchia guide](/italy/rome/rome-airport-to-civitavecchia-cruise-port) to plan all the way to the cruise terminal. The [Rome travel guide](/italy/rome) brings the other city connections together.

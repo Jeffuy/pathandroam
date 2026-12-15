@@ -23,7 +23,18 @@
     "priority": "primary",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:39:32.327Z"
+    "attemptedAt": "2026-12-11T23:39:32.327Z",
+    "placements": [
+      {
+        "route": "/italy/rome/ostia-antica-day-trip-from-rome",
+        "path": "content/articles/italy/rome/ostia-antica-day-trip-from-rome.md",
+        "key": "klook-ostia-antica-073b73fa060a260c2da6",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/2YbVZd61",
+        "label": "Check Ostia Antica ticket on Klook",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "parco-archeologico-di-ostia-antica-ostia-antica-80155dae89d27fb23bf8",
@@ -73,7 +84,18 @@
     "priority": "primary",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:34:50.017Z"
+    "attemptedAt": "2026-12-11T23:34:50.017Z",
+    "placements": [
+      {
+        "route": "/italy/rome/ostia-antica-day-trip-from-rome",
+        "path": "content/articles/italy/rome/ostia-antica-day-trip-from-rome.md",
+        "key": "tiqets-ostia-antica-867da93958f3ef939fa9",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/fSZ4jlN6",
+        "label": "View Ostia Antica entry ticket on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "viator-ostia-antica-72ea95003040eabb994f",

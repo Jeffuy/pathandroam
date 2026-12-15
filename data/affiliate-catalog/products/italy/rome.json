@@ -285,7 +285,18 @@
     "priority": "primary",
     "notes": "First-party KKday product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:45:31.599Z"
+    "attemptedAt": "2026-12-12T04:45:31.599Z",
+    "placements": [
+      {
+        "route": "/italy/rome/colosseum-arena-and-underground-tours",
+        "path": "content/articles/italy/rome/colosseum-arena-and-underground-tours.md",
+        "key": "kkday-rome-0b35745ea50a9291ad34",
+        "provider": "kkday",
+        "url": "https://kkday.tpx.lv/8cBrUfSj",
+        "label": "Check underground and arena tour availability",
+        "context": "guided-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "kkday-rome-7c10c35dede75bcdd85a",
@@ -312,7 +323,18 @@
     "priority": "primary",
     "notes": "First-party KKday product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:45:31.599Z"
+    "attemptedAt": "2026-12-12T04:45:31.599Z",
+    "placements": [
+      {
+        "route": "/italy/rome/colosseum-arena-and-underground-tours",
+        "path": "content/articles/italy/rome/colosseum-arena-and-underground-tours.md",
+        "key": "kkday-rome-7c10c35dede75bcdd85a",
+        "provider": "kkday",
+        "url": "https://kkday.tpx.lv/gsnmqRGE",
+        "label": "Check guided arena and Palatine Hill tours",
+        "context": "guided-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "klook-rome-1440591df52f4ce5b188",
@@ -437,7 +459,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:34:43.852Z"
+    "attemptedAt": "2026-12-11T23:34:43.852Z",
+    "placements": [
+      {
+        "route": "/italy/rome/is-the-rome-tourist-pass-worth-it",
+        "path": "content/articles/italy/rome/is-the-rome-tourist-pass-worth-it.md",
+        "key": "klook-rome-7a3da4ee9b2764d4b127",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/JfI6qORC",
+        "label": "Check Klook Pass Rome options",
+        "context": "city-pass"
+      }
+    ]
   },
   {
     "affiliateKey": "klook-rome-9849592181ecbb0a8889",
@@ -463,7 +496,18 @@
     "priority": "primary",
     "notes": "First-party Klook product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:45:42.824Z"
+    "attemptedAt": "2026-12-12T04:45:42.824Z",
+    "placements": [
+      {
+        "route": "/italy/rome/where-to-stay-without-a-car",
+        "path": "content/articles/italy/rome/where-to-stay-without-a-car.md",
+        "key": "klook-rome-9849592181ecbb0a8889",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/2gi6hS8p",
+        "label": "Check Hotel Touring availability near Termini",
+        "context": "hotel"
+      }
+    ]
   },
   {
     "affiliateKey": "klook-rome-a8b909c0124c96c576d6",
@@ -489,7 +533,18 @@
     "priority": "primary",
     "notes": "First-party Klook product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:45:42.824Z"
+    "attemptedAt": "2026-12-12T04:45:42.824Z",
+    "placements": [
+      {
+        "route": "/italy/rome/where-to-stay-without-a-car",
+        "path": "content/articles/italy/rome/where-to-stay-without-a-car.md",
+        "key": "klook-rome-a8b909c0124c96c576d6",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/iHGlzR6a",
+        "label": "Check Roma Termini Inn availability",
+        "context": "hotel"
+      }
+    ]
   },
   {
     "affiliateKey": "klook-rome-c124562b4c09f5ffc761",
@@ -567,7 +622,18 @@
     "priority": "primary",
     "notes": "First-party Klook product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:45:42.824Z"
+    "attemptedAt": "2026-12-12T04:45:42.824Z",
+    "placements": [
+      {
+        "route": "/italy/rome/where-to-stay-without-a-car",
+        "path": "content/articles/italy/rome/where-to-stay-without-a-car.md",
+        "key": "klook-rome-e3d210c91040241c8417",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/8E5apzNx",
+        "label": "Check Hotel Terminal availability in Esquilino",
+        "context": "hotel"
+      }
+    ]
   },
   {
     "affiliateKey": "klook-rome-f270ae15e135e1fa9794",
@@ -1261,7 +1327,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:35:16.566Z"
+    "attemptedAt": "2026-12-11T23:35:16.566Z",
+    "placements": [
+      {
+        "route": "/italy/rome/colosseum-arena-and-underground-tours",
+        "path": "content/articles/italy/rome/colosseum-arena-and-underground-tours.md",
+        "key": "tiqets-rome-9afcbf3ccadfc74b8983",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/NK9wgk2l",
+        "label": "Check standard Colosseum and Forum entry",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-rome-9d2b8b5cfda5fd2a1b02",
@@ -1577,7 +1654,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:44.614Z"
+    "attemptedAt": "2026-12-11T23:36:44.614Z",
+    "placements": [
+      {
+        "route": "/italy/rome/is-the-rome-tourist-pass-worth-it",
+        "path": "content/articles/italy/rome/is-the-rome-tourist-pass-worth-it.md",
+        "key": "tiqets-rome-ca850d222b69415f9c36",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/K52YqBBK",
+        "label": "View Rome Tourist Card inclusions",
+        "context": "city-pass"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-rome-d94bebaab21de85e7e9a",
@@ -1673,7 +1761,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:44.614Z"
+    "attemptedAt": "2026-12-11T23:36:44.614Z",
+    "placements": [
+      {
+        "route": "/italy/rome/colosseum-arena-and-underground-tours",
+        "path": "content/articles/italy/rome/colosseum-arena-and-underground-tours.md",
+        "key": "tiqets-rome-ea13934affeb5c5f6395",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/Av1JRiiU",
+        "label": "View arena floor and Forum ticket options",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-rome-eb203ff4876583737679",

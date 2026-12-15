@@ -58,6 +58,7 @@ planningFacts:
     value: 'Local bus if it fits, or taxi'
 relatedRoutes:
   - /italy/rome
+  - /italy/rome/ostia-antica-day-trip-from-rome
   - /italy/rome/ciampino-airport-to-rome
   - /italy/rome/luggage-storage-near-rome-termini
 sources:
@@ -120,4 +121,4 @@ If you’re making your own way, Klook sells admission in Tivoli. Pick the entra
 
 {{affiliate-link:klook-tivoli-06f5e988859b2de68d42}}
 
-If you are working this day around an arrival or a move between hotels, the [Rome travel guide](/italy/rome) has the airport routes and practical stops to plan the rest of the trip.
+If you are working this day around an arrival or a move between hotels, the [Rome travel guide](/italy/rome) has the airport routes and practical stops to plan the rest of the trip. For a flatter archaeological day out reached on a single city ticket, see the [Ostia Antica day trip guide](/italy/rome/ostia-antica-day-trip-from-rome).

@@ -430,6 +430,56 @@ const editorialImages = {
       modification: "Resized and converted to WebP",
     },
   },
+  "/images/rome/colosseum-interior.webp": {
+    alt: "Interior of the Colosseum in Rome showing the seating tiers, reconstructed arena floor and underground chambers",
+    credit: {
+      author: "Nicholas Hartmann",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Rome_Colosseum_interior_view.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/rome/vatican-st-peters-square.webp": {
+    alt: "Facade and dome of St. Peter’s Basilica seen from St. Peter’s Square in Vatican City",
+    credit: {
+      author: "Mstyslav Chernov",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:St._Peter's_Basilica_view_from_Saint_Peter's_Square,_Vatican_City,_Rome,_Italy.jpg",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/rome/castel-sant-angelo.webp": {
+    alt: "Castel Sant’Angelo seen across the statues of Ponte Sant’Angelo in Rome",
+    credit: {
+      author: "Torbjorn Toby Jorgensen",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Castel_Sant'Angelo_(40071360473).jpg",
+      license: "CC BY-SA 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/rome/trastevere-street-rome.webp": {
+    alt: "Potted plants beside a wooden doorway on a cobbled residential street in Trastevere, Rome",
+    credit: {
+      author: "Gidipa",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Roma_Trastevere.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/rome/ostia-antica-theatre.webp": {
+    alt: "Brick arches of the Roman Theatre beside the basalt paving of the Decumanus Maximus in Ostia Antica",
+    credit: {
+      author: "SRP1998",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Ostia_Antica_-_Theatre,_exterior_and_Decumanus.jpg",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
 };
 
 export function getEditorialImage(src) {

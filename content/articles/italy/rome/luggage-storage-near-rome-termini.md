@@ -61,6 +61,7 @@ planningFacts:
   - label: Evening pickup
     value: Confirm access for your exact date
 relatedRoutes:
+  - /italy/rome/where-to-stay-without-a-car
   - /italy/rome/fiumicino-airport-to-rome-at-night
   - /italy/rome/ciampino-airport-to-rome
   - /italy/rome/rome-airport-to-civitavecchia-cruise-port

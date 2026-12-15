@@ -70,6 +70,7 @@ planningFacts:
   - label: City buses
     value: 520 to Metro A or 720 to Metro B
 relatedRoutes:
+  - /italy/rome/where-to-stay-without-a-car
   - /italy/rome/fiumicino-airport-to-rome-at-night
   - /italy/rome/luggage-storage-near-rome-termini
   - /italy/rome/rome-airport-to-civitavecchia-cruise-port

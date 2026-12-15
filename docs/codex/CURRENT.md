@@ -68,6 +68,26 @@ The production-build review covered 48 browser views, followed by 16 views acros
 | [Termini luggage storage](/italy/rome/luggage-storage-near-rome-termini) | 881 px | 930 px |
 | [Civitavecchia cruise port](/italy/rome/rome-airport-to-civitavecchia-cruise-port) | 911 px | 963 px |
 
+### International growth phase 3: Rome attractions and experiences
+
+- Integrated `codex/affiliate-catalog-expansion-2` (`43fed52`) into `main`, bringing the catalog to 1,285 products, 2 widgets and 1,136 approved affiliate links (12 EXISTING + 1,124 GENERATED).
+- [Colosseum arena and underground tours](/italy/rome/colosseum-arena-and-underground-tours) separates standard seating-tier entry (€18) from Full Experience Arena and Underground tiers (€24, 2 days, nominative ID), with KKday and Tiqets alternatives.
+- [Vatican Museums and Sistine Chapel tickets](/italy/rome/vatican-museums-and-sistine-chapel-tickets) treats Vatican City as an independent state visited from Rome, separating paid museum/chapel admission (€25 online) from free St. Peter’s Basilica entry, dress rules and timing.
+- [Is the Rome tourist pass worth it?](/italy/rome/is-the-rome-tourist-pass-worth-it) compares the official Roma Pass (48h €38 / 72h €62.90), OMNIA 72h (€149), Tiqets Rome Tourist Card, Klook Pass Rome and Tiqets 24h Omnia option against individual official tickets and ATAC fares using realistic 2- and 3-day itineraries.
+- [Where to stay in Rome without a car](/italy/rome/where-to-stay-without-a-car) compares Historic Centre, Monti, Termini/Esquilino, Trastevere, Prati and Testaccio/Ostiense by walkability, Metro/tram links and airport access, with three Termini-area Klook hotel examples.
+- [Ostia Antica day trip from Rome](/italy/rome/ostia-antica-day-trip-from-rome) explains the €1.50 Metromare route from Piramide / Porta San Paolo, seasonal hours (closed Mondays), €18 8-day multi-site official ticket, key ruins and Borgo di Ostia Antica, with Tiqets and Klook ticket options.
+- Updated the [Rome hub](/italy/rome) into five planning sections (Airport transfers, Attractions and tickets, Day trips, Accommodation, Practical travel planning), updated the [Italy hub](/italy), and added cross-links from earlier Rome guides.
+
+Phase 3 adds 15 approved catalog placements from KKday, Klook and Tiqets across the five new guides (all `GENERATED`, none pending). The dated private growth inventory captures 23 published articles. Production HTTP audit passed 36 pages, `npm run check` passed (28 Markdown pages, 0 voice errors/warnings, 31 tests), editorial integrity passed against `43fed52`, and browser visual review covered 16 views plus 6 final adjusted views at 390 × 844 and 1440 × 900 with third-party requests intercepted:
+
+| Guide | 390 × 844 | 1440 × 900 |
+| --- | ---: | ---: |
+| [Colosseum arena and underground tours](/italy/rome/colosseum-arena-and-underground-tours) | 1,202 px | 1,073 px |
+| [Vatican Museums and Sistine Chapel tickets](/italy/rome/vatican-museums-and-sistine-chapel-tickets) | 1,169 px | 1,096 px |
+| [Is the Rome tourist pass worth it?](/italy/rome/is-the-rome-tourist-pass-worth-it) | 1,194 px | 1,158 px |
+| [Where to stay in Rome without a car](/italy/rome/where-to-stay-without-a-car) | 1,175 px | 1,102 px |
+| [Ostia Antica day trip from Rome](/italy/rome/ostia-antica-day-trip-from-rome) | 1,150 px | 1,074 px |
+
 ### Batch 1
 
 1. Where to Stay in Limerick Without a Car
@@ -85,10 +105,6 @@ The production-build review covered 48 browser views, followed by 16 views acros
 7. Limerick to Killarney Without a Car
 8. Dublin Airport to Galway: Direct Bus and Transfer Options
 9. Dublin Airport to Limerick: Bus, Train and Private Transfers
-
-### Batch 4
-
-10. Ostia Antica Day Trip from Rome Without a Car
 
 ## Foundation verification, 10 December 2026
 
