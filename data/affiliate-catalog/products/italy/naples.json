@@ -176,7 +176,18 @@
     "priority": "primary",
     "notes": "First-party KKday product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:45:29.679Z"
+    "attemptedAt": "2026-12-12T04:45:29.679Z",
+    "placements": [
+      {
+        "route": "/italy/naples/pompeii-vesuvius-day-trips-from-naples",
+        "path": "content/articles/italy/naples/pompeii-vesuvius-day-trips-from-naples.md",
+        "key": "kkday-naples-2137f00ae75d29cce8e4",
+        "provider": "kkday",
+        "url": "https://kkday.tpx.lv/pWdE9e5H",
+        "label": "Check Pompeii and Vesuvius tour with lunch",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "kkday-naples-73dd3a49890133f630b2",
@@ -257,7 +268,18 @@
     "priority": "primary",
     "notes": "First-party KKday product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:45:29.679Z"
+    "attemptedAt": "2026-12-12T04:45:29.679Z",
+    "placements": [
+      {
+        "route": "/italy/naples/pompeii-vesuvius-day-trips-from-naples",
+        "path": "content/articles/italy/naples/pompeii-vesuvius-day-trips-from-naples.md",
+        "key": "kkday-naples-ec3e1dc83e22536a8068",
+        "provider": "kkday",
+        "url": "https://kkday.tpx.lv/kK9F5QYe",
+        "label": "Check Pompeii and Vesuvius tour from Naples Port",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "klook-naples-0341bf22ca7d8f4de29e",
@@ -281,7 +303,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:39:34.065Z"
+    "attemptedAt": "2026-12-11T23:39:34.065Z",
+    "placements": [
+      {
+        "route": "/italy/naples/pompeii-vesuvius-day-trips-from-naples",
+        "path": "content/articles/italy/naples/pompeii-vesuvius-day-trips-from-naples.md",
+        "key": "klook-naples-0341bf22ca7d8f4de29e",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/Hlj8zndG",
+        "label": "View Naples or Sorrento bus tour to Pompeii & Vesuvius",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "klook-naples-047795f2c4d7a7e7721c",
@@ -408,7 +441,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:35:11.346Z"
+    "attemptedAt": "2026-12-11T23:35:11.346Z",
+    "placements": [
+      {
+        "route": "/italy/naples/naples-underground-tours",
+        "path": "content/articles/italy/naples/naples-underground-tours.md",
+        "key": "tiqets-naples-058b384f761b697b60ea",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/CrChWZBL",
+        "label": "Check Napoli Sotterranea guided tour tickets",
+        "context": "guided-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-naples-1976cfd25df21c733bee",
@@ -508,7 +552,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:35:11.346Z"
+    "attemptedAt": "2026-12-11T23:35:11.346Z",
+    "placements": [
+      {
+        "route": "/italy/naples/naples-underground-tours",
+        "path": "content/articles/italy/naples/naples-underground-tours.md",
+        "key": "tiqets-naples-261d6242b8a47312b469",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/ub8xXzPo",
+        "label": "View Spanish Quarters Underground guided tour",
+        "context": "guided-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-naples-308f254408e8a3afa6f4",
@@ -705,7 +760,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:35:13.062Z"
+    "attemptedAt": "2026-12-11T23:35:13.062Z",
+    "placements": [
+      {
+        "route": "/italy/naples/herculaneum-day-trip-from-naples",
+        "path": "content/articles/italy/naples/herculaneum-day-trip-from-naples.md",
+        "key": "tiqets-naples-6740499cf28826f82c52",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/yK3AHOlx",
+        "label": "Check combined Pompeii and Herculaneum small-group tour",
+        "context": "guided-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-naples-71e5a3e2a876d3b0fe4f",
@@ -729,7 +795,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:35:13.062Z"
+    "attemptedAt": "2026-12-11T23:35:13.062Z",
+    "placements": [
+      {
+        "route": "/italy/naples/mount-vesuvius-without-a-car",
+        "path": "content/articles/italy/naples/mount-vesuvius-without-a-car.md",
+        "key": "tiqets-naples-71e5a3e2a876d3b0fe4f",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/WBRIaoTa",
+        "label": "Check direct Naples roundtrip + crater ticket",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-naples-74a3dccfe7f1ba7163db",
@@ -777,7 +854,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:35:13.062Z"
+    "attemptedAt": "2026-12-11T23:35:13.062Z",
+    "placements": [
+      {
+        "route": "/italy/naples/naples-underground-tours",
+        "path": "content/articles/italy/naples/naples-underground-tours.md",
+        "key": "tiqets-naples-7a8d8040d9e5078649ad",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/wghyAZy5",
+        "label": "Check Catacombs of San Gennaro guided tour",
+        "context": "guided-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-naples-7aa524fafb99edd46a62",
@@ -801,7 +889,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:35:13.062Z"
+    "attemptedAt": "2026-12-11T23:35:13.062Z",
+    "placements": [
+      {
+        "route": "/italy/naples/naples-underground-tours",
+        "path": "content/articles/italy/naples/naples-underground-tours.md",
+        "key": "tiqets-naples-7aa524fafb99edd46a62",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/ZYbqFkX1",
+        "label": "View Galleria Borbonica standard tour tickets",
+        "context": "guided-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-naples-9e28775504bd345883fa",

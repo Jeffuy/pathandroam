@@ -21,7 +21,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:35:14.775Z"
+    "attemptedAt": "2026-12-11T23:35:14.775Z",
+    "placements": [
+      {
+        "route": "/italy/naples/pompeii-tickets-and-guided-tours",
+        "path": "content/articles/italy/naples/pompeii-tickets-and-guided-tours.md",
+        "key": "tiqets-pompeii-681b67e226bb7554bd58",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/NW2Lviv0",
+        "label": "View Pompeii timed entrance tickets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-pompeii-a97a7e9a856094c5b8b9",
@@ -45,6 +56,17 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:35:14.775Z"
+    "attemptedAt": "2026-12-11T23:35:14.775Z",
+    "placements": [
+      {
+        "route": "/italy/naples/pompeii-tickets-and-guided-tours",
+        "path": "content/articles/italy/naples/pompeii-tickets-and-guided-tours.md",
+        "key": "tiqets-pompeii-a97a7e9a856094c5b8b9",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/1aC6cWK3",
+        "label": "Check Pompeii guided tour with an archaeologist",
+        "context": "guided-tour"
+      }
+    ]
   }
 ]

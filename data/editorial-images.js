@@ -562,6 +562,66 @@ const editorialImages = {
       modification: "Resized and converted to WebP",
     },
   },
+  "/images/naples/naples-bay-vesuvius.webp": {
+    alt: "Mount Vesuvius rising behind the coastline seen across the Bay of Naples",
+    credit: {
+      author: "Pimlico27",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:View_to_Vesuvio_from_Golfo_di_Napoli.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/naples/pompeii-forum-vesuvius.webp": {
+    alt: "Columns and arches of the Pompeii Forum with Mount Vesuvius rising in the background",
+    credit: {
+      author: "Takver from Australia",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Pompeii_Forum_and_Vesuvius_(23782360649).jpg",
+      license: "CC BY-SA 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/naples/pompeii-ruins-street.webp": {
+    alt: "Basalt paving stones and brick shopfronts along Via dell’Abbondanza in Pompeii",
+    credit: {
+      author: "Rabax63",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Via_dell'Abbondanza_(Pompeii).jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/naples/vesuvius-crater.webp": {
+    alt: "Steep layered rock walls inside the Gran Cono crater of Mount Vesuvius",
+    credit: {
+      author: "Ingo Mehling",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Vesuvius_Crater.jpeg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/naples/herculaneum-ruins.webp": {
+    alt: "Historic arched entrance gateway inscribed HERCULANEUM at the Archaeological Park of Herculaneum",
+    credit: {
+      author: "Dommaria",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Ercolano_ingresso_degli_Scavi_orizzontale.JPG",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/naples/napoli-sotterranea-cistern.webp": {
+    alt: "Subterranean Greek-Roman tuff cistern illuminated inside Napoli Sotterranea beneath Piazza San Gaetano",
+    credit: {
+      author: "Lalupa",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Napoli_sotterranea_s_Gaetano_cisterna_1030795.JPG",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
 };
 
 export function getEditorialImage(src) {

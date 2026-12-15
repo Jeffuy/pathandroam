@@ -21,7 +21,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:35:02.226Z"
+    "attemptedAt": "2026-12-11T23:35:02.226Z",
+    "placements": [
+      {
+        "route": "/italy/naples/mount-vesuvius-without-a-car",
+        "path": "content/articles/italy/naples/mount-vesuvius-without-a-car.md",
+        "key": "tiqets-ercolano-0d145c62f827b4c2e1a3",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/NIbn8zt7",
+        "label": "View Mount Vesuvius entry ticket only",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-ercolano-521f7b680b6a77cc593d",
@@ -45,7 +56,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:35:02.226Z"
+    "attemptedAt": "2026-12-11T23:35:02.226Z",
+    "placements": [
+      {
+        "route": "/italy/naples/mount-vesuvius-without-a-car",
+        "path": "content/articles/italy/naples/mount-vesuvius-without-a-car.md",
+        "key": "tiqets-ercolano-521f7b680b6a77cc593d",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/sTHdvQiK",
+        "label": "View Ercolano shuttle + Vesuvius ticket",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-ercolano-6c6e4093d0a533c4b096",
@@ -69,7 +91,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:35:02.226Z"
+    "attemptedAt": "2026-12-11T23:35:02.226Z",
+    "placements": [
+      {
+        "route": "/italy/naples/herculaneum-day-trip-from-naples",
+        "path": "content/articles/italy/naples/herculaneum-day-trip-from-naples.md",
+        "key": "tiqets-ercolano-6c6e4093d0a533c4b096",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/zomAkwDs",
+        "label": "View Herculaneum Archaeological Park entry ticket",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-ercolano-bcc53c5dc03e751561a3",
@@ -93,6 +126,17 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:35:02.226Z"
+    "attemptedAt": "2026-12-11T23:35:02.226Z",
+    "placements": [
+      {
+        "route": "/italy/naples/pompeii-vesuvius-day-trips-from-naples",
+        "path": "content/articles/italy/naples/pompeii-vesuvius-day-trips-from-naples.md",
+        "key": "tiqets-ercolano-bcc53c5dc03e751561a3",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/k9eGnPFq",
+        "label": "View Pompeii and Vesuvius transfer + tickets",
+        "context": "day-tour"
+      }
+    ]
   }
 ]
