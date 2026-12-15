@@ -66,9 +66,9 @@ Cross the Ponte Vecchio into the Oltrarno for a completely different side of Med
 
 ## Tuscany day trips
 
-Florence is also a natural rail and coach base for exploring Tuscany without a car. See [best Tuscany day trips from Florence](/italy/florence/tuscany-day-trips-from-florence) to separate easy independent train and 131R bus outings (Pisa, Siena, San Gimignano) from wine-country loops in Chianti and the Val d’Orcia where rural public transport is sparse.
+Florence is also a natural rail and coach base for exploring Tuscany without a car. See [best Tuscany day trips from Florence](/italy/florence/tuscany-day-trips-from-florence) to separate trains to Pisa, the 131R bus to Siena and a connection at Poggibonsi for San Gimignano from wine-country loops in Chianti and the Val d’Orcia where rural public transport is sparse.
 
 ## Practical visiting information
 
-- **Plan around Mondays:** The Uffizi Gallery, Accademia Gallery, Palazzo Pitti and Boboli Gardens all close on **Mondays**. Keep Mondays for the Duomo complex (check individual monument hours), open-air piazzas or a Tuscany day trip.
+- **Plan around Mondays:** The Uffizi Gallery, Accademia Gallery, and Palazzo Pitti normally close on **Mondays**. Boboli closes on the first and last Mondays of the month. Keep Mondays for the Duomo complex (check individual monument hours), open-air piazzas or a Tuscany day trip.
 - **Arriving from Rome:** High-speed trains connect Roma Termini with Firenze Santa Maria Novella in roughly 1 hour 35 minutes; pair this hub with the [Rome travel guide](/italy/rome) if you are linking both cities by rail.

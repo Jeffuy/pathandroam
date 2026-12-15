@@ -60,9 +60,7 @@ affiliateLinks:
     url: 'https://klook.tpx.lv/JynGEp9E'
     label: Check Tuscany walking day tour from Florence
     context: day-tour
-bookingIntro: >-
-  Go by train or 131R bus for a single city like Pisa or Siena; book a guided
-  day trip when you want rural wineries in Chianti or the hills of Val d’Orcia.
+bookingIntro: "The first route includes lunch in Chianti. The second takes you farther south to Pienza and Montepulciano."
 bookingOptions:
   tiqets-florence-c9bb12ab87412c00daa9:
     title: San Gimignano, Siena, Monteriggioni and Chianti Tour
@@ -79,7 +77,7 @@ bookingOptions:
       that are impractical to link in one day by public bus.
     details: >-
       Longer driving distances than Chianti, rewarded by wider landscapes and
-      slower town stops. Verify tasting inclusions and seasonal departure days.
+      a tasting in Montepulciano. Allow about 11½ hours for the round trip.
 planningFacts:
   - label: Easy by train
     value: Pisa (direct from SMN, ~50–70 min)
@@ -109,49 +107,61 @@ sources:
     url: 'https://www.tiqets.com/en/florence-attractions-c71854/tickets-for-chianti-day-trip-from-florence-wine-tour-tasting-p1002194/'
   - label: Klook Tuscany Walking Day Tour
     url: 'https://www.klook.com/en-GB/activity/97351-11-and-half-hour-tuscany-walking-day-tour/'
+  - label: "Visit Tuscany on reaching San Gimignano via Poggibonsi"
+    url: "https://www.visittuscany.com/en/ideas/5-cheap-and-unforgettable-day-trips-from-siena/"
 ---
 
-Tuscany is not one uniform postcard. Leaving **Florence** without a car works smoothly if you match the destination to how it is actually connected: **Pisa** and **Siena** are straightforward by rail or direct coach, **San Gimignano** takes one easy bus transfer, while **Chianti wineries** and the **Val d’Orcia** sit along sparse rural bus lines where a guided tour solves a real transport problem.
+For a day on foot, I’d take the train to **Siena** and stay until the shadows reach across the Campo. A coach earns its keep when you want to get between hill towns or spend the day in wine country.
 
-## Four very different Tuscan days compared
+## What fits into a day from Florence?
 
-More stops on an itinerary rarely mean a better day. Fitting four towns into twelve hours often leaves just enough time to walk up a main street, buy a gelato and hurry back to the coach.
+| Where to go | How I’d get there | What that leaves time for |
+| --- | --- | --- |
+| Pisa | Regional train from Firenze Santa Maria Novella | A half-day around the cathedral, longer for the river |
+| Siena | Direct train or a Florence to Siena bus | A full day for the cathedral, the Campo and a neighbourhood walk |
+| San Gimignano | Train to Poggibonsi, then bus | A long lunch and a walk out to the edge of town |
+| Siena, Monteriggioni and San Gimignano | A full-day coach circuit | A winery lunch and shorter stops in town |
+| Chianti | Half-day wine excursion | A vineyard visit with tastings and an evening back in Florence |
+| Val d’Orcia and Montepulciano | A full day with transport arranged | Two wine areas and a pause in Pienza |
 
-| Region or route | Character of the day | Independent transit from Florence | When a guided tour makes sense |
-| --- | --- | --- | --- |
-| Pisa (solo) | Flat river city and Piazza dei Miracoli | Direct train from SMN (~50–70 min) | Rarely needed unless pairing with other towns |
-| Siena & San Gimignano | Gothic brick piazza + medieval stone towers | 131R coach to Siena (~1h15); train/bus via Poggibonsi to San Gimignano | If you want both plus a Chianti winery lunch without watching timetables |
-| Chianti wine hills | Vineyards, olive groves and cellars | Sparse buses to Greve; wineries sit off bus routes | Essential for tasting at multiple estates safely without driving |
-| Val d’Orcia (Pienza, Montepulciano) | Wide rolling hills, cypress lanes, Renaissance hill towns | Slow commuter buses south of Siena; hard in one day | Best way to reach Pienza and Montepulciano from Florence in a day |
+## Siena or Pisa by train?
 
-## Where public transport from Florence works well
+Pisa makes a particularly good last day if you need to be back in [Florence](/italy/florence) for dinner. Look up **Pisa Centrale** from **Firenze Santa Maria Novella** in the [Trenitalia timetable](https://www.trenitalia.com/en.html). Many direct trains take roughly an hour. Budget another half hour on foot from Centrale to Piazza dei Miracoli. If your train also serves Pisa San Rossore, that station is much closer to the tower.
 
-### Pisa by direct regional train
-Pisa sits west of Florence, in the opposite direction from Siena and Chianti. Direct Trenitalia regional trains leave **Firenze Santa Maria Novella (SMN)** frequently and reach **Pisa Centrale** in 50 to 70 minutes. From the station, it is a flat 20-minute walk across the Arno to the Leaning Tower, Cathedral and Baptistery (or a short local bus). Going independently lets you linger in Pisa’s quieter riverfront quarters rather than rushing back to a coach park.
+I favour the longer walk in one direction. Crossing the Arno gives the city a little room to surprise you before you get to the famous lean. Stand where you can see the circular baptistery, the long cathedral and the bell tower together. The repetition of those little marble arches ties three very different shapes together. A timed tower climb is a separate decision from seeing the square.
 
-### Siena by Bus 131R (*Rapida*)
-I would take the **Autolinee Toscane 131R** express bus rather than the train to Siena. The coach departs from **Firenze Autostazione** on Via Santa Caterina da Siena (roughly 150 metres from SMN station) and arrives at **Piazza Gramsci / Via Tozzi** right beside Siena’s historic centre in about 1 hour 15 minutes. By contrast, Siena’s railway station sits in the valley below the city walls, adding escalators or a local bus ride uphill. Check Sunday timetables carefully, as regional bus frequencies drop on weekends.
+Siena deserves the whole day. Allow around 90 minutes on a direct train and extra time to get up from the station. The escalator route through the shopping centre opposite the station brings you up towards the northern approach to town. A bus to **Piazza Gramsci** can save that climb. Compare the stops on the [Autolinee Toscane journey planner](https://www.at-bus.it/en) for the express 131R and the slower 131 before choosing a departure.
 
-### San Gimignano via Poggibonsi
-San Gimignano has no railway station. Take a regional train from Florence SMN to **Poggibonsi–San Gimignano** (about an hour), then step straight onto the local connecting bus outside the station square for the 20- to 25-minute climb to the medieval gates. Seeing the cluster of stone towers rise above the olive groves is much calmer late in the afternoon once the big coaches leave.
+Once you reach Piazza del Campo, walk across it diagonally. You can feel how steeply the brick pavement falls towards the Palazzo Pubblico. From the upper rim you can pick out the lines dividing the square into nine sections. For a second, very different use of the morning, head uphill to the striped marble of the cathedral. That leaves the afternoon free to follow the streets towards the Basilica of San Domenico.
 
-## Choosing between Chianti, Val d’Orcia and multi-town circuits
+## How much ground can you cover without a car?
 
-Once you want countryside cellars, **Monteriggioni’s** ring of walls or the wide golden valleys of the **Val d’Orcia**, public buses thin out sharply. That is where choosing the right tour format matters:
+San Gimignano has no railway station. Search for **Poggibonsi-S. Gimignano**, then look up the onward bus to San Gimignano, usually line 130. The name on the rail ticket can easily give the impression you’ve arrived. Check the return bus first, particularly on Sundays. A late lunch is much more enjoyable when you know which connection you can afford to miss.
 
-- **Skip Pisa if you care about the hills:** Because Pisa lies west while Siena, San Gimignano and Chianti lie south, combining all three creates a long zigzag on the motorway. A southern-only route (Siena, San Gimignano, Monteriggioni and a Chianti estate) spends noticeably more time in the towns and less on the highway.
-- **When you only have one day and still want Pisa too:** If seeing the Leaning Tower alongside Siena and San Gimignano in a single sweep is the goal, KKday runs a full-day circuit with lunch that handles all three stops in one schedule.
+San Gimignano’s towers are easiest to read from a distance. Once inside the walls, walk up towards the Rocca di Montestaffoli to see how closely they stand together. Monteriggioni offers the reverse pleasure. From the approach road the entire ring of defences sits in view at once. Inside, it takes very little time to walk from the main square to a gate.
+
+That difference explains the appeal of the three-town coach. You can see the outline of Monteriggioni, walk the streets of Siena and still get to San Gimignano. The trade is the afternoon you might have spent inside Siena’s cathedral. A separate stop in Pisa would take another slice out of it.
+
+The Pisa circuit includes lunch and visits to Siena and San Gimignano. Check how much time you’ll have on the cathedral square before adding a tower reservation.
 
 {{affiliate-link:kkday-florence-5bb5f63a5bda6f482943}}
 
-- **When wine and slower hills beat big cities:** If you would rather trade Siena’s busy streets for vineyard cellars and sangiovese tastings closer to Florence, a focused Chianti wine tour keeps the driving shorter.
+## Chianti for a few hours or the Val d’Orcia for a day?
+
+If the wine is the point, the shorter **Chianti** outing gives you more of Florence back. The five-hour coach trip includes a vineyard visit, wine, olive oil and food tastings. Leave room for a meal afterwards. There’s a considerable difference between tasting a few local foods and sitting down for lunch.
 
 {{affiliate-link:tiqets-florence-30bf2e5b0ca24b2577ae}}
 
-- **When you want to walk through the landscape:** Standard coach tours keep you on tarmac between viewpoints. Klook lists an 11.5-hour Tuscany walking day tour that trades some coach time for footpaths through the countryside.
+Farther south, the pleasure of the Val d’Orcia is how often the view changes on the way up a hill. In Pienza, step off the main street into Piazza Pio II. The cathedral and palaces make an unusually formal little space. A minute or two away, the walk behind the buildings opens straight onto the fields.
+
+On the longer tour, the published schedule puts about an hour aside for the Montepulciano wine tasting and roughly 45 minutes of free time afterwards. The steep main street can absorb most of that. Pick a stretch to explore before settling down for a glass.
+
+Both full-day options use shared transport. If you want a small group, ask how many people will share your coach as well as your tasting table. A birthday lunch at a particular estate calls for a table reservation and a ride back at an agreed time. Rural buses link towns, but the road from a bus stop to a cellar is often the most awkward part of the day.
+
+For a walking tour, ask how many hours you’ll spend on foot and whether the walks follow town streets or unpaved paths. The length of the outing includes travel from Florence.
 
 {{affiliate-link:klook-florence-ce953f11c24909f2dd65}}
 
-## Planning Tuscany around Florence’s Monday museum closures
+## Can I fit a museum into the evening?
 
-Because the [Uffizi Gallery](/italy/florence/uffizi-gallery-tickets-and-tours), [Accademia Gallery](/italy/florence/accademia-gallery-tickets) and [Palazzo Pitti](/italy/florence/palazzo-pitti-and-boboli-gardens) all close on Mondays, **Monday is an ideal day to head out into Tuscany**. Return to the [Florence travel guide](/italy/florence) to fit your countryside day cleanly around your museum slots.
+After either long circuit I’d keep the evening free. A delay on the road could cost you a timed admission. If your priority is a few hours outside the city followed by art, put Pisa early and allow a generous margin before the [Uffizi](/italy/florence/uffizi-gallery-tickets-and-tours). For a view over the hills without any train at all, try the upper paths of the [Boboli Gardens](/italy/florence/palazzo-pitti-and-boboli-gardens).

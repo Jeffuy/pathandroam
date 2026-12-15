@@ -54,19 +54,14 @@ affiliateLinks:
     url: 'https://tiqets.tpx.lv/8xft3VVr'
     label: View Florence Cathedral guided tour
     context: guided-tour
-bookingIntro: >-
-  Entering Florence Cathedral itself is free, so only buy a pass if you want to
-  climb Brunelleschi’s Dome, climb Giotto’s Bell Tower, or visit the Baptistery
-  and Opera del Duomo Museum.
+bookingIntro: "The dome takes you inside the roof. From the bell tower you can photograph it."
 bookingOptions:
   tiqets-florence-d666384dee495547a0db:
     title: Brunelleschi Dome and Cathedral Fast Track Ticket
     description: >-
-      Timed access for the 463-step climb between the inner and outer shells of
-      Brunelleschi’s Dome, the tier that sells out earliest.
+      A timed climb inside Brunelleschi’s dome with help at the meeting point.
     details: >-
-      Verify whether the listing covers the full 3-day monument complex or Dome
-      and Cathedral only, and carry photo ID matching the nominative ticket.
+      The assistance is for arrival. A guided tour is excluded. Bring photo ID matching the name on the ticket.
   tiqets-florence-b6ad0e668519337ee672:
     title: Giotto’s Bell Tower, Cathedral and Museum Ticket
     description: >-
@@ -79,11 +74,11 @@ planningFacts:
   - label: Cathedral nave
     value: Free general entry (queue in Piazza del Duomo)
   - label: Official passes (3 days)
-    value: Brunelleschi €30, Giotto €20, Ghiberti €15
+    value: Brunelleschi, Giotto or Ghiberti
   - label: Stair climbs (no lift)
     value: Dome 463 steps | Bell Tower 414 steps
-  - label: Prices checked
-    value: December 2026 (EUR, duomo.firenze.it)
+  - label: Timed entry
+    value: Dome, tower or Santa Reparata, depending on the pass
 relatedRoutes:
   - /italy/florence
   - /italy/florence/uffizi-gallery-tickets-and-tours
@@ -100,43 +95,69 @@ sources:
     url: 'https://www.tiqets.com/en/florence-attractions-c71854/tickets-for-florence-ticket-for-baptistery-cathedral-and-museum-plus-audio-guide-p1088526/'
   - label: Tiqets Florence Cathedral Guided Tour
     url: 'https://www.tiqets.com/en/florence-attractions-c71854/tickets-for-florence-cathedral-guided-tour-p1142163/'
+  - label: "Opera di Santa Maria del Fiore visitor information"
+    url: "https://duomo.firenze.it/en/visit/plan-your-visit"
+  - label: "Official cathedral passes and booking calendar"
+    url: "https://tickets.duomo.firenze.it/en/products/tickets/3006"
+  - label: "Ghiberti Pass timed admission"
+    url: "https://tickets.duomo.firenze.it/en/product/tickets/ghiberti-pass/3006/13346"
 ---
 
-The Piazza del Duomo complex is easier to plan once you separate two facts: **entering Santa Maria del Fiore Cathedral is free**, while everything around and above it requires one of three official **Opera di Santa Maria del Fiore** passes valid for **three consecutive calendar days**. You do not need a pass to step inside the cathedral nave, and buying a guided cathedral tour does not include climbing Brunelleschi’s Dome.
+**Santa Maria del Fiore is free to enter.** Buy the [official Brunelleschi Pass](https://tickets.duomo.firenze.it/en/products/tickets/3006) to climb the dome, Giotto for the tower without the dome, or Ghiberti for the art and archaeology without either ascent.
 
-## The three official Duomo passes compared (checked December 2026)
+## Which appointment are you making?
 
-All official passes are sold on [duomo.firenze.it](https://duomo.firenze.it/en/) with reduced rates for ages 7–14 and free entry for ages 0–6.
+The Opera di Santa Maria del Fiore sells three passes. Each covers three calendar days beginning on the date you select. Starting on Saturday gives you Saturday, Sunday and Monday, even with a late first appointment. Allow for closures within those days.
 
-| Official pass | Adult / Reduced (7–14) | Brunelleschi’s Dome (463 steps) | Giotto’s Bell Tower (414 steps) | Baptistery, Museum & Santa Reparata |
-| --- | --- | --- | --- | --- |
-| Brunelleschi Pass | €30.00 / €12.00 | Included (mandatory Day 1 slot) | Included | Included |
-| Giotto Pass | €20.00 / €7.00 | Excluded | Included (timed slot) | Included |
-| Ghiberti Pass | €15.00 / €5.00 | Excluded | Excluded | Included |
+| Official pass | Fixed appointment | Other included visits |
+| --- | --- | --- |
+| Brunelleschi | Brunelleschi’s Dome | Giotto’s Bell Tower, Baptistery, museum and Santa Reparata |
+| Giotto | Giotto’s Bell Tower | Baptistery, museum and Santa Reparata |
+| Ghiberti | Santa Reparata | Baptistery and museum |
 
-Notice how cleanly the tiers map to real travel preferences:
+The time you select is binding. A particularly useful detail on the [Giotto Pass page](https://duomo.firenze.it/en/725/giotto-pass) is that a **Brunelleschi** holder can also visit the tower within the validity period without making a second appointment. With [Ghiberti](https://tickets.duomo.firenze.it/en/product/tickets/ghiberti-pass/3006/13346), standing in the free cathedral line at your crypt time would put you at the wrong door.
 
-- **Choose the Brunelleschi Pass (€30)** if walking between Filippo Brunelleschi’s double brick shells and standing directly beneath Vasari and Zuccari’s *Last Judgment* frescoes is a priority. Your Dome time slot must be used on **day one** of the pass, tickets are nominative (checked against photo ID) and non-refundable.
-- **Choose the Giotto Pass (€20)** if Dome slots are sold out, if tight narrow passages make you uncomfortable, or if you actually want **Brunelleschi’s red-tiled dome in your skyline photograph**. Climbing the Bell Tower gives you a face-to-face view of the Dome from across the piazza.
-- **Choose the Ghiberti Pass (€15)** if you prefer to skip the 400+ stairs altogether and focus on art and history. The **Opera del Duomo Museum** is one of Florence’s finest and least-rushed museums: it houses Lorenzo Ghiberti’s original gilt-bronze *Gates of Paradise* (the doors on the Baptistery outside are replicas), Donatello’s wooden *Penitent Magdalene* and Michelangelo’s late, deeply moving *Bandini Pietà*.
+Use the official calendar to compare the adult or concession rate for the people travelling on your dates. There’s little point in paying for a second climb that nobody in the party wants.
 
-If you want the art-and-history tier without climbing either tower, Tiqets offers a Baptistery, Opera Museum and Cathedral audio package.
+## The dome or the bell tower?
+
+For architecture, my vote goes to the dome. Part of the climb takes you between the inner and outer shells. Outside, the ribs are clean white lines against terracotta. Inside, you can feel the geometry of the building in the way the passage bends around you. The ascent starts at the **Porta della Mandorla**, on the north side.
+
+For a photograph of the dome against the roofs of Florence, the tower has the better angle. Its separate footprint gives you room to see how enormous the dome is beside the surrounding streets. Walk round to the back of the tower for the entrance.
+
+The dome has **463 steps**, the tower **414**, with no lift on either climb. The Opera suggests roughly 45 minutes for each visit and advises against both for visitors affected by vertigo, claustrophobia or heart problems and during pregnancy. Under-18s need an adult. I’d split the climbs across two days if doing both.
+
+## A morning with the doors and the old cathedral
+
+The museum is the place to see the original gilded panels of Ghiberti’s Gates of Paradise. Stand well back from a panel and see how far the architecture appears to recede. Move closer and look at the surprisingly shallow relief of the most distant figures. Then cross the square to see how the copies fit into the octagonal Baptistery.
+
+Inside the Baptistery, restoration affects the view of the vault mosaics from below. The Opera’s [visitor information](https://duomo.firenze.it/en/visit/plan-your-visit) is worth consulting before making those mosaics the reason for a visit.
+
+Santa Reparata takes you down to the remains of the earlier church beneath the cathedral. Enter from the south at **Porta del Campanile**. If stairs are a problem, start with the museum, which has a lift. The usual crypt route involves steps. Speak to the Opera’s accessibility team about your route before buying Ghiberti solely for the excavation. A pass without a tower climb still has changes of level.
+
+For the Baptistery and museum with audio commentary, compare the languages offered with the self-guided Ghiberti route.
 
 {{affiliate-link:tiqets-florence-2721f0d218b9345bf48e}}
 
-## What the two climbs actually feel like
+## When can you visit?
 
-Neither Brunelleschi’s Dome (**463 steps**) nor Giotto’s Bell Tower (**414 steps**) has a lift, and both require moderate fitness.
+Usual visitor hours checked on 14 December 2026. Services and maintenance can take precedence over this schedule.
 
-- **Brunelleschi’s Dome** climbs through narrow, curving brick staircases wedged between the inner and outer shells, with two-way traffic on parts of the ascent and a steep final ladder-like section to the marble lantern. Visitors with claustrophobia, vertigo or heart conditions are explicitly advised not to attempt it.
-- **Giotto’s Bell Tower** is still a serious leg workout, but the stairwell is wider and breaks into three open panoramic terraces where you can catch your breath along the way.
+| Place | Regular visitor window |
+| --- | --- |
+| Free cathedral entrance at the facade | Monday to Saturday 10:15 to 15:45, closed to sightseeing Sundays |
+| Dome | Weekdays 08:15 to 18:45, Saturday 08:15 to 16:30, Sunday 12:45 to 16:30 |
+| Tower | Daily 08:15 to 18:45 |
+| Baptistery | Daily 08:30 to 19:30, until 13:30 on the first Sunday |
+| Museum | 08:30 to 19:00, closed the first Tuesday of the month |
+| Santa Reparata | Monday to Saturday 10:15 to 16:00, Sunday 13:30 to 16:00 |
 
-For travellers with reduced mobility, the **Cathedral nave**, the **Baptistery** and the **Opera del Duomo Museum** (equipped with lifts) are step-free and deeply rewarding on the Ghiberti Pass.
+The [complex closes to visitors](https://duomo.firenze.it/en/713/tickets) on Christmas Day, New Year’s Day and Easter Sunday. Bring ID, cover shoulders and knees and leave time for the required bag deposit at Piazza Duomo 38/r for backpacks and larger bags before the climbs.
 
-## Free Cathedral entry versus guided interior tours
-
-General admission to **Santa Maria del Fiore** is free via the main facade queue, with shoulders and knees covered. The interior is deliberately austere compared with the exuberant marble exterior, so queues can feel long if you only walk in for ten minutes without context. If you want an art historian to explain Paolo Uccello’s clock, the astronomical meridian and the architecture while skipping the standard free line via group entry, a short guided tour is a separate choice from the monument passes.
+A guided cathedral visit pays for the commentary. You can enter the nave independently for free during visiting hours.
 
 {{affiliate-link:tiqets-florence-6f590ed4d4e2c6032b8a}}
 
-Because the official passes run for three consecutive days, you do not have to cram the Dome, Bell Tower, Baptistery, Santa Reparata crypt and Opera Museum into a single morning. Spread them around your timed slots for the [Uffizi Gallery](/italy/florence/uffizi-gallery-tickets-and-tours) and [Accademia Gallery](/italy/florence/accademia-gallery-tickets), or return to the [Florence travel guide](/italy/florence) to map the week.
+## What if I have only an hour?
+
+Walk the whole way round the building. From the east you can see how the smaller roofs gather around the base of the great dome. If the cathedral queue is short, go inside and look up. Save a paid visit for a day with room to explore. Via Ricasoli leads north to the [Accademia](/italy/florence/accademia-gallery-tickets), while the [Uffizi](/italy/florence/uffizi-gallery-tickets-and-tours) lies south towards the river. Both walks fit easily into a [day in Florence](/italy/florence).

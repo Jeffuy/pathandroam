@@ -3,9 +3,7 @@ title: 'Uffizi Gallery Tickets and Tours: Official Prices, Art and How to Pace I
 seoTitle: 'Uffizi Gallery Tickets & Tours: Official Guide'
 breadcrumbLabel: Uffizi Gallery tickets
 slug: uffizi-gallery-tickets-and-tours
-description: >-
-  Plan your Uffizi Gallery visit in Florence. Compare official €29 tickets, the
-  €40 5-day PassePartout pass, guided tours, opening hours and key rooms.
+description: "Choose a timed Uffizi ticket or a guide, compare the five-day pass and plan a route through Botticelli, Leonardo and Michelangelo in Florence."
 country: Italy
 city: Florence
 region: Tuscany
@@ -49,10 +47,7 @@ affiliateLinks:
     url: 'https://tiqets.tpx.lv/2wnNdThm'
     label: View Uffizi and Accademia combo ticket
     context: museum-ticket
-bookingIntro: >-
-  Book directly on uffizi.it first for face-value tickets (€29 single or €40 for
-  the 5-day PassePartout), or use timed reseller options when official slots run
-  short.
+bookingIntro: "The five-day pass starts here and continues across the river at Palazzo Pitti."
 bookingOptions:
   tiqets-florence-b8310e6eb5c071b2331c:
     title: Uffizi Gallery Entry Ticket (Tiqets)
@@ -74,11 +69,11 @@ bookingOptions:
       the five-day window.
 planningFacts:
   - label: Official single ticket
-    value: €29 advance / €25 on-site (€20 after 16:00)
+    value: Daytime €29 advance / €25 on-site in 2026, €30 / €26 from January 2027
   - label: Official 5-day pass
-    value: €40 PassePartout (Uffizi + Pitti + Boboli)
+    value: €40 in 2026, €42 from January 2027
   - label: Closed
-    value: Every Monday (plus 25 Dec & 1 Jan)
+    value: Normally Mondays, 25 Dec and 1 Jan
   - label: Time needed
     value: 2.5 to 3.5 hours inside the galleries
 relatedRoutes:
@@ -95,44 +90,58 @@ sources:
     url: 'https://www.tiqets.com/en/florence-attractions-c71854/tickets-for-uffizi-gallery-palazzo-pitti-boboli-gardens-5-day-combo-pass-p1133314/'
   - label: Tiqets Uffizi and Accademia Entry Combo Ticket
     url: 'https://www.tiqets.com/en/florence-attractions-c71854/uffizi-accademia-pass-combo-tickets-p1014707/'
+  - label: "Uffizi visitor information and room closures"
+    url: "https://www.uffizi.it/en/the-uffizi"
+  - label: "PassePartout 5 Days conditions"
+    url: "https://www.uffizi.it/en/pages/combined-ticket"
+  - label: "Uffizi Galleries price changes for 2027"
+    url: "https://www.uffizi.it/en/notices/start-of-sales-for-2027-and-price-updates"
+  - label: "Galleria dell’Accademia official reservations and access"
+    url: "https://www.galleriaaccademiafirenze.it/en/visit/"
 ---
 
-Giorgio Vasari built the Uffizi in the sixteenth century as government offices (*uffizi*) for Cosimo I de’ Medici, and the long horseshoe corridors still frame the walk better than almost any modern museum layout. Booking a timed slot ahead is the single best decision you can make here, whether you buy directly at face value on the official site or choose a combined pass that stretches across the Arno to Palazzo Pitti.
+Buy [direct from the Uffizi](https://www.uffizi.it/en/tickets) for a single timed visit. I’d pay for a guide if you want to understand how Florentine painters learned to give bodies weight and rooms depth. For a long look at Botticelli, keep your own clock.
 
-## Official tickets versus combined passes (checked December 2026)
+## Which Uffizi ticket covers your visit?
 
-All official Uffizi Galleries tickets are sold through [uffizi.it](https://www.uffizi.it/en/tickets). The museum is **closed every Monday**, 25 December and 1 January.
+| Plan | What to reserve | What stays separate |
+| --- | --- | --- |
+| A morning with the paintings | A named Uffizi admission | A live guide and the Vasari Corridor |
+| Two galleries on one trip | Uffizi and Accademia admissions, separately or together | Each museum has its own entrance time |
+| Several days in Florence | PassePartout 5 Days, starting at the Uffizi | The Accademia and the standard pass’s optional corridor upgrade |
 
-| Ticket option | Official price (EUR) | What it covers | Key condition |
-| --- | --- | --- | --- |
-| Uffizi single ticket (advance) | €29.00 (€25.00 on-site) | One timed entry to Uffizi Gallery | €4 reservation fee included in €29 |
-| Uffizi afternoon ticket (after 16:00) | €20.00 advance (€16.00 on-site) | Timed entry late afternoon | Shorter window before closing |
-| PassePartout 5-Day Pass | €40.00 | Uffizi + Palazzo Pitti + Boboli Gardens | Must visit Uffizi first at booked slot |
-| PassePartout 5-Day + Vasari Corridor | €58.00 | All three sites + elevated Vasari Corridor | Strict timed slot for the corridor |
+On 14 December 2026 the full adult daytime price for a 2026 visit was **€25 on the day or €29 in advance**. For visits from January 2027 the museum lists **€26 or €30**, respectively. The [new tariff](https://www.uffizi.it/en/notices/start-of-sales-for-2027-and-price-updates) also lists €20 on the day or €24 in advance for entry after 16:00 in 2027. That late slot suits a return visit with a short list. It eats into the time available downstairs.
 
-Do the simple math before buying separate tickets: booking the Uffizi (€29), [Palazzo Pitti](/italy/florence/palazzo-pitti-and-boboli-gardens) (€19) and Boboli Gardens (€13) individually online totals **€61.00**. The official **€40.00 PassePartout** saves **€21.00** if you visit all three, and even if you only pair the Uffizi and Palazzo Pitti (€48.00 separately), the 5-day pass still saves **€8.00**. If a Monday closure falls inside your five days, the official pass automatically extends by one day.
+The official [five-day ticket](https://www.uffizi.it/en/pages/combined-ticket) costs €40 in 2026 and €42 from January 2027 at the standard adult rate. Book the Uffizi first and visit each site once. After your Uffizi visit, the regular pass lets you go to [Palazzo Pitti and the Boboli Gardens](/italy/florence/palazzo-pitti-and-boboli-gardens) during the remaining validity without separate timed reservations. The gallery allows an extra day when a scheduled closing day falls within the five. Priority arrangements change on free admission days.
 
-If your main pairing is instead the Uffizi and Michelangelo’s *David* across town at the [Accademia Gallery](/italy/florence/accademia-gallery-tickets), note that those two museums belong to separate state institutes with no joint official pass. You can book them independently on each official portal, or use a single-checkout Tiqets combo if you want both vouchers together.
+For David and the paintings on the same trip, compare the entry times at both galleries before choosing a combined booking.
 
 {{affiliate-link:tiqets-florence-755a06ca56f9e8b24b83}}
 
-## How the Uffizi is arranged and what to look for
+## A route for someone who already has a ticket
 
-The Uffizi works best when you treat it as a chronological story of how painting changed in Florence rather than a race to check off famous canvases. Start on the **second floor** (the upper level), where rooms move from thirteenth-century gold-ground panels by Cimabue, Duccio and Giotto into the fifteenth-century rooms where perspective and light suddenly open up.
+Vasari designed the building for government offices. The long corridors are a gift to anyone trying to follow the history of a painting technique. Walk a stretch past the ancient statues, duck into a room of pictures and come back out to see what the painters were trying to do with a flat surface.
 
-Highlights traditionally housed across the main upper and first-floor wings include:
+**Start with a throne.** Look for the large gold-ground Madonnas associated with Cimabue, Duccio and Giotto. Ignore the faces for a moment. Where could the seated figure put her knees? Can you trace the steps up to her seat? The space around a painted body begins to look surprisingly solid.
 
-- **Sandro Botticelli’s rooms:** *The Birth of Venus* and *Primavera* draw the biggest crowds; going early or late in the afternoon gives you space to step back and see the rhythmic line work across the whole canvas.
-- **Leonardo da Vinci:** Early works such as the *Annunciation* and the unfinished *Adoration of the Magi* show his shift away from crisp Florentine outlines toward softer atmospheric shading.
-- **Michelangelo and Raphael:** Michelangelo’s vibrant circular *Doni Tondo* sits near Raphael’s *Madonna of the Goldfinch*, offering a sharp visual contrast between sculptural tension and balanced harmony.
-- **First-floor Renaissance and Baroque rooms:** Titian’s *Venus of Urbino* and Caravaggio’s *Medusa* and *Bacchus* sit downstairs, where many visitors are already tired and rush past far too quickly.
+**Give Botticelli two different questions.** In *Primavera*, follow the hands across the orange grove. Some figures seem almost to touch and others are absorbed in their own small drama. In *The Birth of Venus*, trace the wind through the hair, the flowers and the cloak. For all the movement at the edges, the figure on the shell seems remarkably still.
 
-*(Individual works occasionally rotate off view for restoration or international loans, so check the museum’s current room notices if a single painting is the focus of your trip.)*
+**Change the shape of the frame.** Leonardo’s *Annunciation* gives the eye a long horizontal journey through a garden and into a distant landscape. In Michelangelo’s circular *Doni Tondo*, Mary has to turn to bring the child into that tight curve. It’s a wonderful painting to have in mind when you see how the shoulders turn in [Michelangelo’s David](/italy/florence/accademia-gallery-tickets).
 
-## Independent visit or guided tour?
+Raphael offers a quieter puzzle in *Madonna of the Goldfinch*. The bird is so small that it would be easy to overlook what it does. Follow the gestures of the two children towards it and the reason for the whole arrangement comes into focus.
 
-I would visit the Uffizi independently with a good audio guide or gallery map if you enjoy lingering in front of three or four rooms and skipping others entirely. A guided tour earns its fee if Renaissance iconography and Medici politics feel opaque on your own: two hours with an art historian turns a corridor of altarpieces into a story about rival workshops and civic pride.
+These are works in the collection. Room closures, loans and changes of display can alter the route. Use the [gallery’s list of temporary closures](https://www.uffizi.it/en/notices/restoration-and-rearrangement-works-closed-rooms) and ask about a particular painting on arrival if it’s the reason you came.
 
-Remember that a reserved ticket does not mean walking straight past every line. Everyone goes through security screening and bag checks, and large backpacks or umbrellas must be left at the cloakroom. Step-free lifts serve the upper galleries, though historic doorways and peak-hour crowds around Botticelli can slow wheelchair movement.
+## Is a guided tour worth the pace?
 
-Allow **2.5 to 3.5 hours**, take a coffee break on the café terrace overlooking Palazzo Vecchio’s tower, and pair the visit with a quieter afternoon across the river in [Palazzo Pitti and the Boboli Gardens](/italy/florence/palazzo-pitti-and-boboli-gardens) or return to the [Florence travel guide](/italy/florence).
+A good guide can put two Madonnas into conversation in five minutes. That’s especially helpful if the saints, patrons and family emblems are unfamiliar. Find out where the guided portion ends and whether you can stay inside afterwards. For someone drawn to portraits or ancient sculpture, an extra half hour on your own can matter more than the length of the formal tour.
+
+## Arriving from the cathedral
+
+Walk south from the [Duomo](/italy/florence/duomo-tickets-and-passes) along Via dei Calzaiuoli to Piazza della Signoria. Continue beside Palazzo Vecchio into the long courtyard. Allow about 15 minutes on foot and keep ticket collection time separate. Bring ID matching your reservation and follow the entrance or collection instructions on the voucher. A time slot still involves security and sometimes a wait outside.
+
+Usual hours are **08:15 to 18:30 Tuesday to Sunday**, closed Mondays, 1 January and 25 December. For step-free access there’s a ramp on Via della Ninna. Ask staff for the current lift route to the second floor before committing to the main stairs.
+
+## Can both big museums fit in one day?
+
+Yes. With a 09:00 Uffizi reservation put the Accademia at 15:00 or later. That leaves space for lunch and a walk up Via Ricasoli. If you have two mornings in [Florence](/italy/florence), a fresh pair of eyes is a good reason to split them.

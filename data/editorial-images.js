@@ -1,4 +1,26 @@
 const editorialImages = {
+  "/images/florence/pitti.webp": {
+    "alt": "The long rusticated stone facade of Palazzo Pitti across Piazza de’ Pitti",
+    "credit": {
+      "author": "Almaak",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palazzo_Pitti_nel_tardo_pomeriggio.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modification": "Resized and converted to WebP"
+    }
+  },
+  "/images/florence/moving-david.webp": {
+    "alt": "An 1873 engraving of the timber enclosure carrying David through Piazza della Signoria",
+    "credit": {
+      "author": "Unknown artist, Illustrated London News, 1873",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moving_Michelangelo%27s_statue_of_David_from_Piazza_della_Signoria_to_Galleria.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modification": "Converted to WebP"
+    },
+    "illustrative": true,
+    "label": "Moving David, Illustrated London News, 1873. Public domain engraving via Wikimedia Commons."
+  },
   "/images/galway/long-walk.webp": {
     alt: "The colourful houses of Galway’s Long Walk along the waterfront",
     credit: {

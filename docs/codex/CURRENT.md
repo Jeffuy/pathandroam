@@ -97,20 +97,22 @@ Phase 3 adds 15 approved catalog placements from KKday, Klook and Tiqets across 
 
 - Inaugurated the [Florence travel hub](/italy/florence) organized by Art and museums, Historic landmarks, Gardens and palaces, Tuscany day trips and Practical visiting information, and updated the [Italy hub](/italy) to pair Rome and Florence by high-speed rail.
 - [Best Tuscany day trips from Florence](/italy/florence/tuscany-day-trips-from-florence) separates independent rail/131R coach routes (Pisa, Siena, San Gimignano via Poggibonsi) from Chianti wineries and Val d’Orcia hill towns using five differentiated Tiqets, KKday and Klook offers.
-- [Uffizi Gallery tickets and tours](/italy/florence/uffizi-gallery-tickets-and-tours) compares official single admission (€29 advance / €25 on-site / €20 afternoon) with the €40 5-day PassePartout pass and Uffizi+Accademia booking options.
-- [Accademia Gallery tickets](/italy/florence/accademia-gallery-tickets) distinguishes Michelangelo’s original marble *David* from Florence’s outdoor replicas, covers the unfinished *Prisoners*, Bartolini *Gipsoteca* and Musical Instruments rooms, and compares official €27 online tickets with Tiqets timed and guided options.
-- [Florence Duomo tickets and passes](/italy/florence/duomo-tickets-and-passes) separates free Santa Maria del Fiore entry from the three official 3-day passes (Brunelleschi €30 / 463 steps, Giotto €20 / 414 steps, Ghiberti €15 / step-free art focus).
-- [Palazzo Pitti and Boboli Gardens](/italy/florence/palazzo-pitti-and-boboli-gardens) covers the Palatine Gallery, Royal Apartments, Modern Art, Treasury, Costume Museum, Boboli hillside terrain and the €40 5-day PassePartout savings math.
+- [Uffizi Gallery tickets and tours](/italy/florence/uffizi-gallery-tickets-and-tours) compares official single admission (2026 daytime €29 advance / €25 on-site) with the five-day PassePartout (€40 in 2026, €42 from January 2027) and Uffizi+Accademia booking options.
+- [Accademia Gallery tickets](/italy/florence/accademia-gallery-tickets) distinguishes Michelangelo’s original marble *David* from Florence’s outdoor replicas, covers the unfinished *Prisoners*, Bartolini *Gipsoteca* and Musical Instruments rooms, and compares official admission (€20 until 14 December 2026, €23 from 15 December, plus €4 to reserve) with Tiqets timed and guided options.
+- [Florence Duomo tickets and passes](/italy/florence/duomo-tickets-and-passes) separates free Santa Maria del Fiore entry from the three official 3-day passes (Brunelleschi with 463 steps, Giotto with 414 steps and Ghiberti with timed Santa Reparata admission).
+- [Palazzo Pitti and Boboli Gardens](/italy/florence/palazzo-pitti-and-boboli-gardens) covers the Palatine Gallery, Royal Apartments, Modern Art, Treasury, Costume Museum, Boboli hillside terrain and the €25 advance palace and garden ticket alongside the five-day pass.
 
-Phase 4 adds 16 approved catalog placements (14 distinct `GENERATED` products from Tiqets, KKday and Klook) across the five Florence guides. The dated private growth inventory captures 28 published articles. `npm run check` passed (34 Markdown pages, 0 voice errors/warnings, 33 tests), editorial integrity passed against `5b5e09c`, production HTTP audit passed 42 pages, and browser visual review passed 18 views at 390 × 844 and 1440 × 900 with third-party requests intercepted:
+Phase 4 adds 18 approved catalog placements (16 distinct `GENERATED` products from Tiqets, KKday and Klook) across the five Florence guides. The dated private growth inventory captures 28 published articles. `npm run check` passed (34 Markdown pages, 0 voice errors/warnings, 33 tests), editorial integrity passed against `5b5e09c`, production HTTP audit passed 42 pages, and browser visual review passed 18 views at 390 × 844 and 1440 × 900 with third-party requests intercepted:
 
 | Guide | 390 × 844 | 1440 × 900 |
 | --- | ---: | ---: |
-| [Best Tuscany day trips from Florence](/italy/florence/tuscany-day-trips-from-florence) | 1,201 px | 1,125 px |
-| [Uffizi Gallery tickets and tours](/italy/florence/uffizi-gallery-tickets-and-tours) | 1,171 px | 1,096 px |
-| [Accademia Gallery tickets](/italy/florence/accademia-gallery-tickets) | 1,198 px | 1,074 px |
-| [Florence Duomo tickets and passes](/italy/florence/duomo-tickets-and-passes) | 1,220 px | 1,125 px |
-| [Palazzo Pitti and Boboli Gardens](/italy/florence/palazzo-pitti-and-boboli-gardens) | 1,197 px | 1,074 px |
+| [Best Tuscany day trips from Florence](/italy/florence/tuscany-day-trips-from-florence) | 1,035 px | 1,001 px |
+| [Uffizi Gallery tickets and tours](/italy/florence/uffizi-gallery-tickets-and-tours) | 982 px | 1,006 px |
+| [Accademia Gallery tickets](/italy/florence/accademia-gallery-tickets) | 1,038 px | 983 px |
+| [Florence Duomo tickets and passes](/italy/florence/duomo-tickets-and-passes) | 957 px | 978 px |
+| [Palazzo Pitti and Boboli Gardens](/italy/florence/palazzo-pitti-and-boboli-gardens) | 1,041 px | 983 px |
+
+Florence reconciliation, 14 December 2026. All 18 placements match the published keys, order, destinations and catalog routes. The main changes cover the December Accademia tariff, January Uffizi rates, winter Boboli gates, timed Duomo appointments and travel without a car. The Accademia page illustrates the 1873 transfer with a public-domain engraving. Palazzo Pitti has a separate exterior photograph. The private monitoring inventory includes the five articles and all ten Rome articles.
 
 ### Batch 1
 

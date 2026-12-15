@@ -3,9 +3,7 @@ title: 'Palazzo Pitti and Boboli Gardens: Tickets, Collections and Visiting Guid
 seoTitle: 'Palazzo Pitti & Boboli Gardens: Tickets & Guide'
 breadcrumbLabel: Palazzo Pitti & Boboli Gardens
 slug: palazzo-pitti-and-boboli-gardens
-description: >-
-  Cross the Arno to Palazzo Pitti and the Boboli Gardens in Florence. Compare
-  official tickets, the €40 5-day Uffizi pass, palace galleries and garden hills.
+description: "Compare palace, garden and combined tickets in Florence. Plan the Palatine Gallery, Boboli slopes, seasonal gates and a second day after the Uffizi."
 country: Italy
 city: Florence
 region: Tuscany
@@ -49,24 +47,18 @@ affiliateLinks:
     url: 'https://tiqets.tpx.lv/E15InyI3'
     label: View 5-day Uffizi, Pitti and Boboli pass
     context: city-pass
-bookingIntro: >-
-  If you are also visiting the Uffizi, the official €40 5-day PassePartout
-  covers Palazzo Pitti and the Boboli Gardens for less than buying separate
-  tickets.
+bookingIntro: "Reserve half a day for both. The gardens close early in winter."
 bookingOptions:
   tiqets-florence-b6a7d6f3bc6cc3c7ee07:
     title: Palazzo Pitti and Boboli Gardens Reserved Entrance
     description: >-
-      Combined entry to the Medici palace museums and the terraced Renaissance
-      gardens rising behind the courtyard.
+      Combined entry to the palace museums and hillside gardens, with a separate Florence city audio guide.
     details: >-
-      Both Palazzo Pitti and the Boboli Gardens close on Mondays. Allow at
-      least half a day if you plan to tour the Palatine Gallery and climb up to
-      the upper garden viewpoints.
+      Allow half a day. The palace normally closes every Monday, the gardens only on the first and last Mondays of the month.
   tiqets-florence-9217320436634a40adf3:
     title: Palazzo Pitti and Palatine Gallery Reserved Entrance
     description: >-
-      Palace-only admission focused on the Palatine Gallery, Royal Apartments
+      Palace-only admission focused on the Palatine Gallery
       and indoor collections, without the uphill garden walk.
     details: >-
       A practical choice in heavy rain, mid-summer heat or if you have limited
@@ -75,9 +67,9 @@ planningFacts:
   - label: Official single prices
     value: Palazzo Pitti €19 advance | Boboli Gardens €13 advance
   - label: Official 5-day pass
-    value: €40 PassePartout (Uffizi + Pitti + Boboli)
+    value: €40 in 2026, €42 from January 2027
   - label: Closed
-    value: Every Monday (plus 25 Dec & 1 Jan)
+    value: Palace on Mondays, garden on first and last Mondays
   - label: Time needed
     value: 2h for palace, 1.5–2h for gardens (half-day together)
 relatedRoutes:
@@ -94,41 +86,73 @@ sources:
     url: 'https://www.tiqets.com/en/florence-attractions-c71854/tickets-for-palazzo-pitti-palatine-gallery-reserved-entrance-audio-guide-p974203/'
   - label: Tiqets Uffizi, Palazzo Pitti and Boboli Gardens 5-Day Combo Pass
     url: 'https://www.tiqets.com/en/florence-attractions-c71854/tickets-for-uffizi-gallery-palazzo-pitti-boboli-gardens-5-day-combo-pass-p1133314/'
+  - label: "Pitti Palace collections and hours"
+    url: "https://www.uffizi.it/en/pitti-palace"
+  - label: "Boboli Gardens entrances and seasonal hours"
+    url: "https://www.uffizi.it/en/boboli-garden"
+  - label: "PassePartout 5 Days conditions"
+    url: "https://www.uffizi.it/en/pages/combined-ticket"
+  - label: "Uffizi Galleries price changes for 2027"
+    url: "https://www.uffizi.it/en/notices/start-of-sales-for-2027-and-price-updates"
 ---
 
-Crossing the Ponte Vecchio into the **Oltrarno** shifts the rhythm of Florence immediately. Just five minutes south of the bridge stands **Palazzo Pitti**, the vast rusticated stone palace bought by Eleonora di Toledo and Cosimo I de’ Medici in 1549 as the grand-ducal residence, backed by the terraced amphitheatre and cypress avenues of the **Boboli Gardens**.
+With two hours on a clear winter afternoon, I’d go straight into **Boboli** before the garden gates close. In rain, spend those hours upstairs in the Palatine Gallery. The [official combined ticket](https://www.uffizi.it/en/tickets) makes sense when you can give both a half-day.
 
-## Official ticket options and the 5-day Uffizi math (checked December 2026)
+## Which ticket do you need?
 
-Palazzo Pitti and the Boboli Gardens belong to the Uffizi Galleries network ([uffizi.it](https://www.uffizi.it/en/tickets)) and **close every Monday**, 25 December and 1 January.
+Full adult prices from the Uffizi Galleries, checked 14 December 2026. The advance column means buying before the day you visit. These are the museums’ own rates.
 
-| Option | Official price (EUR) | What it includes | When it makes sense |
+| Admission | On the day | In advance | What it covers |
 | --- | --- | --- | --- |
-| Palazzo Pitti only | €19.00 advance (€16.00 on-site) | Palatine Gallery, Royal Apartments, Modern Art, Treasury & Costume Museum | Rainy days or art-focused visits without the hill climb |
-| Boboli Gardens only | €13.00 advance (€10.00 on-site) | Boboli Gardens (and usually Bardini Garden access; check current notice) | Clear weather when you want views and shade over indoor galleries |
-| Both bought separately online | €32.00 | Palace museums + Boboli Gardens | Only if you are skipping the Uffizi Gallery entirely |
-| PassePartout 5-Day Pass | €40.00 | Uffizi Gallery + Palazzo Pitti + Boboli Gardens | Saves €21.00 vs buying all three online (€61.00 separately) |
+| Palazzo Pitti | €16 | €19 | The palace collections open that day |
+| Boboli Gardens | €10 | €13 | The garden route, without palace galleries |
+| Pitti and Boboli | €22 | €25 | Both sides of the palace courtyard |
 
-If you plan to visit the [Uffizi Gallery](/italy/florence/uffizi-gallery-tickets-and-tours) as well, the 5-day pass is straightforward arithmetic: remember that you must book and visit the **Uffizi first**, after which Palazzo Pitti and Boboli Gardens open within your five-day window without needing separate timed reservations.
+If you’re coming from the [Uffizi](/italy/florence/uffizi-gallery-tickets-and-tours), there’s a fourth possibility. The standard [PassePartout 5 Days](https://www.uffizi.it/en/pages/combined-ticket) gives you one visit each to the Uffizi, Pitti and Boboli. The Uffizi must come first, at the reserved time. The official adult price changes from €40 to €42 for visits from 1 January 2027. Already used a single Uffizi ticket? Compare the three Oltrarno choices above before paying for that gallery again.
 
 {{affiliate-link:tiqets-florence-6effe5dc1d7ee35406b6}}
 
-## Inside Palazzo Pitti: what your palace ticket covers
+## Crossing the river for a different kind of gallery
 
-Unlike the spare, chronological museum rooms of the Uffizi, **Palazzo Pitti** feels like stepping into a lived-in Renaissance and Baroque court. A standard Palazzo Pitti ticket covers multiple distinct collections under one roof (check individual room openings on the day, as sections occasionally rotate for conservation):
+![The stone facade of Palazzo Pitti facing the sloping piazza in Florence](/images/florence/pitti.webp)
 
-- **Palatine Gallery (*Galleria Palatina*):** Paintings by **Raphael**, **Titian**, **Caravaggio**, **Rubens** and **Artemisia Gentileschi** hung floor-to-ceiling in gilded, frescoed state rooms exactly as the Medici and Lorraine grand dukes displayed them. I find this dense, theatrical hanging style a wonderful contrast after the cleaner layout of the Uffizi.
-- **Imperial and Royal Apartments:** Formal court chambers reflecting centuries of Medici, Habsburg-Lorraine and Savoy residence.
-- **Treasury of the Grand Dukes:** Carved hardstone vases, rock crystal, cameos and Renaissance goldsmithing on the ground floor.
-- **Gallery of Modern Art & Museum of Costume and Fashion:** Upstairs rooms covering nineteenth- and twentieth-century Tuscan painting (including the *Macchiaioli*) alongside historical dress.
+Walk across Ponte Vecchio and continue up Via de’ Guicciardini. There’s barely room to see the buildings across the street until the road opens into the great sloping piazza. The palace looks almost severe from here. The rough blocks of stone around the windows make a good introduction to just how much building the Medici acquired when they bought the Pitti family’s residence in the sixteenth century.
 
-## Walking the Boboli Gardens: hills, viewpoints and accessibility
+Inside, the **Palatine Gallery** still has the character of a princely collection. Paintings hang several deep up the walls and the ceilings compete for attention. After the progression from one period to another at the Uffizi, I like the idea of taking a single room here and deciding which picture you’d have wanted opposite your chair.
 
-Step out through Bartolomeo Ammannati’s stone courtyard and the **Boboli Gardens** climb steeply up the hillside behind the palace. Designed as a model for European court gardens, the park strings together formal gravel avenues, an ancient Egyptian obelisk in the amphitheatre, the **Buontalenti Grotto**, the **Neptune Fountain** and the **Viottolone** cypress avenue leading down to the Isolotto island basin.
+Look for Raphael’s *Madonna della Seggiola* if it’s on display. The curve of the chair, the tilt of Mary’s head and the child tucked into her arms make a round frame seem almost inevitable. Then step back to see how small that intimate scene is in such a public display of wealth.
 
-Two practical points shape the visit:
+### What else is inside the palace?
 
-- **Terrain and shoes:** The gardens cover a real hillside with loose gravel, steep ramps and stone staircases. Wear comfortable walking shoes, carry water in summer and note that while Palazzo Pitti has lifts serving its indoor floors, much of the upper Boboli slope is difficult or inaccessible for wheelchairs and strollers.
-- **Timing:** Give Palazzo Pitti **2 hours** (more if you explore the Modern Art and Treasury rooms) and the Boboli Gardens **1.5 to 2 hours**. Together they fill a comfortable half-day, leaving time to wander the artisan workshops around Santo Spirito in the Oltrarno afterwards.
+The standard palace ticket lists the Treasury of the Grand Dukes, the Museum of Russian Icons and Palatine Chapel, the Palatine Gallery, the Gallery of Modern Art and the Museum of Costume and Fashion. For an hour beyond the paintings, my choice would be the Treasury. The workmanship in a carved vessel can be easier to appreciate after a morning looking at silk and jewellery in portraits.
 
-Pair this Oltrarno afternoon with your [Uffizi Gallery visit](/italy/florence/uffizi-gallery-tickets-and-tours), compare climbing views with the [Florence Duomo complex](/italy/florence/duomo-tickets-and-passes), or return to the [Florence travel guide](/italy/florence).
+The Imperial and Royal Apartments have separate arrangements for visits. Consult the [palace notices and room closures](https://www.uffizi.it/en/pitti-palace) if those rooms are central to your plans. A ticket to the building doesn’t give you unrestricted access to every apartment.
+
+## Boboli on foot
+
+The most revealing view of the palace may be the one from behind it. Climb past the amphitheatre, stop and turn round. The building that filled the piazza now looks like the front row of seats at an outdoor performance. You can see why a court would want a garden designed around long lines of sight.
+
+For a short circuit, stay on the main axis towards the Neptune fountain and return through the amphitheatre. With more time, turn towards the cypress avenue and the Isolotto. That takes you a long way towards Porta Romana. Decide whether you want to finish there or save enough energy for the return climb. The Porcelain Museum is listed as closed for refurbishment.
+
+The [garden’s access notice](https://www.uffizi.it/en/boboli-garden) lists **only the palace and Porta Romana gates** during works from 2 December 2026 to 1 March 2027. Don’t plan a shortcut through Annalena or Forte Belvedere during that period.
+
+## Opening hours and a winter itinerary
+
+The palace normally opens Tuesday to Sunday, 08:15 to 18:30, with last admission at 17:30. It closes on Mondays, 1 January and 25 December. From January 2027 the Palatine Gallery keeps those hours, while Modern Art and Costume and Fashion open from 10:45 to 18:00 with last entry at 17:00.
+
+Boboli opens at 08:15 and stops admitting visitors **one hour before closing**. The first and last Mondays of the month and Christmas Day are regular closures. Bad weather can also close the garden.
+
+| Season | Garden closing time |
+| --- | --- |
+| November through February | 16:30 |
+| March and October on standard time | 17:30 |
+| March and October on summer time, plus April, May and September | 18:30 |
+| June through August | 19:10 |
+
+For a December visit, try 09:30 in the palace, lunch nearby and the garden by 13:30. That leaves a comfortable margin to walk back while there’s light. In July I’d reverse the order and do the steepest walking early.
+
+## How steep is the approach?
+
+The museum describes a 20% slope at the palace approach and lifts to the gallery floors. Boboli has gravel and clay underfoot with sustained gradients. Its accessibility guidance identifies the left side of the palace courtyard and Porta Romana as accessible entrances and calls for a companion on the garden route. Ask staff about a manageable section before heading uphill.
+
+The walk back via Ponte Santa Trinita gives you a view of Ponte Vecchio from the next bridge downstream. It’s a pleasant way to rejoin the centre of [Florence](/italy/florence) without retracing the entire morning.
