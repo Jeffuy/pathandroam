@@ -24,6 +24,8 @@ relatedRoutes:
   - /italy/rome
   - /italy/florence
   - /italy/naples
+  - /italy/venice
+  - /italy/venice/murano-burano-and-torcello-from-venice
   - /italy/naples/pompeii-vesuvius-day-trips-from-naples
   - /italy/florence/tuscany-day-trips-from-florence
   - /italy/florence/uffizi-gallery-tickets-and-tours
@@ -42,13 +44,15 @@ sources:
     url: 'https://civitavecchia.portmobility.it/it/le-navette'
 ---
 
-## Start in Rome, Florence or Naples
+## Start in Rome, Florence, Venice or Naples
 
-Italy’s high-speed rail spine links **Firenze Santa Maria Novella**, **Roma Termini** and **Napoli Centrale** cleanly without a car (about 1 hour 35 minutes from Florence to Rome, and around 1 hour 10 minutes from Rome to Naples).
+Italy’s high-speed rail spine links **Venezia Santa Lucia**, **Firenze Santa Maria Novella**, **Roma Termini** and **Napoli Centrale** cleanly without a car (about 2 hours 15 minutes from Venice to Florence, 1 hour 35 minutes from Florence to Rome, and around 1 hour 10 minutes from Rome to Naples).
 
 In **Rome**, get to know one stretch on foot first. The lanes around the Pantheon and Piazza Navona make an easy addition to an arrival day. Set aside separate half-days for the [Colosseum and Roman Forum](/italy/rome/colosseum-arena-and-underground-tours) and for [Vatican City’s museums and Sistine Chapel](/italy/rome/vatican-museums-and-sistine-chapel-tickets), and check the [Rome tourist pass comparison](/italy/rome/is-the-rome-tourist-pass-worth-it) before paying for a multi-attraction bundle. The [Rome travel guide](/italy/rome) connects those days with airport arrivals, neighbourhoods and day trips.
 
 In **Florence**, nearly every major gallery sits within walking distance of the station. Start with the [Florence travel guide](/italy/florence) to plan timed entry for the [Uffizi Gallery](/italy/florence/uffizi-gallery-tickets-and-tours) and [Accademia Gallery](/italy/florence/accademia-gallery-tickets), weigh the [Duomo complex passes](/italy/florence/duomo-tickets-and-passes), cross the Arno to [Palazzo Pitti and the Boboli Gardens](/italy/florence/palazzo-pitti-and-boboli-gardens), or head into the countryside with [Tuscany day trips from Florence](/italy/florence/tuscany-day-trips-from-florence).
+
+In **Venice**, footsteps over stone bridges and public ACTV water buses replace cars completely. Use the [Venice travel guide](/italy/venice) to plan [Murano, Burano and Torcello](/italy/venice/murano-burano-and-torcello-from-venice), [St. Mark’s Basilica](/italy/venice/st-marks-basilica-tickets-and-tours), the [Doge’s Palace](/italy/venice/doges-palace-tickets-and-tours), [gondola ride costs](/italy/venice/is-a-gondola-ride-worth-it) and [ACTV vaporetto pass math](/italy/venice/is-the-vaporetto-pass-worth-it).
 
 In **Naples**, commuter trains run straight beneath Mount Vesuvius to ancient Campania. Use the [Naples travel guide](/italy/naples) to compare [Pompeii and Vesuvius day trips](/italy/naples/pompeii-vesuvius-day-trips-from-naples), [Pompeii tickets](/italy/naples/pompeii-tickets-and-guided-tours), [Mount Vesuvius without a car](/italy/naples/mount-vesuvius-without-a-car), [Herculaneum](/italy/naples/herculaneum-day-trip-from-naples) and [Naples underground tours](/italy/naples/naples-underground-tours).
 

@@ -133,6 +133,25 @@ Phase 5 adds 15 approved catalog placements (`GENERATED` products from Tiqets, K
 | [Herculaneum day trip from Naples](/italy/naples/herculaneum-day-trip-from-naples) | 1,281 px | 1,113 px |
 | [Naples underground tours](/italy/naples/naples-underground-tours) | 1,271 px | 1,158 px |
 
+### International growth phase 6: Venice and the Venetian Lagoon
+
+- Inaugurated the [Venice travel hub](/italy/venice) organized by Exploring the lagoon, Historic landmarks, Art and architecture, Gondola experiences and Getting around Venice, and updated the [Italy hub](/italy) to connect Venice, Florence, Rome and Naples along Italy’s high-speed rail spine.
+- [Murano, Burano and Torcello from Venice](/italy/venice/murano-burano-and-torcello-from-venice) compares independent ACTV Line 12 lagoon travel (€25 24h pass vs 4 × €9.50 singles) with 2- and 3-island boat tours and the Murano Glass Museum, highlighting Murano’s glassmaking history, Burano’s lace heritage and Torcello’s seventh-century cathedral mosaics.
+- [St. Mark’s Basilica tickets and tours](/italy/venice/st-marks-basilica-tickets-and-tours) separates official €10–€30 tiers (nave, Pala d’Oro, Museum & Loggia dei Cavalli) from the separately ticketed €15 Campanile, Sunday morning Mass closures, dress/bag rules and after-hours evening tours.
+- [Doge’s Palace tickets and guided tours](/italy/venice/doges-palace-tickets-and-tours) compares the €30 (30+ days ahead) / €35 (<30 days) St. Mark’s Square Museums ticket with the separate ~€32 Secret Itineraries Tour (*Piombi* attic cells), Bridge of Sighs, New Prisons and Prison Palace distinction.
+- [Is a gondola ride in Venice worth it?](/italy/venice/is-a-gondola-ride-worth-it) compares regulated municipal per-boat tariffs (€90 daytime 30 min / €110 evening 35 min, max 5 passengers) with shared online seats, €2 *traghetto* crossings and ACTV Line 1 vaporetti using reproducible per-person math (`tests/venice-math.test.mjs`).
+- [Is the Venice Vaporetto Pass worth it?](/italy/venice/is-the-vaporetto-pass-worth-it) provides reproducible break-even math for ACTV 24h (€25 / 3 rides), 48h (€35 / 4 rides), 72h (€45 / 5 rides) and 7-day (€65 / 7 rides) passes against €9.50 75-minute singles, clearly separating ACTV inclusions from Alilaguna and airport bus exclusions.
+
+Phase 6 adds 17 approved catalog placements (15 distinct `GENERATED` Tiqets products in `venice.json`). The dated private growth inventory captures 38 published articles. `npm run check` passed (46 Markdown pages, 0 voice errors/warnings, 35 tests), editorial integrity passed against `876ca91`, production HTTP audit passed 54 pages, and browser visual review passed 14 views at 390 × 844 and 1440 × 900 with third-party requests intercepted:
+
+| Guide | 390 × 844 | 1440 × 900 |
+| --- | ---: | ---: |
+| [Murano, Burano and Torcello from Venice](/italy/venice/murano-burano-and-torcello-from-venice) | 1,334 px | 1,251 px |
+| [St. Mark’s Basilica tickets and tours](/italy/venice/st-marks-basilica-tickets-and-tours) | 1,197 px | 1,107 px |
+| [Doge’s Palace tickets and guided tours](/italy/venice/doges-palace-tickets-and-tours) | 1,189 px | 1,096 px |
+| [Is a gondola ride in Venice worth it?](/italy/venice/is-a-gondola-ride-worth-it) | 1,243 px | 1,125 px |
+| [Is the Venice Vaporetto Pass worth it?](/italy/venice/is-the-vaporetto-pass-worth-it) | 1,229 px | 1,080 px |
+
 ### Batch 1
 
 1. Where to Stay in Limerick Without a Car

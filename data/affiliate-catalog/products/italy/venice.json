@@ -204,7 +204,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:46.458Z"
+    "attemptedAt": "2026-12-11T23:36:46.458Z",
+    "placements": [
+      {
+        "route": "/italy/venice/st-marks-basilica-tickets-and-tours",
+        "path": "content/articles/italy/venice/st-marks-basilica-tickets-and-tours.md",
+        "key": "tiqets-venice-0412aefe4d3c0c25c7c6",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/ap9yLzXc",
+        "label": "View exclusive after-hours Basilica guided tour",
+        "context": "guided-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-venice-06b9636afc9524821e60",
@@ -252,7 +263,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:46.458Z"
+    "attemptedAt": "2026-12-11T23:36:46.458Z",
+    "placements": [
+      {
+        "route": "/italy/venice/is-a-gondola-ride-worth-it",
+        "path": "content/articles/italy/venice/is-a-gondola-ride-worth-it.md",
+        "key": "tiqets-venice-167bdf39fec6827ea37b",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/IqDDPs6n",
+        "label": "Check gondola ride with commentary",
+        "context": "boat-trip"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-venice-245da41253385add88a1",
@@ -300,7 +322,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:46.458Z"
+    "attemptedAt": "2026-12-11T23:36:46.458Z",
+    "placements": [
+      {
+        "route": "/italy/venice/murano-burano-and-torcello-from-venice",
+        "path": "content/articles/italy/venice/murano-burano-and-torcello-from-venice.md",
+        "key": "tiqets-venice-338e257cc6251574ed8a",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/PHhUcD3A",
+        "label": "Check Murano Glass Museum entry ticket",
+        "context": "museum-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-venice-37590e7b959518297d85",
@@ -348,7 +381,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:46.458Z"
+    "attemptedAt": "2026-12-11T23:36:46.458Z",
+    "placements": [
+      {
+        "route": "/italy/venice/st-marks-basilica-tickets-and-tours",
+        "path": "content/articles/italy/venice/st-marks-basilica-tickets-and-tours.md",
+        "key": "tiqets-venice-3e7be474240e8c192c68",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/QrCbDkQt",
+        "label": "View St. Mark’s Basilica hosted entry tickets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-venice-3f4ee106cdec31427aee",
@@ -396,7 +440,27 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:48.677Z"
+    "attemptedAt": "2026-12-11T23:36:48.677Z",
+    "placements": [
+      {
+        "route": "/italy/venice/murano-burano-and-torcello-from-venice",
+        "path": "content/articles/italy/venice/murano-burano-and-torcello-from-venice.md",
+        "key": "tiqets-venice-470099e869da56755dd2",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/Bqp4s63a",
+        "label": "View ACTV Vaporetto Pass for independent lagoon travel",
+        "context": "transport"
+      },
+      {
+        "route": "/italy/venice/is-the-vaporetto-pass-worth-it",
+        "path": "content/articles/italy/venice/is-the-vaporetto-pass-worth-it.md",
+        "key": "tiqets-venice-470099e869da56755dd2",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/Bqp4s63a",
+        "label": "Check ACTV Venice Vaporetto Pass options",
+        "context": "transport"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-venice-48bebf2209967091649e",
@@ -540,7 +604,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:48.677Z"
+    "attemptedAt": "2026-12-11T23:36:48.677Z",
+    "placements": [
+      {
+        "route": "/italy/venice/st-marks-basilica-tickets-and-tours",
+        "path": "content/articles/italy/venice/st-marks-basilica-tickets-and-tours.md",
+        "key": "tiqets-venice-6db22e98a2ac14d62633",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/vkaPX0Pd",
+        "label": "Check St. Mark’s Basilica guided tour options",
+        "context": "guided-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-venice-73ff0ee5b3b50a21def7",
@@ -590,7 +665,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:48.677Z"
+    "attemptedAt": "2026-12-11T23:36:48.677Z",
+    "placements": [
+      {
+        "route": "/italy/venice/st-marks-basilica-tickets-and-tours",
+        "path": "content/articles/italy/venice/st-marks-basilica-tickets-and-tours.md",
+        "key": "tiqets-venice-7a8edc4c053a06d6600c",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/ps72dhXv",
+        "label": "Check St. Mark’s Campanile bell tower tickets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-venice-7c0d23cd75e11808b109",
@@ -614,7 +700,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:48.677Z"
+    "attemptedAt": "2026-12-11T23:36:48.677Z",
+    "placements": [
+      {
+        "route": "/italy/venice/doges-palace-tickets-and-tours",
+        "path": "content/articles/italy/venice/doges-palace-tickets-and-tours.md",
+        "key": "tiqets-venice-7c0d23cd75e11808b109",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/8CYhrsHd",
+        "label": "Check St. Mark’s Square Prison Palace entry",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-venice-7ddb8333a87c08d1197f",
@@ -712,7 +809,18 @@
     "priority": "primary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:45:57.567Z"
+    "attemptedAt": "2026-12-12T04:45:57.567Z",
+    "placements": [
+      {
+        "route": "/italy/venice/is-a-gondola-ride-worth-it",
+        "path": "content/articles/italy/venice/is-a-gondola-ride-worth-it.md",
+        "key": "tiqets-venice-89ccb2453c29fbd34ab8",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/HLQy9iYt",
+        "label": "View shared Grand Canal gondola seats",
+        "context": "boat-trip"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-venice-8b3428342c0013504646",
@@ -736,7 +844,27 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:50.584Z"
+    "attemptedAt": "2026-12-11T23:36:50.584Z",
+    "placements": [
+      {
+        "route": "/italy/venice/st-marks-basilica-tickets-and-tours",
+        "path": "content/articles/italy/venice/st-marks-basilica-tickets-and-tours.md",
+        "key": "tiqets-venice-8b3428342c0013504646",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/5RTojKc6",
+        "label": "View Doge’s Palace and St. Mark’s Basilica combo tour",
+        "context": "guided-tour"
+      },
+      {
+        "route": "/italy/venice/doges-palace-tickets-and-tours",
+        "path": "content/articles/italy/venice/doges-palace-tickets-and-tours.md",
+        "key": "tiqets-venice-8b3428342c0013504646",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/5RTojKc6",
+        "label": "View Doge’s Palace and St. Mark’s Basilica combo tour",
+        "context": "guided-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-venice-8bd5321c5d4d91fc22ae",
@@ -808,7 +936,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:50.584Z"
+    "attemptedAt": "2026-12-11T23:36:50.584Z",
+    "placements": [
+      {
+        "route": "/italy/venice/murano-burano-and-torcello-from-venice",
+        "path": "content/articles/italy/venice/murano-burano-and-torcello-from-venice.md",
+        "key": "tiqets-venice-aa03f4a7858b4e5ccc11",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/kqk2El4Q",
+        "label": "View Murano, Burano and Torcello 3-island tour",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-venice-b4688afc9a4bcb57ca07",
@@ -904,7 +1043,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:52.298Z"
+    "attemptedAt": "2026-12-11T23:36:52.298Z",
+    "placements": [
+      {
+        "route": "/italy/venice/doges-palace-tickets-and-tours",
+        "path": "content/articles/italy/venice/doges-palace-tickets-and-tours.md",
+        "key": "tiqets-venice-da5ecc2a7739ba4a6671",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/Wj2wqBF6",
+        "label": "Check Doge’s Palace guided tour options",
+        "context": "guided-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-venice-e24e2bb05c253588ab81",
@@ -928,7 +1078,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:52.298Z"
+    "attemptedAt": "2026-12-11T23:36:52.298Z",
+    "placements": [
+      {
+        "route": "/italy/venice/murano-burano-and-torcello-from-venice",
+        "path": "content/articles/italy/venice/murano-burano-and-torcello-from-venice.md",
+        "key": "tiqets-venice-e24e2bb05c253588ab81",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/lsA7pLv5",
+        "label": "Check Murano and Burano 2-island boat tour",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-venice-e70ca9154d609f0a6204",
@@ -976,7 +1137,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:52.298Z"
+    "attemptedAt": "2026-12-11T23:36:52.298Z",
+    "placements": [
+      {
+        "route": "/italy/venice/doges-palace-tickets-and-tours",
+        "path": "content/articles/italy/venice/doges-palace-tickets-and-tours.md",
+        "key": "tiqets-venice-ebf8a71dffd771213dde",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/lzV2OGf1",
+        "label": "View Doge’s Palace fast-track entry tickets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-venice-ee6f65fd3a39e2848470",
@@ -1024,7 +1196,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:52.298Z"
+    "attemptedAt": "2026-12-11T23:36:52.298Z",
+    "placements": [
+      {
+        "route": "/italy/venice/is-a-gondola-ride-worth-it",
+        "path": "content/articles/italy/venice/is-a-gondola-ride-worth-it.md",
+        "key": "tiqets-venice-ee7a2ca9347fba3c3bd5",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/hLW6tvbl",
+        "label": "View classic pre-booked gondola ride",
+        "context": "boat-trip"
+      }
+    ]
   },
   {
     "affiliateKey": "welcome-pickups-venice-76c2ac24e2589525c5f9",

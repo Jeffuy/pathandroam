@@ -622,6 +622,66 @@ const editorialImages = {
       modification: "Resized and converted to WebP",
     },
   },
+  "/images/venice/venice-grand-canal.webp": {
+    alt: "Late-afternoon light on the Rialto Bridge and boats moving along the Grand Canal in Venice",
+    credit: {
+      author: "kallerna",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Ponte_di_Rialto_Venice_1.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/venice/burano-canal-houses.webp": {
+    alt: "Brightly painted houses and moored boats lining a canal in Burano with the leaning campanile of San Martino behind",
+    credit: {
+      author: "Louparry at English Wikipedia",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Burano_venice_canal_houses.jpg",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/venice/st-marks-basilica.webp": {
+    alt: "West facade and five Byzantine domes of St. Mark’s Basilica seen across Piazza San Marco in Venice",
+    credit: {
+      author: "Zairon",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Venezia_Basilica_di_San_Marco_Fassade_1.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/venice/doges-palace.webp": {
+    alt: "Gothic stone arcades and patterned pink-and-white marble facade of the Doge’s Palace in Venice",
+    credit: {
+      author: "Zairon",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Venezia_Palazzo_Ducale_01.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/venice/venice-gondola.webp": {
+    alt: "Traditional Venetian gondola crossing the Grand Canal between historic palazzi in Venice",
+    credit: {
+      author: "Peter K Burian",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Gondola_on_the_Grand_Canal,_Venice,_Italy.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/venice/actv-vaporetto.webp": {
+    alt: "ACTV public vaporetto water bus crossing the Grand Canal in front of Santa Maria della Salute in Venice",
+    credit: {
+      author: "Peter K Burian",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Vaporetto,_Grand_Canal,_Venice.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
 };
 
 export function getEditorialImage(src) {
