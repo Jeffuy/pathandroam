@@ -198,6 +198,25 @@ Phase 8 adds 9 approved `GENERATED` catalog placements (Tiqets, Klook, KKday, Ki
 | [Dublin Airport to city centre](/ireland/dublin/dublin-airport-to-city-centre) | 1,354 px | 1,163 px |
 | [Wicklow and Glendalough from Dublin](/ireland/dublin/wicklow-and-glendalough-day-trip-from-dublin) (cruise-only CTA) | 7,335 px | 5,274 px |
 
+### International growth phase 9: Spain and Barcelona (Gaudí and Montserrat)
+
+- Inaugurated the [Spain country hub](/spain) and [Barcelona travel hub](/spain/barcelona) organized into Gaudí and architecture, Historic and cultural attractions, Day trips from Barcelona, and Tickets and city passes.
+- [Sagrada Família tickets and guided tours](/spain/barcelona/sagrada-familia-tickets-and-tours) documents the 2026–2027 construction status (172.5 m Tower of Jesus Christ inaugurated June 2026; Glory Facade continuing into the 2030s), compares official base (~€33.80), one-tower (~€46.80) and guided (~€73.60) tickets, and contrasts Nativity vs. Passion towers.
+- [Park Güell tickets: is it worth visiting?](/spain/barcelona/park-guell-tickets-and-tours) covers mandatory online-only Monumental Zone tickets (€18.00), resident-only morning/evening hours (*Bon Dia* / *Passi Verd*), Gaudí House Museum (~€5.50) vs. Gaudí Experience 4D cinema, and uphill transit via Bus V19/H6/D40 and Metro L3 escalators (noting the former Alfons X shuttle no longer operates).
+- [Casa Batlló vs. La Pedrera](/spain/barcelona/casa-batllo-vs-la-pedrera) compares both Passeig de Gràcia residences side by side (including why Casa Batlló's €29–€35 Blue ticket skips the rooftop while La Pedrera's €29 Essential includes the Warrior Rooftop, Whale Attic and Tenant's Apartment), with photographs of both buildings.
+- [Best Montserrat day trips from Barcelona](/spain/barcelona/montserrat-day-trips-from-barcelona) compares FGC R5 + Cremallera vs. Aeri (€15 return), Trans Montserrat (~€50) and Tot Montserrat (~€71.50 transport-and-museum pass, not a guided tour), non-EU Black Madonna sanctuary tickets, Escolania choir schedules, Sant Jeroni hiking and multi-stop Girona/Costa Brava coach trade-offs.
+- [Is the Barcelona Tourist Pass worth it?](/spain/barcelona/is-the-barcelona-tourist-pass-worth-it) provides reproducible math across 4 visitor profiles (`tests/barcelona-pass-math.test.mjs`), comparing Articket (€38), Barcelona Card, Hola Barcelona, T-casual (€13.60), T-usual (€23.80) and Tiqets digital bundles.
+
+Phase 9 adds 18 approved `GENERATED` catalog placements (Tiqets and KKday in `spain/barcelona.json`), bringing the site to 53 published articles, 9 city hubs and 3 countries (Ireland, Italy and Spain). `npm run check` passed (65 Markdown pages, 0 voice errors/warnings, 40 tests), `node scripts/affiliates/generate.mjs verify` passed, editorial integrity passed against `b5d30aa`, production HTTP audit passed 73 pages, and browser visual review passed 16 views at 390 × 844 and 1440 × 900 with third-party requests intercepted:
+
+| Guide | 390 × 844 | 1440 × 900 |
+| --- | ---: | ---: |
+| [Sagrada Família tickets and tours](/spain/barcelona/sagrada-familia-tickets-and-tours) | 1,385 px | 1,241 px |
+| [Park Güell tickets and tours](/spain/barcelona/park-guell-tickets-and-tours) | 1,350 px | 1,126 px |
+| [Casa Batlló vs. La Pedrera](/spain/barcelona/casa-batllo-vs-la-pedrera) | 1,321 px | 1,215 px |
+| [Montserrat day trips from Barcelona](/spain/barcelona/montserrat-day-trips-from-barcelona) | 1,498 px | 1,226 px |
+| [Is the Barcelona Tourist Pass worth it?](/spain/barcelona/is-the-barcelona-tourist-pass-worth-it) | 1,369 px | 1,215 px |
+
 ### Batch 1
 
 1. Where to Stay in Limerick Without a Car

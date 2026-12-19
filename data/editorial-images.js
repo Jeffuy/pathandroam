@@ -1,4 +1,74 @@
 const editorialImages = {
+  "/images/barcelona/barcelona-skyline.webp": {
+    alt: "Evening light across the rooftops and landmarks of Barcelona",
+    credit: {
+      author: "M McBey",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Evening_light_over_Barcelona.jpg",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/barcelona/sagrada-familia.webp": {
+    alt: "The towers and sculpted stone facade of the Sagrada Família in Barcelona in 2026",
+    credit: {
+      author: "ProtoplasmaKid",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      modification: "Cropped to horizontal frame, resized and converted to WebP",
+    },
+  },
+  "/images/barcelona/park-guell.webp": {
+    alt: "The mosaic terrace and pavilions of Park Güell overlooking Barcelona",
+    credit: {
+      author: "essetefano",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Parc_guell_-_panoramio.jpg",
+      license: "CC BY 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/3.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/barcelona/casa-batllo.webp": {
+    alt: "The mosaic facade and undulating stone balconies of Casa Batlló on Passeig de Gràcia",
+    credit: {
+      author: "ChristianSchd",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Casa_Batllo_Overview_Barcelona_Spain_cut.jpg",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+      modification: "Cropped to horizontal frame, resized and converted to WebP",
+    },
+  },
+  "/images/barcelona/la-pedrera.webp": {
+    alt: "The rippling limestone facade of Casa Milà (La Pedrera) on Passeig de Gràcia",
+    credit: {
+      author: "Thomas Ledl",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Casa_Mil%C3%A0,_general_view.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Cropped to horizontal frame, resized and converted to WebP",
+    },
+  },
+  "/images/barcelona/montserrat.webp": {
+    alt: "Santa Maria de Montserrat Abbey nestled beneath the serrated rock peaks of Catalonia",
+    credit: {
+      author: "Bernard Gagnon",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Abbey_of_Montserrat_02.jpg",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/barcelona/barcelona-gothic.webp": {
+    alt: "Palm trees, stone arches and streetlamps in Plaça Reial near Barcelona’s Gothic Quarter",
+    credit: {
+      author: "Mac9",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Barcellona_Pla%C3%A7a_Reial.jpg",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+      modification: "Cropped to horizontal frame, resized and converted to WebP",
+    },
+  },
   "/images/dublin/river-liffey.webp": {
     alt: "Bridges and quays along the River Liffey in central Dublin",
     credit: {

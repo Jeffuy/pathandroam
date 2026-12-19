@@ -50,7 +50,18 @@
     "priority": "secondary",
     "notes": "First-party KKday product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:45:35.271Z"
+    "attemptedAt": "2026-12-12T04:45:35.271Z",
+    "placements": [
+      {
+        "route": "/spain/barcelona/montserrat-day-trips-from-barcelona",
+        "path": "content/articles/spain/barcelona/montserrat-day-trips-from-barcelona.md",
+        "key": "kkday-barcelona-361c67469ba6d44f15c1",
+        "provider": "kkday",
+        "url": "https://kkday.tpx.lv/E7DYflWK",
+        "label": "View Montserrat, Girona & Costa Brava coach tour on KKday",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "kkday-barcelona-ee733de6831e9bb04ae1",
@@ -251,7 +262,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:07.284Z"
+    "attemptedAt": "2026-12-11T23:37:07.284Z",
+    "placements": [
+      {
+        "route": "/spain/barcelona/is-the-barcelona-tourist-pass-worth-it",
+        "path": "content/articles/spain/barcelona/is-the-barcelona-tourist-pass-worth-it.md",
+        "key": "tiqets-barcelona-133d7818b127b0bea178",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/5xBgbHhs",
+        "label": "Check City Tour Barcelona Hop-on Hop-off Bus on Tiqets",
+        "context": "transport"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-barcelona-2035b4e9087c82506b38",
@@ -299,7 +321,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:07.284Z"
+    "attemptedAt": "2026-12-11T23:37:07.284Z",
+    "placements": [
+      {
+        "route": "/spain/barcelona/casa-batllo-vs-la-pedrera",
+        "path": "content/articles/spain/barcelona/casa-batllo-vs-la-pedrera.md",
+        "key": "tiqets-barcelona-30def395ae5f00d15189",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/DKHIyexG",
+        "label": "View La Pedrera Guided Night Tour on Tiqets",
+        "context": "tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-barcelona-38ca7ef192845081de8b",
@@ -347,7 +380,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:09.173Z"
+    "attemptedAt": "2026-12-11T23:37:09.173Z",
+    "placements": [
+      {
+        "route": "/spain/barcelona/is-the-barcelona-tourist-pass-worth-it",
+        "path": "content/articles/spain/barcelona/is-the-barcelona-tourist-pass-worth-it.md",
+        "key": "tiqets-barcelona-411d27f11f1d7be6548a",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/61ZwwYzc",
+        "label": "View The Barcelona Pass digital bundle on Tiqets",
+        "context": "tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-barcelona-42948b5627a912a4b7b2",
@@ -395,7 +439,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:09.173Z"
+    "attemptedAt": "2026-12-11T23:37:09.173Z",
+    "placements": [
+      {
+        "route": "/spain/barcelona/is-the-barcelona-tourist-pass-worth-it",
+        "path": "content/articles/spain/barcelona/is-the-barcelona-tourist-pass-worth-it.md",
+        "key": "tiqets-barcelona-499d06493067b631bd77",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/1eDAKnt7",
+        "label": "View Barcelona Essentials Pass + Transport on Tiqets",
+        "context": "tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-barcelona-53dbc4d3d0ce4d434275",
@@ -491,7 +546,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:09.173Z"
+    "attemptedAt": "2026-12-11T23:37:09.173Z",
+    "placements": [
+      {
+        "route": "/spain/barcelona/casa-batllo-vs-la-pedrera",
+        "path": "content/articles/spain/barcelona/casa-batllo-vs-la-pedrera.md",
+        "key": "tiqets-barcelona-658b8484aeb4671a4dd7",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/bdYgaiZP",
+        "label": "Check Casa Batlló entry tickets on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-barcelona-7343a32ff5c462b66847",
@@ -611,7 +677,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:11.456Z"
+    "attemptedAt": "2026-12-11T23:37:11.456Z",
+    "placements": [
+      {
+        "route": "/spain/barcelona/casa-batllo-vs-la-pedrera",
+        "path": "content/articles/spain/barcelona/casa-batllo-vs-la-pedrera.md",
+        "key": "tiqets-barcelona-7fbc1594eb0bcedb04dc",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/Q2aOOHOS",
+        "label": "Check 3 Houses of Gaudí bundle on Tiqets",
+        "context": "tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-barcelona-824d26e8f01f11f61850",
@@ -635,7 +712,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:11.456Z"
+    "attemptedAt": "2026-12-11T23:37:11.456Z",
+    "placements": [
+      {
+        "route": "/spain/barcelona/park-guell-tickets-and-tours",
+        "path": "content/articles/spain/barcelona/park-guell-tickets-and-tours.md",
+        "key": "tiqets-barcelona-824d26e8f01f11f61850",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/UXB7RQZl",
+        "label": "Check Park Güell + Gaudí Experience 4D combo on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-barcelona-836f5f4e90c5e0be2a13",
@@ -659,7 +747,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:11.456Z"
+    "attemptedAt": "2026-12-11T23:37:11.456Z",
+    "placements": [
+      {
+        "route": "/spain/barcelona/sagrada-familia-tickets-and-tours",
+        "path": "content/articles/spain/barcelona/sagrada-familia-tickets-and-tours.md",
+        "key": "tiqets-barcelona-836f5f4e90c5e0be2a13",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/N4Z84Agd",
+        "label": "Check Sagrada Família ticket + optional tower on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-barcelona-840b283e8f36fffa3927",
@@ -731,7 +830,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:11.456Z"
+    "attemptedAt": "2026-12-11T23:37:11.456Z",
+    "placements": [
+      {
+        "route": "/spain/barcelona/casa-batllo-vs-la-pedrera",
+        "path": "content/articles/spain/barcelona/casa-batllo-vs-la-pedrera.md",
+        "key": "tiqets-barcelona-8deb8aacce25943b00f9",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/6kNRDelN",
+        "label": "View Casa Batlló evening ticket on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-barcelona-8fc69ca9890cc2fe1bfa",
@@ -781,7 +891,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:11.456Z"
+    "attemptedAt": "2026-12-11T23:37:11.456Z",
+    "placements": [
+      {
+        "route": "/spain/barcelona/is-the-barcelona-tourist-pass-worth-it",
+        "path": "content/articles/spain/barcelona/is-the-barcelona-tourist-pass-worth-it.md",
+        "key": "tiqets-barcelona-9427f3a19de795763cbb",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/HKLFsgvx",
+        "label": "Check Articket Barcelona (6 art museums, €38) on Tiqets",
+        "context": "ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-barcelona-9492a937f4c8572cdfe8",
@@ -855,7 +976,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:11.456Z"
+    "attemptedAt": "2026-12-11T23:37:11.456Z",
+    "placements": [
+      {
+        "route": "/spain/barcelona/montserrat-day-trips-from-barcelona",
+        "path": "content/articles/spain/barcelona/montserrat-day-trips-from-barcelona.md",
+        "key": "tiqets-barcelona-a5eed787c192527b5091",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/22R4RUJR",
+        "label": "Check Tot Montserrat transport & museum card on Tiqets",
+        "context": "transport"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-barcelona-ab98187c12fb807ce71c",
@@ -879,7 +1011,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:13.169Z"
+    "attemptedAt": "2026-12-11T23:37:13.169Z",
+    "placements": [
+      {
+        "route": "/spain/barcelona/casa-batllo-vs-la-pedrera",
+        "path": "content/articles/spain/barcelona/casa-batllo-vs-la-pedrera.md",
+        "key": "tiqets-barcelona-ab98187c12fb807ce71c",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/zaKLwnEp",
+        "label": "Check La Pedrera (Casa Milà) Essential ticket on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-barcelona-ad17b38553824b162cb8",
@@ -929,7 +1072,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:13.169Z"
+    "attemptedAt": "2026-12-11T23:37:13.169Z",
+    "placements": [
+      {
+        "route": "/spain/barcelona/park-guell-tickets-and-tours",
+        "path": "content/articles/spain/barcelona/park-guell-tickets-and-tours.md",
+        "key": "tiqets-barcelona-bc973e153985a20fd21f",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/yqslzH6X",
+        "label": "Check Park Güell ticket + audio guide on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-barcelona-c825b869b9b24b85a8b5",
@@ -953,7 +1107,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:13.169Z"
+    "attemptedAt": "2026-12-11T23:37:13.169Z",
+    "placements": [
+      {
+        "route": "/spain/barcelona/sagrada-familia-tickets-and-tours",
+        "path": "content/articles/spain/barcelona/sagrada-familia-tickets-and-tours.md",
+        "key": "tiqets-barcelona-c825b869b9b24b85a8b5",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/rbeeNRSK",
+        "label": "View Sagrada Família guided tour on Tiqets",
+        "context": "tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-barcelona-ce49e1291fb258c75b90",
@@ -1003,7 +1168,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:13.169Z"
+    "attemptedAt": "2026-12-11T23:37:13.169Z",
+    "placements": [
+      {
+        "route": "/spain/barcelona/park-guell-tickets-and-tours",
+        "path": "content/articles/spain/barcelona/park-guell-tickets-and-tours.md",
+        "key": "tiqets-barcelona-d42da6662b5056ef9a68",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/RkfuOlUT",
+        "label": "View Park Güell guided tour on Tiqets",
+        "context": "tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-barcelona-db4e7097fe37d200b06d",
@@ -1127,7 +1303,27 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:13.169Z"
+    "attemptedAt": "2026-12-11T23:37:13.169Z",
+    "placements": [
+      {
+        "route": "/spain/barcelona/sagrada-familia-tickets-and-tours",
+        "path": "content/articles/spain/barcelona/sagrada-familia-tickets-and-tours.md",
+        "key": "tiqets-barcelona-e76044c54eda9b15b5d4",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/pIhTJ5kO",
+        "label": "Check The Gaudí Bundle (Sagrada Família + Park Güell) on Tiqets",
+        "context": "tour"
+      },
+      {
+        "route": "/spain/barcelona/is-the-barcelona-tourist-pass-worth-it",
+        "path": "content/articles/spain/barcelona/is-the-barcelona-tourist-pass-worth-it.md",
+        "key": "tiqets-barcelona-e76044c54eda9b15b5d4",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/pIhTJ5kO",
+        "label": "Check The Gaudí Bundle (Sagrada Família + Park Güell) on Tiqets",
+        "context": "tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-barcelona-f771fc6603cf0f98b7eb",
