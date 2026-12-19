@@ -1,7 +1,7 @@
 ---
-title: "Ireland Travel Planning: Limerick, Galway and Killarney"
+title: "Ireland Travel Guide: Dublin, Galway & the West"
 slug: ireland
-description: Plan a car-free trip in western Ireland. Compare Limerick, Galway and Killarney as bases for walking days, airport arrivals and trips along the Wild Atlantic Way.
+description: Plan a car-free trip in Ireland. Compare Dublin, Galway, Limerick and Killarney as bases for historic walks, airport arrivals and the Wild Atlantic Way.
 country: Ireland
 city:
 region: Europe
@@ -21,6 +21,7 @@ affiliateDisclosure: false
 affiliateKeys: []
 heroIllustrative: true
 relatedRoutes:
+  - /ireland/dublin
   - /ireland/limerick
   - /ireland/galway
   - /ireland/killarney
@@ -28,9 +29,11 @@ relatedRoutes:
 sources: []
 ---
 
-## Choose between Limerick, Galway and Killarney
+## Choose between Dublin, Limerick, Galway and Killarney
 
-In Limerick you can spend a day by the Shannon and get a direct bus out to Adare or Bunratty. Galway puts you on the bay, with ferries towards the Aran Islands and roads into Connemara. Killarney sits right against its national park lakes and cuts hours off the drive onto the Ring of Kerry and the Dingle Peninsula. All three work on foot once you arrive. Choose by what you want to reach on your days away from town.
+Dublin is Ireland's main arrival city, pairing Georgian streets, Trinity College and the Liberties with easy escapes into the Wicklow Mountains. In Limerick you can spend a day by the Shannon and get a direct bus out to Adare or Bunratty. Galway puts you on the bay, with ferries towards the Aran Islands and roads into Connemara. Killarney sits right against its national park lakes and cuts hours off the drive onto the Ring of Kerry and the Dingle Peninsula. All four work on foot once you arrive. Choose by what you want to reach on your days away from town.
+
+The [Dublin travel guide](/ireland/dublin) covers airport arrivals, Trinity College, St. James's Gate, Wicklow and west-coast excursions from the capital.
 
 The [Limerick city guide](/ireland/limerick) starts at the river and shows how to fit the market and the medieval streets around it.
 
@@ -42,7 +45,7 @@ The [Killarney travel guide](/ireland/killarney) covers using the town as a car-
 
 Arriving through Shannon? My [Shannon Airport to Limerick guide](/ireland/limerick/shannon-airport-to-limerick) compares buses, taxis and transfers, including what to check if your flight arrives late. Heading north instead? [Shannon Airport to Galway](/ireland/galway/shannon-airport-to-galway) covers the direct Expressway coach and the options for a late arrival.
 
-Landing in Dublin instead of the west coast? Compare direct intercity coaches, the bus-and-rail connection via Heuston Station and private transfers in [Dublin Airport to Galway](/ireland/galway/dublin-airport-to-galway) and [Dublin Airport to Limerick](/ireland/limerick/dublin-airport-to-limerick).
+Landing in Dublin? Use [Dublin Airport to city centre](/ireland/dublin/dublin-airport-to-city-centre) if you are staying in the capital, or compare direct intercity coaches, the bus-and-rail connection via Heuston Station and private transfers in [Dublin Airport to Galway](/ireland/galway/dublin-airport-to-galway) and [Dublin Airport to Limerick](/ireland/limerick/dublin-airport-to-limerick).
 
 For the rest of the stay, [getting around Limerick without a car](/ireland/limerick/limerick-without-a-car) covers walking, local buses and the limits of using the city as a base. Being able to walk around the centre does not make every trip into the countryside equally straightforward.
 

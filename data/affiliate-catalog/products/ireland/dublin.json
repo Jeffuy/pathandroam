@@ -258,7 +258,18 @@
     "priority": "primary",
     "notes": "Airport-origin or named market booking search. Select the destination and pickup details when quoting.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:45:46.327Z"
+    "attemptedAt": "2026-12-12T04:45:46.327Z",
+    "placements": [
+      {
+        "route": "/ireland/dublin/dublin-airport-to-city-centre",
+        "path": "content/articles/ireland/dublin/dublin-airport-to-city-centre.md",
+        "key": "kiwitaxi-dublin-a18c1b56b4670501ee0f",
+        "provider": "kiwitaxi",
+        "url": "https://kiwitaxi.tpx.lv/OkVqut2a",
+        "label": "Check fixed-fare Dublin Airport transfer on Kiwitaxi",
+        "context": "airport-transfer"
+      }
+    ]
   },
   {
     "affiliateKey": "kiwitaxi-dublin-d46433e0f25ece6243ea",
@@ -322,7 +333,18 @@
     "priority": "primary",
     "notes": "First-party KKday product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:45:27.779Z"
+    "attemptedAt": "2026-12-12T04:45:27.779Z",
+    "placements": [
+      {
+        "route": "/ireland/dublin/cliffs-of-moher-tours-from-dublin",
+        "path": "content/articles/ireland/dublin/cliffs-of-moher-tours-from-dublin.md",
+        "key": "kkday-dublin-27e14eab99ffc276c2b4",
+        "provider": "kkday",
+        "url": "https://kkday.tpx.lv/5g2KFgnw",
+        "label": "View Cliffs, Aillwee Cave & Boat Cruise tour on KKday",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "kkday-dublin-5b7ff91007f4c46e4f98",
@@ -421,7 +443,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:41:49.748Z"
+    "attemptedAt": "2026-12-11T23:41:49.748Z",
+    "placements": [
+      {
+        "route": "/ireland/dublin/cliffs-of-moher-tours-from-dublin",
+        "path": "content/articles/ireland/dublin/cliffs-of-moher-tours-from-dublin.md",
+        "key": "kkday-dublin-d01c05e3c5517756d9b3",
+        "provider": "kkday",
+        "url": "https://kkday.tpx.lv/VVhPZOi6",
+        "label": "View Private Cliffs of Moher tour from Dublin on KKday",
+        "context": "private-day-trip"
+      }
+    ]
   },
   {
     "affiliateKey": "kkday-dublin-f65caf3ab3b67bf11c7d",
@@ -471,7 +504,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:34:42.084Z"
+    "attemptedAt": "2026-12-11T23:34:42.084Z",
+    "placements": [
+      {
+        "route": "/ireland/dublin/wicklow-and-glendalough-day-trip-from-dublin",
+        "path": "content/articles/ireland/dublin/wicklow-and-glendalough-day-trip-from-dublin.md",
+        "key": "klook-dublin-03d6ba87631d9741ad86",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/1LUoOfUu",
+        "label": "View Wicklow & Glendalough cruise shore excursion on Klook",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "klook-dublin-5bbdf4ae37c5b0fc93cc",
@@ -593,7 +637,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:34:42.084Z"
+    "attemptedAt": "2026-12-11T23:34:42.084Z",
+    "placements": [
+      {
+        "route": "/ireland/dublin/cliffs-of-moher-tours-from-dublin",
+        "path": "content/articles/ireland/dublin/cliffs-of-moher-tours-from-dublin.md",
+        "key": "klook-dublin-f00b031944965594d4e3",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/y98PJfbs",
+        "label": "View Cliffs, Burren & Galway coach tour on Klook",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "priority-pass-dublin-aacdd543cd8245fb9b07",
@@ -735,7 +790,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:34:58.711Z"
+    "attemptedAt": "2026-12-11T23:34:58.711Z",
+    "placements": [
+      {
+        "route": "/ireland/dublin/guinness-storehouse-tickets-and-tours",
+        "path": "content/articles/ireland/dublin/guinness-storehouse-tickets-and-tours.md",
+        "key": "tiqets-dublin-6301a91d40fb6f432438",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/LYj7eK7A",
+        "label": "Check Guinness Storehouse entry ticket + drink on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-dublin-71cb413556ffb17ed2fd",
@@ -855,7 +921,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:35:00.419Z"
+    "attemptedAt": "2026-12-11T23:35:00.419Z",
+    "placements": [
+      {
+        "route": "/ireland/dublin/guinness-storehouse-tickets-and-tours",
+        "path": "content/articles/ireland/dublin/guinness-storehouse-tickets-and-tours.md",
+        "key": "tiqets-dublin-ad405ec0bc1b59883bd6",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/P49y2FZi",
+        "label": "View Guinness Storehouse & Jameson Distillery guided combo on Tiqets",
+        "context": "tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-dublin-afa0a1ade913cbd97fdc",
@@ -955,7 +1032,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:35:00.419Z"
+    "attemptedAt": "2026-12-11T23:35:00.419Z",
+    "placements": [
+      {
+        "route": "/ireland/dublin/book-of-kells-and-trinity-college-tours",
+        "path": "content/articles/ireland/dublin/book-of-kells-and-trinity-college-tours.md",
+        "key": "tiqets-dublin-bf2fa8156d5fcaf7766b",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/YdWo7SMR",
+        "label": "View Early Access Book of Kells & Dublin Castle tour on Tiqets",
+        "context": "tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-dublin-c04ad7ff25602ad540e4",
@@ -1203,6 +1291,17 @@
     "priority": "primary",
     "notes": "Airport-origin or named market booking search. Select the destination and pickup details when quoting.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:47:27.647Z"
+    "attemptedAt": "2026-12-12T04:47:27.647Z",
+    "placements": [
+      {
+        "route": "/ireland/dublin/dublin-airport-to-city-centre",
+        "path": "content/articles/ireland/dublin/dublin-airport-to-city-centre.md",
+        "key": "welcome-pickups-dublin-4c2eca974139907c628c",
+        "provider": "welcomepickups",
+        "url": "https://tpx.lv/ELx3IvJS",
+        "label": "Check Dublin Airport meet-and-greet transfer on Welcome Pickups",
+        "context": "airport-transfer"
+      }
+    ]
   }
 ]

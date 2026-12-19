@@ -36,3 +36,16 @@ test("Dublin Airport to Limerick reproducible per-passenger totals match publish
     assert.equal(Number((pax * (busSeparate + railLow)).toFixed(2)), expectedRailSep);
   }
 });
+
+test("Dublin Airport to City Centre reproducible per-passenger totals match published table", () => {
+  const leapBus = 2;
+  const expressCoach = 9;
+  for (const [pax, expectedLeap, expectedExpress] of [
+    [1, 2, 9],
+    [2, 4, 18],
+    [4, 8, 36],
+  ]) {
+    assert.equal(pax * leapBus, expectedLeap);
+    assert.equal(pax * expressCoach, expectedExpress);
+  }
+});

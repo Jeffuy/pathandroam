@@ -1,4 +1,64 @@
 const editorialImages = {
+  "/images/dublin/river-liffey.webp": {
+    alt: "Bridges and quays along the River Liffey in central Dublin",
+    credit: {
+      author: "Deitel55",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:LiffeyRailwayBridge.JPG",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/dublin/guinness-storehouse.webp": {
+    alt: "The brick facade of the Guinness Storehouse at St. James’s Gate in Dublin",
+    credit: {
+      author: "Dieglop",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Dublin_-_Guinness_Storehouse_-_20160507154420.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/dublin/trinity-college.webp": {
+    alt: "Front Square and the historic stone buildings of Trinity College Dublin",
+    credit: {
+      author: "Adam McGrath",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Front_Square_of_Trinity_College_Dublin.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/dublin/cliffs-of-moher-dublin.webp": {
+    alt: "The Atlantic cliff line of the Cliffs of Moher in County Clare",
+    credit: {
+      author: "Berthold Werner",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Ireland_Cliffs_of_Moher_BW_2025-09-11_13-46-22.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/dublin/glendalough.webp": {
+    alt: "The glacial valley and monastic landscape of Glendalough in County Wicklow",
+    credit: {
+      author: "Oliver Gargan",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:County_Wicklow_-_Glendalough_-_20190219011241.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/dublin/dublin-airport.webp": {
+    alt: "Terminal 2 exterior at Dublin Airport, Ireland’s main international gateway",
+    credit: {
+      author: "瑞丽江的河水",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Dublin_Airport_Terminal_2_-_2024-05-18.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
   "/images/killarney/ross-castle.webp": {
     alt: "Ross Castle on the edge of Lough Leane in Killarney National Park",
     credit: {

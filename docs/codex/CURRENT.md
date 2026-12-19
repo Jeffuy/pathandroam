@@ -179,6 +179,25 @@ Phase 7 adds 6 approved `GENERATED` catalog placements (Klook, KKday and Kiwitax
 | [Dublin Airport to Galway](/ireland/galway/dublin-airport-to-galway) | 1,345 px | 1,127 px |
 | [Dublin Airport to Limerick](/ireland/limerick/dublin-airport-to-limerick) | 1,297 px | 1,093 px |
 
+### International growth phase 8: Dublin
+
+- Inaugurated the [Dublin travel hub](/ireland/dublin) organized into Historic and cultural attractions, Guinness and Dublin's heritage, Day trips from Dublin, Wicklow and the Irish countryside, and Airport and transport, and updated the [Ireland hub](/ireland) to cover Dublin alongside Galway, Limerick and Killarney.
+- [Guinness Storehouse tickets: is it worth visiting?](/ireland/dublin/guinness-storehouse-tickets-and-tours) separates the 1904 seven-floor exhibition and Gravity Bar (Guinness, Guinness 0.0 or soft drink from €24) from active working-brewery tours, compares official upgrades (STOUTie €32, Academy €36, Home of Guinness €48–€49+) and presents the Guinness + Jameson guided combo as a distinct dual-venue outing.
+- [Book of Kells and Trinity College tours](/ireland/dublin/book-of-kells-and-trinity-college-tours) explains the Old Library Redevelopment Project accurately (most Long Room shelves temporarily emptied for conservation, *Gaia* sculpture hanging in the hall, Red Pavilion digital venue, planned late-2027 closure milestone), compares free campus access and official Visit Trinity tickets (€19–€25) with the combined Book of Kells & Dublin Castle guided tour.
+- [Best Cliffs of Moher tours from Dublin](/ireland/dublin/cliffs-of-moher-tours-from-dublin) compares classic Burren + Galway coaches, seasonal Doolin boat-cruise + Aillwee Cave itineraries (March/April–Oct/Nov) and private tours, documents the 2026–2027 Cliffs of Moher Coastal Walk closures (Visitor Centre paths open; full trail not expected until 2028) and cross-links all west-coast guides.
+- [Wicklow and Glendalough from Dublin](/ireland/dublin/wicklow-and-glendalough-day-trip-from-dublin) provides an independent car-free guide via St. Kevin's Bus (€14 single / €23 return), free Monastic City grounds vs. €5 OPW Visitor Centre, NPWS walking loops (Green Road, 6 km Spinc, 9 km White Route) and Powerscourt limits, reserving the cruise shore-excursion affiliate exclusively for cruise-ship passengers.
+- [Dublin Airport to city centre](/ireland/dublin/dublin-airport-to-city-centre) compares Dublin Express (782/784, from €9), 24/7 Aircoach 700, Dublin Bus 16/41 (€2.00 TFI 90-minute Leap Card fare), official taxis and fixed-fare transfers (Kiwitaxi and Welcome Pickups) by neighbourhood with reproducible 1-, 2- and 4-traveller math (`tests/ireland-transport-math.test.mjs`) and confirms MetroLink is still in pre-construction development.
+
+Phase 8 adds 9 approved `GENERATED` catalog placements (Tiqets, Klook, KKday, Kiwitaxi and Welcome Pickups in `dublin.json`), bringing the site to 48 published articles and 8 city hubs. `npm run check` passed (58 Markdown pages, 0 voice errors/warnings, 38 tests), `node scripts/affiliates/generate.mjs verify` passed, editorial integrity passed against `b2a10c7` (allowing the Ireland hub title/description update), production HTTP audit passed 66 pages, and browser visual review passed 16 views at 390 × 844 and 1440 × 900 with third-party requests intercepted:
+
+| Guide | 390 × 844 | 1440 × 900 |
+| --- | ---: | ---: |
+| [Guinness Storehouse tickets](/ireland/dublin/guinness-storehouse-tickets-and-tours) | 1,342 px | 1,093 px |
+| [Book of Kells and Trinity College tours](/ireland/dublin/book-of-kells-and-trinity-college-tours) | 1,381 px | 1,226 px |
+| [Best Cliffs of Moher tours from Dublin](/ireland/dublin/cliffs-of-moher-tours-from-dublin) | 1,359 px | 1,225 px |
+| [Dublin Airport to city centre](/ireland/dublin/dublin-airport-to-city-centre) | 1,354 px | 1,163 px |
+| [Wicklow and Glendalough from Dublin](/ireland/dublin/wicklow-and-glendalough-day-trip-from-dublin) (cruise-only CTA) | 7,335 px | 5,274 px |
+
 ### Batch 1
 
 1. Where to Stay in Limerick Without a Car
