@@ -502,7 +502,18 @@
     "priority": "primary",
     "notes": "First-party KKday product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:45:27.779Z"
+    "attemptedAt": "2026-12-12T04:45:27.779Z",
+    "placements": [
+      {
+        "route": "/ireland/killarney/ring-of-kerry-tours-from-killarney",
+        "path": "content/articles/ireland/killarney/ring-of-kerry-tours-from-killarney.md",
+        "key": "kkday-killarney-2bbd11e54fc6d7168c01",
+        "provider": "kkday",
+        "url": "https://kkday.tpx.lv/OZuE6SjX",
+        "label": "View Ring of Kerry bus tour on KKday",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "kkday-killarney-7099b9a9dc589610dd04",
@@ -580,7 +591,18 @@
     "priority": "primary",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:39:32.327Z"
+    "attemptedAt": "2026-12-11T23:39:32.327Z",
+    "placements": [
+      {
+        "route": "/ireland/killarney/dingle-peninsula-tours-from-killarney",
+        "path": "content/articles/ireland/killarney/dingle-peninsula-tours-from-killarney.md",
+        "key": "klook-killarney-ab35353ba85f417531d3",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/veWPG7Ra",
+        "label": "View Dingle Peninsula tour on Klook",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "klook-killarney-ee15b7a375427da3b656",
@@ -607,7 +629,18 @@
     "priority": "primary",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:34:42.084Z"
+    "attemptedAt": "2026-12-11T23:34:42.084Z",
+    "placements": [
+      {
+        "route": "/ireland/killarney/ring-of-kerry-tours-from-killarney",
+        "path": "content/articles/ireland/killarney/ring-of-kerry-tours-from-killarney.md",
+        "key": "klook-killarney-ee15b7a375427da3b656",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/BN4EuIQy",
+        "label": "View Ring of Kerry tour on Klook",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "viator-killarney-5628a1181ef0f3d36f20",

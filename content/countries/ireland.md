@@ -1,7 +1,7 @@
 ---
-title: "Ireland Travel Planning: Limerick and Galway"
+title: "Ireland Travel Planning: Limerick, Galway and Killarney"
 slug: ireland
-description: Plan a car-free trip in western Ireland. Compare Limerick and Galway as bases for walking days, Shannon Airport arrivals and trips to the coast and countryside.
+description: Plan a car-free trip in western Ireland. Compare Limerick, Galway and Killarney as bases for walking days, airport arrivals and trips along the Wild Atlantic Way.
 country: Ireland
 city:
 region: Europe
@@ -10,7 +10,7 @@ primaryKeyword: ireland travel guide
 secondaryKeywords:
   - ireland trip planning
 publishedAt: 2026-08-07
-updatedAt: 2026-12-11
+updatedAt: 2026-12-18
 author: mara-vale
 heroImage: /images/destinations/ireland-coast-placeholder.webp
 heroAlt: Illustrative green coastal landscape with a winding road
@@ -23,23 +23,26 @@ heroIllustrative: true
 relatedRoutes:
   - /ireland/limerick
   - /ireland/galway
+  - /ireland/killarney
   - /ireland/limerick/limerick-without-a-car
 sources: []
 ---
 
-## Choose between Limerick and Galway
+## Choose between Limerick, Galway and Killarney
 
-In Limerick you can spend a day by the Shannon and get a direct bus out to Adare or Bunratty. Galway puts you on the bay, with ferries towards the Aran Islands and roads into Connemara. Both make good bases on foot. Choose by what you want to get to on your days away from town.
+In Limerick you can spend a day by the Shannon and get a direct bus out to Adare or Bunratty. Galway puts you on the bay, with ferries towards the Aran Islands and roads into Connemara. Killarney sits right against its national park lakes and cuts hours off the drive onto the Ring of Kerry and the Dingle Peninsula. All three work on foot once you arrive. Choose by what you want to reach on your days away from town.
 
 The [Limerick city guide](/ireland/limerick) starts at the river and shows how to fit the market and the medieval streets around it.
 
-The [Galway travel guide](/ireland/galway) follows the centre down to the waterfront and out towards Salthill. Its [car-free day trips](/ireland/galway/best-day-trips-from-galway-without-a-car) range from an afternoon in Athenry to a full day out on an Aran island.
+The [Galway travel guide](/ireland/galway) follows the centre down to the waterfront and out towards Salthill. Its [car-free day trips](/ireland/galway/best-day-trips-from-galway-without-a-car) range from an afternoon in Athenry to a full day out on an [Aran island](/ireland/galway/aran-islands-day-trip-from-galway).
+
+The [Killarney travel guide](/ireland/killarney) covers using the town as a car-free base for Killarney National Park, [Ring of Kerry tours](/ireland/killarney/ring-of-kerry-tours-from-killarney) and [Dingle Peninsula tours](/ireland/killarney/dingle-peninsula-tours-from-killarney).
 
 ## Sort out the airport journey first
 
-Arriving through Shannon? My [Shannon Airport to Limerick guide](/ireland/limerick/shannon-airport-to-limerick) compares buses, taxis and transfers, including what to check if your flight arrives late. I would settle that part before deciding where to stay, especially if the onward bus or walk with luggage matters to you.
+Arriving through Shannon? My [Shannon Airport to Limerick guide](/ireland/limerick/shannon-airport-to-limerick) compares buses, taxis and transfers, including what to check if your flight arrives late. Heading north instead? [Shannon Airport to Galway](/ireland/galway/shannon-airport-to-galway) covers the direct Expressway coach and the options for a late arrival.
 
-Heading north instead? [Shannon Airport to Galway](/ireland/galway/shannon-airport-to-galway) covers the direct Expressway coach and the options for a late arrival.
+Landing in Dublin instead of the west coast? Compare direct intercity coaches, the bus-and-rail connection via Heuston Station and private transfers in [Dublin Airport to Galway](/ireland/galway/dublin-airport-to-galway) and [Dublin Airport to Limerick](/ireland/limerick/dublin-airport-to-limerick).
 
 For the rest of the stay, [getting around Limerick without a car](/ireland/limerick/limerick-without-a-car) covers walking, local buses and the limits of using the city as a base. Being able to walk around the centre does not make every trip into the countryside equally straightforward.
 

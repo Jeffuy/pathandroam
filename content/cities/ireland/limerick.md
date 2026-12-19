@@ -14,7 +14,7 @@ secondaryKeywords:
   - limerick itinerary
   - limerick transport
 publishedAt: 2026-08-08
-updatedAt: 2026-10-28
+updatedAt: 2026-12-18
 author: mara-vale
 heroImage: /images/limerick/river-shannon.webp
 heroAlt: River Shannon in Limerick, Ireland
@@ -26,6 +26,7 @@ affiliateDisclosure: false
 affiliateKeys: []
 relatedRoutes:
   - /ireland
+  - /ireland/limerick/dublin-airport-to-limerick
   - /ireland/limerick/best-day-trips-from-limerick-without-a-car
   - /ireland/limerick/limerick-without-a-car
   - /ireland/limerick/one-day-itinerary
@@ -104,7 +105,7 @@ Walking connects the riverfront, Medieval Quarter, O'Connell Street, the Milk Ma
 
 Buses are more useful for places farther from the centre, including the University of Limerick and Castletroy. Colbert Station is centrally located and brings the main bus and rail services together in one practical arrival point.
 
-Route 343 links Shannon Airport with Limerick and Colbert Station. The [airport transport guide](/ireland/limerick/shannon-airport-to-limerick) explains what to check when comparing the bus, a taxi and a transfer, including late arrivals.
+Route 343 links Shannon Airport with Limerick and Colbert Station. The [Shannon Airport transport guide](/ireland/limerick/shannon-airport-to-limerick) explains what to check when comparing the bus, a taxi and a transfer, including late arrivals. If you are flying into Dublin instead, [Dublin Airport to Limerick](/ireland/limerick/dublin-airport-to-limerick) compares direct coaches to Arthur's Quay and Castletroy, the bus-and-rail route via Heuston Station and private transfers.
 
 After late music or dinner, check the last useful bus rather than assume the daytime plan still works. A taxi may be the simpler return if services have finished. The [car-free planning guide](/ireland/limerick/limerick-without-a-car) goes into the wider transport choices.
 

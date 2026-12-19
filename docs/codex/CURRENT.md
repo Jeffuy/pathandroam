@@ -160,6 +160,25 @@ Phase 6 adds 17 approved catalog placements (15 distinct `GENERATED` Tiqets prod
 - Controlled lab impact (Config C without Drive vs Config A `beforeInteractive`): mobile TBT −218.1 ms (−44.7%), mobile JS execution −261.7 ms (−43.9%), mobile long tasks −64.3%, external requests −15.0/page (−98.7%), external transfer −86.7 KB/page (−100%), and `config is not valid` console errors eliminated.
 - Post-change monitoring baseline (recorded 2026-12-18 / 2026-12-19 UTC, pre-change commit `53e4a98`): compare Search Console (impressions, organic clicks, CTR, average position, indexed pages), Core Web Vitals field data, GA4 `affiliate_click` / `affiliate_impression`, and Travelpayouts bookings/commissions at +7, +14 and +28 days, accounting for content growth, page age, seasonality and Search Console lag.
 
+### International growth phase 7: Ireland, Killarney and the Wild Atlantic Way
+
+- Inaugurated the [Killarney travel hub](/ireland/killarney) as a car-free County Kerry base for Killarney National Park, the Ring of Kerry and the Dingle Peninsula, and updated the [Ireland](/ireland), [Galway](/ireland/galway) and [Limerick](/ireland/limerick) hubs with the new routes.
+- [Best Ring of Kerry tours from Killarney](/ireland/killarney/ring-of-kerry-tours-from-killarney) compares full-day anti-clockwise N70 coach loops (Klook and KKday) against the narrow Skellig Ring coach restriction and rural public bus limits, cross-linked with the longer Limerick departure.
+- [Best Dingle Peninsula tours from Killarney](/ireland/killarney/dingle-peninsula-tours-from-killarney) covers Inch Beach, Slea Head Drive, Dunquin and Dingle Town, separating Blasket Islands coastal viewpoints from seasonal boat landings and comparing Dingle directly with the Ring of Kerry.
+- [Aran Islands day trip from Galway](/ireland/galway/aran-islands-day-trip-from-galway) compares the year-round Rossaveel ferry (+ €10 Victoria Place shuttle), seasonal Galway City Docks and Doolin ferries, Inis Mór / Inis Meáin / Inis Oírr trade-offs, Dún Aonghasa (€5 OPW) and the combined Inis Mór + Cliffs of Moher cruise excursion.
+- [Dublin Airport to Galway](/ireland/galway/dublin-airport-to-galway) compares direct Citylink 760/761 coaches (~2h 30m, €24–€27) with Dublin Express 782 + Irish Rail via Heuston Station (no direct airport train) and per-vehicle Kiwitaxi private transfers, with reproducible 1-, 2- and 4-traveller math (`tests/ireland-transport-math.test.mjs`).
+- [Dublin Airport to Limerick](/ireland/limerick/dublin-airport-to-limerick) differentiates Arthur's Quay city-centre coaches (Citylink 712/712X) from Castletroy / University of Limerick services (Dublin Coach 726+300 and Flightlink 723), the bus-and-train route to Colbert Station and Kiwitaxi transfers.
+
+Phase 7 adds 6 approved `GENERATED` catalog placements (Klook, KKday and Kiwitaxi across `killarney.json`, `galway.json` and `dublin.json`), bringing the site to 43 published articles and 7 city hubs. `npm run check` passed (52 Markdown pages, 0 voice errors/warnings, 37 tests), `node scripts/affiliates/generate.mjs verify` passed, editorial integrity passed against `70e846f` (allowing the Ireland hub title/description update), production HTTP audit passed 60 pages, and browser visual review passed 20 views at 390 × 844 and 1440 × 900 with third-party requests intercepted:
+
+| Guide | 390 × 844 | 1440 × 900 |
+| --- | ---: | ---: |
+| [Best Ring of Kerry tours from Killarney](/ireland/killarney/ring-of-kerry-tours-from-killarney) | 1,246 px | 1,130 px |
+| [Best Dingle Peninsula tours from Killarney](/ireland/killarney/dingle-peninsula-tours-from-killarney) | 1,274 px | 1,169 px |
+| [Aran Islands day trip from Galway](/ireland/galway/aran-islands-day-trip-from-galway) | 1,352 px | 1,104 px |
+| [Dublin Airport to Galway](/ireland/galway/dublin-airport-to-galway) | 1,345 px | 1,127 px |
+| [Dublin Airport to Limerick](/ireland/limerick/dublin-airport-to-limerick) | 1,297 px | 1,093 px |
+
 ### Batch 1
 
 1. Where to Stay in Limerick Without a Car

@@ -1050,6 +1050,15 @@
         "url": "https://klook.tpx.lv/ik1q792A",
         "label": "View the islands and Cliffs cruise itinerary",
         "context": "day-tour"
+      },
+      {
+        "route": "/ireland/galway/aran-islands-day-trip-from-galway",
+        "path": "content/articles/ireland/galway/aran-islands-day-trip-from-galway.md",
+        "key": "klook-galway-73357b4c725c08cbad77",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/ik1q792A",
+        "label": "View combined Aran Islands & Cliffs tour on Klook",
+        "context": "day-tour"
       }
     ]
   },

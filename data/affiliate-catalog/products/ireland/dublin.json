@@ -221,7 +221,18 @@
     "priority": "primary",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:34:34.951Z"
+    "attemptedAt": "2026-12-11T23:34:34.951Z",
+    "placements": [
+      {
+        "route": "/ireland/limerick/dublin-airport-to-limerick",
+        "path": "content/articles/ireland/limerick/dublin-airport-to-limerick.md",
+        "key": "kiwitaxi-dublin-3f8d98c2c983e6c9ac2f",
+        "provider": "kiwitaxi",
+        "url": "https://kiwitaxi.tpx.lv/55677hDx",
+        "label": "Check Dublin Airport to Limerick transfer quote on Kiwitaxi",
+        "context": "airport-transfer"
+      }
+    ]
   },
   {
     "affiliateKey": "kiwitaxi-dublin-a18c1b56b4670501ee0f",
@@ -273,7 +284,18 @@
     "priority": "primary",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:34:34.951Z"
+    "attemptedAt": "2026-12-11T23:34:34.951Z",
+    "placements": [
+      {
+        "route": "/ireland/galway/dublin-airport-to-galway",
+        "path": "content/articles/ireland/galway/dublin-airport-to-galway.md",
+        "key": "kiwitaxi-dublin-d46433e0f25ece6243ea",
+        "provider": "kiwitaxi",
+        "url": "https://kiwitaxi.tpx.lv/201gHUoJ",
+        "label": "Check Dublin Airport to Galway transfer quote on Kiwitaxi",
+        "context": "airport-transfer"
+      }
+    ]
   },
   {
     "affiliateKey": "kkday-dublin-27e14eab99ffc276c2b4",

@@ -15,7 +15,7 @@ secondaryKeywords:
   - galway day trips
   - galway transport
 publishedAt: '2026-12-11'
-updatedAt: '2026-12-11'
+updatedAt: '2026-12-18'
 author: mara-vale
 heroImage: /images/galway/long-walk.webp
 heroAlt: The colourful houses of Galway’s Long Walk along the waterfront
@@ -34,7 +34,9 @@ planningFacts:
     value: Direct Expressway Route 51
 relatedRoutes:
   - /ireland
+  - /ireland/galway/dublin-airport-to-galway
   - /ireland/galway/shannon-airport-to-galway
+  - /ireland/galway/aran-islands-day-trip-from-galway
   - /ireland/galway/best-day-trips-from-galway-without-a-car
   - /ireland/galway/cliffs-of-moher-tours-from-galway
   - /ireland/galway/connemara-and-kylemore-abbey-tours-from-galway
@@ -55,7 +57,7 @@ sources:
 
 Most visits start near Eyre Square. [Galway Ceannt](https://www.irishrail.ie/station/galway-ceannt) is the rail station, with the Bus Éireann station next to it. Some other coach services use Galway Coach Station on Fairgreen Road. Read the pickup on your ticket before setting out, especially if you’re changing between a coach and a train.
 
-From Shannon Airport, the direct coach puts you near the centre. My [Shannon Airport to Galway guide](/ireland/galway/shannon-airport-to-galway) covers the bus, where to get off, and when a pre-booked ride helps with bags or a late arrival. Arriving by train from Limerick? Check both ends of your journey on the date you travel.
+From Shannon Airport, the direct coach puts you near the centre. My [Shannon Airport to Galway guide](/ireland/galway/shannon-airport-to-galway) covers the bus, where to get off, and when a pre-booked ride helps with bags or a late arrival. Flying into Dublin instead? [Dublin Airport to Galway](/ireland/galway/dublin-airport-to-galway) compares the direct Citylink coaches, the bus-and-train route through Heuston Station and private transfers. Arriving by train from Limerick? Check both ends of your journey on the date you travel.
 
 ## Getting around
 
@@ -67,7 +69,7 @@ Salthill is worth allowing time for when you want a longer walk along Galway Bay
 
 I’d save a full day for the boat to an island or a walk in Connemara, and leave the city its own evening. When all you have is an afternoon, Athenry works by train and Spiddal by bus. The [Galway day trips](/ireland/galway/best-day-trips-from-galway-without-a-car) help you see how the bus to the cliffs and the two ferry ports fit into the day.
 
-Check both legs before leaving town. An infrequent last bus can matter more than how long the outward journey takes. For the Aran Islands, look up whether your boat leaves from Galway City or Rossaveel. The ports need different morning plans.
+Check both legs before leaving town. An infrequent last bus can matter more than how long the outward journey takes. For the Aran Islands, my [Aran Islands day trip guide](/ireland/galway/aran-islands-day-trip-from-galway) compares the year-round Rossaveel ferry, seasonal Galway City Docks sailings, Doolin ferries and the combined island-and-cliffs tour.
 
 ## Tours and experiences
 

@@ -1,4 +1,64 @@
 const editorialImages = {
+  "/images/killarney/ross-castle.webp": {
+    alt: "Ross Castle on the edge of Lough Leane in Killarney National Park",
+    credit: {
+      author: "Humphrey Bolton",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Ross_Castle,_Killarney_-_geograph.org.uk_-_5944054.jpg",
+      license: "CC BY-SA 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/killarney/ring-of-kerry-coast.webp": {
+    alt: "Coastal mountains and Atlantic inlets along the Ring of Kerry near Beenarourke",
+    credit: {
+      author: "DXR",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:View_of_Ring_of_Kerry,_near_Beenarourke_20150804_1.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/killarney/dingle-peninsula.webp": {
+    alt: "Headlands and offshore islands at the western tip of the Dingle Peninsula",
+    credit: {
+      author: "Ridiculopathy",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Islands_off_the_end_of_the_Dingle_peninsula.jpg",
+      license: "CC0 1.0",
+      licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/galway/dun-aonghasa.webp": {
+    alt: "The prehistoric stone walls of Dun Aonghasa above the Atlantic cliffs on Inis Mor",
+    credit: {
+      author: "Sonse",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:D%C3%BAn_Aonghasa_%E2%80%A2_Dun_Aengus_Inishmore_(41231626385).jpg",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/galway/eyre-square.webp": {
+    alt: "Eyre Square in central Galway, steps from Ceannt Station and the coach hubs",
+    credit: {
+      author: "Sharon Hahn Darlin",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Eyre_Square,_Galway,_Ireland_15_May_2022.jpg",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/limerick/colbert-station.webp": {
+    alt: "Limerick Colbert Station, the city’s main rail and regional bus hub",
+    credit: {
+      author: "Thoslee",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:The_Metropolitan_District_of_Limerick_City_-_Limerick_railway_station_-_2025-09-28_16-53-52_002.jpeg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
   "/images/florence/pitti.webp": {
     "alt": "The long rusticated stone facade of Palazzo Pitti across Piazza de’ Pitti",
     "credit": {

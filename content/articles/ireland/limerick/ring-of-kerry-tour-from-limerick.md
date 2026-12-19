@@ -49,6 +49,7 @@ bookingOptions:
     details: The August 2026 listing gave Arthur's Quay as the departure point. Check pickup, duration and cancellation terms for your date.
 relatedRoutes:
   - /ireland/limerick
+  - /ireland/killarney/ring-of-kerry-tours-from-killarney
   - /ireland/limerick/limerick-without-a-car
   - /ireland/limerick/one-day-itinerary
   - /ireland/limerick/limerick-to-bunratty-castle-without-a-car
@@ -362,7 +363,7 @@ For a shorter independent outing, [Bunratty Castle](/ireland/limerick/limerick-t
 
 If Kerry was a priority and I had one free day in Limerick without a car, this would be an option I'd seriously compare. I'd be paying for someone else to handle a difficult day of logistics, while accepting short visits and a long ride home.
 
-If I already had several days in Killarney planned, or wanted hiking and unhurried photography, I'd leave the coach tour out. The published itinerary doesn't give those interests much room.
+If I already had several days in Killarney planned, or wanted hiking and unhurried photography, I'd leave the Limerick coach tour out and compare the shorter [Ring of Kerry tours from Killarney](/ireland/killarney/ring-of-kerry-tours-from-killarney) instead. The Limerick itinerary doesn't give those interests much room.
 
 Before choosing, check the exact stops, live price, cancellation terms and any optional extras. If those fit the kind of day you want, the tour has a clear purpose.
 
