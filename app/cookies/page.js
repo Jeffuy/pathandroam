@@ -32,10 +32,6 @@ export default function CookiesPage() {
           and interaction information under their own privacy policies.
         </p>
         <p>
-          Travelpayouts Drive loads automatically on every page through emrld.ltd
-          for the site&apos;s affiliate integration, independently of Google Analytics.
-        </p>
-        <p>
           Provider information: <a href="https://policies.google.com/privacy">Google privacy policy</a>
           {" "}and <a href="https://www.travelpayouts.com/privacy">Travelpayouts privacy policy</a>.
         </p>

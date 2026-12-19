@@ -53,18 +53,6 @@ export default async function RootLayout({ children }) {
         <Script id="google-consent-defaults" strategy="beforeInteractive">
           {googleConsentBootstrap}
         </Script>
-        <Script
-          id="travelpayouts-drive"
-          src="https://emrld.ltd/NTU5ODY5.js?t=559869"
-          strategy="beforeInteractive"
-          nowprocket=""
-          data-noptimize="1"
-          data-cfasync="false"
-          data-wpfc-render="false"
-          seraph-accel-crit="1"
-          data-no-defer="1"
-          data-cmp-ab="2"
-        />
       </head>
       <body>
         <StructuredData

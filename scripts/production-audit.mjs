@@ -18,7 +18,7 @@ const routeSet = new Set(routes);
 const entriesByRoute = new Map(entries.map(entry => [getContentRoute(entry), entry]));
 const decode = value => value.replaceAll("&amp;", "&").replaceAll("&quot;", '"').replaceAll("&#x27;", "'").replaceAll("&#39;", "'");
 const attributes = tag => Object.fromEntries([...tag.matchAll(/([\w:-]+)="([^"]*)"/g)].map(match => [match[1], decode(match[2])]));
-const drive = "https://emrld.ltd/NTU5ODY5.js?t=559869";
+const drivePattern = /travelpayouts-drive|emrld\.ltd/i;
 const textContent = value => decode(value.replace(/<[^>]*>/g, "")).replace(/\s+/g, " ").trim();
 const titles = new Map();
 const descriptions = new Map();
@@ -62,8 +62,7 @@ for (const route of routes) {
   assert.equal(meta.find(tag => tag.property === "og:title")?.content, title, `${route}: matching Open Graph title`);
   assert.equal(meta.find(tag => tag.name === "twitter:title")?.content, title, `${route}: matching Twitter title`);
   assert.ok(meta.find(tag => tag.name === "twitter:card"), `${route}: Twitter metadata`);
-  assert.ok(html.includes(drive), `${route}: Drive loader`);
-  assert.equal((html.match(/\["https:\/\/emrld\.ltd\/NTU5ODY5\.js\?t=559869",/g) || []).length, 1, `${route}: single Drive loader registration`);
+  assert.doesNotMatch(html, drivePattern, `${route}: Travelpayouts Drive must remain absent`);
   assert.doesNotMatch(html, /consent-controls|consent-panel|tracking-preferences|pathandroam-consent-v1|pathandroam-consent-change/, `${route}: obsolete consent UI or storage`);
   const schemaTypes = new Map();
   for (const match of html.matchAll(/<script\b[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)) {

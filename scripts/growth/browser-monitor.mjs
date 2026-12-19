@@ -128,7 +128,7 @@ try {
   }
   await writeJson(output, { site: site.origin, checkedAt: new Date().toISOString(), blockedRequests: blocked, pages });
   console.log(JSON.stringify({ checked: pages.length, blockedRequests: blocked, errors: pages.reduce((n, p) => n + p.exceptions.length, 0) }));
-  if (pages.some(page => page.exceptions.length || page.registrations.drive > 1 || page.registrations.analytics > 1)) process.exitCode = 1;
+  if (pages.some(page => page.exceptions.length || page.registrations.drive > 0 || page.interceptedIntegrations.includes("travelpayouts-drive") || page.registrations.analytics > 1)) process.exitCode = 1;
 } finally {
   if (socket?.readyState === WebSocket.OPEN) {
     await Promise.race([send("Browser.close").catch(() => {}), delay(1200)]);

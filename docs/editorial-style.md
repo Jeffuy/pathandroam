@@ -15,7 +15,7 @@ Write in English as one person helping a reader make a practical travel decision
 
 Answer the main question at the start, then show the practical choices and limitations. Keep useful tables, timetable examples, walking instructions, accessibility notes and weather alternatives. Explain why the cheaper, independent or unbooked option may suit the reader. Never pressure someone to reserve.
 
-During an editorial or SEO change, preserve the raw `affiliateLinks` and `affiliateWidgets` blocks, inline affiliate directives, keys, complete URLs and parameters. Preserve commercial components, tracking attributes, rel values and the exact root Travelpayouts Drive loader, including its position and strategy. Compare a recorded before/after snapshot. A working link is not proof of a commission or sale.
+During an editorial or SEO change, preserve the raw `affiliateLinks` and `affiliateWidgets` blocks, inline affiliate directives, keys, complete URLs and parameters. Preserve commercial components, tracking attributes and rel values, and keep Travelpayouts Drive (`emrld.ltd`) and other automatic monetization scripts absent. Compare a recorded before/after snapshot. A working link is not proof of a commission or sale.
 
 ## Keep internal work out of public copy
 

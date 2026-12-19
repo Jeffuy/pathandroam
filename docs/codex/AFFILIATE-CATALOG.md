@@ -43,7 +43,7 @@ node scripts/affiliates/generate.mjs sync-existing
 
 ## API and credentials
 
-Find the API token under **Profile → API token**, the partner ID in the account menu and the Project ID under **My Projects**. Match the project to the Path & Roam website and confirm each provider's eligibility. The CLI also compares the Project ID with the site's Drive configuration. Export `TRAVELPAYOUTS_API_TOKEN`, `TRAVELPAYOUTS_MARKER` and `TRAVELPAYOUTS_PROJECT_ID` in the current process or use hidden token entry. [Travelpayouts identifiers](https://support.travelpayouts.com/hc/en-us/articles/41496272198162-Partner-links-in-the-Travelpayouts-API-token-marker-trs-SubID-and-the-Links-API)
+Find the API token under **Profile → API token**, the partner ID in the account menu and the Project ID under **My Projects**. Match the project to the Path & Roam website and confirm each provider's eligibility. The CLI also compares the Project ID against the configured Path & Roam project ID (`559869`). Export `TRAVELPAYOUTS_API_TOKEN`, `TRAVELPAYOUTS_MARKER` and `TRAVELPAYOUTS_PROJECT_ID` in the current process or use hidden token entry. [Travelpayouts identifiers](https://support.travelpayouts.com/hc/en-us/articles/41496272198162-Partner-links-in-the-Travelpayouts-API-token-marker-trs-SubID-and-the-Links-API)
 
 ```powershell
 node scripts/affiliates/generate.mjs generate --publication limerick-day-trips --dry-run

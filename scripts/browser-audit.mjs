@@ -171,6 +171,7 @@ try {
         await waitFor(() => intercepted.has(new URL(widget.scriptSrc).href),
           `${name}: expected widget script request was not intercepted`);
       }
+      assert.ok(![...intercepted].some(url => /emrld\.ltd/i.test(url)), `${name}: Travelpayouts Drive must not be requested`);
       assert.equal(metrics.overflow, 0, `${name}: document overflow`);
       assert.deepEqual(metrics.brokenImages, [], `${name}: images failed to render`);
       assert.equal(metrics.inaccessibleTables, 0, `${name}: tables need a focusable scroll region`);

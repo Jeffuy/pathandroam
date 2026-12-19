@@ -73,9 +73,7 @@ const { getEditorialImage: getBaselineImage } = await import(
 for (const [, path] of baselineImageSource.matchAll(/^  "(\/images\/[^"]+)": \{/gm)) {
   assert.deepEqual(getEditorialImage(path), getBaselineImage(path), path + ": preserve credits and captions");
 }
-const layout = "app/layout.js";
-const loader = /<Script\s+id="travelpayouts-drive"[\s\S]*?\/>/;
-assert.ok(original(layout).match(loader), "Drive loader in baseline");
-assert.equal((await current(layout)).match(loader)?.[0], original(layout).match(loader)[0], "Exact Travelpayouts Drive loader");
+const layout = await current("app/layout.js");
+assert.doesNotMatch(layout, /travelpayouts-drive|emrld\.ltd/i, "Travelpayouts Drive loader must remain removed from app/layout.js");
 assert.equal(git("diff", "--name-only", base, "--diff-filter=MDT", "--", "public/images").trim(), "", "Existing assets match baseline");
-console.log(`Editorial inventory verified (${routes} routes, ${images} image references, ${links} affiliate URLs, ${widgets} widgets, exact Drive loader).`);
+console.log(`Editorial inventory verified (${routes} routes, ${images} image references, ${links} affiliate URLs, ${widgets} widgets, no Drive loader).`);

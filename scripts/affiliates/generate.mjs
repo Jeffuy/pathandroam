@@ -58,14 +58,14 @@ async function hiddenToken() {
   }
 }
 
+const PATH_AND_ROAM_PROJECT_ID = 559869;
+
 async function verifiedCredentials() {
   if (!values["confirm-project"]) throw new Error("Verify Path & Roam in My Projects and pass --confirm-project");
   if (values["token-stdin"]) process.env.TRAVELPAYOUTS_API_TOKEN = await hiddenToken();
   const auth = credentials();
   delete process.env.TRAVELPAYOUTS_API_TOKEN;
-  const layout = await readFile(new URL("../../app/layout.js", import.meta.url), "utf8");
-  const project = layout.match(/id="travelpayouts-drive"\s+src="https:\/\/[^"]+?[?&]t=(\d+)"/)?.[1];
-  if (auth.trs !== Number(project)) throw new Error("Project ID differs from the Path & Roam Drive configuration");
+  if (auth.trs !== PATH_AND_ROAM_PROJECT_ID) throw new Error("Project ID differs from the Path & Roam Travelpayouts project ID");
   return auth;
 }
 

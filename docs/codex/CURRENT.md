@@ -152,6 +152,14 @@ Phase 6 adds 17 approved catalog placements (15 distinct `GENERATED` Tiqets prod
 | [Is a gondola ride in Venice worth it?](/italy/venice/is-a-gondola-ride-worth-it) | 1,243 px | 1,125 px |
 | [Is the Venice Vaporetto Pass worth it?](/italy/venice/is-the-vaporetto-pass-worth-it) | 1,229 px | 1,080 px |
 
+### Travelpayouts Drive audit and removal (18 December 2026)
+
+- Audited Travelpayouts Drive (`https://emrld.ltd/NTU5ODY5.js?t=559869`, previously loaded via `beforeInteractive` in `app/layout.js`) against controlled 10-page lab benchmarks (mobile 390 × 844 at 4× CPU and desktop 1440 × 900 at 1× CPU, 3 runs per page) and live project config inspection (`emrld.ltd/entrypoint_config` showed `link_switcher: true`, `tooltip: true`, `integration: true`, `emerald: false`, plus active remote A/B test flags).
+- Confirmed that all 1,136 approved affiliate links and both Kiwitaxi widgets (`tpemd.com/content?...`) operate independently of Drive, with both widget iframes rendering partner marker `761778` when Drive is removed.
+- Removed the global Drive loader from `app/layout.js`, updated privacy/cookie disclosures and permanent anti-regression guardrails in `AGENTS.md`, `tests/seo.test.mjs`, `scripts/production-audit.mjs`, `scripts/editorial-integrity.mjs`, `scripts/browser-audit.mjs`, `scripts/growth/production-monitor.mjs` and `scripts/growth/browser-monitor.mjs`.
+- Controlled lab impact (Config C without Drive vs Config A `beforeInteractive`): mobile TBT −218.1 ms (−44.7%), mobile JS execution −261.7 ms (−43.9%), mobile long tasks −64.3%, external requests −15.0/page (−98.7%), external transfer −86.7 KB/page (−100%), and `config is not valid` console errors eliminated.
+- Post-change monitoring baseline (recorded 2026-12-18 / 2026-12-19 UTC, pre-change commit `53e4a98`): compare Search Console (impressions, organic clicks, CTR, average position, indexed pages), Core Web Vitals field data, GA4 `affiliate_click` / `affiliate_impression`, and Travelpayouts bookings/commissions at +7, +14 and +28 days, accounting for content growth, page age, seasonality and Search Console lag.
+
 ### Batch 1
 
 1. Where to Stay in Limerick Without a Car

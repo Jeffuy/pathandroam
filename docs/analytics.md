@@ -2,7 +2,7 @@
 
 ## Installation and deployment
 
-Next.js 16.3 App Router uses `@next/third-parties/google` 16.3.0. The root layout mounts one Google Analytics integration. The measurement ID defaults to **G-1R8H9BMBVT**; a nonempty `NEXT_PUBLIC_GA_ID` overrides that default at build time. The tag loads only for an ID matching `G-` followed by uppercase letters or digits. This checks syntax, not ownership or the existence of a GA4 stream. Travelpayouts Drive remains independent, with one root-layout `beforeInteractive` loader and its original account URL.
+Next.js 16.3 App Router uses `@next/third-parties/google` 16.3.0. The root layout mounts one Google Analytics integration. The measurement ID defaults to **G-1R8H9BMBVT**; a nonempty `NEXT_PUBLIC_GA_ID` overrides that default at build time. The tag loads only for an ID matching `G-` followed by uppercase letters or digits. This checks syntax, not ownership or the existence of a GA4 stream. Travelpayouts Drive (`emrld.ltd`) was removed from the root layout on 18 December 2026; monetization uses manually curated affiliate links and explicitly configured widgets only.
 
 The single Google tag loads on every HTTPS Vercel **production** page (`VERCEL_ENV=production`). Localhost, development, preview deployments and unknown deployment environments do not load GA. Tag installation does not depend on `navigator.webdriver`, route/catalog membership or query parameters. Do not set VERCEL_ENV manually in previews.
 
@@ -12,7 +12,7 @@ The former banner, accept/reject/customize controls, saved-choice reads and writ
 
 Canonical URLs use the fixed production origin in `lib/site-config.js`; no indexing or site-URL environment configuration is required. Keep Vercel Deployment Protection set to All Deployments except Custom Domains to protect previews. Analytics eligibility still uses the deployment environment and current HTTPS URL.
 
-No repository CSP is configured or changed. A hosting-level CSP, if added, must permit the Google tag and Analytics collection endpoints; verify response headers after deployment. Travelpayouts Drive is unchanged.
+No repository CSP is configured or changed. A hosting-level CSP, if added, must permit the Google tag and Analytics collection endpoints; verify response headers after deployment.
 
 Only Google owns `page_view`: its initial configuration sends the initial view, and Enhanced Measurement's browser-history option handles Next.js navigation/back/forward. There are **no custom page_view calls or repeated config calls**. Keep history measurement enabled in the GA stream and do not install GTM or another GA tag for this property.
 
@@ -36,7 +36,7 @@ Web Vitals can update as a document lives or is restored from back-forward cache
 ## Real integrations and limits
 
 - Existing article links use Travelpayouts (Klook, GetTransfer, KKday, Airalo); Kiwitaxi is an embedded Travelpayouts widget. Classification uses actual `tpx.lv`, `tp.media`, `travelpayouts.com`, `tpemd.com` hosts or Klook links with `aff_pid`, never provider names alone. Links and IDs are not changed.
-- Drive-generated links are captured if they expose those recognizable URLs in the top document at click time. Links rewritten only after our listener runs may escape classification. Drive loading itself fires no conversion.
+- Travelpayouts Drive has been removed; all commercial outbound links are explicitly authored in Markdown frontmatter and rendered with `rel="sponsored nofollow noopener"` and tracking data attributes.
 - Cross-origin iframe clicks and completed provider bookings cannot be measured from the parent site. No fake conversion is emitted for widget/script loads. Revenue reconciliation requires provider reports or a separately verified server integration.
 - No Amazon affiliate links, site search, newsletter, lead/signup forms, or video player exist. No handlers or events are invented for them.
 - Blockers and script-load failures reduce custom-event coverage. Custom listeners wait up to 10 seconds for the GA queue; interactions before readiness are not replayed.
@@ -72,7 +72,7 @@ Register these **event-scoped** parameters: `affiliate_network`, `affiliate_type
 
 ## Validation
 
-Run `npm run check` (lint, SEO audit and tests), then `npm run build`. With `npm start` on port 3100, run `node scripts/production-audit.mjs`. Local browser testing must show no GA script, because the production/HTTPS gate still applies; Drive remains present. The production gate and sanitized event dispatch are tested with mocks, not real-property hits. Complete the dashboard DebugView check above to confirm Google's history measurement configuration and received events.
+Run `npm run check` (lint, SEO audit and tests), then `npm run build`. With `npm start` on port 3100, run `node scripts/production-audit.mjs`. Local browser testing must show no GA script (the production/HTTPS gate still applies) and no Travelpayouts Drive (`emrld.ltd`) script. The production gate and sanitized event dispatch are tested with mocks, not real-property hits. Complete the dashboard DebugView check above to confirm Google's history measurement configuration and received events.
 
 The removal revision passed `npm run check` (11 tests), the production build and the HTTP audit across 18 pages. Local browser navigation, refresh and back showed no removed controls or hydration errors, one Drive loader and no GA loader. The booking widget inserted its provider iframe. Drive still reports its previously documented `config is not valid` error on localhost; remote booking results and commission attribution remain unverified.
 
@@ -82,6 +82,6 @@ The removal review could not verify the relationship between G-1R8H9BMBVT and pr
 
 ## Future CMP integration
 
-Install and configure the intended Google AdSense Privacy & Messaging CMP in a separate task. Replace the current Analytics-granted default with the applicable CMP defaults before any Google tag initialization, then send verified visitor choices through `gtag('consent', 'update', ...)`. Keep the existing single tag mounted. Coordinate the custom-event enable flag with Analytics consent, including withdrawal, and define the booking-widget policy separately without changing affiliate URLs, identifiers or Drive configuration. Do not restore the deleted local preference system.
+Install and configure the intended Google AdSense Privacy & Messaging CMP in a separate task. Replace the current Analytics-granted default with the applicable CMP defaults before any Google tag initialization, then send verified visitor choices through `gtag('consent', 'update', ...)`. Keep the existing single tag mounted. Coordinate the custom-event enable flag with Analytics consent, including withdrawal, and define the booking-widget policy separately without changing affiliate URLs or identifiers. Do not restore the deleted local preference system or Travelpayouts Drive.
 
 Verify the complete first-visit, accept, reject and withdrawal paths through Tag Assistant and DebugView. Where advanced Consent Mode operates under denied storage, cookieless pings are not equivalent to complete cookie-based sessions. Review public notices against the implemented CMP behavior at that time.

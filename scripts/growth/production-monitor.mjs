@@ -212,7 +212,7 @@ export async function monitor({ target = origin, previous, inventory = [], limit
     if ((page.sponsored || page.widgets) && !page.disclosure) record("affiliate-disclosure-missing", route, null);
     if (expected.get(route)?.providers?.length && !(page.sponsored || page.widgets)) record("affiliate-placement-missing", route, null);
     if (page.invalidSponsored) record("sponsored-rel-mismatch", route, page.invalidSponsored);
-    if (page.driveRegistrations !== 1) record("drive-registration-count", route, page.driveRegistrations);
+    if (page.driveRegistrations > 0) record("unexpected-drive-registration", route, page.driveRegistrations);
   }
 
   const links = [...new Set(Object.values(pages).flatMap(page => page.links))].filter(route => !queue.includes(route));

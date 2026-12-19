@@ -150,18 +150,14 @@ test("full article paths and legacy references resolve with repeated slugs acros
   assert.equal(resolveContentReference(byRoute, { countrySlug: "ireland", citySlug: "dublin" }, "one-day-itinerary"), undefined);
 });
 
-test("homepage metadata and the root Drive loader have a single owner", async () => {
+test("homepage metadata has a single owner and Travelpayouts Drive remains removed", async () => {
   const home = await readFile(new URL("../app/page.js", import.meta.url), "utf8");
   const layout = await readFile(new URL("../app/layout.js", import.meta.url), "utf8");
   assert.ok(home.includes("export const metadata = createPageMetadata("));
   assert.ok(!home.includes('rel="canonical"'));
   assert.ok(!home.includes('property="og:url"'));
-  assert.equal((layout.match(/id="travelpayouts-drive"/g) || []).length, 1);
-  assert.ok(layout.includes('src="https://emrld.ltd/NTU5ODY5.js?t=559869"'));
-  const loader = layout.match(/<Script\s+id="travelpayouts-drive"[\s\S]*?\/>/)[0];
-  assert.ok(loader.includes('strategy="beforeInteractive"'));
-  assert.ok(loader.includes('data-cmp-ab="2"'));
-  assert.ok(layout.indexOf('id="google-consent-defaults"') < layout.indexOf('id="travelpayouts-drive"'));
+  assert.doesNotMatch(layout, /travelpayouts-drive|emrld\.ltd/i);
+  assert.ok(layout.includes('id="google-consent-defaults"'));
   for (const route of ["[country]", "[country]/[city]", "[country]/[city]/[article]"]) {
     const source = await readFile(new URL(`../app/${route}/page.js`, import.meta.url), "utf8");
     assert.ok(source.includes("export const dynamicParams = false;"));

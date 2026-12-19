@@ -30,12 +30,13 @@ Start with [AGENTS.md](AGENTS.md) for the editorial, commercial and SEO rules.
 The [project contract](docs/codex/PROJECT.md) describes the route model and release
 checks. The [current roadmap](docs/codex/CURRENT.md) records publication priorities.
 
-Travelpayouts Drive loads once from the root layout with `next/script`
-`beforeInteractive`, after Google's consent defaults. Its account URL and
-attributes are retained. The old cookie banner and preference storage are removed;
-Analytics cookies are enabled by default on production at the owner's request,
-while Google's advertising consent remains denied. Configured booking widgets
-load without the removed preference controls. See `docs/analytics.md` for details.
+Path & Roam uses manually selected affiliate links and explicitly configured
+booking widgets only; Travelpayouts Drive (`emrld.ltd`) was removed from the
+root layout to preserve performance and editorial control. The old cookie banner
+and preference storage are removed; Analytics cookies are enabled by default on
+production at the owner's request, while Google's advertising consent remains
+denied. Configured booking widgets load without the removed preference controls.
+See `docs/analytics.md` for details.
 The analytics catalog contains only six attribution fields per published route;
 article bodies, SEO metadata and affiliate URLs stay on the server.
 

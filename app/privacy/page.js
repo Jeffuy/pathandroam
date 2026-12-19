@@ -32,8 +32,8 @@ export default function PrivacyPage() {
           and may set Analytics cookies. Google&apos;s advertising consent remains denied.
           Google Analytics measures visits
           and booking-link interactions, content engagement and page performance.
-          Configured affiliate booking widgets load automatically. Travelpayouts
-          Drive loads on every page for the site&apos;s affiliate integration. These providers
+          Configured affiliate booking widgets load automatically on articles where
+          they appear. These providers
           may process device, browser, referral and interaction information.
         </p>
       </section>

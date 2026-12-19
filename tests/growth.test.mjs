@@ -115,7 +115,7 @@ test("Travelpayouts uses exact campaign/SubID, preserves revisions, and keeps co
 const article = "/ireland/fixture-city/one-day-itinerary";
 const html = (route, body) => new Response('<title>Fixture</title><link rel="canonical" href="' +
   origin + (route === "/" ? "" : route) + '"><meta name="description" content="Fixture">' +
-  '<script>(self.__next_s ||= []).push(["about:blank",{"id":"travelpayouts-drive"}])</script><main><h1>Fixture</h1>' +
+  '<main><h1>Fixture</h1>' +
   body + "</main>", { headers: { "content-type": "text/html" } });
 test("production monitor is origin-bound and detects missing disclosures, broken paths and real sitemap changes", async () => {
   const requests = [];
