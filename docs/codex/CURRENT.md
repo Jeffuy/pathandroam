@@ -274,6 +274,25 @@ Phase 12 adds 15 approved `GENERATED` catalog placements (14 distinct Tiqets pro
 | [Musée d'Orsay vs. Musée de l'Orangerie](/france/paris/musee-dorsay-vs-orangerie) | 1,546 px | 1,316 px |
 | [Moulin Rouge vs. Crazy Horse vs. Paradis Latin](/france/paris/moulin-rouge-vs-crazy-horse-vs-paradis-latin) | 1,490 px | 1,282 px |
 
+### International growth phase 13: London and Southern England
+
+- Inaugurated the [United Kingdom country hub](/united-kingdom) and [London travel hub](/united-kingdom/london) organized into Harry Potter and film experiences, Historic landmarks and royal heritage, Religious and architectural heritage, West End theatre, and Day trips from London, bringing the site to 5 countries (Ireland, Italy, Spain, France and the United Kingdom).
+- [Harry Potter Studio Tour London: Is It Worth It?](/united-kingdom/london/harry-potter-studio-tour-london) distinguishes Leavesden's original film sets from theme parks, verifies 2026 (£58.50 adult / £47 child / £188 family) and 2027 (£61.00 adult / £48 child / £192 family) official GBP tariffs, compares the fast 20-minute Euston–Watford Junction train plus free 15-minute shuttle against coach-transfer and small-group guided packages across solo, couple and family budgets, and uses rights-cleared Leadenhall Market photography.
+- [Tower of London tickets and guided tours](/united-kingdom/london/tower-of-london-tickets-and-tours) covers Historic Royal Palaces direct admission (from £38 adult), included Yeoman Warder tours, Crown Jewels queue timing, Norman and Tudor architectural layers, 2-hour vs. half-day routes, separates Tower Bridge (£18 adult) as an independent attraction, and accurately describes the combined Tower + St Paul's + Thames Cruise package.
+- [Windsor Castle, Stonehenge and Bath day trips from London](/united-kingdom/london/windsor-stonehenge-and-bath-day-trips) compares a single deduplicated triple-stop coach tour against independent rail itineraries (Windsor 2026 £32 / 2027 £33 advance, closed Tue–Wed; Stonehenge £25–£31.50+ plus Salisbury shuttle; Bath Roman Baths £23.50–£26.50), gives realistic on-the-ground timing per stop and candidly recommends dedicated single-destination days when time allows.
+- [Best West End musicals in London](/united-kingdom/london/best-west-end-musicals) compares eight running productions booking into 2027 (*Les Misérables*, *Hamilton*, *The Phantom of the Opera*, *Wicked*, *Matilda*, *The Lion King*, *Mamma Mia!* and *Moulin Rouge!*) by narrative, staging, age guidance, seating sections and official booking / TKTS / lottery channels.
+- [Westminster Abbey vs. St Paul's Cathedral](/united-kingdom/london/westminster-abbey-vs-st-pauls-cathedral) contrasts Gothic royal coronations and Poets' Corner (£32 adult, separate Queen's Diamond Jubilee Galleries add-on, distinct from Westminster Cathedral) against Wren's Baroque nave, Crypt and 528-step stairs-only dome galleries (£27 adult), clarifies worship vs. sightseeing rules and notes that the contextual Westminster & Churchill War Rooms walking tour does not include Westminster Abbey admission.
+
+Phase 13 adds 19 approved `GENERATED` catalog placements (18 distinct Tiqets and Klook products in `united-kingdom/london.json`), bringing the site to 73 published articles, 13 city hubs and 5 countries. `npm run check` passed (91 Markdown pages, 0 voice errors/warnings, 52 tests including `tests/london-math.test.mjs`), `node scripts/affiliates/generate.mjs verify` passed, editorial integrity passed cleanly against `35c00bb`, production HTTP audit passed 99 pages, and browser visual review passed 16 views at 390 × 844 and 1440 × 900 with third-party requests intercepted:
+
+| Guide | 390 × 844 | 1440 × 900 |
+| --- | ---: | ---: |
+| [Harry Potter Studio Tour London](/united-kingdom/london/harry-potter-studio-tour-london) | 1,514 px | 1,341 px |
+| [Tower of London tickets and guided tours](/united-kingdom/london/tower-of-london-tickets-and-tours) | 1,478 px | 1,264 px |
+| [Windsor, Stonehenge and Bath day trips](/united-kingdom/london/windsor-stonehenge-and-bath-day-trips) | 1,490 px | 1,260 px |
+| [Best West End musicals in London](/united-kingdom/london/best-west-end-musicals) | 1,516 px | 1,282 px |
+| [Westminster Abbey vs. St Paul's Cathedral](/united-kingdom/london/westminster-abbey-vs-st-pauls-cathedral) | 1,426 px | 1,249 px |
+
 ### Batch 1
 
 1. Where to Stay in Limerick Without a Car

@@ -77,7 +77,18 @@
     "priority": "secondary",
     "notes": "First-party Klook product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:45:44.571Z"
+    "attemptedAt": "2026-12-12T04:45:44.571Z",
+    "placements": [
+      {
+        "route": "/united-kingdom/london/windsor-stonehenge-and-bath-day-trips",
+        "path": "content/articles/united-kingdom/london/windsor-stonehenge-and-bath-day-trips.md",
+        "key": "klook-london-6196d130aefe8de4c487",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/U2jYgAfN",
+        "label": "Check Windsor, Stonehenge & Bath Day Trip options on Klook",
+        "context": "day-trip"
+      }
+    ]
   },
   {
     "affiliateKey": "klook-london-653ab7180e79551c77fe",
@@ -178,7 +189,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:18.499Z"
+    "attemptedAt": "2026-12-11T23:37:18.499Z",
+    "placements": [
+      {
+        "route": "/united-kingdom/london/best-west-end-musicals",
+        "path": "content/articles/united-kingdom/london/best-west-end-musicals.md",
+        "key": "tiqets-london-2c1cb966bb45ecf6ff05",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/KaE91eGL",
+        "label": "Check The Phantom of the Opera tickets (His Majesty's) on Tiqets",
+        "context": "show"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-london-319784dd9b325c2a0d3f",
@@ -202,7 +224,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:18.499Z"
+    "attemptedAt": "2026-12-11T23:37:18.499Z",
+    "placements": [
+      {
+        "route": "/united-kingdom/london/tower-of-london-tickets-and-tours",
+        "path": "content/articles/united-kingdom/london/tower-of-london-tickets-and-tours.md",
+        "key": "tiqets-london-319784dd9b325c2a0d3f",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/7WEGY8yf",
+        "label": "Check Thames Clipper sightseeing river cruise on Tiqets",
+        "context": "boat-trip"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-london-35fba031bd118c7f280b",
@@ -250,7 +283,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:18.499Z"
+    "attemptedAt": "2026-12-11T23:37:18.499Z",
+    "placements": [
+      {
+        "route": "/united-kingdom/london/best-west-end-musicals",
+        "path": "content/articles/united-kingdom/london/best-west-end-musicals.md",
+        "key": "tiqets-london-3ba3a779cd307802661a",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/AT4J28LQ",
+        "label": "Check Hamilton tickets (Victoria Palace Theatre) on Tiqets",
+        "context": "show"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-london-54791b8b89d04ff756eb",
@@ -276,7 +320,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:51.237Z"
+    "attemptedAt": "2026-12-12T04:46:51.237Z",
+    "placements": [
+      {
+        "route": "/united-kingdom/london/best-west-end-musicals",
+        "path": "content/articles/united-kingdom/london/best-west-end-musicals.md",
+        "key": "tiqets-london-54791b8b89d04ff756eb",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/2kInbFDh",
+        "label": "Check Matilda The Musical tickets (Cambridge Theatre) on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-london-5688ac632b50036c0b45",
@@ -300,7 +355,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:18.499Z"
+    "attemptedAt": "2026-12-11T23:37:18.499Z",
+    "placements": [
+      {
+        "route": "/united-kingdom/london/best-west-end-musicals",
+        "path": "content/articles/united-kingdom/london/best-west-end-musicals.md",
+        "key": "tiqets-london-5688ac632b50036c0b45",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/B2kLAkkN",
+        "label": "Check Wicked tickets (Apollo Victoria) on Tiqets",
+        "context": "show"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-london-61cdef079b713abd7be3",
@@ -352,7 +418,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:51.237Z"
+    "attemptedAt": "2026-12-12T04:46:51.237Z",
+    "placements": [
+      {
+        "route": "/united-kingdom/london/best-west-end-musicals",
+        "path": "content/articles/united-kingdom/london/best-west-end-musicals.md",
+        "key": "tiqets-london-62ff4a6ba4c075a0432e",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/qDx1xDDm",
+        "label": "Check Moulin Rouge! The Musical tickets (Piccadilly Theatre) on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-london-6e991d352dec5442e3dd",
@@ -376,7 +453,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:18.499Z"
+    "attemptedAt": "2026-12-11T23:37:18.499Z",
+    "placements": [
+      {
+        "route": "/united-kingdom/london/harry-potter-studio-tour-london",
+        "path": "content/articles/united-kingdom/london/harry-potter-studio-tour-london.md",
+        "key": "tiqets-london-6e991d352dec5442e3dd",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/vbV9fsIL",
+        "label": "Check Harry Potter Studio Tour + London Coach Transfer on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-london-7136566a8d93296f8d14",
@@ -476,7 +564,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:51.237Z"
+    "attemptedAt": "2026-12-12T04:46:51.237Z",
+    "placements": [
+      {
+        "route": "/united-kingdom/london/best-west-end-musicals",
+        "path": "content/articles/united-kingdom/london/best-west-end-musicals.md",
+        "key": "tiqets-london-8a678b149a199dfa877e",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/gOT8AI13",
+        "label": "Check Mamma Mia! tickets (Novello Theatre) on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-london-8fcc50a58aefbd5035f8",
@@ -500,7 +599,27 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:18.499Z"
+    "attemptedAt": "2026-12-11T23:37:18.499Z",
+    "placements": [
+      {
+        "route": "/united-kingdom/london/tower-of-london-tickets-and-tours",
+        "path": "content/articles/united-kingdom/london/tower-of-london-tickets-and-tours.md",
+        "key": "tiqets-london-8fcc50a58aefbd5035f8",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/P7FYZm0Z",
+        "label": "Check Tower of London, St Paul's & Thames Cruise Tour on Tiqets",
+        "context": "boat-trip"
+      },
+      {
+        "route": "/united-kingdom/london/westminster-abbey-vs-st-pauls-cathedral",
+        "path": "content/articles/united-kingdom/london/westminster-abbey-vs-st-pauls-cathedral.md",
+        "key": "tiqets-london-8fcc50a58aefbd5035f8",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/P7FYZm0Z",
+        "label": "View Tower of London + St Paul's Guided Tour + Thames Cruise on Tiqets",
+        "context": "boat-trip"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-london-9551dfd26c693fdd6108",
@@ -548,7 +667,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:20.225Z"
+    "attemptedAt": "2026-12-11T23:37:20.225Z",
+    "placements": [
+      {
+        "route": "/united-kingdom/london/best-west-end-musicals",
+        "path": "content/articles/united-kingdom/london/best-west-end-musicals.md",
+        "key": "tiqets-london-9681b5f91e99d519c3ec",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/43vdFJD2",
+        "label": "Check Les Misérables tickets (Sondheim Theatre) on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-london-997e463aae9cdae1fcd7",
@@ -596,7 +726,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:20.225Z"
+    "attemptedAt": "2026-12-11T23:37:20.225Z",
+    "placements": [
+      {
+        "route": "/united-kingdom/london/tower-of-london-tickets-and-tours",
+        "path": "content/articles/united-kingdom/london/tower-of-london-tickets-and-tours.md",
+        "key": "tiqets-london-9c565af2824de7e4c533",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/nYNK6BLt",
+        "label": "Check Tower Bridge separate entry ticket on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-london-9d8b385a27ccd9b2ab70",
@@ -620,7 +761,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:20.225Z"
+    "attemptedAt": "2026-12-11T23:37:20.225Z",
+    "placements": [
+      {
+        "route": "/united-kingdom/london/westminster-abbey-vs-st-pauls-cathedral",
+        "path": "content/articles/united-kingdom/london/westminster-abbey-vs-st-pauls-cathedral.md",
+        "key": "tiqets-london-9d8b385a27ccd9b2ab70",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/89a9c3cZ",
+        "label": "Check Westminster Abbey Entry Ticket on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-london-a370bccb80bfa97e2793",
@@ -644,7 +796,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:20.225Z"
+    "attemptedAt": "2026-12-11T23:37:20.225Z",
+    "placements": [
+      {
+        "route": "/united-kingdom/london/best-west-end-musicals",
+        "path": "content/articles/united-kingdom/london/best-west-end-musicals.md",
+        "key": "tiqets-london-a370bccb80bfa97e2793",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/5I7NiASJ",
+        "label": "Check The Lion King tickets (Lyceum Theatre) on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-london-b22a8795a3eef0f7f37c",
@@ -670,7 +833,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:51.237Z"
+    "attemptedAt": "2026-12-12T04:46:51.237Z",
+    "placements": [
+      {
+        "route": "/united-kingdom/london/harry-potter-studio-tour-london",
+        "path": "content/articles/united-kingdom/london/harry-potter-studio-tour-london.md",
+        "key": "tiqets-london-b22a8795a3eef0f7f37c",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/DdBkXNre",
+        "label": "Check Harry Potter Studio Guided Tour + Roundtrip Transport on Tiqets",
+        "context": "guided-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-london-b331ac29575bd6d06224",
@@ -718,7 +892,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:20.225Z"
+    "attemptedAt": "2026-12-11T23:37:20.225Z",
+    "placements": [
+      {
+        "route": "/united-kingdom/london/westminster-abbey-vs-st-pauls-cathedral",
+        "path": "content/articles/united-kingdom/london/westminster-abbey-vs-st-pauls-cathedral.md",
+        "key": "tiqets-london-d4d3544156d70626881c",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/lyJs3SdE",
+        "label": "View Churchill War Rooms & Westminster Area Walking Tour on Tiqets",
+        "context": "guided-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-london-f48f73eb771890fd166e",
@@ -742,7 +927,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:20.225Z"
+    "attemptedAt": "2026-12-11T23:37:20.225Z",
+    "placements": [
+      {
+        "route": "/united-kingdom/london/tower-of-london-tickets-and-tours",
+        "path": "content/articles/united-kingdom/london/tower-of-london-tickets-and-tours.md",
+        "key": "tiqets-london-f48f73eb771890fd166e",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/HlUjznJl",
+        "label": "Check Tower of London & Crown Jewels Entry Ticket on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-london-f572018c144cff3918b7",
@@ -766,7 +962,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:20.225Z"
+    "attemptedAt": "2026-12-11T23:37:20.225Z",
+    "placements": [
+      {
+        "route": "/united-kingdom/london/westminster-abbey-vs-st-pauls-cathedral",
+        "path": "content/articles/united-kingdom/london/westminster-abbey-vs-st-pauls-cathedral.md",
+        "key": "tiqets-london-f572018c144cff3918b7",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/cr4GRhBH",
+        "label": "Check St Paul's Cathedral Entry Ticket on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "welcome-pickups-london-ac64d987c369417a0753",

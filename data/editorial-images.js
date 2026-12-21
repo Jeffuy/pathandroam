@@ -1,4 +1,84 @@
 const editorialImages = {
+  "/images/london/london-thames.webp": {
+    alt: "Palace of Westminster and Elizabeth Tower (Big Ben) seen across Westminster Bridge in London",
+    credit: {
+      author: "ThatsTheBoss",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg",
+      license: "CC0 1.0",
+      licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/london/leadenhall-market.webp": {
+    alt: "Victorian wrought-iron arches, painted shopfronts and cobbled walkway of Leadenhall Market in London",
+    credit: {
+      author: "Stephencdickson",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Leadenhall_Market,_East_Arcade.JPG",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/london/tower-of-london.webp": {
+    alt: "Elevated view of the Tower of London concentric fortifications and White Tower along the River Thames",
+    credit: {
+      author: "[Duncan] from Nottingham, UK",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Tower_of_London_from_the_Shard_(8515883950).jpg",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/london/stonehenge.webp": {
+    alt: "Prehistoric sarsen stone circle and lintels of Stonehenge on Salisbury Plain in Wiltshire",
+    credit: {
+      author: "garethwiscombe",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Stonehenge2007_07_30.jpg",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/london/windsor-castle.webp": {
+    alt: "Windsor Castle rising behind the tree-lined Long Walk in autumn light in Berkshire",
+    credit: {
+      author: "Diliff",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Windsor_Castle_at_Sunset_-_Nov_2006.jpg",
+      license: "CC BY 2.5",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.5/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/london/west-end-theatres.webp": {
+    alt: "Historic brick and stone facade of the Lyceum Theatre in London's West End",
+    credit: {
+      author: "The Lud",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Lyceum_Theatre_2.jpg",
+      license: "Public domain",
+      licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/london/westminster-abbey.webp": {
+    alt: "Twin Gothic stone towers of Westminster Abbey's West Front in central London",
+    credit: {
+      author: "Antiquary",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Westminster_Abbey,_Westminster.jpg",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      modification: "Cropped to horizontal frame, resized and converted to WebP",
+    },
+  },
+  "/images/london/st-pauls-cathedral.webp": {
+    alt: "Christopher Wren's Baroque dome and stone facade of St Paul's Cathedral rising over central London",
+    credit: {
+      author: "Mark Fosh",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:St_Pauls_aerial_(cropped).jpg",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
   "/images/paris/paris-seine-notre-dame.webp": {
     alt: "Notre-Dame de Paris rising above the stone quays and boats along the River Seine in daylight",
     credit: {
