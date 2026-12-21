@@ -312,6 +312,33 @@ Phase 14 adds 22 approved `GENERATED` catalog placements across 20 distinct Tiqe
 | [Is the Lisboa Card worth it?](/portugal/lisbon/is-the-lisboa-card-worth-it) | 1,296 px | 1,184 px |
 | [Best Fado shows in Lisbon](/portugal/lisbon/best-fado-shows-in-lisbon) | 1,414 px | 1,251 px |
 
+### International growth phase 15: Amsterdam and the Netherlands
+
+- Inaugurated the [Netherlands country hub](/netherlands) and [Amsterdam travel hub](/netherlands/amsterdam) organized into Canal cruises, Art and museums, Tickets and city passes, and Windmills, day trips and the 2027 tulip season, bringing the site to 7 countries (Ireland, Italy, Spain, France, United Kingdom, Portugal and the Netherlands).
+- [Best Amsterdam canal cruises](/netherlands/amsterdam/best-amsterdam-canal-cruises) compares traditional 1-hour glass salon boats, luxury electric cruisers with onboard bars (clarifying that an onboard bar does not automatically include drinks) and illuminated evening sailings across Herengracht, Keizersgracht and Prinsengracht with balanced Dutch maritime trade context.
+- [Van Gogh Museum vs. Rijksmuseum](/netherlands/amsterdam/van-gogh-museum-vs-rijksmuseum) compares both Museumplein icons with verified 1 January 2027 official tariffs (Van Gogh €25 → €26, online slots only, excluded from I amsterdam City Card; Rijksmuseum €25 → €26.50, included in I amsterdam City Card), confirms *The Starry Night* is at MoMA New York and directs Rijksmuseum visitors directly to `rijksmuseum.nl`.
+- [Keukenhof and Zaanse Schans day trips from Amsterdam](/netherlands/amsterdam/keukenhof-and-zaanse-schans-day-trips) focuses strictly on transport and multi-stop logistics: Zaanse Schans north via 17-min NS Sprinter to Zaandijk or Bus 391 (documenting the €17.50 entry framework, €29.50 card, ~€7.50 windmills and ~€17–€18 Zaans Museum) vs. Keukenhof southwest via Bus 852 from Amsterdam RAI (€38.50 combi), explicitly clarifying that `tiqets-amsterdam-255a3ccc415e8586a806` is an entry-ticket bundle without coach transport.
+- [Is the Amsterdam Pass worth it?](/netherlands/amsterdam/is-the-amsterdam-pass-worth-it) separates Tiqets' *The Amsterdam Pass* (1 cultural pick + cruise), the official *I amsterdam City Card* (€67/€94/€115), the *Museumkaart* (€75, 31-day/5-visit tourist limit) and GVB transit (€10.50/€17/€23 in 2027) across five reproducible 2027 Euro scenarios, confirming Anne Frank House (€17 in 2027, released Tuesdays 10:00 AM six weeks ahead) is excluded from the City Card.
+- [Best tulip experiences near Amsterdam in 2027](/netherlands/amsterdam/best-tulip-experiences-near-amsterdam) (permanent evergreen URL `/netherlands/amsterdam/best-tulip-experiences-near-amsterdam`) focuses on 2027 bloom timing, respectful Bollenstreek field photography, tulipomania history without myths, Keukenhof vs. Tulip Experience Amsterdam (€12.50, Delfweg 37 Noordwijkerhout, indoor picking garden) and the Tulip Festival Card (~€59.50, Keukenhof + bus + canal cruise, not Tulip Experience).
+
+Phase 15 adds 22 approved `GENERATED` catalog placements across 16 distinct Tiqets products in `netherlands/amsterdam.json`, bringing the site to 83 published articles, 16 city hubs and 7 countries. `npm run check` passed (0 voice errors/warnings, 56 tests including `tests/netherlands-math.test.mjs`), `node scripts/affiliates/generate.mjs verify` passed, editorial integrity passed cleanly against `b7be36b`, production build generated 122 static pages, production HTTP audit passed 114 pages, and browser visual review passed 14 views at 390 × 844 and 1440 × 900 with third-party requests intercepted:
+
+| Guide | 390 × 844 | 1440 × 900 |
+| --- | ---: | ---: |
+| [Best Amsterdam canal cruises](/netherlands/amsterdam/best-amsterdam-canal-cruises) | 1,438 px | 1,225 px |
+| [Van Gogh Museum vs. Rijksmuseum](/netherlands/amsterdam/van-gogh-museum-vs-rijksmuseum) | 1,486 px | 1,249 px |
+| [Keukenhof and Zaanse Schans day trips](/netherlands/amsterdam/keukenhof-and-zaanse-schans-day-trips) | 1,467 px | 1,251 px |
+| [Is the Amsterdam Pass worth it?](/netherlands/amsterdam/is-the-amsterdam-pass-worth-it) | 1,520 px | 1,282 px |
+| [Best tulip experiences near Amsterdam in 2027](/netherlands/amsterdam/best-tulip-experiences-near-amsterdam) | 1,484 px | 1,271 px |
+
+#### Seasonal monitoring: 2027 Dutch tulip season
+
+- **Tracked seasonal guides:** `/netherlands/amsterdam/best-tulip-experiences-near-amsterdam` (bloom/experience/photography intent) and `/netherlands/amsterdam/keukenhof-and-zaanse-schans-day-trips` (transport/day-trip logistics intent).
+- **Verified 2027 season dates:** Thursday 18 March 2027 – Sunday 9 May 2027 (Keukenhof and Tulip Experience Amsterdam); last verified **20 December 2026**.
+- **Expected search demand ramp:** Late January through April 2027 (peaking March–April).
+- **Recommended manual review checkpoints:** January, February and March 2027 — re-verify Keukenhof online/Bus 852 (€38.50) and Schiphol Bus 858/shuttle platforms, Zaanse Schans €17.50 gate enforcement updates, Tulip Experience Amsterdam €12.50 tariff, and early spring bloom progression before updating `updatedAt`.
+- **Seasonal affiliate products to monitor:** `tiqets-amsterdam-71c0eb7ae2f8d0001b9b` (Tulip Festival Card), `tiqets-amsterdam-c61e3931930b4eb26966` (Tulip Experience Amsterdam), `tiqets-amsterdam-255a3ccc415e8586a806` (Keukenhof & Zaanse Schans Entry Ticket).
+
 ### Batch 1
 
 1. Where to Stay in Limerick Without a Car
