@@ -1232,6 +1232,76 @@ const editorialImages = {
       modification: "Resized and converted to WebP",
     },
   },
+  "/images/netherlands/amsterdam-prinsengracht.webp": {
+    alt: "Historic brick gable canal houses, bridges and moored boats along Prinsengracht in Amsterdam",
+    credit: {
+      author: "Jorge Royan",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Amsterdam_-_Prinsengracht_-_0214.jpg",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/netherlands/amsterdam-canal-cruise.webp": {
+    alt: "Tree-lined water, brick canal houses and tour boats along Amsterdam's Prinsengracht canal ring",
+    credit: {
+      author: "Kaz Alting",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Prinsengracht.jpg",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/netherlands/rijksmuseum-amsterdam.webp": {
+    alt: "Neo-Gothic and Dutch Renaissance red-brick south facade of the Rijksmuseum on Museumplein in Amsterdam",
+    credit: {
+      author: "Trougnouf (Benoit Brummer)",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:South_facade_of_the_Rijksmuseum_Amsterdam_(DSCF0528).jpg",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/netherlands/van-gogh-museum-amsterdam.webp": {
+    alt: "The Potato Eaters (1885) by Vincent van Gogh, part of the permanent collection of the Van Gogh Museum in Amsterdam",
+    credit: {
+      author: "Vincent van Gogh (Van Gogh Museum Amsterdam)",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:De_aardappeleters_-_s0005V1962_-_Van_Gogh_Museum.jpg",
+      license: "Public domain",
+      licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/netherlands/zaanse-schans-windmills.webp": {
+    alt: "Historic wooden industrial windmills lining the Zaan riverfront at Zaanse Schans north of Amsterdam",
+    credit: {
+      author: "DimiTalen",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Windmills_at_Zaanse_Schans,_Zaanstad,_2022.jpg",
+      license: "CC0 1.0",
+      licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/netherlands/keukenhof-tulips.webp": {
+    alt: "Landscaped spring tulip beds in bloom along a wooded walkway at Keukenhof in Lisse, Netherlands",
+    credit: {
+      author: "Willem van Valkenburg",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Tulips_at_Keukenhof_(17591263910).jpg",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/netherlands/bollenstreek-tulip-fields.webp": {
+    alt: "Rows of red and yellow commercial tulips blooming in the Dutch Bollenstreek bulb region near Hillegom",
+    credit: {
+      author: "acediscovery",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Red-and-Yellow-Tulips_Bollenstreek_Hillegom.jpg",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
 };
 
 export function getEditorialImage(src) {

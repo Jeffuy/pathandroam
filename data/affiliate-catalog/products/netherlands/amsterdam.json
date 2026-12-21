@@ -97,7 +97,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:52.298Z"
+    "attemptedAt": "2026-12-11T23:36:52.298Z",
+    "placements": [
+      {
+        "route": "/netherlands/amsterdam/best-amsterdam-canal-cruises",
+        "path": "content/articles/netherlands/amsterdam/best-amsterdam-canal-cruises.md",
+        "key": "tiqets-amsterdam-103203b1d4134b7bc904",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/XNtLBGHf",
+        "label": "Check Moco Museum + Canal Cruise from Rijksmuseum on Tiqets",
+        "context": "boat-trip"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-amsterdam-1142e70c204387443a94",
@@ -121,7 +132,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:52.298Z"
+    "attemptedAt": "2026-12-11T23:36:52.298Z",
+    "placements": [
+      {
+        "route": "/netherlands/amsterdam/best-amsterdam-canal-cruises",
+        "path": "content/articles/netherlands/amsterdam/best-amsterdam-canal-cruises.md",
+        "key": "tiqets-amsterdam-1142e70c204387443a94",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/qsZk4DO5",
+        "label": "Check Amsterdam Luxury Canal Cruise with Onboard Bar on Tiqets",
+        "context": "boat-trip"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-amsterdam-14bbe8756995d048b26a",
@@ -193,7 +215,27 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:54.267Z"
+    "attemptedAt": "2026-12-11T23:36:54.267Z",
+    "placements": [
+      {
+        "route": "/netherlands/amsterdam/keukenhof-and-zaanse-schans-day-trips",
+        "path": "content/articles/netherlands/amsterdam/keukenhof-and-zaanse-schans-day-trips.md",
+        "key": "tiqets-amsterdam-255a3ccc415e8586a806",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/bQ5157zB",
+        "label": "Check Keukenhof & Zaanse Schans Entry Ticket Bundle on Tiqets",
+        "context": "attraction-ticket"
+      },
+      {
+        "route": "/netherlands/amsterdam/best-tulip-experiences-near-amsterdam",
+        "path": "content/articles/netherlands/amsterdam/best-tulip-experiences-near-amsterdam.md",
+        "key": "tiqets-amsterdam-255a3ccc415e8586a806",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/bQ5157zB",
+        "label": "Check Keukenhof & Zaanse Schans Entry Ticket Bundle on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-amsterdam-36d639b7c16bc8125d5f",
@@ -241,7 +283,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:54.267Z"
+    "attemptedAt": "2026-12-11T23:36:54.267Z",
+    "placements": [
+      {
+        "route": "/netherlands/amsterdam/best-amsterdam-canal-cruises",
+        "path": "content/articles/netherlands/amsterdam/best-amsterdam-canal-cruises.md",
+        "key": "tiqets-amsterdam-3740807f4494757a6c45",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/CxUIjfVy",
+        "label": "Check Museum of the Canals (Grachtenmuseum) Ticket on Tiqets",
+        "context": "museum-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-amsterdam-433be76e4240ded73a1c",
@@ -265,7 +318,27 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:54.267Z"
+    "attemptedAt": "2026-12-11T23:36:54.267Z",
+    "placements": [
+      {
+        "route": "/netherlands/amsterdam/best-amsterdam-canal-cruises",
+        "path": "content/articles/netherlands/amsterdam/best-amsterdam-canal-cruises.md",
+        "key": "tiqets-amsterdam-433be76e4240ded73a1c",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/3PIzn4iQ",
+        "label": "Check Traditional 1-Hour Amsterdam Canal Cruise on Tiqets",
+        "context": "boat-trip"
+      },
+      {
+        "route": "/netherlands/amsterdam/is-the-amsterdam-pass-worth-it",
+        "path": "content/articles/netherlands/amsterdam/is-the-amsterdam-pass-worth-it.md",
+        "key": "tiqets-amsterdam-433be76e4240ded73a1c",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/3PIzn4iQ",
+        "label": "Check Traditional 1-Hour Canal Cruise on Tiqets",
+        "context": "boat-trip"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-amsterdam-439ab7a7780d7eb86d2d",
@@ -313,7 +386,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:54.267Z"
+    "attemptedAt": "2026-12-11T23:36:54.267Z",
+    "placements": [
+      {
+        "route": "/netherlands/amsterdam/van-gogh-museum-vs-rijksmuseum",
+        "path": "content/articles/netherlands/amsterdam/van-gogh-museum-vs-rijksmuseum.md",
+        "key": "tiqets-amsterdam-4e613b66410290cd08f3",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/onjfEUyw",
+        "label": "Check Van Gogh Museum Timed-Entry Ticket on Tiqets",
+        "context": "museum-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-amsterdam-5c719628c66a42c0b4bd",
@@ -385,7 +469,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:54.267Z"
+    "attemptedAt": "2026-12-11T23:36:54.267Z",
+    "placements": [
+      {
+        "route": "/netherlands/amsterdam/van-gogh-museum-vs-rijksmuseum",
+        "path": "content/articles/netherlands/amsterdam/van-gogh-museum-vs-rijksmuseum.md",
+        "key": "tiqets-amsterdam-67fe2f66317e2583a7d2",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/OUfjHg2y",
+        "label": "Check Stedelijk Museum Amsterdam Entry Ticket on Tiqets",
+        "context": "museum-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-amsterdam-71c0eb7ae2f8d0001b9b",
@@ -409,7 +504,27 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:56.132Z"
+    "attemptedAt": "2026-12-11T23:36:56.132Z",
+    "placements": [
+      {
+        "route": "/netherlands/amsterdam/keukenhof-and-zaanse-schans-day-trips",
+        "path": "content/articles/netherlands/amsterdam/keukenhof-and-zaanse-schans-day-trips.md",
+        "key": "tiqets-amsterdam-71c0eb7ae2f8d0001b9b",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/PvXhUcnL",
+        "label": "Check Tulip Festival Card (Keukenhof + Bus + Canal Cruise) on Tiqets",
+        "context": "attraction-ticket"
+      },
+      {
+        "route": "/netherlands/amsterdam/best-tulip-experiences-near-amsterdam",
+        "path": "content/articles/netherlands/amsterdam/best-tulip-experiences-near-amsterdam.md",
+        "key": "tiqets-amsterdam-71c0eb7ae2f8d0001b9b",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/PvXhUcnL",
+        "label": "Check Tulip Festival Card (Keukenhof + Bus + Canal Cruise) on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-amsterdam-741cd2f5cdd155909938",
@@ -433,7 +548,36 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:56.132Z"
+    "attemptedAt": "2026-12-11T23:36:56.132Z",
+    "placements": [
+      {
+        "route": "/netherlands/amsterdam/best-amsterdam-canal-cruises",
+        "path": "content/articles/netherlands/amsterdam/best-amsterdam-canal-cruises.md",
+        "key": "tiqets-amsterdam-741cd2f5cdd155909938",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/cJL9Zbl8",
+        "label": "Check Van Gogh Museum + Canal Cruise Bundle on Tiqets",
+        "context": "boat-trip"
+      },
+      {
+        "route": "/netherlands/amsterdam/van-gogh-museum-vs-rijksmuseum",
+        "path": "content/articles/netherlands/amsterdam/van-gogh-museum-vs-rijksmuseum.md",
+        "key": "tiqets-amsterdam-741cd2f5cdd155909938",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/cJL9Zbl8",
+        "label": "Check Van Gogh Museum + Canal Cruise Bundle on Tiqets",
+        "context": "boat-trip"
+      },
+      {
+        "route": "/netherlands/amsterdam/is-the-amsterdam-pass-worth-it",
+        "path": "content/articles/netherlands/amsterdam/is-the-amsterdam-pass-worth-it.md",
+        "key": "tiqets-amsterdam-741cd2f5cdd155909938",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/cJL9Zbl8",
+        "label": "Check Van Gogh Museum + Canal Cruise Bundle on Tiqets",
+        "context": "boat-trip"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-amsterdam-7959743fad4c47c9c88a",
@@ -457,7 +601,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:56.132Z"
+    "attemptedAt": "2026-12-11T23:36:56.132Z",
+    "placements": [
+      {
+        "route": "/netherlands/amsterdam/is-the-amsterdam-pass-worth-it",
+        "path": "content/articles/netherlands/amsterdam/is-the-amsterdam-pass-worth-it.md",
+        "key": "tiqets-amsterdam-7959743fad4c47c9c88a",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/xz2zYeRs",
+        "label": "Check City Sightseeing Amsterdam Hop-on Hop-off Bus on Tiqets",
+        "context": "transport"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-amsterdam-7e48bda40eb501a872ce",
@@ -505,7 +660,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:56.132Z"
+    "attemptedAt": "2026-12-11T23:36:56.132Z",
+    "placements": [
+      {
+        "route": "/netherlands/amsterdam/keukenhof-and-zaanse-schans-day-trips",
+        "path": "content/articles/netherlands/amsterdam/keukenhof-and-zaanse-schans-day-trips.md",
+        "key": "tiqets-amsterdam-82cf4bcfb9a8376c85e5",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/nw3QBzXx",
+        "label": "Check Zaanse Schans Tour from Amsterdam + Cheese Tasting on Tiqets",
+        "context": "food-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-amsterdam-88d33abc69fdf7f9b0c8",
@@ -529,7 +695,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:56.132Z"
+    "attemptedAt": "2026-12-11T23:36:56.132Z",
+    "placements": [
+      {
+        "route": "/netherlands/amsterdam/best-amsterdam-canal-cruises",
+        "path": "content/articles/netherlands/amsterdam/best-amsterdam-canal-cruises.md",
+        "key": "tiqets-amsterdam-88d33abc69fdf7f9b0c8",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/Ou3XByYJ",
+        "label": "Check Traditional Evening Amsterdam Canal Cruise on Tiqets",
+        "context": "boat-trip"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-amsterdam-a11b7158cb980005f070",
@@ -553,7 +730,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:56.132Z"
+    "attemptedAt": "2026-12-11T23:36:56.132Z",
+    "placements": [
+      {
+        "route": "/netherlands/amsterdam/is-the-amsterdam-pass-worth-it",
+        "path": "content/articles/netherlands/amsterdam/is-the-amsterdam-pass-worth-it.md",
+        "key": "tiqets-amsterdam-a11b7158cb980005f070",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/BWzYns4H",
+        "label": "Check Rembrandt House + Our Lord in the Attic Bundle on Tiqets",
+        "context": "museum-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-amsterdam-a5083cd6811dee8810be",
@@ -577,7 +765,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:56.132Z"
+    "attemptedAt": "2026-12-11T23:36:56.132Z",
+    "placements": [
+      {
+        "route": "/netherlands/amsterdam/is-the-amsterdam-pass-worth-it",
+        "path": "content/articles/netherlands/amsterdam/is-the-amsterdam-pass-worth-it.md",
+        "key": "tiqets-amsterdam-a5083cd6811dee8810be",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/rvdxn5qR",
+        "label": "Check The Amsterdam Pass Bundle on Tiqets",
+        "context": "city-pass"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-amsterdam-a6a3964a4f0d37ab64ef",
@@ -649,7 +848,27 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:58.012Z"
+    "attemptedAt": "2026-12-11T23:36:58.012Z",
+    "placements": [
+      {
+        "route": "/netherlands/amsterdam/keukenhof-and-zaanse-schans-day-trips",
+        "path": "content/articles/netherlands/amsterdam/keukenhof-and-zaanse-schans-day-trips.md",
+        "key": "tiqets-amsterdam-c61e3931930b4eb26966",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/W8YWUZ0o",
+        "label": "Check Tulip Experience Amsterdam Entry Ticket on Tiqets",
+        "context": "attraction-ticket"
+      },
+      {
+        "route": "/netherlands/amsterdam/best-tulip-experiences-near-amsterdam",
+        "path": "content/articles/netherlands/amsterdam/best-tulip-experiences-near-amsterdam.md",
+        "key": "tiqets-amsterdam-c61e3931930b4eb26966",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/W8YWUZ0o",
+        "label": "Check Tulip Experience Amsterdam Entry Ticket on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-amsterdam-c7bf5565849082319259",
@@ -769,6 +988,17 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:58.012Z"
+    "attemptedAt": "2026-12-11T23:36:58.012Z",
+    "placements": [
+      {
+        "route": "/netherlands/amsterdam/van-gogh-museum-vs-rijksmuseum",
+        "path": "content/articles/netherlands/amsterdam/van-gogh-museum-vs-rijksmuseum.md",
+        "key": "tiqets-amsterdam-fa5556b4eda088607ef1",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/LUL71Ph9",
+        "label": "Check Rembrandt House Museum Ticket + Multimedia Guide on Tiqets",
+        "context": "museum-ticket"
+      }
+    ]
   }
 ]
