@@ -35,6 +35,7 @@ planningFacts:
     value: FGC R5 from Plaça d'Espanya to Montserrat (~1 hour + rack railway or cable car)
 relatedRoutes:
   - /spain
+  - /spain/madrid
   - /spain/barcelona/sagrada-familia-tickets-and-tours
   - /spain/barcelona/park-guell-tickets-and-tours
   - /spain/barcelona/casa-batllo-vs-la-pedrera

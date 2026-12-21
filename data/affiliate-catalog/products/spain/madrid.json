@@ -77,7 +77,18 @@
     "priority": "secondary",
     "notes": "First-party KKday product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:45:35.271Z"
+    "attemptedAt": "2026-12-12T04:45:35.271Z",
+    "placements": [
+      {
+        "route": "/spain/madrid/toledo-and-segovia-day-trips-from-madrid",
+        "path": "content/articles/spain/madrid/toledo-and-segovia-day-trips-from-madrid.md",
+        "key": "kkday-madrid-57eacc8eb8a3be248d87",
+        "provider": "kkday",
+        "url": "https://kkday.tpx.lv/GPRZJxvQ",
+        "label": "Check Toledo & Segovia Day Tour options on KKday",
+        "context": "day-trip"
+      }
+    ]
   },
   {
     "affiliateKey": "kkday-madrid-6c1445f0e0fe5fbe0acd",
@@ -130,7 +141,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:32.783Z"
+    "attemptedAt": "2026-12-12T04:46:32.783Z",
+    "placements": [
+      {
+        "route": "/spain/madrid/santiago-bernabeu-stadium-tour",
+        "path": "content/articles/spain/madrid/santiago-bernabeu-stadium-tour.md",
+        "key": "tiqets-madrid-1a63a9b8f4c3c263e729",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/tpVtbIoD",
+        "label": "View Legends + Bernabéu Museum combo on Tiqets",
+        "context": "museum-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-madrid-1b43aa66d88c2b4525b4",
@@ -178,7 +200,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:13.169Z"
+    "attemptedAt": "2026-12-11T23:37:13.169Z",
+    "placements": [
+      {
+        "route": "/spain/madrid/royal-palace-of-madrid-tickets-and-tours",
+        "path": "content/articles/spain/madrid/royal-palace-of-madrid-tickets-and-tours.md",
+        "key": "tiqets-madrid-311a129dde3fb91c88ba",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/wFuVFuqN",
+        "label": "Check Royal Palace + Royal Kitchen tour on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-madrid-3477455356480e0742fb",
@@ -202,7 +235,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:14.942Z"
+    "attemptedAt": "2026-12-11T23:37:14.942Z",
+    "placements": [
+      {
+        "route": "/spain/madrid/santiago-bernabeu-stadium-tour",
+        "path": "content/articles/spain/madrid/santiago-bernabeu-stadium-tour.md",
+        "key": "tiqets-madrid-3477455356480e0742fb",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/Tmzrjjd4",
+        "label": "Check Bernabéu Stadium Museum entry on Tiqets",
+        "context": "museum-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-madrid-3af31cc6cb03a035bace",
@@ -226,7 +270,27 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:14.942Z"
+    "attemptedAt": "2026-12-11T23:37:14.942Z",
+    "placements": [
+      {
+        "route": "/spain/madrid/prado-museum-tickets-and-tours",
+        "path": "content/articles/spain/madrid/prado-museum-tickets-and-tours.md",
+        "key": "tiqets-madrid-3af31cc6cb03a035bace",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/JX19fWKA",
+        "label": "View Paseo del Arte Card (Prado, Reina Sofía & Thyssen) on Tiqets",
+        "context": "attraction-ticket"
+      },
+      {
+        "route": "/spain/madrid/prado-vs-reina-sofia-vs-thyssen",
+        "path": "content/articles/spain/madrid/prado-vs-reina-sofia-vs-thyssen.md",
+        "key": "tiqets-madrid-3af31cc6cb03a035bace",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/JX19fWKA",
+        "label": "Check Paseo del Arte Card (all 3 museums) on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-madrid-43d06eba3abb463c128a",
@@ -250,7 +314,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:14.942Z"
+    "attemptedAt": "2026-12-11T23:37:14.942Z",
+    "placements": [
+      {
+        "route": "/spain/madrid/royal-palace-of-madrid-tickets-and-tours",
+        "path": "content/articles/spain/madrid/royal-palace-of-madrid-tickets-and-tours.md",
+        "key": "tiqets-madrid-43d06eba3abb463c128a",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/n37AQqk6",
+        "label": "Check Royal Palace guided tour on Tiqets",
+        "context": "guided-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-madrid-4bf5c534d2c4a71eba96",
@@ -322,7 +397,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:14.942Z"
+    "attemptedAt": "2026-12-11T23:37:14.942Z",
+    "placements": [
+      {
+        "route": "/spain/madrid/royal-palace-of-madrid-tickets-and-tours",
+        "path": "content/articles/spain/madrid/royal-palace-of-madrid-tickets-and-tours.md",
+        "key": "tiqets-madrid-5133913d701c066075fd",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/ZiFlDmPy",
+        "label": "Check Royal Palace timed entry tickets on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-madrid-78df98a7c5f9f54bf28e",
@@ -346,7 +432,27 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:14.942Z"
+    "attemptedAt": "2026-12-11T23:37:14.942Z",
+    "placements": [
+      {
+        "route": "/spain/madrid/prado-museum-tickets-and-tours",
+        "path": "content/articles/spain/madrid/prado-museum-tickets-and-tours.md",
+        "key": "tiqets-madrid-78df98a7c5f9f54bf28e",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/PVodJGYV",
+        "label": "Check Prado Museum guided tour on Tiqets",
+        "context": "guided-tour"
+      },
+      {
+        "route": "/spain/madrid/prado-vs-reina-sofia-vs-thyssen",
+        "path": "content/articles/spain/madrid/prado-vs-reina-sofia-vs-thyssen.md",
+        "key": "tiqets-madrid-78df98a7c5f9f54bf28e",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/PVodJGYV",
+        "label": "Check Prado Museum guided tour on Tiqets",
+        "context": "guided-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-madrid-872941c347fff3940644",
@@ -394,7 +500,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:14.942Z"
+    "attemptedAt": "2026-12-11T23:37:14.942Z",
+    "placements": [
+      {
+        "route": "/spain/madrid/prado-vs-reina-sofia-vs-thyssen",
+        "path": "content/articles/spain/madrid/prado-vs-reina-sofia-vs-thyssen.md",
+        "key": "tiqets-madrid-88b60a6a19bbbd865a90",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/nDitQVBo",
+        "label": "Check Museo Reina Sofía entry ticket on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-madrid-9792f8f9d015de0176c2",
@@ -418,7 +535,27 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:14.942Z"
+    "attemptedAt": "2026-12-11T23:37:14.942Z",
+    "placements": [
+      {
+        "route": "/spain/madrid/prado-museum-tickets-and-tours",
+        "path": "content/articles/spain/madrid/prado-museum-tickets-and-tours.md",
+        "key": "tiqets-madrid-9792f8f9d015de0176c2",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/wifcntvy",
+        "label": "Check Prado Museum entry tickets on Tiqets",
+        "context": "museum-ticket"
+      },
+      {
+        "route": "/spain/madrid/prado-vs-reina-sofia-vs-thyssen",
+        "path": "content/articles/spain/madrid/prado-vs-reina-sofia-vs-thyssen.md",
+        "key": "tiqets-madrid-9792f8f9d015de0176c2",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/wifcntvy",
+        "label": "Check Prado Museum entry ticket on Tiqets",
+        "context": "museum-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-madrid-9d2c45b25c0ea6085bba",
@@ -490,7 +627,27 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:16.690Z"
+    "attemptedAt": "2026-12-11T23:37:16.690Z",
+    "placements": [
+      {
+        "route": "/spain/madrid/royal-palace-of-madrid-tickets-and-tours",
+        "path": "content/articles/spain/madrid/royal-palace-of-madrid-tickets-and-tours.md",
+        "key": "tiqets-madrid-c3c102250756d6bfbf21",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/yUuxEocC",
+        "label": "View Bernabéu + Royal Palace combo on Tiqets",
+        "context": "museum-ticket"
+      },
+      {
+        "route": "/spain/madrid/santiago-bernabeu-stadium-tour",
+        "path": "content/articles/spain/madrid/santiago-bernabeu-stadium-tour.md",
+        "key": "tiqets-madrid-c3c102250756d6bfbf21",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/yUuxEocC",
+        "label": "View Bernabéu + Royal Palace combo on Tiqets",
+        "context": "museum-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-madrid-ca2bc465fa8120ca7d86",
@@ -514,7 +671,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:16.690Z"
+    "attemptedAt": "2026-12-11T23:37:16.690Z",
+    "placements": [
+      {
+        "route": "/spain/madrid/prado-vs-reina-sofia-vs-thyssen",
+        "path": "content/articles/spain/madrid/prado-vs-reina-sofia-vs-thyssen.md",
+        "key": "tiqets-madrid-ca2bc465fa8120ca7d86",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/LFBttKsR",
+        "label": "Check Thyssen Permanent + Temporary Exhibition ticket on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-madrid-cd185ba92b7d8694a150",
@@ -538,7 +706,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:16.690Z"
+    "attemptedAt": "2026-12-11T23:37:16.690Z",
+    "placements": [
+      {
+        "route": "/spain/madrid/prado-vs-reina-sofia-vs-thyssen",
+        "path": "content/articles/spain/madrid/prado-vs-reina-sofia-vs-thyssen.md",
+        "key": "tiqets-madrid-cd185ba92b7d8694a150",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/FDSH3EpV",
+        "label": "Check Thyssen-Bornemisza Permanent Collection ticket on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-madrid-e684bef4277906d68b08",
@@ -588,7 +767,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:16.690Z"
+    "attemptedAt": "2026-12-11T23:37:16.690Z",
+    "placements": [
+      {
+        "route": "/spain/madrid/santiago-bernabeu-stadium-tour",
+        "path": "content/articles/spain/madrid/santiago-bernabeu-stadium-tour.md",
+        "key": "tiqets-madrid-ed971fd98e8157452029",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/K5uBBZQn",
+        "label": "Check Bernabéu Stadium Guided Tour on Tiqets",
+        "context": "guided-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-madrid-f11f3d10beb84c2efb12",
@@ -612,7 +802,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:16.690Z"
+    "attemptedAt": "2026-12-11T23:37:16.690Z",
+    "placements": [
+      {
+        "route": "/spain/madrid/prado-museum-tickets-and-tours",
+        "path": "content/articles/spain/madrid/prado-museum-tickets-and-tours.md",
+        "key": "tiqets-madrid-f11f3d10beb84c2efb12",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/mSE0fiq7",
+        "label": "View The Madrid Pass on Tiqets",
+        "context": "city-pass"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-madrid-f572ad16a0990553e413",
@@ -636,7 +837,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:16.690Z"
+    "attemptedAt": "2026-12-11T23:37:16.690Z",
+    "placements": [
+      {
+        "route": "/spain/madrid/royal-palace-of-madrid-tickets-and-tours",
+        "path": "content/articles/spain/madrid/royal-palace-of-madrid-tickets-and-tours.md",
+        "key": "tiqets-madrid-f572ad16a0990553e413",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/tVCFDyFL",
+        "label": "Check Royal Collections Gallery entry ticket on Tiqets",
+        "context": "museum-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "welcome-pickups-madrid-eb9322a166664901a888",

@@ -1,4 +1,74 @@
 const editorialImages = {
+  "/images/madrid/madrid-cibeles.webp": {
+    alt: "Plaza de Cibeles, the Cybele Fountain and historic avenues across central Madrid",
+    credit: {
+      author: "kallerna",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Plaza_de_Cibeles_Palacio_de_Comunicaciones.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/madrid/prado-museum.webp": {
+    alt: "Neoclassical portico of the Museo Nacional del Prado behind the bronze statue of Diego Velázquez in Madrid",
+    credit: {
+      author: "Emilio J. Rodríguez Posada",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Museo_del_Prado_2016_(25185969599).jpg",
+      license: "CC BY-SA 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/madrid/royal-palace-madrid.webp": {
+    alt: "North facade of the Royal Palace of Madrid reflected in the Sabatini Gardens pool",
+    credit: {
+      author: "Diego Delso",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Palacio_Real,_Madrid,_Espa%C3%B1a,_2014-12-27,_DD_09.JPG",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/madrid/toledo-skyline.webp": {
+    alt: "Rooftops of Toledo with the Alcázar fortress on the left and the spire of Toledo Cathedral on the right",
+    credit: {
+      author: "Acediscovery",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Panorama-view-Toledo-Spain.jpg",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/madrid/segovia-aqueduct.webp": {
+    alt: "Double-tiered Roman granite arches of the Aqueduct of Segovia rising above the historic centre",
+    credit: {
+      author: "Diego Delso",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Acueducto,_Segovia,_Espa%C3%B1a,_2024-06-14,_DD_12.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/madrid/santiago-bernabeu-2024.webp": {
+    alt: "Renovated curved stainless-steel exterior of the Santiago Bernabéu Stadium in Madrid",
+    credit: {
+      author: "MottaW",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:M-estadio-santiago-bernabeu-diciembre-2024-a.jpg",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/madrid/thyssen-museum.webp": {
+    alt: "Brick and stone facade of the Villahermosa Palace housing the Museo Nacional Thyssen-Bornemisza on Paseo del Prado",
+    credit: {
+      author: "Luis García (Zaqarbal)",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Museo_Thyssen-Bornemisza_(Madrid)_06a.jpg",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
   "/images/barcelona/barcelona-skyline.webp": {
     alt: "Evening light across the rooftops and landmarks of Barcelona",
     credit: {

@@ -217,6 +217,25 @@ Phase 9 adds 18 approved `GENERATED` catalog placements (Tiqets and KKday in `sp
 | [Montserrat day trips from Barcelona](/spain/barcelona/montserrat-day-trips-from-barcelona) | 1,498 px | 1,226 px |
 | [Is the Barcelona Tourist Pass worth it?](/spain/barcelona/is-the-barcelona-tourist-pass-worth-it) | 1,369 px | 1,215 px |
 
+### International growth phase 10: Madrid, Toledo and Segovia
+
+- Inaugurated the [Madrid travel hub](/spain/madrid) organized into Art and museums, Royal heritage, Football and stadium experiences, and Day trips from Madrid, updated the [Spain country hub](/spain) to connect Madrid and Barcelona by high-speed rail, and added cross-links from [Barcelona](/spain/barcelona).
+- [Prado Museum tickets and guided tours](/spain/madrid/prado-museum-tickets-and-tours) covers official €15 admission (+€5 audio guide, +€10 institutional tour), daily free last-two-hour windows (subject to capacity), Prado by Night, strict in-gallery no-photography rules, 2026–2027 Hall of Realms (*Salón de Reinos*) campus restoration context, and two-hour vs. half-day routes through Velázquez, Bosch, Goya, El Greco and Rubens.
+- [Royal Palace of Madrid tickets and tours](/spain/madrid/royal-palace-of-madrid-tickets-and-tours) explains the 1734 Alcázar fire and Bourbon design, separates standard €14 Patrimonio Nacional state-room and Royal Armoury entry from the separately timed €24 Royal Kitchen combo (excluded from free hours) and the standalone €14 Royal Collections Gallery (€24 combined), and highlights official state-event closure checks.
+- [Best Toledo and Segovia day trips from Madrid](/spain/madrid/toledo-and-segovia-day-trips-from-madrid) weighs a single combined KKday coach excursion (omitting the redundant equivalent listing) against separate independent days via Renfe Avant, ALSA (Plaza Elíptica), Avanza (Moncloa) and Segovia-Guiomar's mandatory Bus 11 connector (€2.25), with full monument cost breakdowns for both cities.
+- [Santiago Bernabéu Stadium Tour: is it worth it?](/spain/madrid/santiago-bernabeu-stadium-tour) covers the renovated steel exterior, retractable roof and underground turf hypogeum (non-matchday concrete floor reality), official prices (from €37 online), matchday closures (5h 30m before kick-off; day-before noon cutdown; no guaranteed dressing-room/pitch access) and compares the stadium museum with independent *Legends - The Home of Football* in Puerta del Sol.
+- [Prado vs. Reina Sofía vs. Thyssen](/spain/madrid/prado-vs-reina-sofia-vs-thyssen) delivers a head-to-head editorial comparison across six visitor profiles and reproducible math (`tests/madrid-pass-math.test.mjs`) showing when the €32.80 Paseo del Arte Card saves €8.20 vs. €41 individual full adult fares and when individual tickets or free hours beat the pass.
+
+Phase 10 adds 20 approved `GENERATED` catalog placements (14 distinct Tiqets and KKday products in `spain/madrid.json`), bringing the site to 58 published articles, 10 city hubs and 3 countries (Ireland, Italy and Spain). `npm run check` passed (71 Markdown pages, 0 voice errors/warnings, 43 tests), `node scripts/affiliates/generate.mjs verify` passed, editorial integrity passed against `44b25a4` (allowing the Spain country-hub description update), production HTTP audit passed 79 pages, and browser visual review passed 16 views at 390 × 844 and 1440 × 900 with third-party requests intercepted:
+
+| Guide | 390 × 844 | 1440 × 900 |
+| --- | ---: | ---: |
+| [Prado Museum tickets and tours](/spain/madrid/prado-museum-tickets-and-tours) | 1,544 px | 1,316 px |
+| [Royal Palace of Madrid tickets and tours](/spain/madrid/royal-palace-of-madrid-tickets-and-tours) | 1,492 px | 1,282 px |
+| [Toledo and Segovia day trips from Madrid](/spain/madrid/toledo-and-segovia-day-trips-from-madrid) | 1,447 px | 1,192 px |
+| [Santiago Bernabéu Stadium Tour](/spain/madrid/santiago-bernabeu-stadium-tour) | 1,527 px | 1,249 px |
+| [Prado vs. Reina Sofía vs. Thyssen](/spain/madrid/prado-vs-reina-sofia-vs-thyssen) | 1,514 px | 1,249 px |
+
 ### Batch 1
 
 1. Where to Stay in Limerick Without a Car
