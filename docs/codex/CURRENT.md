@@ -339,6 +339,31 @@ Phase 15 adds 22 approved `GENERATED` catalog placements across 16 distinct Tiqe
 - **Recommended manual review checkpoints:** January, February and March 2027 — re-verify Keukenhof online/Bus 852 (€38.50) and Schiphol Bus 858/shuttle platforms, Zaanse Schans €17.50 gate enforcement updates, Tulip Experience Amsterdam €12.50 tariff, and early spring bloom progression before updating `updatedAt`.
 - **Seasonal affiliate products to monitor:** `tiqets-amsterdam-71c0eb7ae2f8d0001b9b` (Tulip Festival Card), `tiqets-amsterdam-c61e3931930b4eb26966` (Tulip Experience Amsterdam), `tiqets-amsterdam-255a3ccc415e8586a806` (Keukenhof & Zaanse Schans Entry Ticket).
 
+### International growth phase 16: Athens and Ancient Greece
+
+- Inaugurated the [Greece country hub](/greece) and [Athens travel hub](/greece/athens) organized into Acropolis and ancient landmarks, Archaeology and museums, Tickets, Greek mythology and city passes, and Day trips from Athens, bringing the site to 8 countries (Ireland, Italy, Spain, France, United Kingdom, Portugal, the Netherlands and Greece).
+- [Acropolis of Athens tickets and guided tours](/greece/athens/acropolis-tickets-and-guided-tours) documents the flat €30 year-round Hellenic Heritage tariff (`tickets.hh.gr`), notes the November 2026 reopening of the historic Old Acropolis Museum atop the rock, distinguishes the modern €20 Acropolis Museum at the foot of the hill, explicitly warns against confusing *Guided Tour Only* listings with entry-included tours, and covers summer heatwave closures (12:00–17:00) and inclined lift access.
+- [Best Delphi day trips from Athens](/greece/athens/best-delphi-day-trips-from-athens) compares VR audio coach tours (with and without €20 entry, noting VR audio is not a live licensed archaeologist) against independent KTEL Fokidas buses from Liossion Terminal B (~3h, ~€36–€44 return + €20 site/museum = ~€56–€64), separating ancient religious tradition from documented archaeology.
+- [Is a Meteora day trip from Athens worth it?](/greece/athens/is-a-meteora-day-trip-worth-it) confirms direct Athens–Kalambaka trains remain suspended post-Storm Daniel (Intercity to Paleofarsalos + Hellenic Train replacement bus), documents the €5 cash-only entry per monastery, maps summer and winter staggered weekly closing days across all six active monasteries, and candidly recommends an overnight in Kalambaka when time permits.
+- [Acropolis Museum vs. National Archaeological Museum](/greece/athens/acropolis-museum-vs-national-archaeological-museum) compares both €20 flagship museums (Caryatids & Parthenon Gallery vs. Mycenaean gold, *Mask of Agamemnon* dating nuance, *Artemision Bronze* Zeus/Poseidon debate and *Antikythera Mechanism*), notes the approved David Chipperfield expansion plan and introduces the private Museum of Ancient Greek Technology strictly as a separate complement.
+- [Is the Athens Pass worth it?](/greece/athens/is-the-athens-pass-worth-it) confirms the old €30 five-day Athens combined ticket is permanently discontinued and runs reproducible six-scenario math comparing *The Athens Pass* (~€106+) and *The Athens Mythology Pass* (~€102–€105) against individual `tickets.hh.gr` admissions (€30 Acropolis, €20 Ancient Agora, €20 Olympian Zeus, €10 Roman Agora), €4.10/day OASA transit and EU under-25 / non-EU ≤18 free entry.
+
+Phase 16 adds 17 approved `GENERATED` catalog placements across 16 distinct Tiqets products in `greece/athens.json`, bringing the site to 88 published articles, 17 city hubs and 8 countries. `npm run check` passed (0 voice errors/warnings, 58 tests including `tests/greece-math.test.mjs`), `node scripts/affiliates/generate.mjs verify` passed, editorial integrity passed cleanly against `b731964`, production build generated 129 static pages, production HTTP audit passed 121 pages, and browser visual review passed 14 views at 390 × 844 and 1440 × 900 with third-party requests intercepted:
+
+| Guide | 390 × 844 | 1440 × 900 |
+| --- | ---: | ---: |
+| [Acropolis of Athens tickets and guided tours](/greece/athens/acropolis-tickets-and-guided-tours) | 1,464 px | 1,249 px |
+| [Best Delphi day trips from Athens](/greece/athens/best-delphi-day-trips-from-athens) | 1,563 px | 1,330 px |
+| [Is a Meteora day trip from Athens worth it?](/greece/athens/is-a-meteora-day-trip-worth-it) | 1,518 px | 1,237 px |
+| [Acropolis Museum vs. National Archaeological Museum](/greece/athens/acropolis-museum-vs-national-archaeological-museum) | 1,438 px | 1,225 px |
+| [Is the Athens Pass worth it?](/greece/athens/is-the-athens-pass-worth-it) | 1,621 px | 1,341 px |
+
+#### Seasonal monitoring: 2027 Greece & Athens cluster
+
+- **Tracked guides (published & last verified 20 December 2026):** all five `/greece/athens/*` articles covering Acropolis tickets, Delphi day trips, Meteora day trips, Athens museum comparison and Athens passes.
+- **Expected demand ramp:** Spring (March–May, peaking around Easter) and summer (June–September).
+- **Recommended manual review checkpoints:** **Pre-Easter (March 2027)** and **Pre-Summer (late May 2027)** — verify whether the approved ~€100 7-day official Athens archaeological pass has launched on `tickets.hh.gr`, check Acropolis midday heatwave closure rules, re-verify Hellenic Train Athens–Kalambaka rail restoration status vs. Paleofarsalos replacement buses, confirm Meteora summer monastery hours (1 Apr – 31 Oct), and check National Archaeological Museum Chipperfield expansion wing openings before updating `updatedAt`.
+
 ### Batch 1
 
 1. Where to Stay in Limerick Without a Car
