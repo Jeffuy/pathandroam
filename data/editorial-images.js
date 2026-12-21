@@ -1152,6 +1152,86 @@ const editorialImages = {
       modification: "Resized and converted to WebP",
     },
   },
+  "/images/portugal/lisbon-alfama-skyline.webp": {
+    alt: "Terracotta rooftops of the Alfama district cascading down toward the Tagus River in Lisbon",
+    credit: {
+      author: "Dieglop",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Alfama_0001.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/portugal/cabo-da-roca-coast.webp": {
+    alt: "Cabo da Roca lighthouse perched above dramatic Atlantic coastal cliffs west of Sintra, Portugal",
+    credit: {
+      author: "LensaCibi",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Cabo_da_Roca_Lighthouse_and_coastal_cliffs,_Portugal_-_May_2025.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/portugal/pena-palace.webp": {
+    alt: "Yellow and terracotta turrets and ramparts of the National Palace of Pena atop the Sintra hills",
+    credit: {
+      author: "Diego Delso",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Palacio_Nacional_da_Pena,_Sintra,_Portugal,_2019-05-25,_DD_84.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/portugal/quinta-da-regaleira.webp": {
+    alt: "Neo-Manueline turrets and terraced gardens at Quinta da Regaleira in Sintra",
+    credit: {
+      author: "Pedro Ribeiro Simões",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_da_Regaleira_Gardens_(50141793753).jpg",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/portugal/jeronimos-monastery.webp": {
+    alt: "Carved Manueline limestone facade of the Jerónimos Monastery in Belém, Lisbon",
+    credit: {
+      author: "Jakub Hałun",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Jer%C3%B3nimos_Monastery_in_Bel%C3%A9m,_Lisbon,_20250604_1342_9260.jpg",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/portugal/belem-tower.webp": {
+    alt: "Restored Manueline limestone bastion and wooden footbridge of Belém Tower on the Tagus estuary in Lisbon",
+    credit: {
+      author: "Norbert Nagel",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Torre_de_Bel%C3%A9m_and_wooden_bridge_-_landscape_view_-_Lisbon_-_2026-05-14.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/portugal/lisbon-tram-28.webp": {
+    alt: "Historic yellow Carris Tram 28 climbing a cobbled street in central Lisbon",
+    credit: {
+      author: "Christine Zenino",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Tram_28;_Lisbon_(5282021178).jpg",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/portugal/alfama-fado-quarter.webp": {
+    alt: "Narrow cobbled lanes and tiled facades in Lisbon's historic Alfama quarter, birthplace of urban Fado",
+    credit: {
+      author: "dirk.olbertz",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Alfama,_Lisboa_-_2010-09-09.jpg",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
 };
 
 export function getEditorialImage(src) {

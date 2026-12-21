@@ -74,7 +74,18 @@
     "priority": "secondary",
     "notes": "First-party KKday product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:45:35.271Z"
+    "attemptedAt": "2026-12-12T04:45:35.271Z",
+    "placements": [
+      {
+        "route": "/portugal/lisbon/best-sintra-and-cascais-day-trips",
+        "path": "content/articles/portugal/lisbon/best-sintra-and-cascais-day-trips.md",
+        "key": "kkday-lisbon-28c916668aa2334fa305",
+        "provider": "kkday",
+        "url": "https://kkday.tpx.lv/HKE4MWR2",
+        "label": "Check Pena Palace, Moorish Castle & Cascais Tour on KKday",
+        "context": "day-trip"
+      }
+    ]
   },
   {
     "affiliateKey": "kkday-lisbon-51f3cbb14dab92e542fc",
@@ -155,7 +166,18 @@
     "priority": "secondary",
     "notes": "First-party KKday product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:45:35.271Z"
+    "attemptedAt": "2026-12-12T04:45:35.271Z",
+    "placements": [
+      {
+        "route": "/portugal/lisbon/best-sintra-and-cascais-day-trips",
+        "path": "content/articles/portugal/lisbon/best-sintra-and-cascais-day-trips.md",
+        "key": "kkday-lisbon-9fab87ee246a02d61b4f",
+        "provider": "kkday",
+        "url": "https://kkday.tpx.lv/XnO7UkfQ",
+        "label": "Check Sintra & Cascais Private Day Tour from Lisbon on KKday",
+        "context": "day-trip"
+      }
+    ]
   },
   {
     "affiliateKey": "kkday-lisbon-b9df950e39eaaa1c13d1",
@@ -209,7 +231,18 @@
     "priority": "secondary",
     "notes": "First-party KKday product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:45:35.271Z"
+    "attemptedAt": "2026-12-12T04:45:35.271Z",
+    "placements": [
+      {
+        "route": "/portugal/lisbon/best-sintra-and-cascais-day-trips",
+        "path": "content/articles/portugal/lisbon/best-sintra-and-cascais-day-trips.md",
+        "key": "kkday-lisbon-dcb786210f0d838ca6d2",
+        "provider": "kkday",
+        "url": "https://kkday.tpx.lv/DjTeZjCV",
+        "label": "Check Sintra, Pena Palace, Cabo da Roca & Cascais Tour on KKday",
+        "context": "day-trip"
+      }
+    ]
   },
   {
     "affiliateKey": "klook-lisbon-a147a0b049299cf4b217",
@@ -285,7 +318,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:58.012Z"
+    "attemptedAt": "2026-12-11T23:36:58.012Z",
+    "placements": [
+      {
+        "route": "/portugal/lisbon/is-the-lisboa-card-worth-it",
+        "path": "content/articles/portugal/lisbon/is-the-lisboa-card-worth-it.md",
+        "key": "tiqets-lisbon-15e2b9ede508c4a92f34",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/JJyvCkLU",
+        "label": "Check Lisbon 24 or 48-Hr Hop-on Hop-off Bus on Tiqets",
+        "context": "transport"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-lisbon-197baf3720827e51fb7d",
@@ -309,7 +353,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:58.012Z"
+    "attemptedAt": "2026-12-11T23:36:58.012Z",
+    "placements": [
+      {
+        "route": "/portugal/lisbon/best-fado-shows-in-lisbon",
+        "path": "content/articles/portugal/lisbon/best-fado-shows-in-lisbon.md",
+        "key": "tiqets-lisbon-197baf3720827e51fb7d",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/R8ah2WqS",
+        "label": "Check Mesa de Frades Traditional Fado & Dinner on Tiqets",
+        "context": "show"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-lisbon-38198792970ce4cf660e",
@@ -381,7 +436,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:59.918Z"
+    "attemptedAt": "2026-12-11T23:36:59.918Z",
+    "placements": [
+      {
+        "route": "/portugal/lisbon/best-fado-shows-in-lisbon",
+        "path": "content/articles/portugal/lisbon/best-fado-shows-in-lisbon.md",
+        "key": "tiqets-lisbon-4b141bc0847e705474a3",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/WZKiVATA",
+        "label": "Check Associação do Fado Casto + Tapas & Drinks on Tiqets",
+        "context": "show"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-lisbon-4ec0a1ab45ef98b7510c",
@@ -405,7 +471,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:59.918Z"
+    "attemptedAt": "2026-12-11T23:36:59.918Z",
+    "placements": [
+      {
+        "route": "/portugal/lisbon/best-sintra-and-cascais-day-trips",
+        "path": "content/articles/portugal/lisbon/best-sintra-and-cascais-day-trips.md",
+        "key": "tiqets-lisbon-4ec0a1ab45ef98b7510c",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/nvULd97G",
+        "label": "Check Sintra, Pena Palace & Quinta da Regaleira Day Trip on Tiqets",
+        "context": "day-trip"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-lisbon-4f6d8bc319e240e78e17",
@@ -527,7 +604,27 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:59.918Z"
+    "attemptedAt": "2026-12-11T23:36:59.918Z",
+    "placements": [
+      {
+        "route": "/portugal/lisbon/jeronimos-monastery-and-belem-tower-tickets",
+        "path": "content/articles/portugal/lisbon/jeronimos-monastery-and-belem-tower-tickets.md",
+        "key": "tiqets-lisbon-9b2bd51fb79e1db15fa5",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/GB80f4qx",
+        "label": "Check Lisboa Card (51 Attractions & Transit) on Tiqets",
+        "context": "transport"
+      },
+      {
+        "route": "/portugal/lisbon/is-the-lisboa-card-worth-it",
+        "path": "content/articles/portugal/lisbon/is-the-lisboa-card-worth-it.md",
+        "key": "tiqets-lisbon-9b2bd51fb79e1db15fa5",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/GB80f4qx",
+        "label": "Check Lisboa Card (24h, 48h or 72h) on Tiqets",
+        "context": "transport"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-lisbon-a82d1248346ab4b34f4c",
@@ -553,7 +650,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:21.755Z"
+    "attemptedAt": "2026-12-12T04:46:21.755Z",
+    "placements": [
+      {
+        "route": "/portugal/lisbon/jeronimos-monastery-and-belem-tower-tickets",
+        "path": "content/articles/portugal/lisbon/jeronimos-monastery-and-belem-tower-tickets.md",
+        "key": "tiqets-lisbon-a82d1248346ab4b34f4c",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/dvJRg3X2",
+        "label": "Check Belém Tower + Jerónimos Monastery Bundle on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-lisbon-b5f4cc8010e62aaec796",
@@ -577,7 +685,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:59.918Z"
+    "attemptedAt": "2026-12-11T23:36:59.918Z",
+    "placements": [
+      {
+        "route": "/portugal/lisbon/best-fado-shows-in-lisbon",
+        "path": "content/articles/portugal/lisbon/best-fado-shows-in-lisbon.md",
+        "key": "tiqets-lisbon-b5f4cc8010e62aaec796",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/uSTkFnxg",
+        "label": "Check Lisboa em Fado Show + Port Wine on Tiqets",
+        "context": "show"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-lisbon-baffb203c41a7fd49518",
@@ -601,7 +720,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:36:59.918Z"
+    "attemptedAt": "2026-12-11T23:36:59.918Z",
+    "placements": [
+      {
+        "route": "/portugal/lisbon/is-the-lisboa-card-worth-it",
+        "path": "content/articles/portugal/lisbon/is-the-lisboa-card-worth-it.md",
+        "key": "tiqets-lisbon-baffb203c41a7fd49518",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/EF92pWuT",
+        "label": "Check Lisboa Card + Pena Palace Bundle on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-lisbon-c0516768b9eb17f1d779",
@@ -649,7 +779,27 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:01.696Z"
+    "attemptedAt": "2026-12-11T23:37:01.696Z",
+    "placements": [
+      {
+        "route": "/portugal/lisbon/jeronimos-monastery-and-belem-tower-tickets",
+        "path": "content/articles/portugal/lisbon/jeronimos-monastery-and-belem-tower-tickets.md",
+        "key": "tiqets-lisbon-e66b19a23682cfafc416",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/sC74S3x8",
+        "label": "Check Jerónimos Monastery Entry Ticket on Tiqets",
+        "context": "attraction-ticket"
+      },
+      {
+        "route": "/portugal/lisbon/is-the-lisboa-card-worth-it",
+        "path": "content/articles/portugal/lisbon/is-the-lisboa-card-worth-it.md",
+        "key": "tiqets-lisbon-e66b19a23682cfafc416",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/sC74S3x8",
+        "label": "Check Standalone Jerónimos Monastery Ticket on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-lisbon-e6fe84764259c58ad870",
@@ -721,7 +871,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:01.696Z"
+    "attemptedAt": "2026-12-11T23:37:01.696Z",
+    "placements": [
+      {
+        "route": "/portugal/lisbon/jeronimos-monastery-and-belem-tower-tickets",
+        "path": "content/articles/portugal/lisbon/jeronimos-monastery-and-belem-tower-tickets.md",
+        "key": "tiqets-lisbon-e9c9f1953a42eda04815",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/UCmRojaR",
+        "label": "Check Belém Tower Timed-Entry Ticket on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-lisbon-f0a4de8e702dc233f734",
@@ -745,7 +906,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:01.696Z"
+    "attemptedAt": "2026-12-11T23:37:01.696Z",
+    "placements": [
+      {
+        "route": "/portugal/lisbon/best-fado-shows-in-lisbon",
+        "path": "content/articles/portugal/lisbon/best-fado-shows-in-lisbon.md",
+        "key": "tiqets-lisbon-f0a4de8e702dc233f734",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/gNxznY1y",
+        "label": "Check Fado in Chiado 50-Minute Show on Tiqets",
+        "context": "show"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-lisbon-f59bdea2059f1e32a418",

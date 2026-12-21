@@ -21,7 +21,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:05.383Z"
+    "attemptedAt": "2026-12-11T23:37:05.383Z",
+    "placements": [
+      {
+        "route": "/portugal/sintra/pena-palace-vs-quinta-da-regaleira",
+        "path": "content/articles/portugal/sintra/pena-palace-vs-quinta-da-regaleira.md",
+        "key": "tiqets-sintra-0ac768b74cd9d630e6d3",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/CGh3pZId",
+        "label": "Check National Palace of Pena & Park Entry Ticket on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-sintra-66aaa47c45b4aa32062b",
@@ -45,7 +56,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:05.383Z"
+    "attemptedAt": "2026-12-11T23:37:05.383Z",
+    "placements": [
+      {
+        "route": "/portugal/sintra/pena-palace-vs-quinta-da-regaleira",
+        "path": "content/articles/portugal/sintra/pena-palace-vs-quinta-da-regaleira.md",
+        "key": "tiqets-sintra-66aaa47c45b4aa32062b",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/eoR3m32G",
+        "label": "Check Monserrate Palace Entry Ticket on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-sintra-9171263d6a126df8b42b",
@@ -93,7 +115,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:05.383Z"
+    "attemptedAt": "2026-12-11T23:37:05.383Z",
+    "placements": [
+      {
+        "route": "/portugal/sintra/pena-palace-vs-quinta-da-regaleira",
+        "path": "content/articles/portugal/sintra/pena-palace-vs-quinta-da-regaleira.md",
+        "key": "tiqets-sintra-a5ebc5593ff28166165a",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/j58z6Bmu",
+        "label": "Check Castelo dos Mouros (Moorish Castle) Ticket on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-sintra-a67b7b32cac599f66a19",
@@ -117,7 +150,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:05.383Z"
+    "attemptedAt": "2026-12-11T23:37:05.383Z",
+    "placements": [
+      {
+        "route": "/portugal/sintra/pena-palace-vs-quinta-da-regaleira",
+        "path": "content/articles/portugal/sintra/pena-palace-vs-quinta-da-regaleira.md",
+        "key": "tiqets-sintra-a67b7b32cac599f66a19",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/F7rayTLn",
+        "label": "Check Pena Palace + Quinta da Regaleira Combined Tickets on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-sintra-bd6f8011f3fa38be969b",
@@ -141,7 +185,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:05.383Z"
+    "attemptedAt": "2026-12-11T23:37:05.383Z",
+    "placements": [
+      {
+        "route": "/portugal/sintra/pena-palace-vs-quinta-da-regaleira",
+        "path": "content/articles/portugal/sintra/pena-palace-vs-quinta-da-regaleira.md",
+        "key": "tiqets-sintra-bd6f8011f3fa38be969b",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/n1wmx6cV",
+        "label": "Check Sintra Bundle + Hop-on Hop-off Bus on Tiqets",
+        "context": "transport"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-sintra-c41e9fca189e97d76f8e",
@@ -189,6 +244,17 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:37:05.383Z"
+    "attemptedAt": "2026-12-11T23:37:05.383Z",
+    "placements": [
+      {
+        "route": "/portugal/sintra/pena-palace-vs-quinta-da-regaleira",
+        "path": "content/articles/portugal/sintra/pena-palace-vs-quinta-da-regaleira.md",
+        "key": "tiqets-sintra-e2e15f21e7486531e3bc",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/qEwyRhtj",
+        "label": "Check Pena Park Entry Ticket (Gardens & Outer Terraces Only) on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   }
 ]
