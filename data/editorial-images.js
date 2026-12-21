@@ -1153,7 +1153,7 @@ const editorialImages = {
     },
   },
   "/images/portugal/lisbon-alfama-skyline.webp": {
-    alt: "Terracotta rooftops of the Alfama district cascading down toward the Tagus River in Lisbon",
+    alt: "Sunlit traditional apartment facades, wrought-iron balconies and laundry lines in Lisbon's Alfama district",
     credit: {
       author: "Dieglop",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Alfama_0001.jpg",

@@ -293,6 +293,25 @@ Phase 13 adds 19 approved `GENERATED` catalog placements (18 distinct Tiqets and
 | [Best West End musicals in London](/united-kingdom/london/best-west-end-musicals) | 1,516 px | 1,282 px |
 | [Westminster Abbey vs. St Paul's Cathedral](/united-kingdom/london/westminster-abbey-vs-st-pauls-cathedral) | 1,426 px | 1,249 px |
 
+### International growth phase 14: Lisbon and Sintra
+
+- Inaugurated the [Portugal country hub](/portugal), [Lisbon travel hub](/portugal/lisbon) and [Sintra travel hub](/portugal/sintra), bringing the site to 6 countries (Ireland, Italy, Spain, France, United Kingdom and Portugal).
+- [Best Sintra and Cascais day trips from Lisbon](/portugal/lisbon/best-sintra-and-cascais-day-trips) compares two-palace Sintra tours, Cabo da Roca coastal loops, Moorish Castle routes and private vehicles against independent Rossio CP trains (€2.55 each way) and Scotturb 434/435 local buses (€13.50 24h pass), with solo, couple and family-of-four Euro math.
+- [Pena Palace vs. Quinta da Regaleira](/portugal/sintra/pena-palace-vs-quinta-da-regaleira) contrasts Romantic hilltop architecture and Parques de Sintra's strict zero-grace timed-entry rules (€20 Essential / €12 Park-only / €45 Complete, 30-minute uphill walk from park gate) against Carvalho Monteiro and Luigi Manini's Neo-Manueline estate and Initiation Well (€20 direct via regaleira.byblueticket.pt), separating documented symbolism from speculative theories.
+- [Jerónimos Monastery and Belém Tower tickets](/portugal/lisbon/jeronimos-monastery-and-belem-tower-tickets) separates the free church from the €18 Manueline cloister, documents Belém Tower's 27 May 2026 post-restoration reopening (€15, capped half-hour timed slots at ~60 inside), frames Portugal's maritime expansion with balanced historical context and maps a realistic Tagus walking route.
+- [Is the Lisboa Card worth it?](/portugal/lisbon/is-the-lisboa-card-worth-it) tests five reproducible 2026–2027 Euro scenarios against official 24h (€31), 48h (€51) and 72h (€62) pass rates (valid through 31 March 2027), clarifying 51 included attractions, Monday closures, 50% youth/senior national monument discounts and why Pena Palace and Sintra 434/435 buses remain separate.
+- [Best Fado shows in Lisbon](/portugal/lisbon/best-fado-shows-in-lisbon) compares Lisboa em Fado (~€16–€20 concert + Port), Fado in Chiado (~€23–€25 50-min theatre show), Associação do Fado Casto (~€50–€69 stageless Alfama tapas room) and Mesa de Frades (~€60–€80+ 18th-century tiled-chapel dinner) alongside Fado's Alfama/Mouraria roots, guitarra portuguesa and listening etiquette.
+
+Phase 14 adds 22 approved `GENERATED` catalog placements across 20 distinct Tiqets and KKday products in `portugal/lisbon.json` (16) and `portugal/sintra.json` (6), bringing the site to 78 published articles, 15 city hubs and 6 countries. `npm run check` passed (0 voice errors/warnings, 55 tests including `tests/portugal-math.test.mjs`), `node scripts/affiliates/generate.mjs verify` passed, editorial integrity passed cleanly against `e9c483b`, production build generated 115 static pages, production HTTP audit passed 107 pages, and browser visual review passed 16 views at 390 × 844 and 1440 × 900 with third-party requests intercepted:
+
+| Guide | 390 × 844 | 1440 × 900 |
+| --- | ---: | ---: |
+| [Best Sintra and Cascais day trips](/portugal/lisbon/best-sintra-and-cascais-day-trips) | 1,407 px | 1,241 px |
+| [Pena Palace vs. Quinta da Regaleira](/portugal/sintra/pena-palace-vs-quinta-da-regaleira) | 1,376 px | 1,192 px |
+| [Jerónimos Monastery and Belém Tower tickets](/portugal/lisbon/jeronimos-monastery-and-belem-tower-tickets) | 1,437 px | 1,249 px |
+| [Is the Lisboa Card worth it?](/portugal/lisbon/is-the-lisboa-card-worth-it) | 1,296 px | 1,184 px |
+| [Best Fado shows in Lisbon](/portugal/lisbon/best-fado-shows-in-lisbon) | 1,414 px | 1,251 px |
+
 ### Batch 1
 
 1. Where to Stay in Limerick Without a Car

@@ -19,7 +19,7 @@ publishedAt: '2026-12-20'
 updatedAt: '2026-12-20'
 author: mara-vale
 heroImage: /images/portugal/lisbon-alfama-skyline.webp
-heroAlt: Terracotta rooftops of the Alfama district cascading down toward the Tagus River in Lisbon
+heroAlt: Sunlit traditional apartment facades, wrought-iron balconies and laundry lines in Lisbon's Alfama district
 heroIllustrative: false
 featured: true
 draft: false
