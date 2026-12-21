@@ -49,7 +49,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:11.963Z"
+    "attemptedAt": "2026-12-12T04:46:11.963Z",
+    "placements": [
+      {
+        "route": "/greece/athens/best-delphi-day-trips-from-athens",
+        "path": "content/articles/greece/athens/best-delphi-day-trips-from-athens.md",
+        "key": "tiqets-athens-001b4764b78a9c8d724f",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/78HEuzal",
+        "label": "Check Delphi Full-Day VR Audio Tour + Entry from Athens on Tiqets",
+        "context": "day-trip"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-athens-2449558f12fa1f5ca9dc",
@@ -75,7 +86,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:11.963Z"
+    "attemptedAt": "2026-12-12T04:46:11.963Z",
+    "placements": [
+      {
+        "route": "/greece/athens/acropolis-museum-vs-national-archaeological-museum",
+        "path": "content/articles/greece/athens/acropolis-museum-vs-national-archaeological-museum.md",
+        "key": "tiqets-athens-2449558f12fa1f5ca9dc",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/iGUnLU8A",
+        "label": "Check National Archaeological Museum Ticket + Digital Guide on Tiqets",
+        "context": "museum-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-athens-26a2d18835258aa04c73",
@@ -101,7 +123,27 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:13.917Z"
+    "attemptedAt": "2026-12-12T04:46:13.917Z",
+    "placements": [
+      {
+        "route": "/greece/athens/acropolis-tickets-and-guided-tours",
+        "path": "content/articles/greece/athens/acropolis-tickets-and-guided-tours.md",
+        "key": "tiqets-athens-26a2d18835258aa04c73",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/5NogeoEL",
+        "label": "Check Acropolis Entry Ticket + Digital Guide on Tiqets",
+        "context": "attraction-ticket"
+      },
+      {
+        "route": "/greece/athens/is-the-athens-pass-worth-it",
+        "path": "content/articles/greece/athens/is-the-athens-pass-worth-it.md",
+        "key": "tiqets-athens-26a2d18835258aa04c73",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/5NogeoEL",
+        "label": "Check Acropolis Entry Ticket + Digital Guide on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-athens-32113478f4a793d9b050",
@@ -127,7 +169,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:13.917Z"
+    "attemptedAt": "2026-12-12T04:46:13.917Z",
+    "placements": [
+      {
+        "route": "/greece/athens/is-the-athens-pass-worth-it",
+        "path": "content/articles/greece/athens/is-the-athens-pass-worth-it.md",
+        "key": "tiqets-athens-32113478f4a793d9b050",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/oxl4ltPf",
+        "label": "Check Ancient Agora Entry Ticket + Digital Guide on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-athens-4c1ff909fa52bd861106",
@@ -179,7 +232,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:13.917Z"
+    "attemptedAt": "2026-12-12T04:46:13.917Z",
+    "placements": [
+      {
+        "route": "/greece/athens/acropolis-museum-vs-national-archaeological-museum",
+        "path": "content/articles/greece/athens/acropolis-museum-vs-national-archaeological-museum.md",
+        "key": "tiqets-athens-610e2d456eea19f8b050",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/H76GSyZm",
+        "label": "Check Museum of Ancient Greek Technology Ticket on Tiqets",
+        "context": "museum-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-athens-762866ff300f314eed22",
@@ -205,7 +269,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:13.917Z"
+    "attemptedAt": "2026-12-12T04:46:13.917Z",
+    "placements": [
+      {
+        "route": "/greece/athens/best-delphi-day-trips-from-athens",
+        "path": "content/articles/greece/athens/best-delphi-day-trips-from-athens.md",
+        "key": "tiqets-athens-762866ff300f314eed22",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/UAkdyIoI",
+        "label": "Check Delphi VR Tour + Transport from Athens (Without Entry) on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-athens-7dd46cc0a97730440119",
@@ -231,7 +306,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:13.917Z"
+    "attemptedAt": "2026-12-12T04:46:13.917Z",
+    "placements": [
+      {
+        "route": "/greece/athens/is-the-athens-pass-worth-it",
+        "path": "content/articles/greece/athens/is-the-athens-pass-worth-it.md",
+        "key": "tiqets-athens-7dd46cc0a97730440119",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/nsQGBXEH",
+        "label": "Check Temple of Olympian Zeus Ticket + Digital Guide on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-athens-9aecfc931234ee2de8cf",
@@ -257,7 +343,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:13.917Z"
+    "attemptedAt": "2026-12-12T04:46:13.917Z",
+    "placements": [
+      {
+        "route": "/greece/athens/is-the-athens-pass-worth-it",
+        "path": "content/articles/greece/athens/is-the-athens-pass-worth-it.md",
+        "key": "tiqets-athens-9aecfc931234ee2de8cf",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/zJ1wtOlz",
+        "label": "Check The Athens Pass on Tiqets",
+        "context": "city-pass"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-athens-a25f841b84d454451be6",
@@ -283,7 +380,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:13.917Z"
+    "attemptedAt": "2026-12-12T04:46:13.917Z",
+    "placements": [
+      {
+        "route": "/greece/athens/acropolis-museum-vs-national-archaeological-museum",
+        "path": "content/articles/greece/athens/acropolis-museum-vs-national-archaeological-museum.md",
+        "key": "tiqets-athens-a25f841b84d454451be6",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/4Fzrn3E5",
+        "label": "Check Acropolis Museum Guided Tour Only (Ticket NOT Included) on Tiqets",
+        "context": "guided-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-athens-b259c9fd0b6ed9659ae9",
@@ -309,7 +417,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:13.917Z"
+    "attemptedAt": "2026-12-12T04:46:13.917Z",
+    "placements": [
+      {
+        "route": "/greece/athens/is-the-athens-pass-worth-it",
+        "path": "content/articles/greece/athens/is-the-athens-pass-worth-it.md",
+        "key": "tiqets-athens-b259c9fd0b6ed9659ae9",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/7MiYZqPq",
+        "label": "Check Sights of Athens Hop-on Hop-off Bus on Tiqets",
+        "context": "transport"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-athens-b821e37e4276cbcbb52b",
@@ -361,7 +480,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:15.710Z"
+    "attemptedAt": "2026-12-12T04:46:15.710Z",
+    "placements": [
+      {
+        "route": "/greece/athens/acropolis-tickets-and-guided-tours",
+        "path": "content/articles/greece/athens/acropolis-tickets-and-guided-tours.md",
+        "key": "tiqets-athens-b9cb3629283066407f5b",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/BnnMs2hP",
+        "label": "Check Acropolis Hill & Museum Guided Tour Only (Tickets NOT Included) on Tiqets",
+        "context": "guided-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-athens-c4ae19fcfc4f5ffb194e",
@@ -387,7 +517,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:15.710Z"
+    "attemptedAt": "2026-12-12T04:46:15.710Z",
+    "placements": [
+      {
+        "route": "/greece/athens/acropolis-tickets-and-guided-tours",
+        "path": "content/articles/greece/athens/acropolis-tickets-and-guided-tours.md",
+        "key": "tiqets-athens-c4ae19fcfc4f5ffb194e",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/zVfvj6sg",
+        "label": "Check Acropolis Guided Tour + Timed Entry Ticket on Tiqets",
+        "context": "guided-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-athens-cb64e6bf877181782bc4",
@@ -439,7 +580,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:15.710Z"
+    "attemptedAt": "2026-12-12T04:46:15.710Z",
+    "placements": [
+      {
+        "route": "/greece/athens/is-the-athens-pass-worth-it",
+        "path": "content/articles/greece/athens/is-the-athens-pass-worth-it.md",
+        "key": "tiqets-athens-d2a4c22f3aae9caf9a77",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/SiYZKG6e",
+        "label": "Check The Athens Mythology Pass on Tiqets",
+        "context": "city-pass"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-athens-da431c5ec00c490dddbc",
@@ -465,7 +617,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:15.710Z"
+    "attemptedAt": "2026-12-12T04:46:15.710Z",
+    "placements": [
+      {
+        "route": "/greece/athens/acropolis-tickets-and-guided-tours",
+        "path": "content/articles/greece/athens/acropolis-tickets-and-guided-tours.md",
+        "key": "tiqets-athens-da431c5ec00c490dddbc",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/xdPERR6S",
+        "label": "Check Acropolis Guided Tour Only (Ticket NOT Included) on Tiqets",
+        "context": "guided-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-athens-e0a4cf4d03020664e54d",
@@ -491,7 +654,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:15.710Z"
+    "attemptedAt": "2026-12-12T04:46:15.710Z",
+    "placements": [
+      {
+        "route": "/greece/athens/acropolis-museum-vs-national-archaeological-museum",
+        "path": "content/articles/greece/athens/acropolis-museum-vs-national-archaeological-museum.md",
+        "key": "tiqets-athens-e0a4cf4d03020664e54d",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/EXj6rDua",
+        "label": "Check Acropolis Museum Ticket + Audio Guide on Tiqets",
+        "context": "museum-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-athens-e6125e905d2bb2d68c65",
@@ -543,6 +717,17 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:15.710Z"
+    "attemptedAt": "2026-12-12T04:46:15.710Z",
+    "placements": [
+      {
+        "route": "/greece/athens/is-a-meteora-day-trip-worth-it",
+        "path": "content/articles/greece/athens/is-a-meteora-day-trip-worth-it.md",
+        "key": "tiqets-athens-ed029af0e21e198332cf",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/X81kZcXV",
+        "label": "Check Meteora Full-Day Tour from Athens with Lunch + Audio Guide on Tiqets",
+        "context": "day-trip"
+      }
+    ]
   }
 ]

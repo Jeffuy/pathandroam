@@ -1302,6 +1302,66 @@ const editorialImages = {
       modification: "Resized and converted to WebP",
     },
   },
+  "/images/greece/acropolis-athens.webp": {
+    alt: "Illuminated Parthenon and Acropolis rock rising above Athens at dusk",
+    credit: {
+      author: "Giles Laurent",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/greece/delphi-apollo.webp": {
+    alt: "Doric limestone columns of the Temple of Apollo overlooking the mountain valley of Mount Parnassus at Delphi, Greece",
+    credit: {
+      author: "tamara semina",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Delphi,_Greece_-_panoramio.jpg",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/greece/meteora-monasteries.webp": {
+    alt: "Orthodox monastery perched atop sheer sandstone rock pillars in Meteora, Thessaly, Greece",
+    credit: {
+      author: "Stathis floros",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Meteora%27s_monastery_2.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/greece/acropolis-museum.webp": {
+    alt: "Modern glass-and-concrete Acropolis Museum at the southern foot of the Acropolis hill in Athens",
+    credit: {
+      author: "Martin451",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Acropolis_and_Acropolis_Museum.jpg",
+      license: "CC BY 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/3.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/greece/national-archaeological-museum.webp": {
+    alt: "Neoclassical facade and entrance courtyard of the National Archaeological Museum on Patission Street in Athens",
+    credit: {
+      author: "Thomas Wolf",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Arch%C3%A4ologisches_Nationalmuseum_Athen.jpg",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/greece/ancient-agora-athens.webp": {
+    alt: "Well-preserved Doric columns of the Temple of Hephaestus overlooking the Ancient Agora of Athens",
+    credit: {
+      author: "Chabe01",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Agora_-_Ath%C3%A8nes_(GRA1)_-_2022-03-26_-_97.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
 };
 
 export function getEditorialImage(src) {
