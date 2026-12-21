@@ -151,7 +151,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:39:43.171Z"
+    "attemptedAt": "2026-12-11T23:39:43.171Z",
+    "placements": [
+      {
+        "route": "/france/paris/best-seine-river-cruises",
+        "path": "content/articles/france/paris/best-seine-river-cruises.md",
+        "key": "tiqets-paris-15164579934e360a1780",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/4v79kHj1",
+        "label": "Check Seine River 3-Course Lunch Cruise on Tiqets",
+        "context": "boat-trip"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-paris-166ce43bb9e245260188",
@@ -223,7 +234,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:39:43.171Z"
+    "attemptedAt": "2026-12-11T23:39:43.171Z",
+    "placements": [
+      {
+        "route": "/france/paris/musee-dorsay-vs-orangerie",
+        "path": "content/articles/france/paris/musee-dorsay-vs-orangerie.md",
+        "key": "tiqets-paris-1d295292c7de7b515d7a",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/s6McAo5A",
+        "label": "Check Paris Top 3 Museums (Orsay or Orangerie + Rodin + Invalides) on Tiqets",
+        "context": "museum-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-paris-31e86ab9871b15de1ed4",
@@ -295,7 +317,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:39:43.171Z"
+    "attemptedAt": "2026-12-11T23:39:43.171Z",
+    "placements": [
+      {
+        "route": "/france/paris/best-seine-river-cruises",
+        "path": "content/articles/france/paris/best-seine-river-cruises.md",
+        "key": "tiqets-paris-3aa0594d79ec9c805a62",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/rD2e5Tts",
+        "label": "Check Bateaux Parisiens Seine Dinner Cruise on Tiqets",
+        "context": "boat-trip"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-paris-4979b4752bb762612c55",
@@ -319,7 +352,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:39:43.171Z"
+    "attemptedAt": "2026-12-11T23:39:43.171Z",
+    "placements": [
+      {
+        "route": "/france/paris/moulin-rouge-vs-crazy-horse-vs-paradis-latin",
+        "path": "content/articles/france/paris/moulin-rouge-vs-crazy-horse-vs-paradis-latin.md",
+        "key": "tiqets-paris-4979b4752bb762612c55",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/s7w51G1m",
+        "label": "Check Moulin Rouge (Féerie) show tickets on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-paris-4b67276e83d8d510e55a",
@@ -343,7 +387,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:39:44.888Z"
+    "attemptedAt": "2026-12-11T23:39:44.888Z",
+    "placements": [
+      {
+        "route": "/france/paris/disneyland-paris-one-park-vs-two-parks",
+        "path": "content/articles/france/paris/disneyland-paris-one-park-vs-two-parks.md",
+        "key": "tiqets-paris-4b67276e83d8d510e55a",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/UHF2aKIO",
+        "label": "Check Disneyland Paris dated & multi-day tickets on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-paris-537c609cb907c5ca9e33",
@@ -367,7 +422,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:39:44.888Z"
+    "attemptedAt": "2026-12-11T23:39:44.888Z",
+    "placements": [
+      {
+        "route": "/france/paris/eiffel-tower-second-floor-vs-summit",
+        "path": "content/articles/france/paris/eiffel-tower-second-floor-vs-summit.md",
+        "key": "tiqets-paris-537c609cb907c5ca9e33",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/GV7vdI6z",
+        "label": "Check Madame Brasserie (1st Floor) meal booking on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-paris-614d61803567bfedcc5d",
@@ -535,7 +601,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:39:44.888Z"
+    "attemptedAt": "2026-12-11T23:39:44.888Z",
+    "placements": [
+      {
+        "route": "/france/paris/best-seine-river-cruises",
+        "path": "content/articles/france/paris/best-seine-river-cruises.md",
+        "key": "tiqets-paris-95b85f35add9e8f57be8",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/CWA2VSz9",
+        "label": "Check Bateaux-Mouches Seine Sightseeing Cruise on Tiqets",
+        "context": "boat-trip"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-paris-9988c0a2400dd1a55ce4",
@@ -607,7 +684,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:39:46.633Z"
+    "attemptedAt": "2026-12-11T23:39:46.633Z",
+    "placements": [
+      {
+        "route": "/france/paris/best-seine-river-cruises",
+        "path": "content/articles/france/paris/best-seine-river-cruises.md",
+        "key": "tiqets-paris-a86ce0f3ee27d2d97e63",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/QaJxmY9x",
+        "label": "Check Bateaux Parisiens 1-hour Seine Cruise on Tiqets",
+        "context": "boat-trip"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-paris-aa402b331f51f1afeb9b",
@@ -631,7 +719,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:39:46.633Z"
+    "attemptedAt": "2026-12-11T23:39:46.633Z",
+    "placements": [
+      {
+        "route": "/france/paris/best-seine-river-cruises",
+        "path": "content/articles/france/paris/best-seine-river-cruises.md",
+        "key": "tiqets-paris-aa402b331f51f1afeb9b",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/YrXUbQbF",
+        "label": "Check Vedettes de Paris Evening Cruise with Music on Tiqets",
+        "context": "boat-trip"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-paris-ad8d4f847e0853d1b6d9",
@@ -655,7 +754,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:39:46.633Z"
+    "attemptedAt": "2026-12-11T23:39:46.633Z",
+    "placements": [
+      {
+        "route": "/france/paris/moulin-rouge-vs-crazy-horse-vs-paradis-latin",
+        "path": "content/articles/france/paris/moulin-rouge-vs-crazy-horse-vs-paradis-latin.md",
+        "key": "tiqets-paris-ad8d4f847e0853d1b6d9",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/JUduvNcl",
+        "label": "Check Paradis Latin (L'Oiseau Paradis) tickets on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-paris-b3e529c3c058b47d1aad",
@@ -703,7 +813,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:39:46.633Z"
+    "attemptedAt": "2026-12-11T23:39:46.633Z",
+    "placements": [
+      {
+        "route": "/france/paris/musee-dorsay-vs-orangerie",
+        "path": "content/articles/france/paris/musee-dorsay-vs-orangerie.md",
+        "key": "tiqets-paris-b9d702a14e13d32f0e44",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/cpg6ohV2",
+        "label": "Check Musée d'Orsay Dedicated Entrance tickets on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-paris-c5b210135e322b1f1b8f",
@@ -775,7 +896,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:39:46.633Z"
+    "attemptedAt": "2026-12-11T23:39:46.633Z",
+    "placements": [
+      {
+        "route": "/france/paris/moulin-rouge-vs-crazy-horse-vs-paradis-latin",
+        "path": "content/articles/france/paris/moulin-rouge-vs-crazy-horse-vs-paradis-latin.md",
+        "key": "tiqets-paris-ca7de6913094119d2367",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/BvWuZVwk",
+        "label": "Check Crazy Horse Paris (Totally Crazy) tickets on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-paris-ce454d34125cebbdb8da",
@@ -871,7 +1003,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:39:48.518Z"
+    "attemptedAt": "2026-12-11T23:39:48.518Z",
+    "placements": [
+      {
+        "route": "/france/paris/musee-dorsay-vs-orangerie",
+        "path": "content/articles/france/paris/musee-dorsay-vs-orangerie.md",
+        "key": "tiqets-paris-d7b96dda3a8073b5497c",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/RJbglXAz",
+        "label": "Check Musée de l'Orangerie Entry tickets on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-paris-db6fe6d4a0cb8cf78da9",
@@ -919,7 +1062,27 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:39:48.518Z"
+    "attemptedAt": "2026-12-11T23:39:48.518Z",
+    "placements": [
+      {
+        "route": "/france/paris/best-seine-river-cruises",
+        "path": "content/articles/france/paris/best-seine-river-cruises.md",
+        "key": "tiqets-paris-e3dbcfcf7d541db3c6fd",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/e7cjFxts",
+        "label": "View Eiffel Tower + Seine River Cruise combo on Tiqets",
+        "context": "boat-trip"
+      },
+      {
+        "route": "/france/paris/eiffel-tower-second-floor-vs-summit",
+        "path": "content/articles/france/paris/eiffel-tower-second-floor-vs-summit.md",
+        "key": "tiqets-paris-e3dbcfcf7d541db3c6fd",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/e7cjFxts",
+        "label": "Check Eiffel Tower (2nd Floor or Summit) + Seine Cruise on Tiqets",
+        "context": "boat-trip"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-paris-fa1db6ede60db00da761",

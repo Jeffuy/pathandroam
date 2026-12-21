@@ -255,6 +255,25 @@ Phase 11 adds 26 approved `GENERATED` catalog placements (19 distinct Tiqets pro
 | [Córdoba day trip from Seville](/spain/seville/cordoba-day-trip-from-seville) | 1,456 px | 1,241 px |
 | [Is the Seville Tourist Pass worth it?](/spain/seville/is-the-seville-tourist-pass-worth-it) | 1,484 px | 1,282 px |
 
+### International growth phase 12: France and Paris
+
+- Inaugurated the [France country hub](/france) and [Paris travel hub](/france/paris) organized into Iconic landmarks, Seine river experiences, Art and museums, Disneyland Paris, and Cabaret and evening entertainment, bringing the site to 4 countries (Ireland, Italy, Spain and France).
+- [Eiffel Tower tickets: Second Floor or Summit?](/france/paris/eiffel-tower-second-floor-vs-summit) compares the 115 m Second Floor against the 276 m Summit by view clarity, stairs (674 steps) vs. lifts, wheelchair accessibility (1st and 2nd floors accessible; Summit closed to wheelchairs/crutches), confirmed 11 January 2027 official tariff adjustments, Madame Brasserie (1st floor only) and combined Seine cruise options.
+- [Best Seine river cruises in Paris](/france/paris/best-seine-river-cruises) compares Bateaux-Mouches (Pont de l'Alma), Bateaux Parisiens (Port de la Bourdonnais sightseeing, lunch and dinner) and Vedettes de Paris (100% electric boats and evening music cruise) by pier, deck layout, photography trade-offs and traveller profile.
+- [Disneyland Paris: one park or two parks?](/france/paris/disneyland-paris-one-park-vs-two-parks) documents the 29 March 2026 transformation of Walt Disney Studios Park into Disney Adventure World (World of Frozen and Adventure Bay open; spring 2027 Adventure Way additions; future Lion King land still in development), compares solo/couple/family budgets under equivalent off-peak dates and covers RER A transit (€2.55 one-way).
+- [Musée d'Orsay vs. Musée de l'Orangerie](/france/paris/musee-dorsay-vs-orangerie) contrasts Orsay's 1900 Beaux-Arts station nave (€16 online, closed Mondays) against Monet's oval *Water Lilies* galleries at the Orangerie (€12.50 online, closed Tuesdays), explains mandatory advance reservations for free first Sundays and clarifies that Tiqets' *Paris: Top 3 Museums* includes Orsay OR Orangerie (not both) plus Rodin and Les Invalides.
+- [Moulin Rouge vs. Crazy Horse vs. Paradis Latin](/france/paris/moulin-rouge-vs-crazy-horse-vs-paradis-latin) compares current productions (*Féerie*, *Totally Crazy!* and *L'Oiseau Paradis*) by artistic style, minimum age rules (6+, 16+ strictly enforced, 6+ recommended), smart attire, photography bans and show-only vs. dinner pricing.
+
+Phase 12 adds 15 approved `GENERATED` catalog placements (14 distinct Tiqets products in `france/paris.json`), bringing the site to 68 published articles, 12 city hubs and 4 countries. `npm run check` passed (84 Markdown pages, 0 voice errors/warnings, 49 tests including `tests/paris-math.test.mjs`), `node scripts/affiliates/generate.mjs verify` passed, editorial integrity passed cleanly against `2aea6c5`, production HTTP audit passed 92 pages, and browser visual review passed 16 views at 390 × 844 and 1440 × 900 with third-party requests intercepted:
+
+| Guide | 390 × 844 | 1440 × 900 |
+| --- | ---: | ---: |
+| [Eiffel Tower Second Floor vs. Summit](/france/paris/eiffel-tower-second-floor-vs-summit) | 1,542 px | 1,293 px |
+| [Best Seine river cruises in Paris](/france/paris/best-seine-river-cruises) | 1,369 px | 1,164 px |
+| [Disneyland Paris: one park or two parks?](/france/paris/disneyland-paris-one-park-vs-two-parks) | 1,477 px | 1,192 px |
+| [Musée d'Orsay vs. Musée de l'Orangerie](/france/paris/musee-dorsay-vs-orangerie) | 1,546 px | 1,316 px |
+| [Moulin Rouge vs. Crazy Horse vs. Paradis Latin](/france/paris/moulin-rouge-vs-crazy-horse-vs-paradis-latin) | 1,490 px | 1,282 px |
+
 ### Batch 1
 
 1. Where to Stay in Limerick Without a Car

@@ -1,4 +1,74 @@
 const editorialImages = {
+  "/images/paris/paris-seine-notre-dame.webp": {
+    alt: "Notre-Dame de Paris rising above the stone quays and boats along the River Seine in daylight",
+    credit: {
+      author: "Dietmar Rabich",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Paris,_Notre_Dame_--_2014_--_1528.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/paris/eiffel-tower-day.webp": {
+    alt: "Daytime view of the East Pillar wrought-iron latticework and visitor entrance at the Eiffel Tower in Paris",
+    credit: {
+      author: "Demeester",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Paris_Eiffel_092.JPG",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/paris/seine-river-cruise.webp": {
+    alt: "Sightseeing riverboats gliding along the River Seine past historic Parisian quays in late-afternoon sun",
+    credit: {
+      author: "Joe deSousa",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Bateaux_Mouches,_Paris_(15054976301).jpg",
+      license: "CC0 1.0",
+      licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/paris/marne-la-vallee-chessy.webp": {
+    alt: "Concourse and escalators inside Gare de Marne-la-Vallée–Chessy, the RER A rail gateway to Disneyland Paris",
+    credit: {
+      author: "Sneeuwvlakte",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Gare_de_Marne-la-Vall%C3%A9e_-_Chessy_(2026-08-02)-2.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/paris/musee-dorsay.webp": {
+    alt: "Beaux-Arts stone facade of the former railway station housing the Musée d'Orsay on the Left Bank in Paris",
+    credit: {
+      author: "randreu",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Exterior_of_the_Mus%C3%A9e_d%27Orsay_(15).jpg",
+      license: "CC BY 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/3.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/paris/musee-orangerie.webp": {
+    alt: "Neoclassical stone portico and columns of the Musée de l'Orangerie in the Tuileries Garden, Paris",
+    credit: {
+      author: "John Samuel",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_de_l%27Orangerie.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/paris/moulin-rouge-day.webp": {
+    alt: "Daytime exterior of the red windmill and historic facade of the Moulin Rouge on Boulevard de Clichy in Paris",
+    credit: {
+      author: "Polymagou",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Moulin_Rouge,_82_boulevard_de_Clichy,_Paris_18e_4.jpg",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
   "/images/seville/plaza-de-espana-seville.webp": {
     alt: "Brick pavilions, tiled bridges and canal of Plaza de España in Seville in late-afternoon light",
     credit: {
