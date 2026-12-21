@@ -23,7 +23,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:35.164Z"
+    "attemptedAt": "2026-12-12T04:46:35.164Z",
+    "placements": [
+      {
+        "route": "/spain/seville/royal-alcazar-of-seville-tickets-and-tours",
+        "path": "content/articles/spain/seville/royal-alcazar-of-seville-tickets-and-tours.md",
+        "key": "tiqets-seville-08b63ddd9aebaca4ab90",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/oZv9S7O3",
+        "label": "Check Royal Alcázar of Seville Guided Tour on Tiqets",
+        "context": "guided-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-seville-13d869f319ed2f6d55de",
@@ -101,7 +112,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:35.164Z"
+    "attemptedAt": "2026-12-12T04:46:35.164Z",
+    "placements": [
+      {
+        "route": "/spain/seville/best-flamenco-shows-in-seville",
+        "path": "content/articles/spain/seville/best-flamenco-shows-in-seville.md",
+        "key": "tiqets-seville-349dabf9bae73e075e5c",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/rXqxqVzr",
+        "label": "Check Seville Flamenco Dance Class on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-seville-3c0517cff1a6186f2a9a",
@@ -127,7 +149,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:35.164Z"
+    "attemptedAt": "2026-12-12T04:46:35.164Z",
+    "placements": [
+      {
+        "route": "/spain/seville/best-flamenco-shows-in-seville",
+        "path": "content/articles/spain/seville/best-flamenco-shows-in-seville.md",
+        "key": "tiqets-seville-3c0517cff1a6186f2a9a",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/d9SA3DMI",
+        "label": "Check El Palacio Andaluz Solo Flamenco on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-seville-45feb5f5a1e4f9a1f2ef",
@@ -205,7 +238,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:35.164Z"
+    "attemptedAt": "2026-12-12T04:46:35.164Z",
+    "placements": [
+      {
+        "route": "/spain/seville/seville-cathedral-and-giralda-tickets",
+        "path": "content/articles/spain/seville/seville-cathedral-and-giralda-tickets.md",
+        "key": "tiqets-seville-61edfaa769f5c439b770",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/4HSyj9XZ",
+        "label": "Check Seville Cathedral & La Giralda Guided Tour on Tiqets",
+        "context": "guided-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-seville-6341cd63c46f70fe5d47",
@@ -231,7 +275,27 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:35.164Z"
+    "attemptedAt": "2026-12-12T04:46:35.164Z",
+    "placements": [
+      {
+        "route": "/spain/seville/is-the-seville-tourist-pass-worth-it",
+        "path": "content/articles/spain/seville/is-the-seville-tourist-pass-worth-it.md",
+        "key": "tiqets-seville-6341cd63c46f70fe5d47",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/9ztY8s6d",
+        "label": "Check Seville Highlights Pass (with Flamenco) on Tiqets",
+        "context": "city-pass"
+      },
+      {
+        "route": "/spain/seville/royal-alcazar-of-seville-tickets-and-tours",
+        "path": "content/articles/spain/seville/royal-alcazar-of-seville-tickets-and-tours.md",
+        "key": "tiqets-seville-6341cd63c46f70fe5d47",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/9ztY8s6d",
+        "label": "View Seville Highlights Pass (with Flamenco) on Tiqets",
+        "context": "city-pass"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-seville-6848eebb7fc07e6562e0",
@@ -257,7 +321,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:37.286Z"
+    "attemptedAt": "2026-12-12T04:46:37.286Z",
+    "placements": [
+      {
+        "route": "/spain/seville/best-flamenco-shows-in-seville",
+        "path": "content/articles/spain/seville/best-flamenco-shows-in-seville.md",
+        "key": "tiqets-seville-6848eebb7fc07e6562e0",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/4cLbr75J",
+        "label": "Check Flamenco Dance Museum + Puro Flamenco Show on Tiqets",
+        "context": "museum-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-seville-7f0430ae6bdebde561ba",
@@ -335,7 +410,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:37.286Z"
+    "attemptedAt": "2026-12-12T04:46:37.286Z",
+    "placements": [
+      {
+        "route": "/spain/seville/is-the-seville-tourist-pass-worth-it",
+        "path": "content/articles/spain/seville/is-the-seville-tourist-pass-worth-it.md",
+        "key": "tiqets-seville-9769d9498afc7f358c73",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/PLT1C6gD",
+        "label": "Check CitySightseeing Seville Hop-on Hop-off Bus on Tiqets",
+        "context": "transport"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-seville-9c5dd56f28fb1e3973fd",
@@ -361,7 +447,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:37.286Z"
+    "attemptedAt": "2026-12-12T04:46:37.286Z",
+    "placements": [
+      {
+        "route": "/spain/seville/is-the-seville-tourist-pass-worth-it",
+        "path": "content/articles/spain/seville/is-the-seville-tourist-pass-worth-it.md",
+        "key": "tiqets-seville-9c5dd56f28fb1e3973fd",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/emSPDn2w",
+        "label": "Check Andalusia Pass (Seville, Granada & Córdoba) on Tiqets",
+        "context": "city-pass"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-seville-9e20a14a1623ba8e8184",
@@ -387,7 +484,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:37.286Z"
+    "attemptedAt": "2026-12-12T04:46:37.286Z",
+    "placements": [
+      {
+        "route": "/spain/seville/best-flamenco-shows-in-seville",
+        "path": "content/articles/spain/seville/best-flamenco-shows-in-seville.md",
+        "key": "tiqets-seville-9e20a14a1623ba8e8184",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/a8e7SiK7",
+        "label": "Check Flamenco Dance Museum (Museum Only) on Tiqets",
+        "context": "museum-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-seville-9e69ade07359393a589e",
@@ -413,7 +521,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:37.286Z"
+    "attemptedAt": "2026-12-12T04:46:37.286Z",
+    "placements": [
+      {
+        "route": "/spain/seville/is-the-seville-tourist-pass-worth-it",
+        "path": "content/articles/spain/seville/is-the-seville-tourist-pass-worth-it.md",
+        "key": "tiqets-seville-9e69ade07359393a589e",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/O66KDEpJ",
+        "label": "Check Alsa Seville Hop-on Hop-off Bus on Tiqets",
+        "context": "transport"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-seville-a38c2166d59a7c102999",
@@ -439,7 +558,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:37.286Z"
+    "attemptedAt": "2026-12-12T04:46:37.286Z",
+    "placements": [
+      {
+        "route": "/spain/seville/best-flamenco-shows-in-seville",
+        "path": "content/articles/spain/seville/best-flamenco-shows-in-seville.md",
+        "key": "tiqets-seville-a38c2166d59a7c102999",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/EPskzvPD",
+        "label": "Check Flamenco Dance Museum Show Only on Tiqets",
+        "context": "museum-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-seville-dad5f25973eca902e228",
@@ -517,7 +647,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:39.648Z"
+    "attemptedAt": "2026-12-12T04:46:39.648Z",
+    "placements": [
+      {
+        "route": "/spain/seville/best-flamenco-shows-in-seville",
+        "path": "content/articles/spain/seville/best-flamenco-shows-in-seville.md",
+        "key": "tiqets-seville-dd9071b11378b6d035ab",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/PEUqStKX",
+        "label": "Check Teatro Flamenco Triana show tickets on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-seville-e4b9b349eaf23b1fc881",
@@ -543,7 +684,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:39.648Z"
+    "attemptedAt": "2026-12-12T04:46:39.648Z",
+    "placements": [
+      {
+        "route": "/spain/seville/best-flamenco-shows-in-seville",
+        "path": "content/articles/spain/seville/best-flamenco-shows-in-seville.md",
+        "key": "tiqets-seville-e4b9b349eaf23b1fc881",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/AD2PfHae",
+        "label": "Check La Cantaora Flamenco Show (drink/dinner options) on Tiqets",
+        "context": "food-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-seville-e64125260c04b17191f4",
@@ -595,7 +747,36 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:39.648Z"
+    "attemptedAt": "2026-12-12T04:46:39.648Z",
+    "placements": [
+      {
+        "route": "/spain/seville/is-the-seville-tourist-pass-worth-it",
+        "path": "content/articles/spain/seville/is-the-seville-tourist-pass-worth-it.md",
+        "key": "tiqets-seville-f199c44eb1012dd690ec",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/4LxCbq1a",
+        "label": "Check The Seville Pass on Tiqets",
+        "context": "city-pass"
+      },
+      {
+        "route": "/spain/seville/royal-alcazar-of-seville-tickets-and-tours",
+        "path": "content/articles/spain/seville/royal-alcazar-of-seville-tickets-and-tours.md",
+        "key": "tiqets-seville-f199c44eb1012dd690ec",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/4LxCbq1a",
+        "label": "View The Seville Pass on Tiqets",
+        "context": "city-pass"
+      },
+      {
+        "route": "/spain/seville/seville-cathedral-and-giralda-tickets",
+        "path": "content/articles/spain/seville/seville-cathedral-and-giralda-tickets.md",
+        "key": "tiqets-seville-f199c44eb1012dd690ec",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/4LxCbq1a",
+        "label": "View The Seville Pass on Tiqets",
+        "context": "city-pass"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-seville-f68bfd113d3130428644",
@@ -621,7 +802,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:39.648Z"
+    "attemptedAt": "2026-12-12T04:46:39.648Z",
+    "placements": [
+      {
+        "route": "/spain/seville/best-flamenco-shows-in-seville",
+        "path": "content/articles/spain/seville/best-flamenco-shows-in-seville.md",
+        "key": "tiqets-seville-f68bfd113d3130428644",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/vSHm9F9r",
+        "label": "Check Tablao Flamenco Las Setas tickets on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-seville-fc93bfccf5a5cd5bcfc7",
@@ -647,6 +839,35 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:39.648Z"
+    "attemptedAt": "2026-12-12T04:46:39.648Z",
+    "placements": [
+      {
+        "route": "/spain/seville/is-the-seville-tourist-pass-worth-it",
+        "path": "content/articles/spain/seville/is-the-seville-tourist-pass-worth-it.md",
+        "key": "tiqets-seville-fc93bfccf5a5cd5bcfc7",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/M8U0AblR",
+        "label": "Check Seville Super Combo (Alcázar + Cathedral) on Tiqets",
+        "context": "city-pass"
+      },
+      {
+        "route": "/spain/seville/royal-alcazar-of-seville-tickets-and-tours",
+        "path": "content/articles/spain/seville/royal-alcazar-of-seville-tickets-and-tours.md",
+        "key": "tiqets-seville-fc93bfccf5a5cd5bcfc7",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/M8U0AblR",
+        "label": "View Seville Super Combo (Alcázar + Cathedral) on Tiqets",
+        "context": "city-pass"
+      },
+      {
+        "route": "/spain/seville/seville-cathedral-and-giralda-tickets",
+        "path": "content/articles/spain/seville/seville-cathedral-and-giralda-tickets.md",
+        "key": "tiqets-seville-fc93bfccf5a5cd5bcfc7",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/M8U0AblR",
+        "label": "View Seville Super Combo (Alcázar + Cathedral) on Tiqets",
+        "context": "city-pass"
+      }
+    ]
   }
 ]

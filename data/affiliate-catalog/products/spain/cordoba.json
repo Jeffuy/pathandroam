@@ -49,7 +49,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:30.540Z"
+    "attemptedAt": "2026-12-12T04:46:30.540Z",
+    "placements": [
+      {
+        "route": "/spain/seville/cordoba-day-trip-from-seville",
+        "path": "content/articles/spain/seville/cordoba-day-trip-from-seville.md",
+        "key": "tiqets-cordoba-2eecbf7284f5d2e9c0bf",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/IHCSHooU",
+        "label": "Check Mosque-Cathedral & Jewish Quarter Guided Tour on Tiqets",
+        "context": "guided-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-cordoba-55fd517f95459fb558ac",
@@ -75,7 +86,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:32.783Z"
+    "attemptedAt": "2026-12-12T04:46:32.783Z",
+    "placements": [
+      {
+        "route": "/spain/seville/cordoba-day-trip-from-seville",
+        "path": "content/articles/spain/seville/cordoba-day-trip-from-seville.md",
+        "key": "tiqets-cordoba-55fd517f95459fb558ac",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/XNAkIuQx",
+        "label": "Check Guided Córdoba Highlights Walking Tour on Tiqets",
+        "context": "guided-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-cordoba-629cb8f86f56b2120b37",
@@ -205,7 +227,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:32.783Z"
+    "attemptedAt": "2026-12-12T04:46:32.783Z",
+    "placements": [
+      {
+        "route": "/spain/seville/cordoba-day-trip-from-seville",
+        "path": "content/articles/spain/seville/cordoba-day-trip-from-seville.md",
+        "key": "tiqets-cordoba-da1db28ffbe14cd49bec",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/Lw7q6nIY",
+        "label": "Check Mosque-Cathedral Only Guided Tour on Tiqets",
+        "context": "guided-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-cordoba-ee51b249539e5c2b34c3",
@@ -231,7 +264,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:32.783Z"
+    "attemptedAt": "2026-12-12T04:46:32.783Z",
+    "placements": [
+      {
+        "route": "/spain/seville/cordoba-day-trip-from-seville",
+        "path": "content/articles/spain/seville/cordoba-day-trip-from-seville.md",
+        "key": "tiqets-cordoba-ee51b249539e5c2b34c3",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/j62AnFbQ",
+        "label": "Check Mosque-Cathedral Entry + Audio Guide on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-cordoba-fe14276e0acaffbef260",
@@ -257,6 +301,17 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:32.783Z"
+    "attemptedAt": "2026-12-12T04:46:32.783Z",
+    "placements": [
+      {
+        "route": "/spain/seville/cordoba-day-trip-from-seville",
+        "path": "content/articles/spain/seville/cordoba-day-trip-from-seville.md",
+        "key": "tiqets-cordoba-fe14276e0acaffbef260",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/ppaIswpf",
+        "label": "Check Mosque-Cathedral, Jewish Quarter & Alcázar Tour on Tiqets",
+        "context": "guided-tour"
+      }
+    ]
   }
 ]

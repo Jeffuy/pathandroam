@@ -1,4 +1,64 @@
 const editorialImages = {
+  "/images/seville/plaza-de-espana-seville.webp": {
+    alt: "Brick pavilions, tiled bridges and canal of Plaza de España in Seville in late-afternoon light",
+    credit: {
+      author: "Benjamin Smith",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Sevilla_-_Plaza_de_Espa%C3%B1a_-_3.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/seville/royal-alcazar-seville.webp": {
+    alt: "Palm trees, terraced walls and lush gardens of the Jardín de las Damas inside the Royal Alcázar of Seville",
+    credit: {
+      author: "Martinvl",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:JardinLasDamas_Alcazar_Seville.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/seville/seville-cathedral-giralda.webp": {
+    alt: "Gothic stone pinnacles of Seville Cathedral rising beside the former Almohad minaret of La Giralda",
+    credit: {
+      author: "Alberto-g-rovi",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Catedral_de_Sevilla-2025_01.jpg",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/seville/museo-baile-flamenco.webp": {
+    alt: "Suspended orange tree and wooden chairs installation inside the courtyard atrium of the Museo del Baile Flamenco in Seville",
+    credit: {
+      author: "ecodallaluna",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Museo_del_baile_flamenco.png",
+      license: "CC BY-SA 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/seville/cordoba-mezquita.webp": {
+    alt: "Striped Umayyad double arches meeting the carved Renaissance cathedral vaults inside the Mosque-Cathedral of Córdoba",
+    credit: {
+      author: "Martinvl",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Mezquita-Catedral_de_C%C3%B3rdoba_-_Blending_of_Christian_and_Moorish_architecture.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/seville/torre-del-oro-seville.webp": {
+    alt: "Twelve-sided Torre del Oro watchtower along the Guadalquivir River in Seville",
+    credit: {
+      author: "Benjamin Smith",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Sevilla_-_Torre_del_Oro_and_river_Guadalquivir_-_1.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
   "/images/madrid/madrid-cibeles.webp": {
     alt: "Plaza de Cibeles, the Cybele Fountain and historic avenues across central Madrid",
     credit: {

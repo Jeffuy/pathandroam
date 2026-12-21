@@ -236,6 +236,25 @@ Phase 10 adds 20 approved `GENERATED` catalog placements (14 distinct Tiqets and
 | [Santiago Bernabéu Stadium Tour](/spain/madrid/santiago-bernabeu-stadium-tour) | 1,527 px | 1,249 px |
 | [Prado vs. Reina Sofía vs. Thyssen](/spain/madrid/prado-vs-reina-sofia-vs-thyssen) | 1,514 px | 1,249 px |
 
+### International growth phase 11: Seville and Andalusia
+
+- Inaugurated the [Seville travel hub](/spain/seville) organized into Palaces and historic architecture, Religious and cultural heritage, Flamenco and local traditions, Day trips from Seville, and Tickets and city passes, updated the [Spain country hub](/spain) to link Madrid, Barcelona and Seville by high-speed rail, and added cross-links from [Madrid](/spain/madrid).
+- [Royal Alcázar of Seville tickets and guided tours](/spain/seville/royal-alcazar-of-seville-tickets-and-tours) separates Almohad, Gothic, Mudéjar (Palace of Pedro I) and Renaissance garden phases, covers official €15.50 admission, the separate €5.50 Cuarto Real Alto timed supplement, mandatory ID checks, online-reserved free Monday slots and two-hour vs. half-day routes.
+- [Seville Cathedral and Giralda tickets](/spain/seville/seville-cathedral-and-giralda-tickets) covers official €13 online admission (including La Giralda's 35 sloping ramps and the Church of El Salvador), the separate €20 Rooftops (*Cubiertas*) tour, nuanced historical/2006 DNA evidence on Christopher Columbus's remains, dress rules and a same-day pairing with the Alcázar.
+- [Best flamenco shows in Seville](/spain/seville/best-flamenco-shows-in-seville) introduces *cante*, *toque*, *baile*, *compás* and *palos* and compares Teatro Flamenco Triana, Museo del Baile Flamenco, El Palacio Andaluz, La Cantaora, Tablao Flamenco Las Setas and dance classes across six traveller profiles.
+- [Córdoba day trip from Seville](/spain/seville/cordoba-day-trip-from-seville) leads with 45-minute Santa Justa high-speed rail logistics, official €15 Mezquita-Catedral admission and free 08:30–09:30 entry, documents the 2025–2026 Córdoba Alcázar restoration (gardens/walls reopened; interior rooms restricted), and uses only vetted in-Córdoba tickets and tours (excluding the Granada-origin listing and redundant duplicates).
+- [Is the Seville Tourist Pass worth it?](/spain/seville/is-the-seville-tourist-pass-worth-it) provides reproducible arithmetic (`tests/seville-pass-math.test.mjs`) across four visitor profiles comparing official €28.50 Alcázar + Cathedral face value and TUSSAM public transit (€1.40/ride) against Seville Super Combo, The Seville Pass, Seville Highlights Pass, Andalusia Pass and hop-on hop-off buses.
+
+Phase 11 adds 26 approved `GENERATED` catalog placements (19 distinct Tiqets products across `spain/seville.json` and `spain/cordoba.json`), bringing the site to 63 published articles, 11 city hubs and 3 countries (Ireland, Italy and Spain). `npm run check` passed (77 Markdown pages, 0 voice errors/warnings, 46 tests), `node scripts/affiliates/generate.mjs verify` passed, editorial integrity passed against `4446ced` (allowing the Spain country-hub description update), production HTTP audit passed 85 pages, and browser visual review passed 16 views at 390 × 844 and 1440 × 900 with third-party requests intercepted:
+
+| Guide | 390 × 844 | 1440 × 900 |
+| --- | ---: | ---: |
+| [Royal Alcázar of Seville tickets and tours](/spain/seville/royal-alcazar-of-seville-tickets-and-tours) | 1,467 px | 1,260 px |
+| [Seville Cathedral and Giralda tickets](/spain/seville/seville-cathedral-and-giralda-tickets) | 1,506 px | 1,194 px |
+| [Best flamenco shows in Seville](/spain/seville/best-flamenco-shows-in-seville) | 1,533 px | 1,271 px |
+| [Córdoba day trip from Seville](/spain/seville/cordoba-day-trip-from-seville) | 1,456 px | 1,241 px |
+| [Is the Seville Tourist Pass worth it?](/spain/seville/is-the-seville-tourist-pass-worth-it) | 1,484 px | 1,282 px |
+
 ### Batch 1
 
 1. Where to Stay in Limerick Without a Car

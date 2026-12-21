@@ -35,6 +35,7 @@ planningFacts:
     value: Renfe Avant reaches Toledo from Atocha in ~34 min and Segovia-Guiomar from Chamartín in ~27 min
 relatedRoutes:
   - /spain
+  - /spain/seville
   - /spain/madrid/prado-museum-tickets-and-tours
   - /spain/madrid/prado-vs-reina-sofia-vs-thyssen
   - /spain/madrid/royal-palace-of-madrid-tickets-and-tours
