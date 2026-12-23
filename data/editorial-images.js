@@ -1,4 +1,104 @@
 const editorialImages = {
+  "/images/new-york/manhattan-skyline.webp": {
+    alt: "Manhattan skyline rising across the East River from Brooklyn Bridge Park",
+    credit: {
+      author: "Jakub Hałun",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:View_of_Manhattan_from_Brooklyn_Bridge_Park,_New_York_City,_20231005_0912_2144.jpg",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/new-york/empire-state-building.webp": {
+    alt: "Art Deco limestone facade and spire of the Empire State Building rising above Midtown Manhattan streets",
+    credit: {
+      author: "Elvis Boaventura",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Empire_State_-_panoramio_(6).jpg",
+      license: "CC BY 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/3.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/new-york/one-vanderbilt.webp": {
+    alt: "Glass and terracotta facade of One Vanderbilt rising beside Grand Central Terminal in Midtown Manhattan",
+    credit: {
+      author: "Kidfly182",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:One_Vanderbilt_July_2024_006.jpg",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/new-york/one-world-trade-center.webp": {
+    alt: "One World Trade Center and the Lower Manhattan skyline seen across the Hudson River at dusk",
+    credit: {
+      author: "King of Hearts",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Jersey_City_September_2020_panorama.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/new-york/broadway-theater-district.webp": {
+    alt: "Evening lights and theatre marquees looking south down Broadway through Times Square from Father Duffy Square",
+    credit: {
+      author: "Terabass",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:New_york_times_square-terabass.jpg",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/new-york/statue-of-liberty.webp": {
+    alt: "Aerial view of Liberty Island, the Statue of Liberty and Ellis Island in New York Harbor",
+    credit: {
+      author: "David.Clay.Photography",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_New_York_Harbor-Statue_of_Liberty-Ellis_Island-Jersey_City.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/new-york/ellis-island.webp": {
+    alt: "Red-brick and limestone Main Building of the Ellis Island National Museum of Immigration in New York Harbor",
+    credit: {
+      author: "David Brossard",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Main_building,_Ellis_Island_NY.jpg",
+      license: "CC BY-SA 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/new-york/metropolitan-museum-of-art.webp": {
+    alt: "Beaux-Arts stone facade and grand steps of The Metropolitan Museum of Art on Fifth Avenue in New York",
+    credit: {
+      author: "Hugo Schneider",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Metropolitan_Museum_of_Art_(The_Met)_-_Central_Park,_NYC.jpg",
+      license: "CC BY-SA 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/new-york/moma-new-york.webp": {
+    alt: "Modernist glass facade and entrance canopy of The Museum of Modern Art on West 53rd Street in Midtown Manhattan",
+    credit: {
+      author: "The_Grotto (Wikipedia Loves Art)",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:WLA_filmlinc_MOMA_4.jpg",
+      license: "CC BY-SA 2.5",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/2.5/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/new-york/guggenheim-new-york.webp": {
+    alt: "Curved white concrete spiral rotunda of Frank Lloyd Wright's Solomon R. Guggenheim Museum on Fifth Avenue",
+    credit: {
+      author: "Epicgenius",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:5_Av_Sep_2022_120.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
   "/images/london/london-thames.webp": {
     alt: "Palace of Westminster and Elizabeth Tower (Big Ben) seen across Westminster Bridge in London",
     credit: {

@@ -23,7 +23,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:47:10.488Z"
+    "attemptedAt": "2026-12-12T04:47:10.488Z",
+    "placements": [
+      {
+        "route": "/united-states/new-york/met-vs-moma-vs-guggenheim",
+        "path": "content/articles/united-states/new-york/met-vs-moma-vs-guggenheim.md",
+        "key": "tiqets-new-york-06c7c26a6ed65b737a33",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/Bfe3Ioii",
+        "label": "Check The Museum of Modern Art (MoMA) Entry Ticket on Tiqets",
+        "context": "museum-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-new-york-17df9f779004de88b8d2",
@@ -101,7 +112,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:47:10.488Z"
+    "attemptedAt": "2026-12-12T04:47:10.488Z",
+    "placements": [
+      {
+        "route": "/united-states/new-york/best-broadway-musicals",
+        "path": "content/articles/united-states/new-york/best-broadway-musicals.md",
+        "key": "tiqets-new-york-392d98c1d47813277bf7",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/bE8XJnxd",
+        "label": "Check Wicked on Broadway tickets (Gershwin Theatre) on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-new-york-3aadc2155484a3f440df",
@@ -127,7 +149,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:47:10.488Z"
+    "attemptedAt": "2026-12-12T04:47:10.488Z",
+    "placements": [
+      {
+        "route": "/united-states/new-york/empire-state-building-vs-summit-vs-one-world-observatory",
+        "path": "content/articles/united-states/new-york/empire-state-building-vs-summit-vs-one-world-observatory.md",
+        "key": "tiqets-new-york-3aadc2155484a3f440df",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/bNwkB31Y",
+        "label": "Check Empire State Building Entry Ticket on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-new-york-3adaa645c4968db6b065",
@@ -231,7 +264,27 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:47:12.567Z"
+    "attemptedAt": "2026-12-12T04:47:12.567Z",
+    "placements": [
+      {
+        "route": "/united-states/new-york/is-the-new-york-city-pass-worth-it",
+        "path": "content/articles/united-states/new-york/is-the-new-york-city-pass-worth-it.md",
+        "key": "tiqets-new-york-437d26e42130558d93d1",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/84dWPNiW",
+        "label": "Check NYC Museum Bundle on Tiqets",
+        "context": "city-pass"
+      },
+      {
+        "route": "/united-states/new-york/met-vs-moma-vs-guggenheim",
+        "path": "content/articles/united-states/new-york/met-vs-moma-vs-guggenheim.md",
+        "key": "tiqets-new-york-437d26e42130558d93d1",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/84dWPNiW",
+        "label": "Check NYC Museum Bundle (MoMA, Guggenheim & Whitney) on Tiqets",
+        "context": "city-pass"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-new-york-4d85d5a1480be57b4b4e",
@@ -257,7 +310,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:47:12.567Z"
+    "attemptedAt": "2026-12-12T04:47:12.567Z",
+    "placements": [
+      {
+        "route": "/united-states/new-york/met-vs-moma-vs-guggenheim",
+        "path": "content/articles/united-states/new-york/met-vs-moma-vs-guggenheim.md",
+        "key": "tiqets-new-york-4d85d5a1480be57b4b4e",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/yDamMktj",
+        "label": "Check The Metropolitan Museum of Art Ticket + Guided Tour on Tiqets",
+        "context": "guided-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-new-york-536efa03da60a4f46506",
@@ -283,7 +347,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:47:12.567Z"
+    "attemptedAt": "2026-12-12T04:47:12.567Z",
+    "placements": [
+      {
+        "route": "/united-states/new-york/met-vs-moma-vs-guggenheim",
+        "path": "content/articles/united-states/new-york/met-vs-moma-vs-guggenheim.md",
+        "key": "tiqets-new-york-536efa03da60a4f46506",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/aSFq9z5W",
+        "label": "Check Whitney Museum of American Art Entry Ticket on Tiqets",
+        "context": "museum-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-new-york-5a4cf391539f43d77906",
@@ -309,7 +384,36 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:47:12.567Z"
+    "attemptedAt": "2026-12-12T04:47:12.567Z",
+    "placements": [
+      {
+        "route": "/united-states/new-york/empire-state-building-vs-summit-vs-one-world-observatory",
+        "path": "content/articles/united-states/new-york/empire-state-building-vs-summit-vs-one-world-observatory.md",
+        "key": "tiqets-new-york-5a4cf391539f43d77906",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/HNFQxhUb",
+        "label": "Check MoMA + SUMMIT One Vanderbilt Combo on Tiqets",
+        "context": "attraction-ticket"
+      },
+      {
+        "route": "/united-states/new-york/is-the-new-york-city-pass-worth-it",
+        "path": "content/articles/united-states/new-york/is-the-new-york-city-pass-worth-it.md",
+        "key": "tiqets-new-york-5a4cf391539f43d77906",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/HNFQxhUb",
+        "label": "Check MoMA + SUMMIT One Vanderbilt Combo on Tiqets",
+        "context": "attraction-ticket"
+      },
+      {
+        "route": "/united-states/new-york/met-vs-moma-vs-guggenheim",
+        "path": "content/articles/united-states/new-york/met-vs-moma-vs-guggenheim.md",
+        "key": "tiqets-new-york-5a4cf391539f43d77906",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/HNFQxhUb",
+        "label": "Check MoMA + SUMMIT One Vanderbilt Combo on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-new-york-66d2c1bb1143fe86546b",
@@ -335,7 +439,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:47:12.567Z"
+    "attemptedAt": "2026-12-12T04:47:12.567Z",
+    "placements": [
+      {
+        "route": "/united-states/new-york/best-broadway-musicals",
+        "path": "content/articles/united-states/new-york/best-broadway-musicals.md",
+        "key": "tiqets-new-york-66d2c1bb1143fe86546b",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/yhr4L4km",
+        "label": "Check Radio City Music Hall Tour Experience on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-new-york-6dbae3449ad8a439b8fc",
@@ -439,7 +554,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:47:14.547Z"
+    "attemptedAt": "2026-12-12T04:47:14.547Z",
+    "placements": [
+      {
+        "route": "/united-states/new-york/best-broadway-musicals",
+        "path": "content/articles/united-states/new-york/best-broadway-musicals.md",
+        "key": "tiqets-new-york-7e823b2c43cec2026b10",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/mEIr171R",
+        "label": "Check MJ The Musical tickets (Neil Simon Theatre) on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-new-york-8241fd6680957bb9d116",
@@ -491,7 +617,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:47:14.547Z"
+    "attemptedAt": "2026-12-12T04:47:14.547Z",
+    "placements": [
+      {
+        "route": "/united-states/new-york/met-vs-moma-vs-guggenheim",
+        "path": "content/articles/united-states/new-york/met-vs-moma-vs-guggenheim.md",
+        "key": "tiqets-new-york-83bb17376d8d3331b09e",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/UK6EAtNB",
+        "label": "Check Metropolitan Museum of Art Entry + Private/Small-Group Tour on Tiqets",
+        "context": "guided-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-new-york-88e4c1233ebd5018f952",
@@ -543,7 +680,27 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:47:14.547Z"
+    "attemptedAt": "2026-12-12T04:47:14.547Z",
+    "placements": [
+      {
+        "route": "/united-states/new-york/empire-state-building-vs-summit-vs-one-world-observatory",
+        "path": "content/articles/united-states/new-york/empire-state-building-vs-summit-vs-one-world-observatory.md",
+        "key": "tiqets-new-york-8a0b8d94f2ab1a5f9adc",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/V2GuIJiP",
+        "label": "Check One World Observatory + 9/11 Memorial and Museum Combo on Tiqets",
+        "context": "museum-ticket"
+      },
+      {
+        "route": "/united-states/new-york/is-the-new-york-city-pass-worth-it",
+        "path": "content/articles/united-states/new-york/is-the-new-york-city-pass-worth-it.md",
+        "key": "tiqets-new-york-8a0b8d94f2ab1a5f9adc",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/V2GuIJiP",
+        "label": "Check One World Observatory + 9/11 Memorial and Museum Combo on Tiqets",
+        "context": "museum-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-new-york-9a1528c8c46ac42177b0",
@@ -595,7 +752,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:47:14.547Z"
+    "attemptedAt": "2026-12-12T04:47:14.547Z",
+    "placements": [
+      {
+        "route": "/united-states/new-york/met-vs-moma-vs-guggenheim",
+        "path": "content/articles/united-states/new-york/met-vs-moma-vs-guggenheim.md",
+        "key": "tiqets-new-york-9b2b5980acba07f73ef0",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/K62vMDHi",
+        "label": "Check The Guggenheim Entry Ticket on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-new-york-a469f9f5d644c7fb289f",
@@ -621,7 +789,36 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:47:14.547Z"
+    "attemptedAt": "2026-12-12T04:47:14.547Z",
+    "placements": [
+      {
+        "route": "/united-states/new-york/empire-state-building-vs-summit-vs-one-world-observatory",
+        "path": "content/articles/united-states/new-york/empire-state-building-vs-summit-vs-one-world-observatory.md",
+        "key": "tiqets-new-york-a469f9f5d644c7fb289f",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/DTP76Wqi",
+        "label": "Check Empire State Building + Hop-on Hop-off Bus + Circle Line Cruise on Tiqets",
+        "context": "boat-trip"
+      },
+      {
+        "route": "/united-states/new-york/is-the-new-york-city-pass-worth-it",
+        "path": "content/articles/united-states/new-york/is-the-new-york-city-pass-worth-it.md",
+        "key": "tiqets-new-york-a469f9f5d644c7fb289f",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/DTP76Wqi",
+        "label": "Check Empire State Building + Hop-on Hop-off Bus + Circle Line Cruise on Tiqets",
+        "context": "boat-trip"
+      },
+      {
+        "route": "/united-states/new-york/statue-of-liberty-and-ellis-island-tickets",
+        "path": "content/articles/united-states/new-york/statue-of-liberty-and-ellis-island-tickets.md",
+        "key": "tiqets-new-york-a469f9f5d644c7fb289f",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/DTP76Wqi",
+        "label": "Check Empire State Building + Hop-on Hop-off Bus + Circle Line Cruise on Tiqets",
+        "context": "boat-trip"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-new-york-b99026a7794dc577d0b3",
@@ -673,7 +870,27 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:47:14.547Z"
+    "attemptedAt": "2026-12-12T04:47:14.547Z",
+    "placements": [
+      {
+        "route": "/united-states/new-york/empire-state-building-vs-summit-vs-one-world-observatory",
+        "path": "content/articles/united-states/new-york/empire-state-building-vs-summit-vs-one-world-observatory.md",
+        "key": "tiqets-new-york-b9dc90c3cf8463f836fa",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/sUac5SdC",
+        "label": "Check Central Park Bundle + SUMMIT One Vanderbilt on Tiqets",
+        "context": "city-pass"
+      },
+      {
+        "route": "/united-states/new-york/is-the-new-york-city-pass-worth-it",
+        "path": "content/articles/united-states/new-york/is-the-new-york-city-pass-worth-it.md",
+        "key": "tiqets-new-york-b9dc90c3cf8463f836fa",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/sUac5SdC",
+        "label": "Check Central Park Bundle + SUMMIT One Vanderbilt on Tiqets",
+        "context": "city-pass"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-new-york-bfcfad4e7ebf453d7e9e",
@@ -725,7 +942,27 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:47:16.342Z"
+    "attemptedAt": "2026-12-12T04:47:16.342Z",
+    "placements": [
+      {
+        "route": "/united-states/new-york/is-the-new-york-city-pass-worth-it",
+        "path": "content/articles/united-states/new-york/is-the-new-york-city-pass-worth-it.md",
+        "key": "tiqets-new-york-dbdf03f42fe0cd0ae7ea",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/PpIxHcZi",
+        "label": "Check RockMoMA (Top of the Rock + MoMA) Combo on Tiqets",
+        "context": "attraction-ticket"
+      },
+      {
+        "route": "/united-states/new-york/met-vs-moma-vs-guggenheim",
+        "path": "content/articles/united-states/new-york/met-vs-moma-vs-guggenheim.md",
+        "key": "tiqets-new-york-dbdf03f42fe0cd0ae7ea",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/PpIxHcZi",
+        "label": "Check RockMoMA (Top of the Rock + MoMA) Combo on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-new-york-dd263971b57fcfb6c8f4",
@@ -751,7 +988,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:47:16.342Z"
+    "attemptedAt": "2026-12-12T04:47:16.342Z",
+    "placements": [
+      {
+        "route": "/united-states/new-york/statue-of-liberty-and-ellis-island-tickets",
+        "path": "content/articles/united-states/new-york/statue-of-liberty-and-ellis-island-tickets.md",
+        "key": "tiqets-new-york-dd263971b57fcfb6c8f4",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/y4uswhmU",
+        "label": "Check Circle Line Harbor Lights Sightseeing Cruise (Water-Only) on Tiqets",
+        "context": "boat-trip"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-new-york-df2e656c782df78c1cd9",
@@ -777,7 +1025,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:47:16.342Z"
+    "attemptedAt": "2026-12-12T04:47:16.342Z",
+    "placements": [
+      {
+        "route": "/united-states/new-york/best-broadway-musicals",
+        "path": "content/articles/united-states/new-york/best-broadway-musicals.md",
+        "key": "tiqets-new-york-df2e656c782df78c1cd9",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/AMD1xIgA",
+        "label": "Check Radio City Christmas Spectacular tickets (seasonal holiday show) on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-new-york-dfaf4a1bc9ee0e481da6",
@@ -803,7 +1062,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:47:16.342Z"
+    "attemptedAt": "2026-12-12T04:47:16.342Z",
+    "placements": [
+      {
+        "route": "/united-states/new-york/best-broadway-musicals",
+        "path": "content/articles/united-states/new-york/best-broadway-musicals.md",
+        "key": "tiqets-new-york-dfaf4a1bc9ee0e481da6",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/InoaF4P8",
+        "label": "Check The Lion King on Broadway tickets (Minskoff Theatre) on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-new-york-e19d6e8fe54865efed53",
@@ -855,7 +1125,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:47:16.342Z"
+    "attemptedAt": "2026-12-12T04:47:16.342Z",
+    "placements": [
+      {
+        "route": "/united-states/new-york/statue-of-liberty-and-ellis-island-tickets",
+        "path": "content/articles/united-states/new-york/statue-of-liberty-and-ellis-island-tickets.md",
+        "key": "tiqets-new-york-ed647e968508d9fd9a36",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/N9hbnoTE",
+        "label": "Check Statue of Liberty & Ellis Island Guided Tour on Tiqets",
+        "context": "guided-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-new-york-fd58b268dd6a48e32de0",
