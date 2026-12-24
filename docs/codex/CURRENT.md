@@ -390,6 +390,31 @@ Phase 17 adds 27 approved `GENERATED` catalog placements across 19 distinct Tiqe
 - **2027 manual review checkpoints:** **Q1 2027 (late January/February)** and **Pre-Summer (May 2027)** — re-verify Broadway running status and any 2027 closing announcements across all seven featured shows, check 2027 CityPASS / C3 / Go City price revisions and attraction-list changes, check Statue City Cruises $26.00 base tariff and Pedestal/Crown rules, check MTA OMNY fare cap changes, and verify permanent-collection gallery rotations at The Met and MoMA before updating `updatedAt`.
 - **Attribution note:** Shared Tiqets product SubIDs (e.g., `pnr-tiqets-new-york-5a4cf391539f43d77906` used across the observation deck, museum and pass guides) identify the product rather than the specific booking article; pair GA4 `affiliate_click` / `affiliate_impression` (by `pagePath` and `affiliate_key`) with Search Console landing-page data and verified Travelpayouts exports during the ~100-publication audit.
 
+### International growth phase 18: Berlin (Germany)
+
+- Inaugurated the [Germany country hub](/germany) and [Berlin travel hub](/germany/berlin) organized into Airport arrivals and transport, Attractions and observation decks, Museums and cultural experiences, River cruises, and Tourist passes and practical planning, bringing the site to **98 published articles, 19 city hubs and 10 countries** (Ireland, Italy, Spain, France, United Kingdom, Portugal, the Netherlands, Greece, the United States and Germany).
+- [Berlin TV Tower tickets: observation deck, restaurant or breakfast?](/germany/berlin/berlin-tv-tower-tickets) compares the 203 m viewing deck (from €20 on `tv-turm.de`), Sphere by Tim Raue table reservations (clearly warning food/drinks are extra) and bundled breakfast packages (from €49), distinguishes priority entry from mandatory security checks, documents the strict stair-evacuation accessibility limit and links step-free Panoramapunkt Berlin as a practical alternative.
+- [Is the Berlin WelcomeCard worth it?](/germany/berlin/is-the-berlin-welcomecard-worth-it) tests official WelcomeCard Classic (48h €28.50 AB / €34.50 ABC; 72h €39.50 AB / €45.50 ABC), WelcomeCard Museum Island (72h €62 AB / €67 ABC) and All Inclusive (~€99+) against BVG 24-hour tickets (€11.50 AB / €13.60 ABC) and third-party attraction-only Tiqets bundles (*The Berlin Wall Pass* and *Historical Pass Berlin*, clearly flagged as excluding public transport).
+- [Best Berlin river cruises](/germany/berlin/best-berlin-river-cruises) compares the 1-hour historical Spree loop from Friedrichstraße (~€21.90–€22.50), the seasonal 3.5-hour Bridge & Landwehr Canal tour (~€35.50, April–October), license-free East Harbor self-drive boat rentals (explicitly separated from guided sightseeing cruises) and BVG public ferries (F10/F11/F12, included in AB tickets).
+- [Berlin Museum Island tickets and passes](/germany/berlin/museum-island-tickets-and-passes) documents the main Pergamonmuseum closure and scheduled **4 June 2027 Phase 1 reopening** (North Wing, Pergamon Altar and redesigned Museum of Islamic Art; South Wing/Ishtar Gate remaining closed longer-term) vs. *Pergamonmuseum. Das Panorama* (~€16 separate), compares Neues Museum (€14), Alte Nationalgalerie (€16), Bode-Museum (€12) and Altes Museum (€12) against the €24 Museumsinsel-Ticket and €32 3-day Museum Pass Berlin, and notes Monday closures and free under-18 admission.
+- [Berlin Airport (BER) to city centre](/germany/berlin/berlin-airport-to-city-centre) covers the integrated Dresdner Bahn FEX Airport Express (~14 min Südkreuz, ~19 min Potsdamer Platz, ~23 min Hauptbahnhof every 15 min on a €5.20 VBB ABC ticket), RE8/RB23, S9/S45, night routes and €55–€70 metered taxis across solo, couple and family-of-4 budgets. Published as an independent `informational` guide because no exact approved BER private-transfer affiliate exists in the catalog.
+
+Phase 18 adds 12 approved `GENERATED` catalog placements across 12 distinct Tiqets products in `germany/berlin.json`, with 5 newly sourced and visually verified Wikimedia Commons photographs optimized locally to WebP. ESLint, SEO audit (127 content files, 0 notes on new pages), editorial voice audit (0 errors, 0 warnings), 62/62 Node tests (including `tests/berlin-math.test.mjs`), `node scripts/affiliates/generate.mjs verify`, editorial integrity against `d9745c2`, Turbopack production build (143 static pages), production HTTP audit (135 pages) and 16-view browser visual audit (390 × 844 and 1440 × 900 with third-party requests intercepted) all passed:
+
+| Guide | 390 × 844 | 1440 × 900 |
+| --- | ---: | ---: |
+| [Berlin TV Tower tickets](/germany/berlin/berlin-tv-tower-tickets) | 1,321 px | 1,192 px |
+| [Is the Berlin WelcomeCard worth it?](/germany/berlin/is-the-berlin-welcomecard-worth-it) | 1,457 px | 1,282 px |
+| [Best Berlin river cruises](/germany/berlin/best-berlin-river-cruises) | 1,454 px | 1,297 px |
+| [Berlin Museum Island tickets and passes](/germany/berlin/museum-island-tickets-and-passes) | 1,431 px | 1,263 px |
+| [Berlin Airport (BER) to city centre](/germany/berlin/berlin-airport-to-city-centre) | N/A (no approved BER transfer affiliate) | N/A |
+
+#### Missing Berlin affiliate opportunities & 2027 seasonal monitoring
+
+- **Missing approved affiliate opportunities:** (1) Exact BER Airport (BER) to central Berlin private transfer (Kiwitaxi / Welcome Pickups / GetTransfer); (2) Official Berlin WelcomeCard (Classic / Museum Island / All Inclusive) partner program; (3) 3.5-hour Bridge & Landwehr Canal cruise (Stern und Kreisschiffahrt / Reederei Riedel).
+- **2027 manual review checkpoints:** **Spring 2027 (April)** — verify seasonal Spree 3.5h Bridge Tour & East Harbor rental launch dates and any VBB tariff adjustments; **Late May / June 2027** — verify the scheduled **4 June 2027 Pergamonmuseum Phase 1 North Wing reopening**, timed-entry rules and updated `Museumsinsel-Ticket` pricing before updating `updatedAt`; **Autumn 2027 (October/November)** — verify winter Spree timetable consolidation and Christmas market / Fernsehturm winter menu updates.
+- **Private monitoring inventory:** Updated `.tmp-growth/inventory-2026-12-23.json` (98 published articles, 2 away from the 100-publication audit milestone).
+
 ### Batch 1
 
 1. Where to Stay in Limerick Without a Car

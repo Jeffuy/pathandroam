@@ -1,4 +1,54 @@
 const editorialImages = {
+  "/images/berlin/berlin-tv-tower.webp": {
+    alt: "Berlin TV Tower (Fernsehturm) concrete shaft and faceted steel sphere rising above Alexanderplatz",
+    credit: {
+      author: "Mike Peel",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:At_Berlin_2024_196.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/berlin/brandenburg-gate.webp": {
+    alt: "Illuminated neoclassical columns and Quadriga of the Brandenburg Gate at twilight in central Berlin",
+    credit: {
+      author: "Thomas Wolf",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_abends.jpg",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/berlin/spree-river-cruise.webp": {
+    alt: "Passenger sightseeing boats moored along the River Spree in Berlin under summer clouds",
+    credit: {
+      author: "Wo st 01",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:2009-06-18_Schiffsanleger_Treptow.jpg",
+      license: "CC BY-SA 3.0 de",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/berlin/museum-island-berlin.webp": {
+    alt: "Alte Nationalgalerie and neoclassical riverside colonnade of Berlin Museum Island along the Spree",
+    credit: {
+      author: "Michael Fiedler",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Museumsinsel_Berlin.jpg",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/berlin/ber-airport-berlin.webp": {
+    alt: "Main departure and check-in hall inside Berlin Brandenburg Airport (BER) Terminal 1",
+    credit: {
+      author: "Arne Müseler",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Berlin_brandenburg_airport_terminal_1_-_2.jpg",
+      license: "CC BY-SA 3.0 de",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      modification: "Resized and converted to WebP",
+    },
+  },
   "/images/new-york/manhattan-skyline.webp": {
     alt: "Manhattan skyline rising across the East River from Brooklyn Bridge Park",
     credit: {

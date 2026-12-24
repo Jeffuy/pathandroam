@@ -49,7 +49,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:06.464Z"
+    "attemptedAt": "2026-12-12T04:46:06.464Z",
+    "placements": [
+      {
+        "route": "/germany/berlin/is-the-berlin-welcomecard-worth-it",
+        "path": "content/articles/germany/berlin/is-the-berlin-welcomecard-worth-it.md",
+        "key": "tiqets-berlin-0ed1b383ce5f0b288d72",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/4fW1Rgeu",
+        "label": "Check The Berlin Wall Pass (Attractions Only, No Transit) on Tiqets",
+        "context": "city-pass"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-berlin-20e236ca25b06eedf9b2",
@@ -127,7 +138,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:08.359Z"
+    "attemptedAt": "2026-12-12T04:46:08.359Z",
+    "placements": [
+      {
+        "route": "/germany/berlin/museum-island-tickets-and-passes",
+        "path": "content/articles/germany/berlin/museum-island-tickets-and-passes.md",
+        "key": "tiqets-berlin-28c996069ceb1f475d87",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/DtoFJxsH",
+        "label": "Check Neues Museum Entry Ticket on Tiqets",
+        "context": "museum-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-berlin-28cca8704917c6670150",
@@ -153,7 +175,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:08.359Z"
+    "attemptedAt": "2026-12-12T04:46:08.359Z",
+    "placements": [
+      {
+        "route": "/germany/berlin/best-berlin-river-cruises",
+        "path": "content/articles/germany/berlin/best-berlin-river-cruises.md",
+        "key": "tiqets-berlin-28cca8704917c6670150",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/ppYQBHXT",
+        "label": "Check 1-Hr Historical Sightseeing Cruise from Friedrichstraße on Tiqets",
+        "context": "boat-trip"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-berlin-32936de5f6e1ea111500",
@@ -205,7 +238,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:08.359Z"
+    "attemptedAt": "2026-12-12T04:46:08.359Z",
+    "placements": [
+      {
+        "route": "/germany/berlin/is-the-berlin-welcomecard-worth-it",
+        "path": "content/articles/germany/berlin/is-the-berlin-welcomecard-worth-it.md",
+        "key": "tiqets-berlin-353c147783b9e64badcc",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/0ofYAclN",
+        "label": "Check Historical Pass Berlin (Attractions Only, No Transit) on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-berlin-46f5876cb2b8a27d725d",
@@ -231,7 +275,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:08.359Z"
+    "attemptedAt": "2026-12-12T04:46:08.359Z",
+    "placements": [
+      {
+        "route": "/germany/berlin/berlin-tv-tower-tickets",
+        "path": "content/articles/germany/berlin/berlin-tv-tower-tickets.md",
+        "key": "tiqets-berlin-46f5876cb2b8a27d725d",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/epytdmqd",
+        "label": "Check Panoramapunkt Berlin (Wheelchair-Accessible Alternative) on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-berlin-5352b1aed6e5a16e9ab2",
@@ -283,7 +338,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:08.359Z"
+    "attemptedAt": "2026-12-12T04:46:08.359Z",
+    "placements": [
+      {
+        "route": "/germany/berlin/berlin-tv-tower-tickets",
+        "path": "content/articles/germany/berlin/berlin-tv-tower-tickets.md",
+        "key": "tiqets-berlin-5fd1a2d72fe0fd3c9a7b",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/0cVfeIIu",
+        "label": "Check Berlin TV Tower Entry Ticket on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-berlin-6f5fdd3bed4b5126631b",
@@ -309,7 +375,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:08.359Z"
+    "attemptedAt": "2026-12-12T04:46:08.359Z",
+    "placements": [
+      {
+        "route": "/germany/berlin/museum-island-tickets-and-passes",
+        "path": "content/articles/germany/berlin/museum-island-tickets-and-passes.md",
+        "key": "tiqets-berlin-6f5fdd3bed4b5126631b",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/yirkIZrE",
+        "label": "Check Bode Museum Entry Ticket on Tiqets",
+        "context": "museum-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-berlin-7195123d300e85bf588d",
@@ -361,7 +438,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:08.359Z"
+    "attemptedAt": "2026-12-12T04:46:08.359Z",
+    "placements": [
+      {
+        "route": "/germany/berlin/berlin-tv-tower-tickets",
+        "path": "content/articles/germany/berlin/berlin-tv-tower-tickets.md",
+        "key": "tiqets-berlin-7de9d8df10190f2f95b3",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/7pZQ7vov",
+        "label": "Check Berlin TV Tower Admission + Table Reservation on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-berlin-7f8485391781d06d14b3",
@@ -439,7 +527,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:10.074Z"
+    "attemptedAt": "2026-12-12T04:46:10.074Z",
+    "placements": [
+      {
+        "route": "/germany/berlin/museum-island-tickets-and-passes",
+        "path": "content/articles/germany/berlin/museum-island-tickets-and-passes.md",
+        "key": "tiqets-berlin-9049ccd41643c362fd85",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/58ERRg7V",
+        "label": "Check Museum Island + Das Panorama on Tiqets",
+        "context": "museum-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-berlin-91e8b3e021bf27a7f7e4",
@@ -569,7 +668,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:10.074Z"
+    "attemptedAt": "2026-12-12T04:46:10.074Z",
+    "placements": [
+      {
+        "route": "/germany/berlin/museum-island-tickets-and-passes",
+        "path": "content/articles/germany/berlin/museum-island-tickets-and-passes.md",
+        "key": "tiqets-berlin-bb06575c22bb6208c07a",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/tNjU8EuE",
+        "label": "Check Alte Nationalgalerie Entry Ticket on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-berlin-c6e8f33be79652226cff",
@@ -621,7 +731,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:10.074Z"
+    "attemptedAt": "2026-12-12T04:46:10.074Z",
+    "placements": [
+      {
+        "route": "/germany/berlin/berlin-tv-tower-tickets",
+        "path": "content/articles/germany/berlin/berlin-tv-tower-tickets.md",
+        "key": "tiqets-berlin-d664a47e85718a68bb12",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/Nu63F8eO",
+        "label": "Check Berlin TV Tower Admission + Breakfast on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-berlin-eabf0260096297ecf6a4",
@@ -647,7 +768,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:46:11.963Z"
+    "attemptedAt": "2026-12-12T04:46:11.963Z",
+    "placements": [
+      {
+        "route": "/germany/berlin/best-berlin-river-cruises",
+        "path": "content/articles/germany/berlin/best-berlin-river-cruises.md",
+        "key": "tiqets-berlin-eabf0260096297ecf6a4",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/mP0oR7xJ",
+        "label": "Check East Harbor Berlin Self-Drive Boat Rental (No License) on Tiqets",
+        "context": "boat-trip"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-berlin-eadce4ddc634b1d2b9e7",
