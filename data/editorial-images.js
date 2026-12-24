@@ -1,4 +1,64 @@
 const editorialImages = {
+  "/images/vienna/vienna-karlskirche.webp": {
+    alt: "Baroque green copper dome, sculpted relief column and portico of Karlskirche (St. Charles's Church) in Vienna",
+    credit: {
+      author: "Wlodzimierz Sitnikow",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:0075-Vienna-20100731.jpg",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/vienna/schonbrunn-palace.webp": {
+    alt: "Yellow Baroque facade and formal parterre gardens of Schönbrunn Palace viewed from the Gloriette hill in Vienna",
+    credit: {
+      author: "C.Stadler/Bwag",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Wien_-_Schloss_Sch%C3%B6nbrunn.JPG",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/vienna/vienna-airport-rail.webp": {
+    alt: "ÖBB train departure board at Wien Hauptbahnhof showing direct Railjet service to Flughafen Wien (Vienna Airport)",
+    credit: {
+      author: "NAC",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:8_LCD_monitor_Wien_Hbf_080916.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/vienna/vienna-stephansplatz.webp": {
+    alt: "Traditional Viennese horse-drawn Fiaker carriages lined up on the cobblestones of Stephansplatz in central Vienna",
+    credit: {
+      author: "Ralf Roletschek",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:13-05-24-wien-50mm-28.jpg",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/vienna/upper-belvedere-vienna.webp": {
+    alt: "Illuminated Baroque facade and mirror-still reflecting pool of Upper Belvedere Palace in Vienna at dusk",
+    credit: {
+      author: "Murdockcrc",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Upper_Belvedere_LCD-toneedit2_NR.jpg",
+      license: "CC BY 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/3.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
+  "/images/vienna/kunsthistorisches-museum-vienna.webp": {
+    alt: "Domed Neo-Renaissance facade of the Kunsthistorisches Museum rising behind the Maria-Theresien-Platz gardens in Vienna",
+    credit: {
+      author: "Manfred Werner - Tsui",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Maria-Theresien-Platz_Kunsthistorisches_Museum_Wien_2010.jpg",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+      modification: "Resized and converted to WebP",
+    },
+  },
   "/images/berlin/berlin-tv-tower.webp": {
     alt: "Berlin TV Tower (Fernsehturm) concrete shaft and faceted steel sphere rising above Alexanderplatz",
     credit: {

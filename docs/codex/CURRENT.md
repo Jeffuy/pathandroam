@@ -415,6 +415,31 @@ Phase 18 adds 12 approved `GENERATED` catalog placements across 12 distinct Tiqe
 - **2027 manual review checkpoints:** **Spring 2027 (April)** — verify seasonal Spree 3.5h Bridge Tour & East Harbor rental launch dates and any VBB tariff adjustments; **Late May / June 2027** — verify the scheduled **4 June 2027 Pergamonmuseum Phase 1 North Wing reopening**, timed-entry rules and updated `Museumsinsel-Ticket` pricing before updating `updatedAt`; **Autumn 2027 (October/November)** — verify winter Spree timetable consolidation and Christmas market / Fernsehturm winter menu updates.
 - **Private monitoring inventory:** Updated `.tmp-growth/inventory-2026-12-23.json` (98 published articles, 2 away from the 100-publication audit milestone).
 
+### International growth phase 19: Vienna (Austria)
+
+- Inaugurated the [Austria country hub](/austria) and [Vienna travel hub](/austria/vienna) organized into Airport arrivals and transport, Imperial palaces, Classical music and concerts, Museums and art, and Tourist passes and practical planning, crossing the 100-article milestone with **103 published articles, 20 city hubs and 11 countries** (Ireland, Italy, Spain, France, United Kingdom, Portugal, the Netherlands, Greece, the United States, Germany and Austria).
+- [Best classical music concerts in Vienna](/austria/vienna/best-classical-music-concerts) compares period-instrument Vivaldi at Karlskirche (*Orchestra 1756*, unheated in winter), Schönbrunn Palace Orangery Mozart & Strauss recitals (clearly noting evening concert only), St. Stephen's Cathedral Giant Organ and string concerts, St. Anne's Church (*Annakirche*) chamber quartets, Old Stock Exchange Palace Mozart & ballet, and seasonal Advent/Christmas concerts at Minoritenkirche (strictly late November–early January), alongside non-affiliate Musikverein, Konzerthaus and Vienna State Opera standing-room tickets.
+- [Schönbrunn Palace tickets and tours](/austria/vienna/schonbrunn-palace-tickets-and-tours) documents the updated official ticket names (*Palace Ticket* €42 ~40 rooms, *State Apartments* €30 ~22 rooms, *Sisi Pass* €69 / €56.50 with Vienna City Card), separates free Baroque park and Gloriette hill walks from paid enclosures (Orangery Garden, Maze, Gloriette roof, Palm House, Zoo), and clearly distinguishes guided daytime tours from separate evening Orangery concerts.
+- [Vienna Airport (VIE) to city centre](/austria/vienna/vienna-airport-to-city-centre) highlights the 15-minute direct ÖBB Railjet (€5.50 adult / €2.80 child / €2.30 top-up with Vienna core-zone pass), documents the **2026–2027 S-Bahn main-line (*Stammstrecke*) construction through late October 2027** (S7 shortened to St. Marx; CAT €14.90 running direct replacement buses to Wien Mitte), compares Vienna Airport Lines (€11 / €27 Family Pass), €38–€50+ taxis and Kiwitaxi VIE private transfers, and distinguishes VIE from Bratislava Airport (BTS).
+- [Is the Vienna City Card worth it?](/austria/vienna/is-the-vienna-city-card-worth-it) compares the official Vienna City Card (24h €19.90, 48h €32.90, 72h €40.90, 7-day €42.90; discounts only + 1 child <15 free; airport excluded on base card), Vienna PASS, Vienna FLEXI Pass and build-your-own museum bundles against Wiener Linien's €10.20 24-hour and €25.20 7-day digital tickets across reproducible 2- and 3-day itineraries.
+- [Upper Belvedere vs. Kunsthistorisches Museum vs. Albertina](/austria/vienna/belvedere-vs-kunsthistorisches-museum-vs-albertina) compares Upper Belvedere (€23, Klimt's *The Kiss*), KHM (€22 online / €24 box office, Bruegel & Habsburg Old Masters) and Albertina (€20.90 online, Batliner Collection & prints), adds Lower Belvedere (€20 / €32 combo) and Leopold Museum (€19, Egon Schiele) as targeted complements, and notes free under-19 admission and timed-entry rules.
+
+Phase 19 adds 18 approved `GENERATED` catalog placements across 16 distinct Tiqets and Kiwitaxi products in `austria/vienna.json`, with 6 newly sourced and visually verified Wikimedia Commons photographs optimized locally to WebP. ESLint, SEO audit (134 content files, 0 notes on new pages), editorial voice audit (0 errors, 0 warnings), 65/65 Node tests (including `tests/vienna-math.test.mjs`), `node scripts/affiliates/generate.mjs verify`, editorial integrity against `1a6f597`, Turbopack production build (150 static pages), production HTTP audit (142 pages) and 16-view browser visual audit (390 × 844 and 1440 × 900 with third-party requests intercepted) all passed:
+
+| Guide | 390 × 844 | 1440 × 900 |
+| --- | ---: | ---: |
+| [Best classical music concerts in Vienna](/austria/vienna/best-classical-music-concerts) | 1,456 px | 1,241 px |
+| [Schönbrunn Palace tickets and tours](/austria/vienna/schonbrunn-palace-tickets-and-tours) | 1,437 px | 1,241 px |
+| [Vienna Airport (VIE) to city centre](/austria/vienna/vienna-airport-to-city-centre) | 1,483 px | 1,260 px |
+| [Is the Vienna City Card worth it?](/austria/vienna/is-the-vienna-city-card-worth-it) | 1,347 px | 1,175 px |
+| [Upper Belvedere vs. KHM vs. Albertina](/austria/vienna/belvedere-vs-kunsthistorisches-museum-vs-albertina) | 1,549 px | 1,340 px |
+
+#### Missing Vienna affiliate opportunities & 2027 seasonal monitoring
+
+- **Missing approved affiliate opportunities:** (1) Official Schönbrunn Palace standalone timed admission / Sisi Pass partner program; (2) Official Vienna PASS and Vienna FLEXI Pass partner links; (3) City Airport Train (CAT) / Vienna Airport Lines direct affiliate links.
+- **2027 manual review checkpoints:** **Spring 2027 (April)** — verify seasonal opening of Schönbrunn's Crown Prince Garden, Orangery Garden, Maze and Gloriette roof terrace plus any Wiener Linien fare updates; **Late October / November 2027** — verify completion of the ÖBB S-Bahn *Stammstrecke* works (resumption of full S7 and CAT train service to Wien Mitte) and update Advent/Christmas concert dates for Minoritenkirche and St. Anne's before updating `updatedAt`.
+- **100+ publication milestone reached:** Private monitoring inventory `.tmp-growth/inventory-2026-12-23.json` now tracks **103 published articles across 11 countries**, ready for the comprehensive ~100-publication organic and commercial performance audit.
+
 ### Batch 1
 
 1. Where to Stay in Limerick Without a Car

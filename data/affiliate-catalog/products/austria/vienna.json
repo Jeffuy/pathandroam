@@ -49,7 +49,18 @@
     "priority": "secondary",
     "notes": "First-party Kiwitaxi product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:45:48.110Z"
+    "attemptedAt": "2026-12-12T04:45:48.110Z",
+    "placements": [
+      {
+        "route": "/austria/vienna/vienna-airport-to-city-centre",
+        "path": "content/articles/austria/vienna/vienna-airport-to-city-centre.md",
+        "key": "kiwitaxi-vienna-48b5cfea7bee56f43812",
+        "provider": "kiwitaxi",
+        "url": "https://kiwitaxi.tpx.lv/d5vlrFDe",
+        "label": "Check VIE Airport Private Transfer on Kiwitaxi",
+        "context": "airport-transfer"
+      }
+    ]
   },
   {
     "affiliateKey": "kiwitaxi-vienna-b2dbd3ca68bf78fc2d17",
@@ -99,7 +110,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:34:50.017Z"
+    "attemptedAt": "2026-12-11T23:34:50.017Z",
+    "placements": [
+      {
+        "route": "/austria/vienna/best-classical-music-concerts",
+        "path": "content/articles/austria/vienna/best-classical-music-concerts.md",
+        "key": "tiqets-vienna-04b0bf8f44ff31fe2579",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/WhCCBaxG",
+        "label": "Check Karlskirche Vivaldi Tickets on Tiqets",
+        "context": "show"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-vienna-0ea2bda3f614246443a3",
@@ -123,7 +145,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:34:50.017Z"
+    "attemptedAt": "2026-12-11T23:34:50.017Z",
+    "placements": [
+      {
+        "route": "/austria/vienna/best-classical-music-concerts",
+        "path": "content/articles/austria/vienna/best-classical-music-concerts.md",
+        "key": "tiqets-vienna-0ea2bda3f614246443a3",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/TVfuYV35",
+        "label": "Check St. Stephen's Cathedral Concert on Tiqets",
+        "context": "show"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-vienna-1432308443b9718b9d92",
@@ -147,7 +180,27 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:34:50.017Z"
+    "attemptedAt": "2026-12-11T23:34:50.017Z",
+    "placements": [
+      {
+        "route": "/austria/vienna/best-classical-music-concerts",
+        "path": "content/articles/austria/vienna/best-classical-music-concerts.md",
+        "key": "tiqets-vienna-1432308443b9718b9d92",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/w5JHlFys",
+        "label": "Check Schönbrunn Orangery Concert on Tiqets",
+        "context": "show"
+      },
+      {
+        "route": "/austria/vienna/schonbrunn-palace-tickets-and-tours",
+        "path": "content/articles/austria/vienna/schonbrunn-palace-tickets-and-tours.md",
+        "key": "tiqets-vienna-1432308443b9718b9d92",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/w5JHlFys",
+        "label": "Check Schönbrunn Orangery Concert on Tiqets",
+        "context": "show"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-vienna-1dd5080be9d4d62d5a69",
@@ -171,7 +224,27 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:34:50.017Z"
+    "attemptedAt": "2026-12-11T23:34:50.017Z",
+    "placements": [
+      {
+        "route": "/austria/vienna/belvedere-vs-kunsthistorisches-museum-vs-albertina",
+        "path": "content/articles/austria/vienna/belvedere-vs-kunsthistorisches-museum-vs-albertina.md",
+        "key": "tiqets-vienna-1dd5080be9d4d62d5a69",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/X4k22SeN",
+        "label": "Check Vienna Museum Combination Ticket on Tiqets",
+        "context": "city-pass"
+      },
+      {
+        "route": "/austria/vienna/is-the-vienna-city-card-worth-it",
+        "path": "content/articles/austria/vienna/is-the-vienna-city-card-worth-it.md",
+        "key": "tiqets-vienna-1dd5080be9d4d62d5a69",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/X4k22SeN",
+        "label": "Check Vienna Museum Combination Ticket on Tiqets",
+        "context": "city-pass"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-vienna-2853f72583b2318494fd",
@@ -219,7 +292,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:34:51.892Z"
+    "attemptedAt": "2026-12-11T23:34:51.892Z",
+    "placements": [
+      {
+        "route": "/austria/vienna/belvedere-vs-kunsthistorisches-museum-vs-albertina",
+        "path": "content/articles/austria/vienna/belvedere-vs-kunsthistorisches-museum-vs-albertina.md",
+        "key": "tiqets-vienna-4469afec3263c513de7f",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/pIUuT9hn",
+        "label": "Check Kunsthistorisches Museum on Tiqets",
+        "context": "museum-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-vienna-56c3113da2c52b3670e3",
@@ -243,7 +327,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:34:51.892Z"
+    "attemptedAt": "2026-12-11T23:34:51.892Z",
+    "placements": [
+      {
+        "route": "/austria/vienna/belvedere-vs-kunsthistorisches-museum-vs-albertina",
+        "path": "content/articles/austria/vienna/belvedere-vs-kunsthistorisches-museum-vs-albertina.md",
+        "key": "tiqets-vienna-56c3113da2c52b3670e3",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/mAmIJv2h",
+        "label": "Check Upper Belvedere Tickets on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-vienna-56f0be7bc7a88f5f5c25",
@@ -317,7 +412,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:45:59.328Z"
+    "attemptedAt": "2026-12-12T04:45:59.328Z",
+    "placements": [
+      {
+        "route": "/austria/vienna/best-classical-music-concerts",
+        "path": "content/articles/austria/vienna/best-classical-music-concerts.md",
+        "key": "tiqets-vienna-5d203a74343a56c4a725",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/PHM9KThw",
+        "label": "Check St. Stephen's Giant Organ Concert on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-vienna-60fa378fd8451fbcad42",
@@ -341,7 +447,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:34:51.892Z"
+    "attemptedAt": "2026-12-11T23:34:51.892Z",
+    "placements": [
+      {
+        "route": "/austria/vienna/is-the-vienna-city-card-worth-it",
+        "path": "content/articles/austria/vienna/is-the-vienna-city-card-worth-it.md",
+        "key": "tiqets-vienna-60fa378fd8451fbcad42",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/feRXIQCq",
+        "label": "Check Vienna City Card on Tiqets",
+        "context": "transport"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-vienna-6a4fa459feeccf9fd07a",
@@ -415,7 +532,18 @@
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:45:59.328Z"
+    "attemptedAt": "2026-12-12T04:45:59.328Z",
+    "placements": [
+      {
+        "route": "/austria/vienna/best-classical-music-concerts",
+        "path": "content/articles/austria/vienna/best-classical-music-concerts.md",
+        "key": "tiqets-vienna-7ed49924048c8a510704",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/tYuNwjwg",
+        "label": "Check Minoritenkirche Advent/Christmas Concert on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-vienna-7f8102e5d5216f5fb76e",
@@ -439,7 +567,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:34:51.892Z"
+    "attemptedAt": "2026-12-11T23:34:51.892Z",
+    "placements": [
+      {
+        "route": "/austria/vienna/belvedere-vs-kunsthistorisches-museum-vs-albertina",
+        "path": "content/articles/austria/vienna/belvedere-vs-kunsthistorisches-museum-vs-albertina.md",
+        "key": "tiqets-vienna-7f8102e5d5216f5fb76e",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/RGIda9Sb",
+        "label": "Check Albertina Museum E-Ticket on Tiqets",
+        "context": "museum-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-vienna-8a87d3737c67f17c65ec",
@@ -463,7 +602,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:34:51.892Z"
+    "attemptedAt": "2026-12-11T23:34:51.892Z",
+    "placements": [
+      {
+        "route": "/austria/vienna/best-classical-music-concerts",
+        "path": "content/articles/austria/vienna/best-classical-music-concerts.md",
+        "key": "tiqets-vienna-8a87d3737c67f17c65ec",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/DdZlpDyi",
+        "label": "Check St. Anne's Church Classical Concert on Tiqets",
+        "context": "show"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-vienna-a8615045cb2c3c6389bd",
@@ -609,7 +759,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:34:55.163Z"
+    "attemptedAt": "2026-12-11T23:34:55.163Z",
+    "placements": [
+      {
+        "route": "/austria/vienna/belvedere-vs-kunsthistorisches-museum-vs-albertina",
+        "path": "content/articles/austria/vienna/belvedere-vs-kunsthistorisches-museum-vs-albertina.md",
+        "key": "tiqets-vienna-e51b042566a052860441",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/oPEzoFWE",
+        "label": "Check Lower Belvedere Palace Ticket on Tiqets",
+        "context": "attraction-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-vienna-ecb8983815acb7a837d0",
@@ -633,7 +794,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:34:55.163Z"
+    "attemptedAt": "2026-12-11T23:34:55.163Z",
+    "placements": [
+      {
+        "route": "/austria/vienna/belvedere-vs-kunsthistorisches-museum-vs-albertina",
+        "path": "content/articles/austria/vienna/belvedere-vs-kunsthistorisches-museum-vs-albertina.md",
+        "key": "tiqets-vienna-ecb8983815acb7a837d0",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/E9IwK67G",
+        "label": "Check Leopold Museum (Egon Schiele) on Tiqets",
+        "context": "museum-ticket"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-vienna-f52076dd0f53820df023",
@@ -657,7 +829,18 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:34:55.163Z"
+    "attemptedAt": "2026-12-11T23:34:55.163Z",
+    "placements": [
+      {
+        "route": "/austria/vienna/best-classical-music-concerts",
+        "path": "content/articles/austria/vienna/best-classical-music-concerts.md",
+        "key": "tiqets-vienna-f52076dd0f53820df023",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/KfLXTyMr",
+        "label": "Check Old Stock Exchange Mozart & Ballet on Tiqets",
+        "context": "show"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-vienna-f79f6438693f7af34c64",
@@ -681,6 +864,17 @@
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-11T23:34:55.163Z"
+    "attemptedAt": "2026-12-11T23:34:55.163Z",
+    "placements": [
+      {
+        "route": "/austria/vienna/schonbrunn-palace-tickets-and-tours",
+        "path": "content/articles/austria/vienna/schonbrunn-palace-tickets-and-tours.md",
+        "key": "tiqets-vienna-f79f6438693f7af34c64",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/emR2f713",
+        "label": "Check Schönbrunn Guided Tour on Tiqets",
+        "context": "guided-tour"
+      }
+    ]
   }
 ]
