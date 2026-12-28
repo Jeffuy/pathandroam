@@ -1,0 +1,54 @@
+[
+  {
+    "affiliateKey": "kkday-canelon-chico-3b5ed04f3c8b116e9355",
+    "productId": "786578",
+    "provider": "KKday",
+    "productName": "Pizzorno Wineries Wine Tasting Experience in Uruguay",
+    "country": "Uruguay",
+    "city": "Canelón Chico",
+    "origin": null,
+    "destination": "Canelón Chico",
+    "category": "food-and-wine",
+    "productType": "product",
+    "originalUrl": "https://www.kkday.com/en-hk/product/786578",
+    "affiliateUrl": "https://kkday.tpx.lv/LyCS6r9U",
+    "subId": "pnr-kkday-canelon-chico-3b5ed04f3c8b116e9355",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-28T00:50:20.022Z",
+    "source": "https://www.kkday.com/en-hk/product/786578",
+    "researchedAt": "2026-12-28",
+    "relevantPublications": [
+      "exp3"
+    ],
+    "priority": "future",
+    "notes": null,
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-28T00:50:20.022Z"
+  },
+  {
+    "affiliateKey": "kkday-canelon-chico-721139c8eb428005a23f",
+    "productId": "786714",
+    "provider": "KKday",
+    "productName": "Pizzorno Winery: Wine Tasting and Lunch Experience in Uruguay",
+    "country": "Uruguay",
+    "city": "Canelón Chico",
+    "origin": null,
+    "destination": "Canelón Chico",
+    "category": "food-and-wine",
+    "productType": "product",
+    "originalUrl": "https://www.kkday.com/en-id/product/786714",
+    "affiliateUrl": "https://kkday.tpx.lv/s4bruJEx",
+    "subId": "pnr-kkday-canelon-chico-721139c8eb428005a23f",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-28T00:50:20.022Z",
+    "source": "https://www.kkday.com/en-id/product/786714",
+    "researchedAt": "2026-12-28",
+    "relevantPublications": [
+      "exp3"
+    ],
+    "priority": "future",
+    "notes": null,
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-28T00:50:20.022Z"
+  }
+]

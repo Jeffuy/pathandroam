@@ -1,0 +1,80 @@
+[
+  {
+    "affiliateKey": "kkday-ciudad-del-este-163b41e965b133cc839f",
+    "productId": "784076",
+    "provider": "KKday",
+    "productName": "Ciudad del Este Shopping Tour from Asunción | Paraguay",
+    "country": "Paraguay",
+    "city": "Ciudad del Este",
+    "origin": "Asunción",
+    "destination": "Ciudad del Este",
+    "category": "day-trip",
+    "productType": "product",
+    "originalUrl": "https://www.kkday.com/en-sg/product/784076",
+    "affiliateUrl": "https://kkday.tpx.lv/q61ZHeD5",
+    "subId": "pnr-kkday-ciudad-del-este-163b41e965b133cc839f",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-28T00:49:36.713Z",
+    "source": "https://www.kkday.com/en-sg/product/784076",
+    "researchedAt": "2026-12-28",
+    "relevantPublications": [
+      "exp3"
+    ],
+    "priority": "future",
+    "notes": null,
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-28T00:49:36.713Z"
+  },
+  {
+    "affiliateKey": "kkday-ciudad-del-este-7886b52b6dab5372235d",
+    "productId": "808806",
+    "provider": "KKday",
+    "productName": "Ciudad del Este Shopping Tour from Foz do Iguaçu",
+    "country": "Paraguay",
+    "city": "Ciudad del Este",
+    "origin": "Foz do Iguaçu",
+    "destination": "Ciudad del Este",
+    "category": "day-trip",
+    "productType": "product",
+    "originalUrl": "https://www.kkday.com/en/product/808806",
+    "affiliateUrl": "https://kkday.tpx.lv/RqxePHSN",
+    "subId": "pnr-kkday-ciudad-del-este-7886b52b6dab5372235d",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-28T00:49:36.713Z",
+    "source": "https://www.kkday.com/en/product/808806",
+    "researchedAt": "2026-12-28",
+    "relevantPublications": [
+      "exp3"
+    ],
+    "priority": "future",
+    "notes": null,
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-28T00:49:36.713Z"
+  },
+  {
+    "affiliateKey": "kkday-ciudad-del-este-e2110793cba78f738269",
+    "productId": "791134",
+    "provider": "KKday",
+    "productName": "Ciudad del Este Night Tour: Drinks, Car Tour & Local Cuisine",
+    "country": "Paraguay",
+    "city": "Ciudad del Este",
+    "origin": null,
+    "destination": "Ciudad del Este",
+    "category": "local-tour",
+    "productType": "product",
+    "originalUrl": "https://www.kkday.com/en-nz/product/791134",
+    "affiliateUrl": "https://kkday.tpx.lv/KdSUwQUZ",
+    "subId": "pnr-kkday-ciudad-del-este-e2110793cba78f738269",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-28T00:49:36.713Z",
+    "source": "https://www.kkday.com/en-nz/product/791134",
+    "researchedAt": "2026-12-28",
+    "relevantPublications": [
+      "exp3"
+    ],
+    "priority": "future",
+    "notes": null,
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-28T00:49:36.713Z"
+  }
+]

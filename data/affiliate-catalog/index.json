@@ -1,13 +1,13 @@
 {
   "version": 1,
   "stats": {
-    "products": 1285,
+    "products": 2608,
     "widgets": 2,
-    "affiliateLinks": 1136,
+    "affiliateLinks": 2459,
     "pendingLinks": 131,
     "byStatus": {
       "EXISTING": 12,
-      "GENERATED": 1124,
+      "GENERATED": 2447,
       "PENDING_APPROVAL": 127,
       "PENDING_GENERATION": 4,
       "UNSUPPORTED": 18
@@ -23,7 +23,7 @@
       "Civitavecchia Port of Rome": 1,
       "Discover Cars": 1,
       "Dublin Coach": 1,
-      "EconomyBookings": 13,
+      "EconomyBookings": 41,
       "Expedia": 1,
       "Galway Tour Company": 1,
       "GetTransfer": 5,
@@ -31,35 +31,40 @@
       "Hostelworld": 4,
       "Irish Rail": 1,
       "Irish Transfer": 2,
-      "Kiwitaxi": 40,
-      "KKday": 51,
-      "Klook": 77,
+      "Kiwitaxi": 135,
+      "KKday": 928,
+      "Klook": 330,
       "Omio": 4,
       "Parco Archeologico di Ostia Antica": 1,
       "Priority Pass": 3,
-      "Radical Storage": 10,
+      "Radical Storage": 12,
       "Rome Cruise Shuttle": 1,
       "Saily": 1,
-      "Tiqets": 882,
+      "Tiqets": 947,
       "Trenitalia": 1,
       "Viator": 37,
       "Villae": 1,
-      "Welcome Pickups": 11,
-      "Yesim": 6
+      "Welcome Pickups": 13,
+      "Yesim": 7
     },
     "byCountry": {
-      "Argentina": 7,
+      "Albania": 75,
+      "Argentina": 79,
       "Austria": 29,
       "Belgium": 24,
+      "Bosnia and Herzegovina": 46,
       "Brazil": 1,
+      "Bulgaria": 41,
       "Canada": 1,
       "Chile": 1,
       "Croatia": 1,
       "Czechia": 16,
       "Denmark": 16,
+      "Estonia": 22,
       "Europe": 1,
       "Finland": 5,
       "France": 46,
+      "Georgia": 58,
       "Germany": 33,
       "Global": 2,
       "Greece": 22,
@@ -67,20 +72,26 @@
       "Hungary": 3,
       "Iceland": 1,
       "Indonesia": 7,
-      "Ireland": 200,
-      "Italy": 286,
+      "Ireland": 291,
+      "Italy": 572,
       "Japan": 1,
+      "Latvia": 22,
+      "Lithuania": 45,
       "Malta": 1,
       "Mexico": 20,
+      "Montenegro": 50,
       "Netherlands": 34,
+      "North Macedonia": 25,
       "Norway": 1,
+      "Paraguay": 11,
       "Peru": 1,
       "Poland": 2,
-      "Portugal": 70,
+      "Portugal": 188,
+      "Romania": 54,
       "Singapore": 30,
-      "Slovenia": 1,
+      "Slovenia": 55,
       "South Korea": 1,
-      "Spain": 129,
+      "Spain": 288,
       "Sweden": 1,
       "Switzerland": 1,
       "Taiwan": 1,
@@ -89,18 +100,40 @@
       "United Arab Emirates": 23,
       "United Kingdom": 65,
       "United States": 179,
-      "Uruguay": 1,
+      "Uruguay": 95,
       "Vatican City": 11
     },
     "byCity": {
+      "Albania / Berat": 11,
+      "Albania / Gjirokaster": 9,
+      "Albania / Ksamil": 9,
+      "Albania / Saranda": 6,
+      "Albania / Shkoder": 6,
+      "Albania / Theth": 12,
+      "Albania / Tirana": 22,
       "Argentina": 1,
       "Argentina / Buenos Aires": 6,
+      "Argentina / Cafayate": 8,
+      "Argentina / Cordoba": 10,
+      "Argentina / El Calafate": 13,
+      "Argentina / Mendoza": 7,
+      "Argentina / Puerto Iguazu": 9,
+      "Argentina / Rosario": 3,
+      "Argentina / Salta": 11,
+      "Argentina / Ushuaia": 11,
       "Austria": 1,
       "Austria / Vienna": 28,
       "Belgium": 1,
       "Belgium / Bruges": 3,
       "Belgium / Brussels": 20,
+      "Bosnia and Herzegovina / Konjic": 6,
+      "Bosnia and Herzegovina / Mostar": 18,
+      "Bosnia and Herzegovina / Sarajevo": 22,
       "Brazil": 1,
+      "Bulgaria / Plovdiv": 7,
+      "Bulgaria / Sofia": 14,
+      "Bulgaria / Varna": 6,
+      "Bulgaria / Veliko Tarnovo": 14,
       "Canada": 1,
       "Chile": 1,
       "Croatia": 1,
@@ -108,12 +141,18 @@
       "Czechia / Prague": 15,
       "Denmark": 1,
       "Denmark / Copenhagen": 15,
+      "Estonia / Tallinn": 18,
+      "Estonia / Tartu": 4,
       "Europe": 1,
       "Finland": 1,
       "Finland / Helsinki": 4,
       "France": 1,
       "France / Nice": 6,
       "France / Paris": 39,
+      "Georgia / Batumi": 19,
+      "Georgia / Kutaisi": 15,
+      "Georgia / Mestia": 8,
+      "Georgia / Tbilisi": 16,
       "Germany": 1,
       "Germany / Berlin": 27,
       "Germany / Hamburg": 5,
@@ -129,67 +168,142 @@
       "Ireland": 2,
       "Ireland / Adare": 4,
       "Ireland / Bunratty": 1,
-      "Ireland / Cork": 11,
-      "Ireland / Dingle": 2,
-      "Ireland / Doolin": 1,
+      "Ireland / Cobh": 8,
+      "Ireland / Cork": 21,
+      "Ireland / Dingle": 12,
+      "Ireland / Donegal": 2,
+      "Ireland / Doolin": 5,
       "Ireland / Dublin": 48,
-      "Ireland / Galway": 56,
-      "Ireland / Killarney": 28,
-      "Ireland / Limerick": 34,
+      "Ireland / Galway": 66,
+      "Ireland / Kilkenny": 11,
+      "Ireland / Killarney": 38,
+      "Ireland / Limerick": 39,
       "Ireland / Liscannor": 1,
       "Ireland / Shannon": 11,
-      "Ireland / Waterford": 1,
+      "Ireland / Sligo": 6,
+      "Ireland / Waterford": 10,
+      "Ireland / Westport": 6,
       "Italy": 2,
+      "Italy / Alberobello": 9,
+      "Italy / Alghero": 7,
       "Italy / Amalfi": 1,
-      "Italy / Bari": 6,
-      "Italy / Bologna": 3,
+      "Italy / Assisi": 8,
+      "Italy / Bari": 21,
+      "Italy / Bergamo": 14,
+      "Italy / Bologna": 18,
+      "Italy / Cagliari": 11,
       "Italy / Caserta": 1,
       "Italy / Catania": 3,
       "Italy / Civitavecchia": 9,
       "Italy / Ercolano": 4,
       "Italy / Florence": 47,
       "Italy / Genoa": 18,
+      "Italy / Lecce": 9,
+      "Italy / Lucca": 12,
+      "Italy / Matera": 9,
       "Italy / Milan": 25,
+      "Italy / Modena": 7,
+      "Italy / Monopoli": 11,
       "Italy / Naples": 36,
+      "Italy / Orvieto": 13,
       "Italy / Ostia Antica": 5,
+      "Italy / Ostuni": 7,
       "Italy / Palermo": 2,
-      "Italy / Pisa": 1,
+      "Italy / Parma": 10,
+      "Italy / Perugia": 8,
+      "Italy / Pisa": 20,
+      "Italy / Polignano a Mare": 10,
       "Italy / Pompeii": 2,
+      "Italy / Ravenna": 14,
       "Italy / Rome": 75,
       "Italy / Sorrento": 1,
+      "Italy / Syracuse": 10,
+      "Italy / Taormina": 14,
       "Italy / Tivoli": 2,
+      "Italy / Trieste": 14,
+      "Italy / Turin": 19,
       "Italy / Venice": 43,
+      "Italy / Verona": 21,
       "Japan": 1,
+      "Latvia / Riga": 13,
+      "Latvia / Sigulda": 9,
+      "Lithuania / Kaunas": 10,
+      "Lithuania / Klaipeda": 7,
+      "Lithuania / Trakai": 6,
+      "Lithuania / Vilnius": 22,
       "Malta": 1,
       "Mexico": 1,
       "Mexico / Cancun": 9,
       "Mexico / Mexico City": 10,
+      "Montenegro / Budva": 7,
+      "Montenegro / Herceg Novi": 6,
+      "Montenegro / Kotor": 14,
+      "Montenegro / Perast": 8,
+      "Montenegro / Podgorica": 15,
       "Netherlands": 1,
       "Netherlands / Amsterdam": 32,
       "Netherlands / Volendam": 1,
+      "North Macedonia / Ohrid": 12,
+      "North Macedonia / Skopje": 13,
       "Norway": 1,
+      "Paraguay / Asuncion": 7,
+      "Paraguay / Ciudad del Este": 3,
+      "Paraguay / Encarnacion": 1,
       "Peru": 1,
       "Poland": 1,
       "Poland / Kraków": 1,
       "Portugal": 2,
+      "Portugal / Aveiro": 13,
+      "Portugal / Braga": 13,
+      "Portugal / Coimbra": 8,
+      "Portugal / Evora": 12,
       "Portugal / Faro": 2,
+      "Portugal / Funchal": 14,
+      "Portugal / Guimaraes": 8,
       "Portugal / Lisbon": 32,
+      "Portugal / Nazare": 11,
+      "Portugal / Obidos": 10,
+      "Portugal / Ponta Delgada": 14,
       "Portugal / Porto": 22,
+      "Portugal / Setubal": 7,
       "Portugal / Sintra": 8,
+      "Portugal / Terceira": 8,
       "Portugal / Vila Nova de Gaia": 4,
+      "Romania / Brasov": 15,
+      "Romania / Bucharest": 21,
+      "Romania / Cluj-Napoca": 1,
+      "Romania / Sibiu": 8,
+      "Romania / Sighisoara": 9,
       "Singapore": 1,
       "Singapore / Singapore": 29,
       "Slovenia": 1,
+      "Slovenia / Bled": 12,
+      "Slovenia / Bohinj": 5,
+      "Slovenia / Bovec": 4,
+      "Slovenia / Ljubljana": 20,
+      "Slovenia / Maribor": 4,
+      "Slovenia / Piran": 9,
       "South Korea": 1,
       "Spain": 2,
       "Spain / Barcelona": 49,
+      "Spain / Bilbao": 16,
+      "Spain / Cadiz": 11,
+      "Spain / Cordoba": 12,
       "Spain / Córdoba": 10,
-      "Spain / Girona": 1,
+      "Spain / Girona": 16,
+      "Spain / Jerez de la Frontera": 7,
       "Spain / Madrid": 27,
       "Spain / Malaga": 3,
+      "Spain / Oviedo": 8,
+      "Spain / Ronda": 19,
+      "Spain / Salamanca": 11,
       "Spain / San Ildefonso": 1,
+      "Spain / Santander": 11,
+      "Spain / Santiago de Compostela": 11,
+      "Spain / Segovia": 13,
       "Spain / Seville": 25,
-      "Spain / Toledo": 1,
+      "Spain / Tarragona": 11,
+      "Spain / Toledo": 15,
       "Spain / Valencia": 10,
       "Sweden": 1,
       "Switzerland": 1,
@@ -214,38 +328,136 @@
       "United States / New York": 34,
       "United States / Orlando": 15,
       "United States / San Francisco": 34,
-      "Uruguay": 1,
+      "Uruguay": 2,
+      "Uruguay / Canelón Chico": 2,
+      "Uruguay / Carmelo": 1,
+      "Uruguay / Colonia del Sacramento": 24,
+      "Uruguay / Montevideo": 49,
+      "Uruguay / Punta del Este": 17,
       "Vatican City / Vatican City": 11
     },
     "byCategory": {
       "activity": 1,
       "airport-lounge": 3,
-      "airport-transfer": 65,
+      "airport-transfer": 66,
       "apartment": 4,
-      "attraction-ticket": 397,
+      "attraction-ticket": 447,
       "boat-trip": 79,
       "bus": 15,
-      "car-rental": 14,
+      "car-rental": 42,
       "city-pass": 64,
       "cycling": 1,
-      "day-trip": 142,
-      "esim": 48,
-      "ferry": 4,
+      "day-trip": 637,
+      "esim": 49,
+      "ferry": 6,
+      "food-and-wine": 182,
       "food-tour": 39,
       "guesthouse": 2,
       "guided-tour": 97,
       "hostel": 5,
       "hotel": 82,
-      "luggage-storage": 15,
+      "local-tour": 364,
+      "luggage-storage": 17,
       "museum-ticket": 131,
       "outdoor-activity": 1,
-      "private-transfer": 5,
+      "private-tour": 94,
+      "private-transfer": 107,
       "show": 29,
       "train": 3,
-      "transport": 39
+      "transport": 40,
+      "walking-tour": 1
     }
   },
   "files": [
+    {
+      "file": "products/albania/berat.json",
+      "country": "Albania",
+      "city": "Berat",
+      "products": 11,
+      "providers": [
+        "KKday",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/albania/gjirokaster.json",
+      "country": "Albania",
+      "city": "Gjirokaster",
+      "products": 9,
+      "providers": [
+        "KKday"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/albania/ksamil.json",
+      "country": "Albania",
+      "city": "Ksamil",
+      "products": 9,
+      "providers": [
+        "KKday"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/albania/saranda.json",
+      "country": "Albania",
+      "city": "Saranda",
+      "products": 6,
+      "providers": [
+        "KKday",
+        "Tiqets"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/albania/shkoder.json",
+      "country": "Albania",
+      "city": "Shkoder",
+      "products": 6,
+      "providers": [
+        "KKday"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/albania/theth.json",
+      "country": "Albania",
+      "city": "Theth",
+      "products": 12,
+      "providers": [
+        "KKday"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/albania/tirana.json",
+      "country": "Albania",
+      "city": "Tirana",
+      "products": 22,
+      "providers": [
+        "EconomyBookings",
+        "KKday",
+        "Kiwitaxi",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
     {
       "file": "products/argentina/_country.json",
       "country": "Argentina",
@@ -271,6 +483,111 @@
         "exp2-buenos-aires-boat-trips",
         "exp2-buenos-aires-day-trips",
         "exp2-buenos-aires-guided-walks-and-visits"
+      ]
+    },
+    {
+      "file": "products/argentina/cafayate.json",
+      "country": "Argentina",
+      "city": "Cafayate",
+      "products": 8,
+      "providers": [
+        "KKday"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/argentina/cordoba.json",
+      "country": "Argentina",
+      "city": "Cordoba",
+      "products": 10,
+      "providers": [
+        "KKday"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/argentina/el-calafate.json",
+      "country": "Argentina",
+      "city": "El Calafate",
+      "products": 13,
+      "providers": [
+        "KKday",
+        "Klook",
+        "Tiqets"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/argentina/mendoza.json",
+      "country": "Argentina",
+      "city": "Mendoza",
+      "products": 7,
+      "providers": [
+        "EconomyBookings",
+        "KKday",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/argentina/puerto-iguazu.json",
+      "country": "Argentina",
+      "city": "Puerto Iguazu",
+      "products": 9,
+      "providers": [
+        "KKday"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/argentina/rosario.json",
+      "country": "Argentina",
+      "city": "Rosario",
+      "products": 3,
+      "providers": [
+        "KKday"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/argentina/salta.json",
+      "country": "Argentina",
+      "city": "Salta",
+      "products": 11,
+      "providers": [
+        "EconomyBookings",
+        "KKday",
+        "Klook",
+        "Tiqets"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/argentina/ushuaia.json",
+      "country": "Argentina",
+      "city": "Ushuaia",
+      "products": 11,
+      "providers": [
+        "KKday",
+        "Klook",
+        "Tiqets"
+      ],
+      "publications": [
+        "exp3"
       ]
     },
     {
@@ -342,6 +659,47 @@
       ]
     },
     {
+      "file": "products/bosnia-and-herzegovina/konjic.json",
+      "country": "Bosnia and Herzegovina",
+      "city": "Konjic",
+      "products": 6,
+      "providers": [
+        "KKday",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/bosnia-and-herzegovina/mostar.json",
+      "country": "Bosnia and Herzegovina",
+      "city": "Mostar",
+      "products": 18,
+      "providers": [
+        "KKday",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/bosnia-and-herzegovina/sarajevo.json",
+      "country": "Bosnia and Herzegovina",
+      "city": "Sarajevo",
+      "products": 22,
+      "providers": [
+        "EconomyBookings",
+        "KKday",
+        "Kiwitaxi",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
       "file": "products/brazil/_country.json",
       "country": "Brazil",
       "city": null,
@@ -351,6 +709,61 @@
       ],
       "publications": [
         "exp2-brazil-esim-options"
+      ]
+    },
+    {
+      "file": "products/bulgaria/plovdiv.json",
+      "country": "Bulgaria",
+      "city": "Plovdiv",
+      "products": 7,
+      "providers": [
+        "KKday",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/bulgaria/sofia.json",
+      "country": "Bulgaria",
+      "city": "Sofia",
+      "products": 14,
+      "providers": [
+        "EconomyBookings",
+        "KKday",
+        "Kiwitaxi",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/bulgaria/varna.json",
+      "country": "Bulgaria",
+      "city": "Varna",
+      "products": 6,
+      "providers": [
+        "EconomyBookings",
+        "KKday",
+        "Kiwitaxi"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/bulgaria/veliko-tarnovo.json",
+      "country": "Bulgaria",
+      "city": "Veliko Tarnovo",
+      "products": 14,
+      "providers": [
+        "KKday",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
       ]
     },
     {
@@ -442,6 +855,34 @@
       ]
     },
     {
+      "file": "products/estonia/tallinn.json",
+      "country": "Estonia",
+      "city": "Tallinn",
+      "products": 18,
+      "providers": [
+        "EconomyBookings",
+        "KKday",
+        "Kiwitaxi",
+        "Klook",
+        "Tiqets"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/estonia/tartu.json",
+      "country": "Estonia",
+      "city": "Tartu",
+      "products": 4,
+      "providers": [
+        "KKday"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
       "file": "products/europe/_country.json",
       "country": "Europe",
       "city": null,
@@ -524,6 +965,61 @@
         "exp2-mont-saint-michel-from-paris",
         "exp2-paris-airport-transfers",
         "exp2-paris-day-trips"
+      ]
+    },
+    {
+      "file": "products/georgia/batumi.json",
+      "country": "Georgia",
+      "city": "Batumi",
+      "products": 19,
+      "providers": [
+        "KKday",
+        "Kiwitaxi",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/georgia/kutaisi.json",
+      "country": "Georgia",
+      "city": "Kutaisi",
+      "products": 15,
+      "providers": [
+        "EconomyBookings",
+        "KKday",
+        "Kiwitaxi",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/georgia/mestia.json",
+      "country": "Georgia",
+      "city": "Mestia",
+      "products": 8,
+      "providers": [
+        "KKday"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/georgia/tbilisi.json",
+      "country": "Georgia",
+      "city": "Tbilisi",
+      "products": 16,
+      "providers": [
+        "KKday",
+        "Kiwitaxi",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
       ]
     },
     {
@@ -716,10 +1212,24 @@
       ]
     },
     {
+      "file": "products/ireland/cobh.json",
+      "country": "Ireland",
+      "city": "Cobh",
+      "products": 8,
+      "providers": [
+        "KKday",
+        "Klook",
+        "Tiqets"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
       "file": "products/ireland/cork.json",
       "country": "Ireland",
       "city": "Cork",
-      "products": 11,
+      "products": 21,
       "providers": [
         "EconomyBookings",
         "GetYourGuide",
@@ -730,31 +1240,49 @@
         "exp2-blarney-and-cobh-from-cork",
         "exp2-cork-airport-car-hire",
         "exp2-cork-day-trips",
-        "exp2-cork-where-to-stay-without-a-car"
+        "exp2-cork-where-to-stay-without-a-car",
+        "exp3"
       ]
     },
     {
       "file": "products/ireland/dingle.json",
       "country": "Ireland",
       "city": "Dingle",
-      "products": 2,
+      "products": 12,
       "providers": [
         "GetYourGuide",
+        "KKday",
+        "Klook",
         "Viator"
       ],
       "publications": [
+        "exp3",
         "killarney-dingle"
+      ]
+    },
+    {
+      "file": "products/ireland/donegal.json",
+      "country": "Ireland",
+      "city": "Donegal",
+      "products": 2,
+      "providers": [
+        "KKday"
+      ],
+      "publications": [
+        "exp3"
       ]
     },
     {
       "file": "products/ireland/doolin.json",
       "country": "Ireland",
       "city": "Doolin",
-      "products": 1,
+      "products": 5,
       "providers": [
+        "KKday",
         "Viator"
       ],
       "publications": [
+        "exp3",
         "galway-aran-islands",
         "galway-cliffs-tours"
       ]
@@ -793,18 +1321,21 @@
       "file": "products/ireland/galway.json",
       "country": "Ireland",
       "city": "Galway",
-      "products": 56,
+      "products": 66,
       "providers": [
         "Aran Island Ferries",
         "Booking.com",
         "Galway Tour Company",
         "GetYourGuide",
         "Hostelworld",
+        "KKday",
         "Klook",
+        "Tiqets",
         "Viator"
       ],
       "publications": [
         "exp2-galway-where-to-stay-without-a-car",
+        "exp3",
         "galway-aran-islands",
         "galway-cliffs-tours",
         "galway-connemara-tours",
@@ -813,10 +1344,24 @@
       ]
     },
     {
+      "file": "products/ireland/kilkenny.json",
+      "country": "Ireland",
+      "city": "Kilkenny",
+      "products": 11,
+      "providers": [
+        "KKday",
+        "Klook",
+        "Tiqets"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
       "file": "products/ireland/killarney.json",
       "country": "Ireland",
       "city": "Killarney",
-      "products": 28,
+      "products": 38,
       "providers": [
         "Booking.com",
         "GetYourGuide",
@@ -829,6 +1374,7 @@
         "exp2-killarney-day-trips",
         "exp2-killarney-transport-tickets",
         "exp2-ring-of-kerry-tours-from-killarney",
+        "exp3",
         "killarney-dingle",
         "killarney-ring-of-kerry",
         "limerick-killarney"
@@ -838,7 +1384,7 @@
       "file": "products/ireland/limerick.json",
       "country": "Ireland",
       "city": "Limerick",
-      "products": 36,
+      "products": 41,
       "providers": [
         "Booking.com",
         "Bus Éireann",
@@ -857,6 +1403,7 @@
       ],
       "publications": [
         "exp2-limerick-where-to-stay-without-a-car",
+        "exp3",
         "limerick-day-trips",
         "limerick-galway",
         "limerick-killarney",
@@ -895,14 +1442,44 @@
       ]
     },
     {
+      "file": "products/ireland/sligo.json",
+      "country": "Ireland",
+      "city": "Sligo",
+      "products": 6,
+      "providers": [
+        "KKday",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
       "file": "products/ireland/waterford.json",
       "country": "Ireland",
       "city": "Waterford",
-      "products": 1,
+      "products": 10,
       "providers": [
-        "GetYourGuide"
+        "GetYourGuide",
+        "KKday",
+        "Klook",
+        "Tiqets"
       ],
-      "publications": []
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/ireland/westport.json",
+      "country": "Ireland",
+      "city": "Westport",
+      "products": 6,
+      "providers": [
+        "KKday"
+      ],
+      "publications": [
+        "exp3"
+      ]
     },
     {
       "file": "products/italy/_country.json",
@@ -918,6 +1495,31 @@
       ]
     },
     {
+      "file": "products/italy/alberobello.json",
+      "country": "Italy",
+      "city": "Alberobello",
+      "products": 9,
+      "providers": [
+        "KKday",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/italy/alghero.json",
+      "country": "Italy",
+      "city": "Alghero",
+      "products": 7,
+      "providers": [
+        "KKday"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
       "file": "products/italy/amalfi.json",
       "country": "Italy",
       "city": "Amalfi",
@@ -930,37 +1532,86 @@
       ]
     },
     {
+      "file": "products/italy/assisi.json",
+      "country": "Italy",
+      "city": "Assisi",
+      "products": 8,
+      "providers": [
+        "KKday",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
       "file": "products/italy/bari.json",
       "country": "Italy",
       "city": "Bari",
-      "products": 6,
+      "products": 21,
       "providers": [
         "EconomyBookings",
         "KKday",
-        "Kiwitaxi"
+        "Kiwitaxi",
+        "Klook",
+        "Tiqets"
       ],
       "publications": [
         "exp2-alberobello-and-matera-from-bari",
         "exp2-bari-airport-car-hire",
         "exp2-bari-airport-transfers",
-        "exp2-bari-day-trips"
+        "exp2-bari-day-trips",
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/italy/bergamo.json",
+      "country": "Italy",
+      "city": "Bergamo",
+      "products": 14,
+      "providers": [
+        "EconomyBookings",
+        "KKday",
+        "Kiwitaxi",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
       ]
     },
     {
       "file": "products/italy/bologna.json",
       "country": "Italy",
       "city": "Bologna",
-      "products": 3,
+      "products": 18,
       "providers": [
+        "EconomyBookings",
         "KKday",
         "Kiwitaxi",
-        "Klook"
+        "Klook",
+        "Tiqets"
       ],
       "publications": [
         "exp2-bologna-airport-transfers",
         "exp2-bologna-food-walks-and-tastings",
         "exp2-bologna-guided-walks-and-visits",
-        "exp2-parmesan-and-balsamic-tours-from-bologna"
+        "exp2-parmesan-and-balsamic-tours-from-bologna",
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/italy/cagliari.json",
+      "country": "Italy",
+      "city": "Cagliari",
+      "products": 11,
+      "providers": [
+        "EconomyBookings",
+        "KKday",
+        "Kiwitaxi",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
       ]
     },
     {
@@ -1055,6 +1706,46 @@
       ]
     },
     {
+      "file": "products/italy/lecce.json",
+      "country": "Italy",
+      "city": "Lecce",
+      "products": 9,
+      "providers": [
+        "KKday",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/italy/lucca.json",
+      "country": "Italy",
+      "city": "Lucca",
+      "products": 12,
+      "providers": [
+        "KKday",
+        "Klook",
+        "Tiqets"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/italy/matera.json",
+      "country": "Italy",
+      "city": "Matera",
+      "products": 9,
+      "providers": [
+        "KKday",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
       "file": "products/italy/milan.json",
       "country": "Italy",
       "city": "Milan",
@@ -1072,6 +1763,32 @@
         "exp2-milan-day-trips",
         "exp2-milan-guided-walks-and-visits",
         "exp2-milan-where-to-stay-without-a-car"
+      ]
+    },
+    {
+      "file": "products/italy/modena.json",
+      "country": "Italy",
+      "city": "Modena",
+      "products": 7,
+      "providers": [
+        "KKday",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/italy/monopoli.json",
+      "country": "Italy",
+      "city": "Monopoli",
+      "products": 11,
+      "providers": [
+        "KKday",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
       ]
     },
     {
@@ -1099,6 +1816,19 @@
       ]
     },
     {
+      "file": "products/italy/orvieto.json",
+      "country": "Italy",
+      "city": "Orvieto",
+      "products": 13,
+      "providers": [
+        "KKday",
+        "Tiqets"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
       "file": "products/italy/ostia-antica.json",
       "country": "Italy",
       "city": "Ostia Antica",
@@ -1111,6 +1841,19 @@
       ],
       "publications": [
         "rome-ostia-antica"
+      ]
+    },
+    {
+      "file": "products/italy/ostuni.json",
+      "country": "Italy",
+      "city": "Ostuni",
+      "products": 7,
+      "providers": [
+        "KKday",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
       ]
     },
     {
@@ -1127,14 +1870,61 @@
       ]
     },
     {
+      "file": "products/italy/parma.json",
+      "country": "Italy",
+      "city": "Parma",
+      "products": 10,
+      "providers": [
+        "KKday",
+        "Klook",
+        "Tiqets"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/italy/perugia.json",
+      "country": "Italy",
+      "city": "Perugia",
+      "products": 8,
+      "providers": [
+        "KKday",
+        "Klook",
+        "Tiqets"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
       "file": "products/italy/pisa.json",
       "country": "Italy",
       "city": "Pisa",
-      "products": 1,
+      "products": 20,
       "providers": [
+        "EconomyBookings",
+        "KKday",
+        "Kiwitaxi",
+        "Klook",
         "Tiqets"
       ],
-      "publications": []
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/italy/polignano-a-mare.json",
+      "country": "Italy",
+      "city": "Polignano a Mare",
+      "products": 10,
+      "providers": [
+        "KKday",
+        "Tiqets"
+      ],
+      "publications": [
+        "exp3"
+      ]
     },
     {
       "file": "products/italy/pompeii.json",
@@ -1145,6 +1935,20 @@
         "Tiqets"
       ],
       "publications": []
+    },
+    {
+      "file": "products/italy/ravenna.json",
+      "country": "Italy",
+      "city": "Ravenna",
+      "products": 14,
+      "providers": [
+        "KKday",
+        "Klook",
+        "Tiqets"
+      ],
+      "publications": [
+        "exp3"
+      ]
     },
     {
       "file": "products/italy/rome.json",
@@ -1192,6 +1996,33 @@
       "publications": []
     },
     {
+      "file": "products/italy/syracuse.json",
+      "country": "Italy",
+      "city": "Syracuse",
+      "products": 10,
+      "providers": [
+        "KKday",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/italy/taormina.json",
+      "country": "Italy",
+      "city": "Taormina",
+      "products": 14,
+      "providers": [
+        "KKday",
+        "Klook",
+        "Tiqets"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
       "file": "products/italy/tivoli.json",
       "country": "Italy",
       "city": "Tivoli",
@@ -1202,6 +2033,36 @@
       ],
       "publications": [
         "rome-tivoli"
+      ]
+    },
+    {
+      "file": "products/italy/trieste.json",
+      "country": "Italy",
+      "city": "Trieste",
+      "products": 14,
+      "providers": [
+        "EconomyBookings",
+        "KKday",
+        "Kiwitaxi",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/italy/turin.json",
+      "country": "Italy",
+      "city": "Turin",
+      "products": 19,
+      "providers": [
+        "EconomyBookings",
+        "KKday",
+        "Kiwitaxi",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
       ]
     },
     {
@@ -1228,6 +2089,22 @@
       ]
     },
     {
+      "file": "products/italy/verona.json",
+      "country": "Italy",
+      "city": "Verona",
+      "products": 21,
+      "providers": [
+        "EconomyBookings",
+        "KKday",
+        "Kiwitaxi",
+        "Klook",
+        "Tiqets"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
       "file": "products/japan/_country.json",
       "country": "Japan",
       "city": null,
@@ -1237,6 +2114,88 @@
       ],
       "publications": [
         "exp2-japan-esim-options"
+      ]
+    },
+    {
+      "file": "products/latvia/riga.json",
+      "country": "Latvia",
+      "city": "Riga",
+      "products": 13,
+      "providers": [
+        "EconomyBookings",
+        "KKday",
+        "Kiwitaxi",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/latvia/sigulda.json",
+      "country": "Latvia",
+      "city": "Sigulda",
+      "products": 9,
+      "providers": [
+        "KKday"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/lithuania/kaunas.json",
+      "country": "Lithuania",
+      "city": "Kaunas",
+      "products": 10,
+      "providers": [
+        "KKday",
+        "Kiwitaxi"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/lithuania/klaipeda.json",
+      "country": "Lithuania",
+      "city": "Klaipeda",
+      "products": 7,
+      "providers": [
+        "KKday",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/lithuania/trakai.json",
+      "country": "Lithuania",
+      "city": "Trakai",
+      "products": 6,
+      "providers": [
+        "KKday",
+        "Tiqets"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/lithuania/vilnius.json",
+      "country": "Lithuania",
+      "city": "Vilnius",
+      "products": 22,
+      "providers": [
+        "EconomyBookings",
+        "KKday",
+        "Kiwitaxi",
+        "Klook",
+        "Tiqets"
+      ],
+      "publications": [
+        "exp3"
       ]
     },
     {
@@ -1293,6 +2252,69 @@
       ]
     },
     {
+      "file": "products/montenegro/budva.json",
+      "country": "Montenegro",
+      "city": "Budva",
+      "products": 7,
+      "providers": [
+        "KKday"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/montenegro/herceg-novi.json",
+      "country": "Montenegro",
+      "city": "Herceg Novi",
+      "products": 6,
+      "providers": [
+        "KKday"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/montenegro/kotor.json",
+      "country": "Montenegro",
+      "city": "Kotor",
+      "products": 14,
+      "providers": [
+        "KKday",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/montenegro/perast.json",
+      "country": "Montenegro",
+      "city": "Perast",
+      "products": 8,
+      "providers": [
+        "KKday",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/montenegro/podgorica.json",
+      "country": "Montenegro",
+      "city": "Podgorica",
+      "products": 15,
+      "providers": [
+        "KKday",
+        "Kiwitaxi"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
       "file": "products/netherlands/_country.json",
       "country": "Netherlands",
       "city": null,
@@ -1328,6 +2350,35 @@
       "publications": []
     },
     {
+      "file": "products/north-macedonia/ohrid.json",
+      "country": "North Macedonia",
+      "city": "Ohrid",
+      "products": 12,
+      "providers": [
+        "KKday",
+        "Kiwitaxi",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/north-macedonia/skopje.json",
+      "country": "North Macedonia",
+      "city": "Skopje",
+      "products": 13,
+      "providers": [
+        "EconomyBookings",
+        "KKday",
+        "Kiwitaxi",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
       "file": "products/norway/_country.json",
       "country": "Norway",
       "city": null,
@@ -1337,6 +2388,42 @@
       ],
       "publications": [
         "exp2-norway-esim-options"
+      ]
+    },
+    {
+      "file": "products/paraguay/asuncion.json",
+      "country": "Paraguay",
+      "city": "Asuncion",
+      "products": 7,
+      "providers": [
+        "KKday"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/paraguay/ciudad-del-este.json",
+      "country": "Paraguay",
+      "city": "Ciudad del Este",
+      "products": 3,
+      "providers": [
+        "KKday"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/paraguay/encarnacion.json",
+      "country": "Paraguay",
+      "city": "Encarnacion",
+      "products": 1,
+      "providers": [
+        "KKday"
+      ],
+      "publications": [
+        "exp3"
       ]
     },
     {
@@ -1389,6 +2476,61 @@
       ]
     },
     {
+      "file": "products/portugal/aveiro.json",
+      "country": "Portugal",
+      "city": "Aveiro",
+      "products": 13,
+      "providers": [
+        "KKday",
+        "Klook",
+        "Tiqets"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/portugal/braga.json",
+      "country": "Portugal",
+      "city": "Braga",
+      "products": 13,
+      "providers": [
+        "KKday",
+        "Klook",
+        "Tiqets"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/portugal/coimbra.json",
+      "country": "Portugal",
+      "city": "Coimbra",
+      "products": 8,
+      "providers": [
+        "KKday",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/portugal/evora.json",
+      "country": "Portugal",
+      "city": "Evora",
+      "products": 12,
+      "providers": [
+        "KKday",
+        "Klook",
+        "Tiqets"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
       "file": "products/portugal/faro.json",
       "country": "Portugal",
       "city": "Faro",
@@ -1400,6 +2542,34 @@
       "publications": [
         "exp2-faro-airport-car-hire",
         "exp2-faro-airport-transfers"
+      ]
+    },
+    {
+      "file": "products/portugal/funchal.json",
+      "country": "Portugal",
+      "city": "Funchal",
+      "products": 14,
+      "providers": [
+        "EconomyBookings",
+        "KKday",
+        "Klook",
+        "Tiqets"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/portugal/guimaraes.json",
+      "country": "Portugal",
+      "city": "Guimaraes",
+      "products": 8,
+      "providers": [
+        "KKday",
+        "Tiqets"
+      ],
+      "publications": [
+        "exp3"
       ]
     },
     {
@@ -1424,6 +2594,48 @@
       ]
     },
     {
+      "file": "products/portugal/nazare.json",
+      "country": "Portugal",
+      "city": "Nazare",
+      "products": 11,
+      "providers": [
+        "KKday",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/portugal/obidos.json",
+      "country": "Portugal",
+      "city": "Obidos",
+      "products": 10,
+      "providers": [
+        "KKday",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/portugal/ponta-delgada.json",
+      "country": "Portugal",
+      "city": "Ponta Delgada",
+      "products": 14,
+      "providers": [
+        "EconomyBookings",
+        "KKday",
+        "Kiwitaxi",
+        "Klook",
+        "Tiqets"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
       "file": "products/portugal/porto.json",
       "country": "Portugal",
       "city": "Porto",
@@ -1442,6 +2654,19 @@
       ]
     },
     {
+      "file": "products/portugal/setubal.json",
+      "country": "Portugal",
+      "city": "Setubal",
+      "products": 7,
+      "providers": [
+        "KKday",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
       "file": "products/portugal/sintra.json",
       "country": "Portugal",
       "city": "Sintra",
@@ -1452,6 +2677,19 @@
       "publications": []
     },
     {
+      "file": "products/portugal/terceira.json",
+      "country": "Portugal",
+      "city": "Terceira",
+      "products": 8,
+      "providers": [
+        "KKday",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
       "file": "products/portugal/vila-nova-de-gaia.json",
       "country": "Portugal",
       "city": "Vila Nova de Gaia",
@@ -1460,6 +2698,74 @@
         "Tiqets"
       ],
       "publications": []
+    },
+    {
+      "file": "products/romania/brasov.json",
+      "country": "Romania",
+      "city": "Brasov",
+      "products": 15,
+      "providers": [
+        "KKday",
+        "Klook",
+        "Tiqets"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/romania/bucharest.json",
+      "country": "Romania",
+      "city": "Bucharest",
+      "products": 21,
+      "providers": [
+        "EconomyBookings",
+        "KKday",
+        "Kiwitaxi",
+        "Klook",
+        "Tiqets"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/romania/cluj-napoca.json",
+      "country": "Romania",
+      "city": "Cluj-Napoca",
+      "products": 1,
+      "providers": [
+        "KKday"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/romania/sibiu.json",
+      "country": "Romania",
+      "city": "Sibiu",
+      "products": 8,
+      "providers": [
+        "KKday",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/romania/sighisoara.json",
+      "country": "Romania",
+      "city": "Sighisoara",
+      "products": 9,
+      "providers": [
+        "KKday",
+        "Tiqets"
+      ],
+      "publications": [
+        "exp3"
+      ]
     },
     {
       "file": "products/singapore/_country.json",
@@ -1501,6 +2807,87 @@
       ],
       "publications": [
         "exp2-slovenia-esim-options"
+      ]
+    },
+    {
+      "file": "products/slovenia/bled.json",
+      "country": "Slovenia",
+      "city": "Bled",
+      "products": 12,
+      "providers": [
+        "KKday",
+        "Klook",
+        "Tiqets"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/slovenia/bohinj.json",
+      "country": "Slovenia",
+      "city": "Bohinj",
+      "products": 5,
+      "providers": [
+        "KKday",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/slovenia/bovec.json",
+      "country": "Slovenia",
+      "city": "Bovec",
+      "products": 4,
+      "providers": [
+        "KKday",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/slovenia/ljubljana.json",
+      "country": "Slovenia",
+      "city": "Ljubljana",
+      "products": 20,
+      "providers": [
+        "EconomyBookings",
+        "KKday",
+        "Kiwitaxi",
+        "Klook",
+        "Tiqets"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/slovenia/maribor.json",
+      "country": "Slovenia",
+      "city": "Maribor",
+      "products": 4,
+      "providers": [
+        "KKday"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/slovenia/piran.json",
+      "country": "Slovenia",
+      "city": "Piran",
+      "products": 9,
+      "providers": [
+        "KKday",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
       ]
     },
     {
@@ -1553,29 +2940,79 @@
       ]
     },
     {
+      "file": "products/spain/bilbao.json",
+      "country": "Spain",
+      "city": "Bilbao",
+      "products": 16,
+      "providers": [
+        "EconomyBookings",
+        "KKday",
+        "Kiwitaxi",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/spain/cadiz.json",
+      "country": "Spain",
+      "city": "Cadiz",
+      "products": 11,
+      "providers": [
+        "KKday",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
       "file": "products/spain/cordoba.json",
       "country": "Spain",
-      "city": "Córdoba",
-      "products": 10,
+      "city": "Cordoba",
+      "products": 22,
       "providers": [
+        "KKday",
+        "Klook",
         "Tiqets"
       ],
       "publications": [
         "exp2-cordoba-attraction-tickets",
         "exp2-cordoba-day-trips",
-        "exp2-cordoba-guided-walks-and-visits"
+        "exp2-cordoba-guided-walks-and-visits",
+        "exp3"
       ]
     },
     {
       "file": "products/spain/girona.json",
       "country": "Spain",
       "city": "Girona",
-      "products": 1,
+      "products": 16,
       "providers": [
+        "EconomyBookings",
+        "KKday",
+        "Kiwitaxi",
+        "Klook",
         "Tiqets"
       ],
       "publications": [
-        "exp2-girona-attraction-tickets"
+        "exp2-girona-attraction-tickets",
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/spain/jerez-de-la-frontera.json",
+      "country": "Spain",
+      "city": "Jerez de la Frontera",
+      "products": 7,
+      "providers": [
+        "KKday",
+        "Klook",
+        "Tiqets"
+      ],
+      "publications": [
+        "exp3"
       ]
     },
     {
@@ -1612,6 +3049,47 @@
       ]
     },
     {
+      "file": "products/spain/oviedo.json",
+      "country": "Spain",
+      "city": "Oviedo",
+      "products": 8,
+      "providers": [
+        "KKday",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/spain/ronda.json",
+      "country": "Spain",
+      "city": "Ronda",
+      "products": 19,
+      "providers": [
+        "KKday",
+        "Klook",
+        "Tiqets"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/spain/salamanca.json",
+      "country": "Spain",
+      "city": "Salamanca",
+      "products": 11,
+      "providers": [
+        "KKday",
+        "Klook",
+        "Tiqets"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
       "file": "products/spain/san-ildefonso.json",
       "country": "Spain",
       "city": "San Ildefonso",
@@ -1620,6 +3098,49 @@
         "Tiqets"
       ],
       "publications": []
+    },
+    {
+      "file": "products/spain/santander.json",
+      "country": "Spain",
+      "city": "Santander",
+      "products": 11,
+      "providers": [
+        "EconomyBookings",
+        "KKday",
+        "Kiwitaxi",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/spain/santiago-de-compostela.json",
+      "country": "Spain",
+      "city": "Santiago de Compostela",
+      "products": 11,
+      "providers": [
+        "KKday",
+        "Klook",
+        "Tiqets"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/spain/segovia.json",
+      "country": "Spain",
+      "city": "Segovia",
+      "products": 13,
+      "providers": [
+        "KKday",
+        "Klook",
+        "Tiqets"
+      ],
+      "publications": [
+        "exp3"
+      ]
     },
     {
       "file": "products/spain/seville.json",
@@ -1641,15 +3162,31 @@
       ]
     },
     {
+      "file": "products/spain/tarragona.json",
+      "country": "Spain",
+      "city": "Tarragona",
+      "products": 11,
+      "providers": [
+        "KKday",
+        "Klook"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
       "file": "products/spain/toledo.json",
       "country": "Spain",
       "city": "Toledo",
-      "products": 1,
+      "products": 15,
       "providers": [
+        "KKday",
+        "Klook",
         "Tiqets"
       ],
       "publications": [
-        "exp2-toledo-attraction-tickets"
+        "exp2-toledo-attraction-tickets",
+        "exp3"
       ]
     },
     {
@@ -2008,12 +3545,80 @@
       "file": "products/uruguay/_country.json",
       "country": "Uruguay",
       "city": null,
-      "products": 1,
+      "products": 2,
       "providers": [
-        "Airalo"
+        "Airalo",
+        "Yesim"
       ],
       "publications": [
-        "exp2-uruguay-esim-options"
+        "exp2-uruguay-esim-options",
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/uruguay/canelon-chico.json",
+      "country": "Uruguay",
+      "city": "Canelón Chico",
+      "products": 2,
+      "providers": [
+        "KKday"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/uruguay/carmelo.json",
+      "country": "Uruguay",
+      "city": "Carmelo",
+      "products": 1,
+      "providers": [
+        "KKday"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/uruguay/colonia-del-sacramento.json",
+      "country": "Uruguay",
+      "city": "Colonia del Sacramento",
+      "products": 24,
+      "providers": [
+        "KKday"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/uruguay/montevideo.json",
+      "country": "Uruguay",
+      "city": "Montevideo",
+      "products": 49,
+      "providers": [
+        "EconomyBookings",
+        "KKday",
+        "Klook",
+        "Radical Storage",
+        "Welcome Pickups"
+      ],
+      "publications": [
+        "exp3"
+      ]
+    },
+    {
+      "file": "products/uruguay/punta-del-este.json",
+      "country": "Uruguay",
+      "city": "Punta del Este",
+      "products": 17,
+      "providers": [
+        "EconomyBookings",
+        "KKday",
+        "Welcome Pickups"
+      ],
+      "publications": [
+        "exp3"
       ]
     },
     {

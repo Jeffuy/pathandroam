@@ -1,0 +1,80 @@
+[
+  {
+    "affiliateKey": "kkday-rosario-669a16b4bc981ba5b116",
+    "productId": "791269",
+    "provider": "KKday",
+    "productName": "Rosario: Messi Experience Guided Tour - Explore His Childhood",
+    "country": "Argentina",
+    "city": "Rosario",
+    "origin": null,
+    "destination": "Rosario",
+    "category": "local-tour",
+    "productType": "product",
+    "originalUrl": "https://www.kkday.com/en-sg/product/791269",
+    "affiliateUrl": "https://kkday.tpx.lv/TQl287hp",
+    "subId": "pnr-kkday-rosario-669a16b4bc981ba5b116",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-28T00:48:02.692Z",
+    "source": "https://www.kkday.com/en-sg/product/791269",
+    "researchedAt": "2026-12-28",
+    "relevantPublications": [
+      "exp3"
+    ],
+    "priority": "future",
+    "notes": null,
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-28T00:48:02.692Z"
+  },
+  {
+    "affiliateKey": "kkday-rosario-aa189c25965dbc950ac7",
+    "productId": "791271",
+    "provider": "KKday",
+    "productName": "Messi Circuit Tour: Explore Leo's Childhood Home in Rosario",
+    "country": "Argentina",
+    "city": "Rosario",
+    "origin": null,
+    "destination": "Rosario",
+    "category": "local-tour",
+    "productType": "product",
+    "originalUrl": "https://www.kkday.com/en-nz/product/791271",
+    "affiliateUrl": "https://kkday.tpx.lv/87sfAMBa",
+    "subId": "pnr-kkday-rosario-aa189c25965dbc950ac7",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-28T00:48:02.692Z",
+    "source": "https://www.kkday.com/en-nz/product/791271",
+    "researchedAt": "2026-12-28",
+    "relevantPublications": [
+      "exp3"
+    ],
+    "priority": "future",
+    "notes": null,
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-28T00:48:02.692Z"
+  },
+  {
+    "affiliateKey": "kkday-rosario-c1c256bc40d8118dec59",
+    "productId": "790091",
+    "provider": "KKday",
+    "productName": "Rosario: Di María Sightseeing Tour - Explore a Giant Career",
+    "country": "Argentina",
+    "city": "Rosario",
+    "origin": null,
+    "destination": "Rosario",
+    "category": "local-tour",
+    "productType": "product",
+    "originalUrl": "https://www.kkday.com/en-au/product/790091",
+    "affiliateUrl": "https://kkday.tpx.lv/m9jIu4cV",
+    "subId": "pnr-kkday-rosario-c1c256bc40d8118dec59",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-28T00:48:02.692Z",
+    "source": "https://www.kkday.com/en-au/product/790091",
+    "researchedAt": "2026-12-28",
+    "relevantPublications": [
+      "exp3"
+    ],
+    "priority": "future",
+    "notes": null,
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-28T00:48:02.692Z"
+  }
+]

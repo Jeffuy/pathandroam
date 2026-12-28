@@ -1,0 +1,353 @@
+dimension,value,before,approvedBefore,added,approvedNew,after,approvedAfter
+provider,Airalo,41,41,0,0,41,41
+provider,Aran Island Ferries,3,0,0,0,3,0
+provider,Booking.com,56,0,0,0,56,0
+provider,Bounce,3,0,0,0,3,0
+provider,Bus Éireann,1,0,0,0,1,0
+provider,Busbud,4,0,0,0,4,0
+provider,Citylink,1,0,0,0,1,0
+provider,Civitavecchia Port of Rome,1,0,0,0,1,0
+provider,Discover Cars,1,0,0,0,1,0
+provider,Dublin Coach,1,0,0,0,1,0
+provider,EconomyBookings,13,13,28,28,41,41
+provider,Expedia,1,0,0,0,1,0
+provider,Galway Tour Company,1,0,0,0,1,0
+provider,GetTransfer,5,5,0,0,5,5
+provider,GetYourGuide,20,0,0,0,20,0
+provider,Hostelworld,4,0,0,0,4,0
+provider,Irish Rail,1,0,0,0,1,0
+provider,Irish Transfer,2,0,0,0,2,0
+provider,KKday,51,51,877,877,928,928
+provider,Kiwitaxi,40,40,95,95,135,135
+provider,Klook,77,77,253,253,330,330
+provider,Omio,4,0,0,0,4,0
+provider,Parco Archeologico di Ostia Antica,1,0,0,0,1,0
+provider,Priority Pass,3,0,0,0,3,0
+provider,Radical Storage,10,10,2,2,12,12
+provider,Rome Cruise Shuttle,1,0,0,0,1,0
+provider,Saily,1,0,0,0,1,0
+provider,Tiqets,882,882,65,65,947,947
+provider,Trenitalia,1,0,0,0,1,0
+provider,Viator,37,0,0,0,37,0
+provider,Villae,1,0,0,0,1,0
+provider,Welcome Pickups,11,11,2,2,13,13
+provider,Yesim,6,6,1,1,7,7
+country,Albania,0,0,75,75,75,75
+country,Argentina,7,7,72,72,79,79
+country,Austria,29,29,0,0,29,29
+country,Belgium,24,24,0,0,24,24
+country,Bosnia and Herzegovina,0,0,46,46,46,46
+country,Brazil,1,1,0,0,1,1
+country,Bulgaria,0,0,41,41,41,41
+country,Canada,1,1,0,0,1,1
+country,Chile,1,1,0,0,1,1
+country,Croatia,1,1,0,0,1,1
+country,Czechia,16,16,0,0,16,16
+country,Denmark,16,16,0,0,16,16
+country,Estonia,0,0,22,22,22,22
+country,Europe,1,1,0,0,1,1
+country,Finland,5,5,0,0,5,5
+country,France,46,46,0,0,46,46
+country,Georgia,0,0,58,58,58,58
+country,Germany,33,33,0,0,33,33
+country,Global,2,1,0,0,2,1
+country,Greece,22,22,0,0,22,22
+country,Hong Kong,1,1,0,0,1,1
+country,Hungary,3,2,0,0,3,2
+country,Iceland,1,1,0,0,1,1
+country,Indonesia,7,7,0,0,7,7
+country,Ireland,200,84,91,91,291,175
+country,Italy,286,259,286,286,572,545
+country,Japan,1,1,0,0,1,1
+country,Latvia,0,0,22,22,22,22
+country,Lithuania,0,0,45,45,45,45
+country,Malta,1,1,0,0,1,1
+country,Mexico,20,20,0,0,20,20
+country,Montenegro,0,0,50,50,50,50
+country,Netherlands,34,34,0,0,34,34
+country,North Macedonia,0,0,25,25,25,25
+country,Norway,1,1,0,0,1,1
+country,Paraguay,0,0,11,11,11,11
+country,Peru,1,1,0,0,1,1
+country,Poland,2,2,0,0,2,2
+country,Portugal,70,69,118,118,188,187
+country,Romania,0,0,54,54,54,54
+country,Singapore,30,30,0,0,30,30
+country,Slovenia,1,1,54,54,55,55
+country,South Korea,1,1,0,0,1,1
+country,Spain,129,129,159,159,288,288
+country,Sweden,1,1,0,0,1,1
+country,Switzerland,1,1,0,0,1,1
+country,Taiwan,1,1,0,0,1,1
+country,Thailand,8,8,0,0,8,8
+country,Türkiye,1,1,0,0,1,1
+country,United Arab Emirates,23,23,0,0,23,23
+country,United Kingdom,65,62,0,0,65,62
+country,United States,179,179,0,0,179,179
+country,Uruguay,1,1,94,94,95,95
+country,Vatican City,11,11,0,0,11,11
+city,Albania / Berat,0,0,11,11,11,11
+city,Albania / Gjirokaster,0,0,9,9,9,9
+city,Albania / Ksamil,0,0,9,9,9,9
+city,Albania / Saranda,0,0,6,6,6,6
+city,Albania / Shkoder,0,0,6,6,6,6
+city,Albania / Theth,0,0,12,12,12,12
+city,Albania / Tirana,0,0,22,22,22,22
+city,Argentina / Buenos Aires,6,6,0,0,6,6
+city,Argentina / Cafayate,0,0,8,8,8,8
+city,Argentina / Cordoba,0,0,10,10,10,10
+city,Argentina / El Calafate,0,0,13,13,13,13
+city,Argentina / Mendoza,0,0,7,7,7,7
+city,Argentina / Puerto Iguazu,0,0,9,9,9,9
+city,Argentina / Rosario,0,0,3,3,3,3
+city,Argentina / Salta,0,0,11,11,11,11
+city,Argentina / Ushuaia,0,0,11,11,11,11
+city,Argentina / national,1,1,0,0,1,1
+city,Austria / Vienna,28,28,0,0,28,28
+city,Austria / national,1,1,0,0,1,1
+city,Belgium / Bruges,3,3,0,0,3,3
+city,Belgium / Brussels,20,20,0,0,20,20
+city,Belgium / national,1,1,0,0,1,1
+city,Bosnia and Herzegovina / Konjic,0,0,6,6,6,6
+city,Bosnia and Herzegovina / Mostar,0,0,18,18,18,18
+city,Bosnia and Herzegovina / Sarajevo,0,0,22,22,22,22
+city,Brazil / national,1,1,0,0,1,1
+city,Bulgaria / Plovdiv,0,0,7,7,7,7
+city,Bulgaria / Sofia,0,0,14,14,14,14
+city,Bulgaria / Varna,0,0,6,6,6,6
+city,Bulgaria / Veliko Tarnovo,0,0,14,14,14,14
+city,Canada / national,1,1,0,0,1,1
+city,Chile / national,1,1,0,0,1,1
+city,Croatia / national,1,1,0,0,1,1
+city,Czechia / Prague,15,15,0,0,15,15
+city,Czechia / national,1,1,0,0,1,1
+city,Denmark / Copenhagen,15,15,0,0,15,15
+city,Denmark / national,1,1,0,0,1,1
+city,Estonia / Tallinn,0,0,18,18,18,18
+city,Estonia / Tartu,0,0,4,4,4,4
+city,Europe / national,1,1,0,0,1,1
+city,Finland / Helsinki,4,4,0,0,4,4
+city,Finland / national,1,1,0,0,1,1
+city,France / Nice,6,6,0,0,6,6
+city,France / Paris,39,39,0,0,39,39
+city,France / national,1,1,0,0,1,1
+city,Georgia / Batumi,0,0,19,19,19,19
+city,Georgia / Kutaisi,0,0,15,15,15,15
+city,Georgia / Mestia,0,0,8,8,8,8
+city,Georgia / Tbilisi,0,0,16,16,16,16
+city,Germany / Berlin,27,27,0,0,27,27
+city,Germany / Hamburg,5,5,0,0,5,5
+city,Germany / national,1,1,0,0,1,1
+city,Global / national,2,1,0,0,2,1
+city,Greece / Athens,21,21,0,0,21,21
+city,Greece / national,1,1,0,0,1,1
+city,Hong Kong / national,1,1,0,0,1,1
+city,Hungary / Budapest,2,1,0,0,2,1
+city,Hungary / national,1,1,0,0,1,1
+city,Iceland / national,1,1,0,0,1,1
+city,Indonesia / Bali,6,6,0,0,6,6
+city,Indonesia / national,1,1,0,0,1,1
+city,Ireland / Adare,4,4,0,0,4,4
+city,Ireland / Bunratty,1,1,0,0,1,1
+city,Ireland / Cobh,0,0,8,8,8,8
+city,Ireland / Cork,11,9,10,10,21,19
+city,Ireland / Dingle,2,0,10,10,12,10
+city,Ireland / Donegal,0,0,2,2,2,2
+city,Ireland / Doolin,1,0,4,4,5,4
+city,Ireland / Dublin,48,37,0,0,48,37
+city,Ireland / Galway,56,11,10,10,66,21
+city,Ireland / Kilkenny,0,0,11,11,11,11
+city,Ireland / Killarney,28,5,10,10,38,15
+city,Ireland / Limerick,34,8,5,5,39,13
+city,Ireland / Liscannor,1,0,0,0,1,0
+city,Ireland / Shannon,11,7,0,0,11,7
+city,Ireland / Sligo,0,0,6,6,6,6
+city,Ireland / Waterford,1,0,9,9,10,9
+city,Ireland / Westport,0,0,6,6,6,6
+city,Ireland / national,2,2,0,0,2,2
+city,Italy / Alberobello,0,0,9,9,9,9
+city,Italy / Alghero,0,0,7,7,7,7
+city,Italy / Amalfi,1,1,0,0,1,1
+city,Italy / Assisi,0,0,8,8,8,8
+city,Italy / Bari,6,6,15,15,21,21
+city,Italy / Bergamo,0,0,14,14,14,14
+city,Italy / Bologna,3,3,15,15,18,18
+city,Italy / Cagliari,0,0,11,11,11,11
+city,Italy / Caserta,1,1,0,0,1,1
+city,Italy / Catania,3,3,0,0,3,3
+city,Italy / Civitavecchia,9,2,0,0,9,2
+city,Italy / Ercolano,4,4,0,0,4,4
+city,Italy / Florence,47,47,0,0,47,47
+city,Italy / Genoa,18,18,0,0,18,18
+city,Italy / Lecce,0,0,9,9,9,9
+city,Italy / Lucca,0,0,12,12,12,12
+city,Italy / Matera,0,0,9,9,9,9
+city,Italy / Milan,25,24,0,0,25,24
+city,Italy / Modena,0,0,7,7,7,7
+city,Italy / Monopoli,0,0,11,11,11,11
+city,Italy / Naples,36,34,0,0,36,34
+city,Italy / Orvieto,0,0,13,13,13,13
+city,Italy / Ostia Antica,5,2,0,0,5,2
+city,Italy / Ostuni,0,0,7,7,7,7
+city,Italy / Palermo,2,2,0,0,2,2
+city,Italy / Parma,0,0,10,10,10,10
+city,Italy / Perugia,0,0,8,8,8,8
+city,Italy / Pisa,1,1,19,19,20,20
+city,Italy / Polignano a Mare,0,0,10,10,10,10
+city,Italy / Pompeii,2,2,0,0,2,2
+city,Italy / Ravenna,0,0,14,14,14,14
+city,Italy / Rome,75,63,0,0,75,63
+city,Italy / Sorrento,1,0,0,0,1,0
+city,Italy / Syracuse,0,0,10,10,10,10
+city,Italy / Taormina,0,0,14,14,14,14
+city,Italy / Tivoli,2,1,0,0,2,1
+city,Italy / Trieste,0,0,14,14,14,14
+city,Italy / Turin,0,0,19,19,19,19
+city,Italy / Venice,43,43,0,0,43,43
+city,Italy / Verona,0,0,21,21,21,21
+city,Italy / national,2,2,0,0,2,2
+city,Japan / national,1,1,0,0,1,1
+city,Latvia / Riga,0,0,13,13,13,13
+city,Latvia / Sigulda,0,0,9,9,9,9
+city,Lithuania / Kaunas,0,0,10,10,10,10
+city,Lithuania / Klaipeda,0,0,7,7,7,7
+city,Lithuania / Trakai,0,0,6,6,6,6
+city,Lithuania / Vilnius,0,0,22,22,22,22
+city,Malta / national,1,1,0,0,1,1
+city,Mexico / Cancun,9,9,0,0,9,9
+city,Mexico / Mexico City,10,10,0,0,10,10
+city,Mexico / national,1,1,0,0,1,1
+city,Montenegro / Budva,0,0,7,7,7,7
+city,Montenegro / Herceg Novi,0,0,6,6,6,6
+city,Montenegro / Kotor,0,0,14,14,14,14
+city,Montenegro / Perast,0,0,8,8,8,8
+city,Montenegro / Podgorica,0,0,15,15,15,15
+city,Netherlands / Amsterdam,32,32,0,0,32,32
+city,Netherlands / Volendam,1,1,0,0,1,1
+city,Netherlands / national,1,1,0,0,1,1
+city,North Macedonia / Ohrid,0,0,12,12,12,12
+city,North Macedonia / Skopje,0,0,13,13,13,13
+city,Norway / national,1,1,0,0,1,1
+city,Paraguay / Asuncion,0,0,7,7,7,7
+city,Paraguay / Ciudad del Este,0,0,3,3,3,3
+city,Paraguay / Encarnacion,0,0,1,1,1,1
+city,Peru / national,1,1,0,0,1,1
+city,Poland / Kraków,1,1,0,0,1,1
+city,Poland / national,1,1,0,0,1,1
+city,Portugal / Aveiro,0,0,13,13,13,13
+city,Portugal / Braga,0,0,13,13,13,13
+city,Portugal / Coimbra,0,0,8,8,8,8
+city,Portugal / Evora,0,0,12,12,12,12
+city,Portugal / Faro,2,2,0,0,2,2
+city,Portugal / Funchal,0,0,14,14,14,14
+city,Portugal / Guimaraes,0,0,8,8,8,8
+city,Portugal / Lisbon,32,31,0,0,32,31
+city,Portugal / Nazare,0,0,11,11,11,11
+city,Portugal / Obidos,0,0,10,10,10,10
+city,Portugal / Ponta Delgada,0,0,14,14,14,14
+city,Portugal / Porto,22,22,0,0,22,22
+city,Portugal / Setubal,0,0,7,7,7,7
+city,Portugal / Sintra,8,8,0,0,8,8
+city,Portugal / Terceira,0,0,8,8,8,8
+city,Portugal / Vila Nova de Gaia,4,4,0,0,4,4
+city,Portugal / national,2,2,0,0,2,2
+city,Romania / Brasov,0,0,15,15,15,15
+city,Romania / Bucharest,0,0,21,21,21,21
+city,Romania / Cluj-Napoca,0,0,1,1,1,1
+city,Romania / Sibiu,0,0,8,8,8,8
+city,Romania / Sighisoara,0,0,9,9,9,9
+city,Singapore / Singapore,29,29,0,0,29,29
+city,Singapore / national,1,1,0,0,1,1
+city,Slovenia / Bled,0,0,12,12,12,12
+city,Slovenia / Bohinj,0,0,5,5,5,5
+city,Slovenia / Bovec,0,0,4,4,4,4
+city,Slovenia / Ljubljana,0,0,20,20,20,20
+city,Slovenia / Maribor,0,0,4,4,4,4
+city,Slovenia / Piran,0,0,9,9,9,9
+city,Slovenia / national,1,1,0,0,1,1
+city,South Korea / national,1,1,0,0,1,1
+city,Spain / Barcelona,49,49,0,0,49,49
+city,Spain / Bilbao,0,0,16,16,16,16
+city,Spain / Cadiz,0,0,11,11,11,11
+city,Spain / Cordoba,0,0,12,12,12,12
+city,Spain / Córdoba,10,10,0,0,10,10
+city,Spain / Girona,1,1,15,15,16,16
+city,Spain / Jerez de la Frontera,0,0,7,7,7,7
+city,Spain / Madrid,27,27,0,0,27,27
+city,Spain / Malaga,3,3,0,0,3,3
+city,Spain / Oviedo,0,0,8,8,8,8
+city,Spain / Ronda,0,0,19,19,19,19
+city,Spain / Salamanca,0,0,11,11,11,11
+city,Spain / San Ildefonso,1,1,0,0,1,1
+city,Spain / Santander,0,0,11,11,11,11
+city,Spain / Santiago de Compostela,0,0,11,11,11,11
+city,Spain / Segovia,0,0,13,13,13,13
+city,Spain / Seville,25,25,0,0,25,25
+city,Spain / Tarragona,0,0,11,11,11,11
+city,Spain / Toledo,1,1,14,14,15,15
+city,Spain / Valencia,10,10,0,0,10,10
+city,Spain / national,2,2,0,0,2,2
+city,Sweden / national,1,1,0,0,1,1
+city,Switzerland / national,1,1,0,0,1,1
+city,Taiwan / national,1,1,0,0,1,1
+city,Thailand / Bangkok,7,7,0,0,7,7
+city,Thailand / national,1,1,0,0,1,1
+city,Türkiye / national,1,1,0,0,1,1
+city,United Arab Emirates / Dubai,22,22,0,0,22,22
+city,United Arab Emirates / national,1,1,0,0,1,1
+city,United Kingdom / Belfast,9,6,0,0,9,6
+city,United Kingdom / Edinburgh,16,16,0,0,16,16
+city,United Kingdom / Liverpool,5,5,0,0,5,5
+city,United Kingdom / London,32,32,0,0,32,32
+city,United Kingdom / Windsor,1,1,0,0,1,1
+city,United Kingdom / national,2,2,0,0,2,2
+city,United States / Boston,13,13,0,0,13,13
+city,United States / Chicago,22,22,0,0,22,22
+city,United States / Las Vegas,21,21,0,0,21,21
+city,United States / Los Angeles,18,18,0,0,18,18
+city,United States / Miami,21,21,0,0,21,21
+city,United States / New York,34,34,0,0,34,34
+city,United States / Orlando,15,15,0,0,15,15
+city,United States / San Francisco,34,34,0,0,34,34
+city,United States / national,1,1,0,0,1,1
+city,Uruguay / Canelón Chico,0,0,2,2,2,2
+city,Uruguay / Carmelo,0,0,1,1,1,1
+city,Uruguay / Colonia del Sacramento,0,0,24,24,24,24
+city,Uruguay / Montevideo,0,0,49,49,49,49
+city,Uruguay / Punta del Este,0,0,17,17,17,17
+city,Uruguay / national,1,1,1,1,2,2
+city,Vatican City / Vatican City,11,11,0,0,11,11
+category,activity,1,0,0,0,1,0
+category,airport-lounge,3,0,0,0,3,0
+category,airport-transfer,65,55,1,1,66,56
+category,apartment,4,0,0,0,4,0
+category,attraction-ticket,397,394,50,50,447,444
+category,boat-trip,79,73,0,0,79,73
+category,bus,15,5,0,0,15,5
+category,car-rental,14,13,28,28,42,41
+category,city-pass,64,64,0,0,64,64
+category,cycling,1,0,0,0,1,0
+category,day-trip,142,105,495,495,637,600
+category,esim,48,47,1,1,49,48
+category,ferry,4,2,2,2,6,4
+category,food-and-wine,0,0,182,182,182,182
+category,food-tour,39,38,0,0,39,38
+category,guesthouse,2,2,0,0,2,2
+category,guided-tour,97,94,0,0,97,94
+category,hostel,5,0,0,0,5,0
+category,hotel,82,30,0,0,82,30
+category,local-tour,0,0,364,364,364,364
+category,luggage-storage,15,12,2,2,17,14
+category,museum-ticket,131,131,0,0,131,131
+category,outdoor-activity,1,1,0,0,1,1
+category,private-tour,0,0,94,94,94,94
+category,private-transfer,5,3,102,102,107,105
+category,show,29,29,0,0,29,29
+category,train,3,1,0,0,3,1
+category,transport,39,37,1,1,40,38
+category,walking-tour,0,0,1,1,1,1
+status,EXISTING,12,12,0,0,12,12
+status,GENERATED,1124,1124,1323,1323,2447,2447
+status,PENDING_APPROVAL,127,0,0,0,127,0
+status,PENDING_GENERATION,4,0,0,0,4,0
+status,UNSUPPORTED,18,0,0,0,18,0

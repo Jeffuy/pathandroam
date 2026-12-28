@@ -24,5 +24,31 @@
     "notes": "Country-specific or regional coverage. Compare supported networks and package conditions before publication.",
     "generationResult": "api-success",
     "attemptedAt": "2026-12-12T04:47:37.233Z"
+  },
+  {
+    "affiliateKey": "yesim-uruguay-9b6c2893464a08e3efe0",
+    "productId": null,
+    "provider": "Yesim",
+    "productName": "Uruguay eSIM",
+    "country": "Uruguay",
+    "city": null,
+    "origin": null,
+    "destination": "Uruguay",
+    "category": "esim",
+    "productType": "destination",
+    "originalUrl": "https://yesim.app/es/country/uruguay/",
+    "affiliateUrl": "https://yesim.tpx.lv/PQ6ZnIsA",
+    "subId": "pnr-yesim-uruguay-9b6c2893464a08e3efe0",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-28T00:40:39.552Z",
+    "source": "https://yesim.app/es/country/uruguay/",
+    "researchedAt": "2026-12-28",
+    "relevantPublications": [
+      "exp3"
+    ],
+    "priority": "future",
+    "notes": null,
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-28T00:40:39.552Z"
   }
 ]

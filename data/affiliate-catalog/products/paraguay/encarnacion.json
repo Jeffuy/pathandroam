@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "kkday-encarnacion-2efcbe1dccc347d7087c",
+    "productId": "784090",
+    "provider": "KKday",
+    "productName": "Jesuit Ruins of Trinidad Sightseeing Tour from Encarnación",
+    "country": "Paraguay",
+    "city": "Encarnacion",
+    "origin": "Encarnación",
+    "destination": null,
+    "category": "day-trip",
+    "productType": "product",
+    "originalUrl": "https://www.kkday.com/en-id/product/784090",
+    "affiliateUrl": "https://kkday.tpx.lv/xIrvF8t9",
+    "subId": "pnr-kkday-encarnacion-2efcbe1dccc347d7087c",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-28T00:49:36.713Z",
+    "source": "https://www.kkday.com/en-id/product/784090",
+    "researchedAt": "2026-12-28",
+    "relevantPublications": [
+      "exp3"
+    ],
+    "priority": "future",
+    "notes": null,
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-28T00:49:36.713Z"
+  }
+]

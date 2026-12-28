@@ -1845,5 +1845,11 @@
     "title": "Amalfi to Sorrento by Private Transfer",
     "primary": "Compare where the driver can pick you up with the public transport alternatives and the time at either end.",
     "alternative": "Check independent options and terms for the travel date."
+  },
+  {
+    "id": "exp3",
+    "title": "Phase 3 research reserve",
+    "primary": "Review local transport and bookable activities by destination.",
+    "alternative": "Compare independent travel before selection."
   }
 ]

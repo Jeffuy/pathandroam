@@ -1,5 +1,7 @@
 # Coverage for the next twenty guides
 
+The [phase 3 reserve](affiliate-expansion-3/informe-final.md) adds 1,323 API-generated offers across 18 markets. See [city and provider coverage](affiliate-expansion-3/distribution.csv) and [proposed guide assignments](affiliate-expansion-3/editorial-backlog.csv). Existing guide placements below remain unchanged.
+
 Commercial readiness is a drafting signal based on an exact primary offer or a usable primary search where applicable. Review offers, operating hours and booking conditions before publication.
 
 | Guide | Products | Existing | Generated | Linked providers | Primary decision and available options | Alternatives | Pending links | Commercial readiness |

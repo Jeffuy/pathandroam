@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "kkday-cluj-napoca-ff4bc86c63fd766b87e9",
+    "productId": "804929",
+    "provider": "KKday",
+    "productName": "Apuseni Mountains and Caves Tour from Cluj-Napoca, Romania",
+    "country": "Romania",
+    "city": "Cluj-Napoca",
+    "origin": "Cluj-Napoca",
+    "destination": null,
+    "category": "local-tour",
+    "productType": "product",
+    "originalUrl": "https://www.kkday.com/en-au/product/804929",
+    "affiliateUrl": "https://kkday.tpx.lv/YFG2OECV",
+    "subId": "pnr-kkday-cluj-napoca-ff4bc86c63fd766b87e9",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-28T00:49:52.984Z",
+    "source": "https://www.kkday.com/en-au/product/804929",
+    "researchedAt": "2026-12-28",
+    "relevantPublications": [
+      "exp3"
+    ],
+    "priority": "future",
+    "notes": null,
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-28T00:49:52.984Z"
+  }
+]

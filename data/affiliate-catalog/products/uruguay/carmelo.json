@@ -1,0 +1,28 @@
+[
+  {
+    "affiliateKey": "kkday-carmelo-a14ae4ded6940fa0ccb1",
+    "productId": "786580",
+    "provider": "KKday",
+    "productName": "Luxury Wine and Food Tasting Experience in Carmelo, Uruguay",
+    "country": "Uruguay",
+    "city": "Carmelo",
+    "origin": null,
+    "destination": "Carmelo",
+    "category": "food-and-wine",
+    "productType": "product",
+    "originalUrl": "https://www.kkday.com/en-in/product/786580",
+    "affiliateUrl": "https://kkday.tpx.lv/qxpOIUpY",
+    "subId": "pnr-kkday-carmelo-a14ae4ded6940fa0ccb1",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-28T00:50:20.022Z",
+    "source": "https://www.kkday.com/en-in/product/786580",
+    "researchedAt": "2026-12-28",
+    "relevantPublications": [
+      "exp3"
+    ],
+    "priority": "future",
+    "notes": null,
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-28T00:50:20.022Z"
+  }
+]

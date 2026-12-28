@@ -1,0 +1,54 @@
+[
+  {
+    "affiliateKey": "kkday-donegal-b169a0eddafb14360c41",
+    "productId": "843347",
+    "provider": "KKday",
+    "productName": "Killybegs Shore Excursion: Donegal & Wild Atlantic Way",
+    "country": "Ireland",
+    "city": "Donegal",
+    "origin": null,
+    "destination": "Donegal",
+    "category": "day-trip",
+    "productType": "product",
+    "originalUrl": "https://www.kkday.com/en-hk/product/843347",
+    "affiliateUrl": "https://kkday.tpx.lv/SqJkAlOU",
+    "subId": "pnr-kkday-donegal-b169a0eddafb14360c41",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-28T00:48:30.494Z",
+    "source": "https://www.kkday.com/en-hk/product/843347",
+    "researchedAt": "2026-12-28",
+    "relevantPublications": [
+      "exp3"
+    ],
+    "priority": "future",
+    "notes": null,
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-28T00:48:30.494Z"
+  },
+  {
+    "affiliateKey": "kkday-donegal-c62b8ad7c40ce2049de4",
+    "productId": "842866",
+    "provider": "KKday",
+    "productName": "Private Slieve League & Donegal Day Tour | Ireland Tours",
+    "country": "Ireland",
+    "city": "Donegal",
+    "origin": null,
+    "destination": "Donegal",
+    "category": "day-trip",
+    "productType": "product",
+    "originalUrl": "https://www.kkday.com/en-au/product/842866",
+    "affiliateUrl": "https://kkday.tpx.lv/YuyoWnJG",
+    "subId": "pnr-kkday-donegal-c62b8ad7c40ce2049de4",
+    "status": "GENERATED",
+    "generatedAt": "2026-12-28T00:48:30.494Z",
+    "source": "https://www.kkday.com/en-au/product/842866",
+    "researchedAt": "2026-12-28",
+    "relevantPublications": [
+      "exp3"
+    ],
+    "priority": "future",
+    "notes": null,
+    "generationResult": "api-success",
+    "attemptedAt": "2026-12-28T00:48:30.494Z"
+  }
+]
