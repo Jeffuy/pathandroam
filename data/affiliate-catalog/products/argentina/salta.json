@@ -44,12 +44,24 @@
     "source": "https://www.kkday.com/en-in/product/619167",
     "researchedAt": "2026-12-28",
     "relevantPublications": [
-      "exp3"
+      "exp3",
+      "/argentina/salta/quebrada-de-humahuaca-day-trip"
     ],
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-28T00:48:02.692Z"
+    "attemptedAt": "2026-12-28T00:48:02.692Z",
+    "placements": [
+      {
+        "route": "/argentina/salta/quebrada-de-humahuaca-day-trip",
+        "path": "content/articles/argentina/salta/quebrada-de-humahuaca-day-trip.md",
+        "key": "kkday-salta-17f82dcfe4f837ce8ae7",
+        "provider": "kkday",
+        "url": "https://kkday.tpx.lv/0ebAlC09",
+        "label": "Check the valley day tour",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "kkday-salta-2a7c876a290c3945672a",
@@ -200,12 +212,24 @@
     "source": "https://www.kkday.com/en-au/product/791301",
     "researchedAt": "2026-12-28",
     "relevantPublications": [
-      "exp3"
+      "exp3",
+      "/argentina/salta/salinas-grandes-purmamarca-day-trip"
     ],
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-28T00:48:04.791Z"
+    "attemptedAt": "2026-12-28T00:48:04.791Z",
+    "placements": [
+      {
+        "route": "/argentina/salta/salinas-grandes-purmamarca-day-trip",
+        "path": "content/articles/argentina/salta/salinas-grandes-purmamarca-day-trip.md",
+        "key": "kkday-salta-b108e2ffbbffee7f54fa",
+        "provider": "kkday",
+        "url": "https://kkday.tpx.lv/aX8xSLKr",
+        "label": "View the salt flats itinerary",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "kkday-salta-c6774041dbc9b84d5090",
@@ -226,12 +250,24 @@
     "source": "https://www.kkday.com/en-au/product/791291",
     "researchedAt": "2026-12-28",
     "relevantPublications": [
-      "exp3"
+      "exp3",
+      "/argentina/salta/best-day-trips-from-salta"
     ],
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-28T00:48:04.791Z"
+    "attemptedAt": "2026-12-28T00:48:04.791Z",
+    "placements": [
+      {
+        "route": "/argentina/salta/best-day-trips-from-salta",
+        "path": "content/articles/argentina/salta/best-day-trips-from-salta.md",
+        "key": "kkday-salta-c6774041dbc9b84d5090",
+        "provider": "kkday",
+        "url": "https://kkday.tpx.lv/chJY9Xrn",
+        "label": "View the Cachi day trip",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "klook-salta-a96c63c98ebb04cf7661",

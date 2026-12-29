@@ -44,12 +44,24 @@
     "source": "https://www.kkday.com/en/product/791306",
     "researchedAt": "2026-12-28",
     "relevantPublications": [
-      "exp3"
+      "exp3",
+      "/argentina/salta/salta-to-cafayate"
     ],
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-28T00:47:53.689Z"
+    "attemptedAt": "2026-12-28T00:47:53.689Z",
+    "placements": [
+      {
+        "route": "/argentina/salta/salta-to-cafayate",
+        "path": "content/articles/argentina/salta/salta-to-cafayate.md",
+        "key": "kkday-cafayate-7aabbae274a4971717f3",
+        "provider": "kkday",
+        "url": "https://kkday.tpx.lv/XiGSb9qv",
+        "label": "Check the Cafayate tasting tour",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "kkday-cafayate-b0c4f1c7df787944a1d9",

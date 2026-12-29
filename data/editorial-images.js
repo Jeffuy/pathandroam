@@ -1,4 +1,134 @@
 const editorialImages = {
+  "/images/argentina/argentina.webp": {
+    "alt": "Glacier ice and mountains above Lago Argentino",
+    "credit": {
+      "author": "Jorge Láscar from Australia",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22Grandeur%22_-_The_Perito_Moreno_Glacier_(Argentina)_(8095666402).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "modification": "Resized and converted to WebP"
+    }
+  },
+  "/images/argentina/el-calafate.webp": {
+    "alt": "Trees along Avenida del Libertador in El Calafate",
+    "credit": {
+      "author": "Raf24~commonswiki",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Av._del_Libertador,_El_Calafate(1).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "modification": "Resized and converted to WebP"
+    }
+  },
+  "/images/argentina/salta.webp": {
+    "alt": "The illuminated façade of Salta Cathedral at night",
+    "credit": {
+      "author": "Gonzalo F. Navarro",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catedral_Basilica_de_Salta.JPG",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modification": "Resized and converted to WebP"
+    }
+  },
+  "/images/argentina/el-calafate-to-torres-del-paine.webp": {
+    "alt": "Sunlight on the Cuernos beneath broken cloud in Torres del Paine",
+    "credit": {
+      "author": "Natalia Órdenes",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Camino_Mirador_Los_Cuernos.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modification": "Resized and converted to WebP"
+    }
+  },
+  "/images/argentina/perito-moreno-glacier-without-a-car.webp": {
+    "alt": "Visitors beside the ice front at Perito Moreno",
+    "credit": {
+      "author": "veroyama",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2013-02-26_Perito_Moreno_Glacier,_%E3%83%9A%E3%83%AA%E3%83%88%E3%83%A2%E3%83%AC%E3%83%8E%E6%B0%B7%E6%B2%B3,_Patagonia.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "modification": "Resized and converted to WebP"
+    }
+  },
+  "/images/argentina/el-chalten-day-trip-from-el-calafate.webp": {
+    "alt": "Aerial view of El Chaltén and the roads into town",
+    "credit": {
+      "author": "Alex Proimos from Sydney, Australia",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_of_the_City_El_Chalten_(5455205200).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "modification": "Resized and converted to WebP"
+    }
+  },
+  "/images/argentina/perito-moreno-glacier-boat-tour.webp": {
+    "alt": "Deep blue fissures in the face of Perito Moreno Glacier",
+    "credit": {
+      "author": "Martin St-Amant (S23678)",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:154_-_Glacier_Perito_Moreno_-_D%C3%A9tails_du_glacier_-_Janvier_2010.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modification": "Resized and converted to WebP"
+    }
+  },
+  "/images/argentina/best-day-trips-from-el-calafate.webp": {
+    "alt": "Snowy peaks framed by trees in the El Chaltén area",
+    "credit": {
+      "author": "Guillaume Baviere from Uppsala, Sweden",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Argentina_2015-11-19_(24064391144).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "modification": "Resized and converted to WebP"
+    }
+  },
+  "/images/argentina/salta-to-cafayate.webp": {
+    "alt": "White winery walls and mountain slopes in Cafayate",
+    "credit": {
+      "author": "Aaron Epstein",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bodega_en_Cafayate,_Argentina.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "modification": "Resized and converted to WebP"
+    }
+  },
+  "/images/argentina/salinas-grandes-purmamarca-day-trip.webp": {
+    "alt": "A track across the white surface of Salinas Grandes",
+    "credit": {
+      "author": "Bernard Gagnon",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salinas_Grandes_(Jujuy_and_Salta)_01.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modification": "Resized and converted to WebP"
+    }
+  },
+  "/images/argentina/quebrada-de-humahuaca-day-trip.webp": {
+    "alt": "A street in Tilcara leading towards the mountains",
+    "credit": {
+      "author": "Juan",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calle_de_Tilcara,_Jujuy,_Argentina.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "modification": "Resized and converted to WebP"
+    }
+  },
+  "/images/argentina/tren-a-las-nubes-from-salta.webp": {
+    "alt": "Steel supports spanning the ravine at La Polvorilla",
+    "credit": {
+      "author": "Aguila19",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Viaducto_Las_Polvorillas_(48078).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modification": "Resized and converted to WebP"
+    }
+  },
+  "/images/argentina/best-day-trips-from-salta.webp": {
+    "alt": "Red rock formations in the Quebrada de las Conchas",
+    "credit": {
+      "author": "Mikh Luna",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quebrada_de_las_Conchas_mountains.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modification": "Resized and converted to WebP"
+    }
+  },
   "/images/uruguay/uruguay.webp": {
     "alt": "Colonia rooftops and the ferry port on the Río de la Plata",
     "credit": {

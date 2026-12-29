@@ -72,3 +72,5 @@ The three centres make a convincing case for leaving the keys at home. Coaches c
 December through February puts swimming and long evenings high on the list. In June, July and August I’d put more of the trip into museums, cafés and lunch reservations, with the coast as a weather-dependent walk. Check the actual bus calendar before borrowing a summer itinerary for winter.
 
 Coming for the day? Start with [the Colonia ferry options](/uruguay/colonia-del-sacramento/colonia-day-trip-from-buenos-aires) or work out [how much time a Montevideo crossing leaves](/uruguay/montevideo/montevideo-day-trip-from-buenos-aires). The difference is often the afternoon you get to keep.
+
+If you’re flying south or north after the ferry, check which Buenos Aires airport you need in the [Argentina travel guide](/argentina) before choosing a return sailing.

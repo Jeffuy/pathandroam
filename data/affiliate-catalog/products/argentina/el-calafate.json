@@ -44,12 +44,24 @@
     "source": "https://www.kkday.com/en-sg/product/790683",
     "researchedAt": "2026-12-28",
     "relevantPublications": [
-      "exp3"
+      "exp3",
+      "/argentina/el-calafate/el-calafate-to-torres-del-paine"
     ],
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-28T00:47:58.846Z"
+    "attemptedAt": "2026-12-28T00:47:58.846Z",
+    "placements": [
+      {
+        "route": "/argentina/el-calafate/el-calafate-to-torres-del-paine",
+        "path": "content/articles/argentina/el-calafate/el-calafate-to-torres-del-paine.md",
+        "key": "kkday-el-calafate-3f2fac7dc15f0106b3fd",
+        "provider": "kkday",
+        "url": "https://kkday.tpx.lv/Ih4xtHWJ",
+        "label": "Check the Torres del Paine day tour",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "kkday-el-calafate-514fa547447df7c06db9",
@@ -278,12 +290,24 @@
     "source": "https://www.tiqets.com/en/el-calafate-attractions-c83553/tickets-for-el-chalten-guided-day-tour-from-el-calafate-hotel-transfers-optional-lunch-p1142098/",
     "researchedAt": "2026-12-28",
     "relevantPublications": [
-      "exp3"
+      "exp3",
+      "/argentina/el-calafate/el-chalten-day-trip-from-el-calafate"
     ],
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-28T00:51:28.002Z"
+    "attemptedAt": "2026-12-28T00:51:28.002Z",
+    "placements": [
+      {
+        "route": "/argentina/el-calafate/el-chalten-day-trip-from-el-calafate",
+        "path": "content/articles/argentina/el-calafate/el-chalten-day-trip-from-el-calafate.md",
+        "key": "tiqets-el-calafate-b8ec50a652145c746999",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/xQGb5O7r",
+        "label": "Check El Chaltén tour options",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-el-calafate-c13b1a9d35022d8e87fe",
@@ -304,12 +328,34 @@
     "source": "https://www.tiqets.com/en/el-calafate-attractions-c83553/tickets-for-perito-moreno-glacier-guided-tour-from-el-calafate-p1091282/",
     "researchedAt": "2026-12-28",
     "relevantPublications": [
-      "exp3"
+      "exp3",
+      "/argentina/el-calafate/perito-moreno-glacier-without-a-car",
+      "/argentina/el-calafate/best-day-trips-from-el-calafate"
     ],
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-28T00:51:28.002Z"
+    "attemptedAt": "2026-12-28T00:51:28.002Z",
+    "placements": [
+      {
+        "route": "/argentina/el-calafate/perito-moreno-glacier-without-a-car",
+        "path": "content/articles/argentina/el-calafate/perito-moreno-glacier-without-a-car.md",
+        "key": "tiqets-el-calafate-c13b1a9d35022d8e87fe",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/bTzP4FzX",
+        "label": "View the guided glacier trip",
+        "context": "day-tour"
+      },
+      {
+        "route": "/argentina/el-calafate/best-day-trips-from-el-calafate",
+        "path": "content/articles/argentina/el-calafate/best-day-trips-from-el-calafate.md",
+        "key": "tiqets-el-calafate-c13b1a9d35022d8e87fe",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/bTzP4FzX",
+        "label": "Check glacier tour availability",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-el-calafate-e61f519f5bce8c7320f5",
@@ -330,11 +376,23 @@
     "source": "https://www.tiqets.com/en/el-calafate-attractions-c83553/tickets-for-perito-moreno-glacier-guided-tour-from-el-calafate-optional-boat-ride-p1141397/",
     "researchedAt": "2026-12-28",
     "relevantPublications": [
-      "exp3"
+      "exp3",
+      "/argentina/el-calafate/perito-moreno-glacier-boat-tour"
     ],
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-28T00:51:28.002Z"
+    "attemptedAt": "2026-12-28T00:51:28.002Z",
+    "placements": [
+      {
+        "route": "/argentina/el-calafate/perito-moreno-glacier-boat-tour",
+        "path": "content/articles/argentina/el-calafate/perito-moreno-glacier-boat-tour.md",
+        "key": "tiqets-el-calafate-e61f519f5bce8c7320f5",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/Qw1wQKCh",
+        "label": "Check the optional boat ride",
+        "context": "day-tour"
+      }
+    ]
   }
 ]

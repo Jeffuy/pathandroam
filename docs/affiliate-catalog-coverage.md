@@ -1,5 +1,7 @@
 # Coverage for the next twenty guides
 
+[Argentina, phase 21](argentina-phase-21.md) uses eight existing products in nine guides. The railway guide directs readers to the operator.
+
 [Uruguay, phase 20](uruguay-phase-20.md) uses 14 existing links across ten guides, including 13 from the phase 3 reserve and Tiqets 1141247. The ten floating controls repeat the first offer on mobile. No new links were generated.
 
 The [phase 3 reserve](affiliate-expansion-3/informe-final.md) adds 1,323 API-generated offers across 18 markets. See [city and provider coverage](affiliate-expansion-3/distribution.csv) and [proposed guide assignments](affiliate-expansion-3/editorial-backlog.csv). Existing guide placements below remain unchanged.
