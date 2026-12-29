@@ -1851,5 +1851,65 @@
     "title": "Phase 3 research reserve",
     "primary": "Review local transport and bookable activities by destination.",
     "alternative": "Compare independent travel before selection."
+  },
+  {
+    "id": "uy-montevideo-cruise-port-to-ciudad-vieja",
+    "title": "Montevideo Cruise Port to Ciudad Vieja: Walk or Tour?",
+    "primary": "Private Montevideo shore tour",
+    "alternative": "Walk from Montevideo’s public port exit to Mercado del Puerto and Plaza Independencia, or use a shore excursion to reach the coast."
+  },
+  {
+    "id": "uy-montevideo-airport-to-punta-del-este",
+    "title": "Montevideo Airport to Punta del Este: Bus or Transfer?",
+    "primary": "Carrasco Airport to Punta del Este",
+    "alternative": "Read the Carrasco airport column on the coastal bus schedule, plan a late arrival and compare a private ride to your hotel in Punta del Este."
+  },
+  {
+    "id": "uy-montevideo-wine-tours",
+    "title": "Montevideo Wine Tours and Wineries Without a Car",
+    "primary": "Bouza winery visit with lunch",
+    "alternative": "Compare Bouza and Pizzorno for a winery lunch from Montevideo, find urban cellars and arrange the return trip before your first tasting."
+  },
+  {
+    "id": "uy-colonia-day-trip-from-buenos-aires",
+    "title": "Colonia Day Trip from Buenos Aires: Ferry or Tour?",
+    "primary": "Buenos Aires to Colonia return ferry with optional tour",
+    "alternative": "Choose the right Buenos Aires ferry terminal, allow for immigration both ways and compare walking Colonia independently with a guided day trip."
+  },
+  {
+    "id": "uy-montevideo-day-trip-from-buenos-aires",
+    "title": "Montevideo Day Trip from Buenos Aires: Is It Worth It?",
+    "primary": "Buenos Aires to Montevideo by ferry with lunch",
+    "alternative": "Compare the direct ferry with a bus connection via Colonia, count your hours ashore and decide if a night in Montevideo would suit you better."
+  },
+  {
+    "id": "uy-montevideo-airport-to-city-center",
+    "title": "Montevideo Airport to City Center: Bus, Taxi or Transfer?",
+    "primary": "Montevideo Airport taxi and advance transfer",
+    "alternative": "Get from Carrasco Airport to Centro, Ciudad Vieja, Pocitos or Tres Cruces with a plan for luggage, late flights and the last leg to your hotel."
+  },
+  {
+    "id": "uy-cruise-port-to-casapueblo",
+    "title": "Punta del Este Cruise Port to Casapueblo Without a Car",
+    "primary": "Punta del Este and Casapueblo shore excursion",
+    "alternative": "Plan the tender, road trip to Punta Ballena and museum visit. See when Casapueblo fits a Punta del Este port call and when to stay in town."
+  },
+  {
+    "id": "uy-montevideo-to-colonia-del-sacramento",
+    "title": "Montevideo to Colonia del Sacramento: Bus or Day Tour?",
+    "primary": "Colonia day tour from Montevideo with hotel pickup",
+    "alternative": "Compare a coach from Tres Cruces with hotel pickup in Montevideo. Plan the return from Colonia and see how much of the day you can spend there."
+  },
+  {
+    "id": "uy-colonia-by-bike-or-on-foot",
+    "title": "Colonia del Sacramento by Bike or on Foot?",
+    "primary": "Guided Colonia ride to Real de San Carlos",
+    "alternative": "Walk the walled quarter or ride along the river towards Real de San Carlos. Choose a Colonia bike tour, a rental or a short loop on foot."
+  },
+  {
+    "id": "uy-punta-del-este-wine-tours",
+    "title": "Punta del Este Wine Tours: How to Visit Without a Car",
+    "primary": "Vineyard tasting outside Punta del Este",
+    "alternative": "Compare a tasting in town, a vineyard ride and independent visits to Alto de la Ballena or Bodega Garzón with a return driver arranged."
   }
 ]

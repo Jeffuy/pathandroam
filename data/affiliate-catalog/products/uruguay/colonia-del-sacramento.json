@@ -226,12 +226,24 @@
     "source": "https://www.kkday.com/en/product/786588",
     "researchedAt": "2026-12-28",
     "relevantPublications": [
-      "exp3"
+      "exp3",
+      "uy-colonia-by-bike-or-on-foot"
     ],
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-28T00:50:21.749Z"
+    "attemptedAt": "2026-12-28T00:50:21.749Z",
+    "placements": [
+      {
+        "route": "/uruguay/colonia-del-sacramento/colonia-by-bike-or-on-foot",
+        "path": "content/articles/uruguay/colonia-del-sacramento/colonia-by-bike-or-on-foot.md",
+        "key": "kkday-colonia-del-sacramento-6852fb440258016b8aa5",
+        "provider": "kkday",
+        "url": "https://kkday.tpx.lv/kcrP0Zic",
+        "label": "Check guided ride times",
+        "context": "tour"
+      }
+    ]
   },
   {
     "affiliateKey": "kkday-colonia-del-sacramento-68df82086d1e93cb6ae5",
@@ -408,12 +420,24 @@
     "source": "https://www.kkday.com/en-nz/product/790354",
     "researchedAt": "2026-12-28",
     "relevantPublications": [
-      "exp3"
+      "exp3",
+      "uy-colonia-day-trip-from-buenos-aires"
     ],
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-28T00:50:21.749Z"
+    "attemptedAt": "2026-12-28T00:50:21.749Z",
+    "placements": [
+      {
+        "route": "/uruguay/colonia-del-sacramento/colonia-day-trip-from-buenos-aires",
+        "path": "content/articles/uruguay/colonia-del-sacramento/colonia-day-trip-from-buenos-aires.md",
+        "key": "kkday-colonia-del-sacramento-941ecd232d5cb3d94567",
+        "provider": "kkday",
+        "url": "https://kkday.tpx.lv/elZH9mfY",
+        "label": "Compare ferry packages",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "kkday-colonia-del-sacramento-ae7edf0f809bbc6e28e6",
@@ -434,12 +458,24 @@
     "source": "https://www.kkday.com/en-au/product/786675",
     "researchedAt": "2026-12-28",
     "relevantPublications": [
-      "exp3"
+      "exp3",
+      "uy-montevideo-to-colonia-del-sacramento"
     ],
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-28T00:50:21.749Z"
+    "attemptedAt": "2026-12-28T00:50:21.749Z",
+    "placements": [
+      {
+        "route": "/uruguay/colonia-del-sacramento/montevideo-to-colonia-del-sacramento",
+        "path": "content/articles/uruguay/colonia-del-sacramento/montevideo-to-colonia-del-sacramento.md",
+        "key": "kkday-colonia-del-sacramento-ae7edf0f809bbc6e28e6",
+        "provider": "kkday",
+        "url": "https://kkday.tpx.lv/zxteKHBk",
+        "label": "Check pickup and availability",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "kkday-colonia-del-sacramento-b3fb95c74e3d644bcf25",

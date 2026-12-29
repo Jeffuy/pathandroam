@@ -482,7 +482,8 @@
         "exp2-buenos-aires-attraction-tickets",
         "exp2-buenos-aires-boat-trips",
         "exp2-buenos-aires-day-trips",
-        "exp2-buenos-aires-guided-walks-and-visits"
+        "exp2-buenos-aires-guided-walks-and-visits",
+        "uy-colonia-day-trip-from-buenos-aires"
       ]
     },
     {
@@ -3564,7 +3565,8 @@
         "KKday"
       ],
       "publications": [
-        "exp3"
+        "exp3",
+        "uy-montevideo-wine-tours"
       ]
     },
     {
@@ -3588,7 +3590,10 @@
         "KKday"
       ],
       "publications": [
-        "exp3"
+        "exp3",
+        "uy-colonia-by-bike-or-on-foot",
+        "uy-colonia-day-trip-from-buenos-aires",
+        "uy-montevideo-to-colonia-del-sacramento"
       ]
     },
     {
@@ -3604,7 +3609,11 @@
         "Welcome Pickups"
       ],
       "publications": [
-        "exp3"
+        "exp3",
+        "uy-montevideo-airport-to-city-center",
+        "uy-montevideo-cruise-port-to-ciudad-vieja",
+        "uy-montevideo-day-trip-from-buenos-aires",
+        "uy-montevideo-wine-tours"
       ]
     },
     {
@@ -3618,7 +3627,10 @@
         "Welcome Pickups"
       ],
       "publications": [
-        "exp3"
+        "exp3",
+        "uy-cruise-port-to-casapueblo",
+        "uy-montevideo-airport-to-punta-del-este",
+        "uy-punta-del-este-wine-tours"
       ]
     },
     {

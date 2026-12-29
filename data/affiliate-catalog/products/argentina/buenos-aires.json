@@ -96,12 +96,24 @@
     "source": "https://www.tiqets.com/en/day-trips-from-buenos-aires-tickets-l239035/",
     "researchedAt": "2026-12-12",
     "relevantPublications": [
-      "exp2-buenos-aires-day-trips"
+      "exp2-buenos-aires-day-trips",
+      "uy-colonia-day-trip-from-buenos-aires"
     ],
     "priority": "secondary",
     "notes": "First-party Tiqets product evidence. The title identifies the visit or service; package terms and dates need a separate check.",
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-12T04:45:57.567Z"
+    "attemptedAt": "2026-12-12T04:45:57.567Z",
+    "placements": [
+      {
+        "route": "/uruguay/colonia-del-sacramento/colonia-day-trip-from-buenos-aires",
+        "path": "content/articles/uruguay/colonia-del-sacramento/colonia-day-trip-from-buenos-aires.md",
+        "key": "tiqets-buenos-aires-6d24620a3ac182b4d3ae",
+        "provider": "tiqets",
+        "url": "https://tiqets.tpx.lv/5131n7oj",
+        "label": "Check pickup and tour dates",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "tiqets-buenos-aires-6d5f5e7358f685b6d8a4",

@@ -1,4 +1,144 @@
 const editorialImages = {
+  "/images/uruguay/uruguay.webp": {
+    "alt": "Colonia rooftops and the ferry port on the Río de la Plata",
+    "credit": {
+      "author": "Helge Høifødt",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colonia_del_Sacramento_with_ferry_port.JPG",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modification": "Resized and converted to WebP"
+    }
+  },
+  "/images/uruguay/montevideo.webp": {
+    "alt": "Palms and the tower of Palacio Salvo on Plaza Independencia in Montevideo",
+    "credit": {
+      "author": "rodoluca",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Plaza_Independencia_y_el_Palacio_Salvo,_Montevideo,_Uruguay_-_panoramio.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modification": "Resized and converted to WebP"
+    }
+  },
+  "/images/uruguay/colonia-del-sacramento.webp": {
+    "alt": "Historic houses and uneven cobbles in Colonia del Sacramento",
+    "credit": {
+      "author": "Zonda Bez from brasilia/df, Brasil",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calle_preservada_(8737418821).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "modification": "Resized and converted to WebP"
+    }
+  },
+  "/images/uruguay/punta-del-este.webp": {
+    "alt": "High-rise waterfront and the harbour of Punta del Este seen from above",
+    "credit": {
+      "author": "Jimmy Baikovicius from Montevideo, Uruguay",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Punta_del_Este_Skyline_Aerial_Photography-2.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "modification": "Resized and converted to WebP"
+    }
+  },
+  "/images/uruguay/montevideo-cruise-port-to-ciudad-vieja.webp": {
+    "alt": "Cruise ships alongside the quays at Montevideo port",
+    "credit": {
+      "author": "Carlos Contrera",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cruceros_-_cruceros3.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modification": "Resized and converted to WebP"
+    }
+  },
+  "/images/uruguay/montevideo-airport-to-punta-del-este.webp": {
+    "alt": "Evening lights along the coast of Punta del Este seen from the air",
+    "credit": {
+      "author": "Jimmy Baikovicius",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_Photography_of_Punta_del_Este_from_Mavic_Air_-_200112-0110-jikatu-Pano.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "modification": "Resized and converted to WebP"
+    }
+  },
+  "/images/uruguay/montevideo-wine-tours.webp": {
+    "alt": "Vine rows and open fields in Canelón Chico in the department of Canelones",
+    "credit": {
+      "author": "María del Carmen Fourment",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vi%C3%B1edo_de_Canel%C3%B3n_Chico.JPG",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modification": "Resized and converted to WebP"
+    }
+  },
+  "/images/uruguay/colonia-day-trip-from-buenos-aires.webp": {
+    "alt": "A ferry crossing the Río de la Plata off Colonia’s waterfront",
+    "credit": {
+      "author": "Roxyuru",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_boat_to_unite_two_countries.JPG",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modification": "Resized and converted to WebP"
+    }
+  },
+  "/images/uruguay/montevideo-day-trip-from-buenos-aires.webp": {
+    "alt": "Streetlights reflected on the water along Montevideo’s Rambla at night",
+    "credit": {
+      "author": "Romina Campos from Montevideo, Uruguay",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Montevideo_-_Rambla_by_night_-_Flickr_-_Romina_Campos.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "modification": "Resized and converted to WebP"
+    }
+  },
+  "/images/uruguay/montevideo-airport-to-city-center.webp": {
+    "alt": "Cars and pedestrians outside the terminal at Carrasco International Airport",
+    "credit": {
+      "author": "Andrés Franchi Ugart…",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aeropuerto_Internacional_de_Carrasco_-_panoramio_(54).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modification": "Resized and converted to WebP"
+    }
+  },
+  "/images/uruguay/cruise-port-to-casapueblo.webp": {
+    "alt": "White terraces of Casapueblo built into the hillside at Punta Ballena",
+    "credit": {
+      "author": "Romerito Pontes from São Carlos",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:-2017-09-25_a_29-Uruguai_05_Romerito_Pontes_(37206946220).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "modification": "Resized and converted to WebP"
+    }
+  },
+  "/images/uruguay/montevideo-to-colonia-del-sacramento.webp": {
+    "alt": "Calle de los Suspiros leading towards Plaza Mayor in Colonia",
+    "credit": {
+      "author": "Ypsilon from Finland",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calle_de_Los_Suspiros_towards_Plaza_Mayor.JPG",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "modification": "Resized and converted to WebP"
+    }
+  },
+  "/images/uruguay/colonia-by-bike-or-on-foot.webp": {
+    "alt": "Rocky shoreline and trees along the river in Colonia del Sacramento",
+    "credit": {
+      "author": "Photograph by Mike Peel (www.mikepeel.net).",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colonia_del_Sacramento_2016_028.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modification": "Resized and converted to WebP"
+    }
+  },
+  "/images/uruguay/punta-del-este-wine-tours.webp": {
+    "alt": "The Punta del Este peninsula and its coastline at dusk",
+    "credit": {
+      "author": "Jimmy Baikovicius",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cityscape_Punta_del_Este_-_200131-0255-jikatu.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "modification": "Resized and converted to WebP"
+    }
+  },
   "/images/vienna/vienna-karlskirche.webp": {
     alt: "Baroque green copper dome, sculpted relief column and portico of Karlskirche (St. Charles's Church) in Vienna",
     credit: {

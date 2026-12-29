@@ -1270,6 +1270,7 @@ summary {
 }
 
 .hub-hero__copy {
+  container-type: inline-size;
   display: flex;
   min-width: 0;
   align-items: flex-start;
@@ -2174,6 +2175,11 @@ summary {
   font: 400 clamp(2.6rem, 6.7vw, 6.25rem)/1 var(--serif);
   letter-spacing: -0.045em;
   overflow-wrap: break-word;
+}
+
+.hub-hero h1.hub-hero__long-name {
+  max-width: 100%;
+  font-size: min(clamp(2.6rem, 6.7vw, 6.25rem), 19cqi);
 }
 
 .hub-hero__image img,

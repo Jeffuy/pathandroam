@@ -96,12 +96,24 @@
     "source": "https://www.kkday.com/en-id/product/786640",
     "researchedAt": "2026-12-28",
     "relevantPublications": [
-      "exp3"
+      "exp3",
+      "uy-punta-del-este-wine-tours"
     ],
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-28T00:50:33.286Z"
+    "attemptedAt": "2026-12-28T00:50:33.286Z",
+    "placements": [
+      {
+        "route": "/uruguay/punta-del-este/punta-del-este-wine-tours",
+        "path": "content/articles/uruguay/punta-del-este/punta-del-este-wine-tours.md",
+        "key": "kkday-punta-del-este-10fbe6d8c5022af5b143",
+        "provider": "kkday",
+        "url": "https://kkday.tpx.lv/O9I3ibuu",
+        "label": "See tasting dates",
+        "context": "tour"
+      }
+    ]
   },
   {
     "affiliateKey": "kkday-punta-del-este-1883bb093a8dc602efe8",
@@ -356,12 +368,24 @@
     "source": "https://www.kkday.com/en-ph/product/786726",
     "researchedAt": "2026-12-28",
     "relevantPublications": [
-      "exp3"
+      "exp3",
+      "uy-cruise-port-to-casapueblo"
     ],
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-28T00:50:36.896Z"
+    "attemptedAt": "2026-12-28T00:50:36.896Z",
+    "placements": [
+      {
+        "route": "/uruguay/punta-del-este/cruise-port-to-casapueblo",
+        "path": "content/articles/uruguay/punta-del-este/cruise-port-to-casapueblo.md",
+        "key": "kkday-punta-del-este-d31705019aa24e8227d6",
+        "provider": "kkday",
+        "url": "https://kkday.tpx.lv/4h8ongXF",
+        "label": "Check the shore itinerary",
+        "context": "tour"
+      }
+    ]
   },
   {
     "affiliateKey": "kkday-punta-del-este-d3fe4430c04ebe519bc3",
@@ -382,12 +406,24 @@
     "source": "https://www.kkday.com/en-id/product/786724",
     "researchedAt": "2026-12-28",
     "relevantPublications": [
-      "exp3"
+      "exp3",
+      "uy-punta-del-este-wine-tours"
     ],
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-28T00:50:36.896Z"
+    "attemptedAt": "2026-12-28T00:50:36.896Z",
+    "placements": [
+      {
+        "route": "/uruguay/punta-del-este/punta-del-este-wine-tours",
+        "path": "content/articles/uruguay/punta-del-este/punta-del-este-wine-tours.md",
+        "key": "kkday-punta-del-este-d3fe4430c04ebe519bc3",
+        "provider": "kkday",
+        "url": "https://kkday.tpx.lv/KykHSW52",
+        "label": "Review the vineyard options",
+        "context": "tour"
+      }
+    ]
   },
   {
     "affiliateKey": "kkday-punta-del-este-dacbbb73684c1c788a5c",
@@ -434,11 +470,23 @@
     "source": "https://www.welcomepickups.com/montevideo/airport-to-punta-del-este/",
     "researchedAt": "2026-12-28",
     "relevantPublications": [
-      "exp3"
+      "exp3",
+      "uy-montevideo-airport-to-punta-del-este"
     ],
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-28T00:52:09.848Z"
+    "attemptedAt": "2026-12-28T00:52:09.848Z",
+    "placements": [
+      {
+        "route": "/uruguay/punta-del-este/montevideo-airport-to-punta-del-este",
+        "path": "content/articles/uruguay/punta-del-este/montevideo-airport-to-punta-del-este.md",
+        "key": "welcome-pickups-punta-del-este-4ba3c5909fce0e64468b",
+        "provider": "welcomepickups",
+        "url": "https://tpx.lv/ow5aZCU7",
+        "label": "Compare transfer options",
+        "context": "airport-transfer"
+      }
+    ]
   }
 ]

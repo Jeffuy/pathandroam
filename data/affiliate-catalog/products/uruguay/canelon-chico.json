@@ -18,12 +18,24 @@
     "source": "https://www.kkday.com/en-hk/product/786578",
     "researchedAt": "2026-12-28",
     "relevantPublications": [
-      "exp3"
+      "exp3",
+      "uy-montevideo-wine-tours"
     ],
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-28T00:50:20.022Z"
+    "attemptedAt": "2026-12-28T00:50:20.022Z",
+    "placements": [
+      {
+        "route": "/uruguay/montevideo/montevideo-wine-tours",
+        "path": "content/articles/uruguay/montevideo/montevideo-wine-tours.md",
+        "key": "kkday-canelon-chico-3b5ed04f3c8b116e9355",
+        "provider": "kkday",
+        "url": "https://kkday.tpx.lv/LyCS6r9U",
+        "label": "See Pizzorno lunch options",
+        "context": "tour"
+      }
+    ]
   },
   {
     "affiliateKey": "kkday-canelon-chico-721139c8eb428005a23f",

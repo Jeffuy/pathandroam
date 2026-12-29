@@ -356,12 +356,24 @@
     "source": "https://www.kkday.com/en-id/product/786653",
     "researchedAt": "2026-12-28",
     "relevantPublications": [
-      "exp3"
+      "exp3",
+      "uy-montevideo-cruise-port-to-ciudad-vieja"
     ],
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-28T00:50:25.283Z"
+    "attemptedAt": "2026-12-28T00:50:25.283Z",
+    "placements": [
+      {
+        "route": "/uruguay/montevideo/montevideo-cruise-port-to-ciudad-vieja",
+        "path": "content/articles/uruguay/montevideo/montevideo-cruise-port-to-ciudad-vieja.md",
+        "key": "kkday-montevideo-59624e0f0c13ba72294f",
+        "provider": "kkday",
+        "url": "https://kkday.tpx.lv/GVZgoviQ",
+        "label": "Check private tour times",
+        "context": "tour"
+      }
+    ]
   },
   {
     "affiliateKey": "kkday-montevideo-5f08f0dcac71dc720883",
@@ -590,12 +602,24 @@
     "source": "https://www.kkday.com/en-us/product/786642",
     "researchedAt": "2026-12-28",
     "relevantPublications": [
-      "exp3"
+      "exp3",
+      "uy-montevideo-cruise-port-to-ciudad-vieja"
     ],
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-28T00:50:29.007Z"
+    "attemptedAt": "2026-12-28T00:50:29.007Z",
+    "placements": [
+      {
+        "route": "/uruguay/montevideo/montevideo-cruise-port-to-ciudad-vieja",
+        "path": "content/articles/uruguay/montevideo/montevideo-cruise-port-to-ciudad-vieja.md",
+        "key": "kkday-montevideo-8832eb50bf5e23c04848",
+        "provider": "kkday",
+        "url": "https://kkday.tpx.lv/nxIxBcay",
+        "label": "See the cycling route",
+        "context": "tour"
+      }
+    ]
   },
   {
     "affiliateKey": "kkday-montevideo-8c4dc9c15ef3435769d3",
@@ -954,12 +978,24 @@
     "source": "https://www.kkday.com/en-us/product/786646",
     "researchedAt": "2026-12-28",
     "relevantPublications": [
-      "exp3"
+      "exp3",
+      "uy-montevideo-day-trip-from-buenos-aires"
     ],
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-28T00:50:30.858Z"
+    "attemptedAt": "2026-12-28T00:50:30.858Z",
+    "placements": [
+      {
+        "route": "/uruguay/montevideo/montevideo-day-trip-from-buenos-aires",
+        "path": "content/articles/uruguay/montevideo/montevideo-day-trip-from-buenos-aires.md",
+        "key": "kkday-montevideo-dd8e3cc5b81b4f8fad7e",
+        "provider": "kkday",
+        "url": "https://kkday.tpx.lv/TWyUvTDA",
+        "label": "Review the ferry and lunch itinerary",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "kkday-montevideo-de9c21294a23d2df43f8",
@@ -1032,12 +1068,24 @@
     "source": "https://www.kkday.com/en-nz/product/786674",
     "researchedAt": "2026-12-28",
     "relevantPublications": [
-      "exp3"
+      "exp3",
+      "uy-montevideo-wine-tours"
     ],
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-28T00:50:33.286Z"
+    "attemptedAt": "2026-12-28T00:50:33.286Z",
+    "placements": [
+      {
+        "route": "/uruguay/montevideo/montevideo-wine-tours",
+        "path": "content/articles/uruguay/montevideo/montevideo-wine-tours.md",
+        "key": "kkday-montevideo-e4cfaf46a6ba78224b6c",
+        "provider": "kkday",
+        "url": "https://kkday.tpx.lv/YZ26Lk0s",
+        "label": "Check Bouza lunch dates",
+        "context": "tour"
+      }
+    ]
   },
   {
     "affiliateKey": "kkday-montevideo-e9c910f9481cc1bba488",
@@ -1266,11 +1314,23 @@
     "source": "https://www.welcomepickups.com/montevideo/airport-taxi/",
     "researchedAt": "2026-12-28",
     "relevantPublications": [
-      "exp3"
+      "exp3",
+      "uy-montevideo-airport-to-city-center"
     ],
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-28T00:40:45.299Z"
+    "attemptedAt": "2026-12-28T00:40:45.299Z",
+    "placements": [
+      {
+        "route": "/uruguay/montevideo/montevideo-airport-to-city-center",
+        "path": "content/articles/uruguay/montevideo/montevideo-airport-to-city-center.md",
+        "key": "welcome-pickups-montevideo-8726aad3a159115e240b",
+        "provider": "welcomepickups",
+        "url": "https://tpx.lv/LeCoVBKx",
+        "label": "Check city transfer options",
+        "context": "airport-transfer"
+      }
+    ]
   }
 ]

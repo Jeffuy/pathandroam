@@ -10,7 +10,9 @@ export default function DestinationMasthead({ destination, category }) {
       <div className="hub-hero">
         <div className="hub-hero__copy">
           <p className="eyebrow route-kicker">{category}</p>
-          <h1>{destination.name}</h1>
+          <h1 className={/\S{10}/u.test(destination.name) ? "hub-hero__long-name" : undefined}>
+            {destination.name}
+          </h1>
           <p>{destination.introduction}</p>
         </div>
         <figure className="hub-hero__figure">
