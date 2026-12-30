@@ -18,12 +18,24 @@
     "source": "https://www.kkday.com/en-id/product/774046",
     "researchedAt": "2026-12-28",
     "relevantPublications": [
-      "exp3"
+      "exp3",
+      "/bosnia-and-herzegovina/mostar/mostar-walking-tours"
     ],
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-28T00:48:06.757Z"
+    "attemptedAt": "2026-12-28T00:48:06.757Z",
+    "placements": [
+      {
+        "route": "/bosnia-and-herzegovina/mostar/mostar-walking-tours",
+        "path": "content/articles/bosnia-and-herzegovina/mostar/mostar-walking-tours.md",
+        "key": "kkday-mostar-148d5c5db3bf417912ba",
+        "provider": "kkday",
+        "url": "https://kkday.tpx.lv/1griJIrx",
+        "label": "Check the guided house visit",
+        "context": "tour"
+      }
+    ]
   },
   {
     "affiliateKey": "kkday-mostar-19c16fe0bcb488e44d6b",
@@ -44,12 +56,24 @@
     "source": "https://www.kkday.com/en-us/product/774024",
     "researchedAt": "2026-12-28",
     "relevantPublications": [
-      "exp3"
+      "exp3",
+      "/bosnia-and-herzegovina/mostar/mostar-to-blagaj"
     ],
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-28T00:48:06.757Z"
+    "attemptedAt": "2026-12-28T00:48:06.757Z",
+    "placements": [
+      {
+        "route": "/bosnia-and-herzegovina/mostar/mostar-to-blagaj",
+        "path": "content/articles/bosnia-and-herzegovina/mostar/mostar-to-blagaj.md",
+        "key": "kkday-mostar-19c16fe0bcb488e44d6b",
+        "provider": "kkday",
+        "url": "https://kkday.tpx.lv/gLIHeYW2",
+        "label": "View the half-day trip from Mostar",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "kkday-mostar-4fc55571e0164fd48601",
@@ -122,12 +146,24 @@
     "source": "https://www.kkday.com/en-au/product/774028",
     "researchedAt": "2026-12-28",
     "relevantPublications": [
-      "exp3"
+      "exp3",
+      "/bosnia-and-herzegovina/mostar/mostar-to-kravice-waterfalls"
     ],
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-28T00:48:08.529Z"
+    "attemptedAt": "2026-12-28T00:48:08.529Z",
+    "placements": [
+      {
+        "route": "/bosnia-and-herzegovina/mostar/mostar-to-kravice-waterfalls",
+        "path": "content/articles/bosnia-and-herzegovina/mostar/mostar-to-kravice-waterfalls.md",
+        "key": "kkday-mostar-73d6b5a0e7334c4674fc",
+        "provider": "kkday",
+        "url": "https://kkday.tpx.lv/DCgXBitT",
+        "label": "Check the tour from Mostar",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "kkday-mostar-78984527bd76b05c8e63",
@@ -382,12 +418,24 @@
     "source": "https://www.klook.com/en-US/activity/120034-mostar-and-kravica-waterfall-day-tour-from-split/",
     "researchedAt": "2026-12-28",
     "relevantPublications": [
-      "exp3"
+      "exp3",
+      "/bosnia-and-herzegovina/mostar/split-to-mostar"
     ],
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-28T00:50:40.959Z"
+    "attemptedAt": "2026-12-28T00:50:40.959Z",
+    "placements": [
+      {
+        "route": "/bosnia-and-herzegovina/mostar/split-to-mostar",
+        "path": "content/articles/bosnia-and-herzegovina/mostar/split-to-mostar.md",
+        "key": "klook-mostar-be1a9877d6340dbe688e",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/qYsbsrF1",
+        "label": "Check private tours from Split",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "klook-mostar-c659a595c593d5e97cf5",
@@ -408,12 +456,24 @@
     "source": "https://www.klook.com/en-US/activity/112399-mostar-kravica-waterfalls-and-kajtaz-tour-from-dubrovnik/",
     "researchedAt": "2026-12-28",
     "relevantPublications": [
-      "exp3"
+      "exp3",
+      "/bosnia-and-herzegovina/mostar/dubrovnik-to-mostar-kravice-waterfalls"
     ],
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-28T00:50:40.959Z"
+    "attemptedAt": "2026-12-28T00:50:40.959Z",
+    "placements": [
+      {
+        "route": "/bosnia-and-herzegovina/mostar/dubrovnik-to-mostar-kravice-waterfalls",
+        "path": "content/articles/bosnia-and-herzegovina/mostar/dubrovnik-to-mostar-kravice-waterfalls.md",
+        "key": "klook-mostar-c659a595c593d5e97cf5",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/sKfA23OZ",
+        "label": "View the Kajtaz and Kravica trip",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "klook-mostar-cd8c34bc888c56fa71ac",
@@ -460,11 +520,23 @@
     "source": "https://www.klook.com/activity/114204-mostar-and-medjugorje-guided-tour-from-split-and-trogir/",
     "researchedAt": "2026-12-28",
     "relevantPublications": [
-      "exp3"
+      "exp3",
+      "/bosnia-and-herzegovina/mostar/split-to-mostar"
     ],
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-28T00:50:42.742Z"
+    "attemptedAt": "2026-12-28T00:50:42.742Z",
+    "placements": [
+      {
+        "route": "/bosnia-and-herzegovina/mostar/split-to-mostar",
+        "path": "content/articles/bosnia-and-herzegovina/mostar/split-to-mostar.md",
+        "key": "klook-mostar-f6727107af6683439712",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/j1VRglyw",
+        "label": "View the Međugorje option",
+        "context": "day-tour"
+      }
+    ]
   }
 ]

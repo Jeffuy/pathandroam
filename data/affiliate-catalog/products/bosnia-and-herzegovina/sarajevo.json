@@ -70,12 +70,24 @@
     "source": "https://kiwitaxi.com/en/bosnia/sarajevo-airport-sarajevo",
     "researchedAt": "2026-12-28",
     "relevantPublications": [
-      "exp3"
+      "exp3",
+      "/bosnia-and-herzegovina/sarajevo/sarajevo-airport-to-city-center"
     ],
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-28T00:51:46.240Z"
+    "attemptedAt": "2026-12-28T00:51:46.240Z",
+    "placements": [
+      {
+        "route": "/bosnia-and-herzegovina/sarajevo/sarajevo-airport-to-city-center",
+        "path": "content/articles/bosnia-and-herzegovina/sarajevo/sarajevo-airport-to-city-center.md",
+        "key": "kiwitaxi-sarajevo-bcc13750abbf7bbe33ec",
+        "provider": "kiwitaxi",
+        "url": "https://kiwitaxi.tpx.lv/Fsh9RwUD",
+        "label": "Check transfer prices to Sarajevo",
+        "context": "airport-transfer"
+      }
+    ]
   },
   {
     "affiliateKey": "kkday-sarajevo-31fa828efcccc274fdf6",
@@ -148,12 +160,24 @@
     "source": "https://www.kkday.com/en-us/product/774178",
     "researchedAt": "2026-12-28",
     "relevantPublications": [
-      "exp3"
+      "exp3",
+      "/bosnia-and-herzegovina/sarajevo/sarajevo-food-tours"
     ],
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-28T00:48:10.488Z"
+    "attemptedAt": "2026-12-28T00:48:10.488Z",
+    "placements": [
+      {
+        "route": "/bosnia-and-herzegovina/sarajevo/sarajevo-food-tours",
+        "path": "content/articles/bosnia-and-herzegovina/sarajevo/sarajevo-food-tours.md",
+        "key": "kkday-sarajevo-511c2bd8f4b37e472f03",
+        "provider": "kkday",
+        "url": "https://kkday.tpx.lv/W4YDh88K",
+        "label": "Check the market and coffee tour",
+        "context": "tour"
+      }
+    ]
   },
   {
     "affiliateKey": "kkday-sarajevo-608bea50b0f093896d43",
@@ -174,12 +198,24 @@
     "source": "https://www.kkday.com/en/product/774181",
     "researchedAt": "2026-12-28",
     "relevantPublications": [
-      "exp3"
+      "exp3",
+      "/bosnia-and-herzegovina/sarajevo/sarajevo-food-tours"
     ],
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-28T00:48:10.488Z"
+    "attemptedAt": "2026-12-28T00:48:10.488Z",
+    "placements": [
+      {
+        "route": "/bosnia-and-herzegovina/sarajevo/sarajevo-food-tours",
+        "path": "content/articles/bosnia-and-herzegovina/sarajevo/sarajevo-food-tours.md",
+        "key": "kkday-sarajevo-608bea50b0f093896d43",
+        "provider": "kkday",
+        "url": "https://kkday.tpx.lv/UKfmYqCW",
+        "label": "Explore the food and crafts walk",
+        "context": "tour"
+      }
+    ]
   },
   {
     "affiliateKey": "kkday-sarajevo-81a627a19e4cf1c55c42",
@@ -356,12 +392,24 @@
     "source": "https://www.klook.com/activity/24295-bijambare-caves-springs-river-bosna-tour-sarajevo/",
     "researchedAt": "2026-12-28",
     "relevantPublications": [
-      "exp3"
+      "exp3",
+      "/bosnia-and-herzegovina/sarajevo/best-day-trips-from-sarajevo"
     ],
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-28T00:50:42.742Z"
+    "attemptedAt": "2026-12-28T00:50:42.742Z",
+    "placements": [
+      {
+        "route": "/bosnia-and-herzegovina/sarajevo/best-day-trips-from-sarajevo",
+        "path": "content/articles/bosnia-and-herzegovina/sarajevo/best-day-trips-from-sarajevo.md",
+        "key": "klook-sarajevo-1e58b5907d8c0fe1fa62",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/PJhToMwX",
+        "label": "View the caves and springs trip",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "klook-sarajevo-1e7140e21d2f22d44bc5",
@@ -460,12 +508,24 @@
     "source": "https://www.klook.com/en-US/activity/25962-sarajevo-under-siege-half-day-tour/",
     "researchedAt": "2026-12-28",
     "relevantPublications": [
-      "exp3"
+      "exp3",
+      "/bosnia-and-herzegovina/sarajevo/sarajevo-tunnel-of-hope"
     ],
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-28T00:50:42.742Z"
+    "attemptedAt": "2026-12-28T00:50:42.742Z",
+    "placements": [
+      {
+        "route": "/bosnia-and-herzegovina/sarajevo/sarajevo-tunnel-of-hope",
+        "path": "content/articles/bosnia-and-herzegovina/sarajevo/sarajevo-tunnel-of-hope.md",
+        "key": "klook-sarajevo-6d12ef9d751a3284b589",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/HyKH1wly",
+        "label": "View the guided museum visit",
+        "context": "tour"
+      }
+    ]
   },
   {
     "affiliateKey": "klook-sarajevo-75dbfca16948463a7c93",
@@ -486,12 +546,24 @@
     "source": "https://www.klook.com/activity/24242-old-stone-bridge-mostar-herzegovina-tour-sarajevo/",
     "researchedAt": "2026-12-28",
     "relevantPublications": [
-      "exp3"
+      "exp3",
+      "/bosnia-and-herzegovina/sarajevo/sarajevo-to-mostar"
     ],
     "priority": "future",
     "notes": null,
     "generationResult": "api-success",
-    "attemptedAt": "2026-12-28T00:50:42.742Z"
+    "attemptedAt": "2026-12-28T00:50:42.742Z",
+    "placements": [
+      {
+        "route": "/bosnia-and-herzegovina/sarajevo/sarajevo-to-mostar",
+        "path": "content/articles/bosnia-and-herzegovina/sarajevo/sarajevo-to-mostar.md",
+        "key": "klook-sarajevo-75dbfca16948463a7c93",
+        "provider": "klook",
+        "url": "https://klook.tpx.lv/lyA1AJFJ",
+        "label": "Check the Herzegovina day tour",
+        "context": "day-tour"
+      }
+    ]
   },
   {
     "affiliateKey": "klook-sarajevo-a36b023c47d21a0ae6ad",

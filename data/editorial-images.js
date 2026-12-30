@@ -1,4 +1,134 @@
 const editorialImages = {
+  "/images/bosnia-and-herzegovina/bosnia-and-herzegovina.webp": {
+    "alt": "Stone houses and hillside fortifications above the Neretva at Počitelj",
+    "credit": {
+      "author": "Ziegler175",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JuPo%C4%8Ditelj.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modification": "Resized and converted to WebP"
+    }
+  },
+  "/images/bosnia-and-herzegovina/sarajevo.webp": {
+    "alt": "Sarajevo stretching along the valley below a wooded hillside",
+    "credit": {
+      "author": "Bjoertvedt",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarajevo_panorama_image_2010.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modification": "Resized and converted to WebP"
+    }
+  },
+  "/images/bosnia-and-herzegovina/mostar.webp": {
+    "alt": "Stari Most spanning the Neretva between the houses of Mostar",
+    "credit": {
+      "author": "Hibasi",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mostar_bridge_cloudy.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modification": "Resized and converted to WebP"
+    }
+  },
+  "/images/bosnia-and-herzegovina/sarajevo-to-mostar.webp": {
+    "alt": "Entrance to Mostar railway station and the forecourt",
+    "credit": {
+      "author": "Minja Klarić",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Main_railway_station_in_Mostar,_Bosnia_and_Herzegovina-bs.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modification": "Resized and converted to WebP"
+    }
+  },
+  "/images/bosnia-and-herzegovina/sarajevo-airport-to-city-center.webp": {
+    "alt": "Road outside the passenger terminal at Sarajevo International Airport",
+    "credit": {
+      "author": "Micki",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Me%C4%91unarodni_aerodrom_Sarajevo.JPG",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modification": "Resized and converted to WebP"
+    }
+  },
+  "/images/bosnia-and-herzegovina/sarajevo-tunnel-of-hope.webp": {
+    "alt": "The Kolar family house at the Butmir entrance to Tunnel D-B",
+    "credit": {
+      "author": "Bernard Gagnon",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:House_of_the_Kolar_Family.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modification": "Resized and converted to WebP"
+    }
+  },
+  "/images/bosnia-and-herzegovina/sarajevo-food-tours.webp": {
+    "alt": "Sarajevo ćevapi served with flatbread",
+    "credit": {
+      "author": "BiHVolim",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bosnian_%C4%86evapi_(Sarajevo).JPG",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modification": "Resized and converted to WebP"
+    }
+  },
+  "/images/bosnia-and-herzegovina/best-day-trips-from-sarajevo.webp": {
+    "alt": "Trees reflected in the water at Vrelo Bosne",
+    "credit": {
+      "author": "Rakoon",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20230918_092715_September_2023_in_Bosnia_and_Herzegovina.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "modification": "Resized and converted to WebP"
+    }
+  },
+  "/images/bosnia-and-herzegovina/split-to-mostar.webp": {
+    "alt": "Pedestrians crossing the arch of Stari Most in Mostar",
+    "credit": {
+      "author": "Nigel Swales",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mostar,_Bosnia_%26_Herzegovina_-_2270401035.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "modification": "Resized and converted to WebP"
+    }
+  },
+  "/images/bosnia-and-herzegovina/dubrovnik-to-mostar-kravice-waterfalls.webp": {
+    "alt": "Cascades beyond the pool at Kravica on the Trebižat River",
+    "credit": {
+      "author": "Shiraz Chakera",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kravica_waterfall_(204058333).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "modification": "Resized and converted to WebP"
+    }
+  },
+  "/images/bosnia-and-herzegovina/mostar-to-kravice-waterfalls.webp": {
+    "alt": "Water falling over the wide green ledges of Kravica",
+    "credit": {
+      "author": "john mcsporran from Trossachs, Scotland",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kravica_Waterfalls,Bosnia_%26_Herzegovina.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "modification": "Resized and converted to WebP"
+    }
+  },
+  "/images/bosnia-and-herzegovina/mostar-to-blagaj.webp": {
+    "alt": "Blagaj Tekija beside the Buna spring below a limestone cliff",
+    "credit": {
+      "author": "miketnorton",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blagaj_Tekke_near_Mostar.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "modification": "Resized and converted to WebP"
+    }
+  },
+  "/images/bosnia-and-herzegovina/mostar-walking-tours.webp": {
+    "alt": "A view through the arch of the Old Bridge towards Mostar’s riverside buildings",
+    "credit": {
+      "author": "miketnorton",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mostar_Stari_Most_-_Old_Bridge.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "modification": "Resized and converted to WebP"
+    }
+  },
   "/images/argentina/argentina.webp": {
     "alt": "Glacier ice and mountains above Lago Argentino",
     "credit": {

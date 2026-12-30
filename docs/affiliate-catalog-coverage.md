@@ -1,5 +1,7 @@
 # Coverage for the next twenty guides
 
+[Bosnia and Herzegovina, phase 22](bosnia-phase-22.md) uses 12 approved offers across ten guides with ten mobile bars. Split and Dubrovnik departures are separate from tours starting in Mostar.
+
 [Argentina, phase 21](argentina-phase-21.md) uses eight existing products in nine guides. The railway guide directs readers to the operator.
 
 [Uruguay, phase 20](uruguay-phase-20.md) uses 14 existing links across ten guides, including 13 from the phase 3 reserve and Tiqets 1141247. The ten floating controls repeat the first offer on mobile. No new links were generated.
